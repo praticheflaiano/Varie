@@ -86,7 +86,7 @@ const faqs = [
 ];
 
 const props = {
-  eyebrow: "Successione a Roma · CAF Vigne Nuove e online",
+  eyebrow: "Successione · a Roma o a distanza da tutta Italia",
   title: "Un momento difficile.",
   highlight: "Le carte lasciale a noi.",
   lead: "Dichiarazione di successione, volture delle case, conti in banca e imposte: un solo referente, un prezzo chiaro (600 € tutto compreso) e la lista dei documenti con la spiegazione di dove trovarli. In ufficio a Vigne Nuove o a distanza, anche con eredi in città diverse.",
@@ -153,7 +153,7 @@ const td = "padding:14px 16px;font-size:16px;line-height:1.45;border-top:1px sol
 
 <BaseLayout title="Successione a Roma: dichiarazione di successione al CAF" description="Dichiarazione di successione a Roma entro 12 mesi: documenti, volture, imposte e tempi. CAF a Vigne Nuove o a distanza, 600 € tutto compreso. Prenota.">
   <link slot="head" rel="stylesheet" href="/landing.css" />
-  <JsonLdService slot="head" slug="successioni" name="Dichiarazione di successione" description="Dichiarazione di successione telematica, volture catastali e documenti per lo svincolo dei conti, senza limiti di eredi o immobili." serviceType="Assistenza fiscale - successioni" offers={[{ name: "Dichiarazione di successione tutto compreso (imposte escluse)", price: 600 }]} onlineUrl="#da-casa" />
+  <JsonLdService slot="head" slug="successioni" area="italia" name="Dichiarazione di successione" description="Dichiarazione di successione telematica, volture catastali e documenti per lo svincolo dei conti, senza limiti di eredi o immobili." serviceType="Assistenza fiscale - successioni" offers={[{ name: "Dichiarazione di successione tutto compreso (imposte escluse)", price: 600 }]} onlineUrl="#da-casa" />
   <script slot="head" type="application/ld+json" set:html={faqLd} />
 
   <ServiceLanding {...props}>

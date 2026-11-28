@@ -73,15 +73,21 @@ const GA_ID = "G-R9QW21KB4Y";
       try { window.gtag("event", nome, extra || {}); } catch (e) {}
       try { window.va("event", { name: nome, data: extra || {} }); } catch (e) {}
     }
+    // Contatti contati anche senza cookie (piano del 29/11/2026): pagina virtuale in Vercel Web Analytics,
+    // /_contatto/<tipo><pagina di partenza>. Si legge con aggregate_pageviews (requestPath che inizia con /_contatto/).
+    function contatto(tipo) {
+      try { window.va("pageview", { route: "/_contatto/" + tipo, path: "/_contatto/" + tipo + location.pathname }); } catch (e) {}
+    }
     document.addEventListener("click", function (e) {
       var a = e.target.closest("a[href]");
       if (!a) return;
       var h = a.getAttribute("href") || "";
       var pag = { pagina: location.pathname };
-      if (h.indexOf("tel:") === 0) ev("click_telefono", pag);
-      else if (h.indexOf("wa.me") > -1 || h.indexOf("whatsapp") > -1) ev("click_whatsapp", pag);
-      else if (h.indexOf("mailto:") === 0) ev("click_email", pag);
-      else if (h.indexOf("/prenota") === 0 || h.indexOf("arcanis") > -1) ev("click_prenota", pag);
+      if (h.indexOf("tel:") === 0) { ev("click_telefono", pag); contatto("telefono"); }
+      else if (h.indexOf("whatsapp.com/channel") > -1) { ev("click_canale_whatsapp", pag); contatto("canale-whatsapp"); }
+      else if (h.indexOf("wa.me") > -1 || h.indexOf("whatsapp") > -1) { ev("click_whatsapp", pag); contatto("whatsapp"); }
+      else if (h.indexOf("mailto:") === 0) { ev("click_email", pag); contatto("email"); }
+      else if (h.indexOf("/prenota") === 0 || h.indexOf("arcanis") > -1) { ev("click_prenota", pag); contatto("prenota"); }
       else if (h.indexOf("maps.google") > -1 || h.indexOf("goo.gl/maps") > -1 || h.indexOf("google.com/maps") > -1) ev("click_mappa", pag);
     });
     document.addEventListener("submit", function (e) {

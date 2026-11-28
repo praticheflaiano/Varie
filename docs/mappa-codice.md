@@ -19,7 +19,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/blog/LandingArticles.astro` — Articoli del blog collegati a una pagina servizio (per categoria).
 - `sito/src/components/blog/PortaleNaspi.astro` — Guide e strumenti su NASpI e disoccupazione.
 - `sito/src/components/blog/RelatedArticles.astro` — Sezione "Articoli correlati" (ArticleCard) in fondo ad articoli, calcolatori e guide NASpI.
-- `sito/src/components/blog/WhyFlaiano.astro` — Riquadro scuro "Vuoi che ce ne occupiamo noi?" (Prenota, WhatsApp) nei layout articolo e guida.
+- `sito/src/components/blog/WhyFlaiano.astro` — Riquadro scuro "Vuoi che ce ne occupiamo noi?" in fondo ad articoli e guide: testo e pulsanti cambiano con la categoria.
 
 ## sito/src/components/contatti/
 - `sito/src/components/contatti/EmbedMap.astro` — Riquadro mappa di /contatti: indirizzo e link a Google Maps (nessuna mappa incorporata).

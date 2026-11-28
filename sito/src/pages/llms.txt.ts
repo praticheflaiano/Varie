@@ -43,7 +43,7 @@ export async function GET(_context: APIContext) {
   lines.push(`- [ADI e SFL](${baseUrl}/adi-sfl): Assegno di inclusione e Supporto formazione e lavoro: verifica requisiti, ISEE gratuito, domanda INPS e iscrizione SIISL.`);
   lines.push(`- [Dimissioni online](${baseUrl}/dimissioni-online): dimissioni volontarie, per giusta causa e revoca tramite patronato, anche senza SPID; verifica del diritto alla NASpI.`);
   lines.push(`- [Colf e badanti](${baseUrl}/colf-badanti): assunzione e comunicazioni INPS, contributi trimestrali, variazioni e cessazione del rapporto di lavoro domestico.`);
-  lines.push(`- [Contratti d'affitto](${baseUrl}/contratti-affitto): registrazione dei contratti di locazione, cedolare secca, proroghe, subentri e risoluzioni all'Agenzia delle Entrate.`);
+  lines.push(`- [Contratti d'affitto](${baseUrl}/contratti-affitto): registrazione dei contratti di locazione, cedolare secca, asseverazione dei contratti a canone concordato, proroghe, subentri e risoluzioni all'Agenzia delle Entrate; anche a distanza.`);
   lines.push(`- [IMU e TARI](${baseUrl}/imu-tari): calcolo IMU con F24 pronto, esenzione TARI a Roma con ISEE fino a 6.500 EUR, controllo avvisi AMA, variazioni e ravvedimento.`);
   lines.push(`- [Bonus famiglia](${baseUrl}/bonus-famiglia): bonus nuovi nati 1.000 EUR (domanda entro 120 giorni), bonus asilo nido fino a 3.600 EUR, maternità e congedi, con ISEE minorenni gratuito.`);
   lines.push(`- [Modello RED e INVCIV](${baseUrl}/red-invciv): invio all'INPS di RED, ICRIC, ICLAV e ACC.AS/PS per pensionati e invalidi civili.`);

@@ -8,7 +8,7 @@ const ld = "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mai
 ---
 <BaseLayout title={"Patronato invalidità civile e 104 a Roma, medico in sede"} description={"Patronato per invalidità civile, Legge 104 e accompagnamento a Roma: medico certificatore in sede e pratica seguita a Vigne Nuove. Primo incontro gratis."}>
   <link slot="head" rel="stylesheet" href="/landing.css" />
-  <JsonLdService slot="head" slug="invalidita-104" name="Invalidità civile e Legge 104" description={"Certificato medico introduttivo e domanda di invalidità civile, accompagnamento e Legge 104, con medico certificatore in sede. Primo incontro gratuito."} serviceType="Patronato - invalidità civile" offers={[{ name: "Primo incontro", price: 0 }]} />
+  <JsonLdService slot="head" slug="invalidita-104" area="italia" name="Invalidità civile e Legge 104" description={"Certificato medico introduttivo e domanda di invalidità civile, accompagnamento e Legge 104, con medico certificatore in sede. Primo incontro gratuito."} serviceType="Patronato - invalidità civile" offers={[{ name: "Primo incontro", price: 0 }]} />
   {ld && <script slot="head" type="application/ld+json" set:html={ld} />}
   <div class="lp"><Fragment set:html={body} /></div>
   <LandingArticles categories={["invalidita-civile", "red-invciv-accas"]} />

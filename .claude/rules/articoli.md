@@ -40,7 +40,7 @@ Modello da copiare: `content/naspi-disoccupazione/2026-11-26-dimissioni-online-s
 4. Subito sotto: un pulsante Prenota, es. `> [Prenota: …](/prenota): a Roma Vigne Nuove o in videochiamata.`
 5. Sezioni h2 scritte come domande; la prima frase sotto ognuna risponde da sola (≤30 parole, dato chiave in grassetto).
 6. Nel testo solo i pulsanti degli strumenti pertinenti (calcolatori, PDF): nessun altro Prenota. Riquadro CTA, "Vuoi che ce ne occupiamo noi?" e Avvertenze li aggiunge il layout.
-7. `## Come ti aiuta il Centro Pratiche Flaiano a Roma`: cosa facciamo, zona, link alla pagina servizio.
+7. `## Come ti aiuta il Centro Pratiche Flaiano a Roma`: cosa facciamo, zona, link alla pagina servizio. Per i servizi che si fanno anche a distanza (elenco in `.claude/rules/seo-locale-prezzi.md`) scrivilo: "a Roma Vigne Nuove o a distanza da tutta Italia".
 8. `## Domande frequenti`: 5-7 domande, ognuna `### Domanda?` seguita dalla risposta breve.
 9. `## Articoli correlati`: 2-3 link `/blog/<slug>`.
 10. In fondo niente avvertenze, disclaimer o firma: li mette `ArticleLayout.astro` (`Disclaimer.astro`, `WhyFlaiano.astro`). Dal 29/11/2026 nessun articolo ha più l'avvertenza scritta nel markdown (tolta da 79 articoli, decisione di Antonio): non rimetterla.

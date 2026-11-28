@@ -1,16 +1,39 @@
 ---
-// Riquadro scuro "Vuoi che ce ne occupiamo noi?" (Prenota, WhatsApp) nei layout articolo e guida.
+// Riquadro scuro "Vuoi che ce ne occupiamo noi?" in fondo ad articoli e guide: testo e pulsanti cambiano con la categoria.
+// Per le categorie dei servizi che si fanno anche a distanza (elenco in .claude/rules/seo-locale-prezzi.md, decisione del 29/11/2026)
+// aggiunge il pulsante WhatsApp "a distanza"; per le altre resta il testo per chi viene in ufficio. Prezzi: solo quelli di /prezzi.
 import { BOOKING, CONTACT } from "~/consts";
 import { Icon } from "astro-icon/components";
+
+interface Props { category?: string }
+const { category = "" } = Astro.props;
+
+type Distanza = { t: string; d: string; href: string; label: string; wa: string };
+const DISTANZA: Record<string, Distanza> = {
+  "naspi-disoccupazione": { t: "La NASpI te la facciamo noi, gratis", d: "Domanda NASpI e anticipo gratis con il Patronato ENASC: a Roma Vigne Nuove oppure a distanza da tutta Italia, senza SPID. Carichiamo la domanda appena riceviamo i documenti.", href: "/naspi", label: "Domanda NASpI online", wa: "Vorrei fare la domanda NASpI a distanza" },
+  "pensioni": { t: "La tua pensione la seguiamo noi", d: "La domanda di pensione con il Patronato ENASC è gratis, a Roma Vigne Nuove oppure a distanza da tutta Italia. Se esci più avanti, c'è anche la stima della pensione online.", href: "/pensioni", label: "Patronato pensioni", wa: "Vorrei un aiuto per la pensione, a distanza" },
+  "invalidita-civile": { t: "Invalidità e 104: ti seguiamo noi", d: "Il primo incontro è gratis. A Roma Vigne Nuove, con il medico certificatore in sede, oppure a distanza da tutta Italia.", href: "/invalidita-104", label: "Invalidità e 104", wa: "Vorrei un aiuto per invalidità o 104, a distanza" },
+  "successioni-volture": { t: "La successione la facciamo noi", d: "600 € tutto compreso, imposte e bolli a parte. In ufficio a Roma Vigne Nuove oppure da casa, anche se non abiti a Roma.", href: "/successioni", label: "Successione: il servizio", wa: "Vorrei fare la successione a distanza" },
+  "lavoro-domestico": { t: "Colf e badanti in regola", d: "Contratto, comunicazioni INPS e buste paga: in ufficio a Roma Vigne Nuove oppure a distanza da tutta Italia. Ti diciamo il costo prima di iniziare.", href: "/colf-badanti", label: "Colf e badanti: il servizio", wa: "Vorrei un aiuto per colf o badante, a distanza" },
+  "730-redditi": { t: "La dichiarazione la facciamo noi", d: "Il 730 costa da 30 € in ufficio a Roma Vigne Nuove e da 35 € se lo fai da casa, anche da fuori Roma. Il prezzo preciso te lo diciamo prima di iniziare.", href: "/730", label: "Il 730 con noi", wa: "Vorrei fare la dichiarazione dei redditi a distanza" },
+  "imu-tributi-locali": { t: "IMU e TARI: controlliamo noi", d: "Calcolo dell'IMU con F24, avvisi AMA ed esenzioni TARI: in ufficio a Roma Vigne Nuove oppure a distanza. Ti diciamo il costo prima di iniziare.", href: "/imu-tari", label: "IMU e TARI: il servizio", wa: "Vorrei un aiuto per IMU o TARI, a distanza" },
+};
+DISTANZA["detrazioni-deduzioni"] = DISTANZA["730-redditi"];
+const dist = DISTANZA[category];
+const waHref = dist ? `${CONTACT.whatsapp.link}?text=${encodeURIComponent(dist.wa)}` : "";
 ---
 
 <aside class="my-12 rounded-[36px] bg-[#14142B] p-8 text-white md:p-10">
   <h3 class="font-display text-2xl font-bold text-white">
-    Vuoi che ce ne occupiamo noi?
+    {dist ? dist.t : "Vuoi che ce ne occupiamo noi?"}
   </h3>
-  <p class="mt-3 max-w-2xl text-[#D7D7E6]">
-    Il <strong>Centro Pratiche Flaiano</strong>, CAF UNSIC e Patronato ENASC a Roma Vigne Nuove, ti segue passo passo. Prenoti un appuntamento, porti i documenti, alle scartoffie pensiamo noi.
-  </p>
+  {dist ? (
+    <p class="mt-3 max-w-2xl text-[#D7D7E6]">{dist.d} <a href={dist.href} style="color:#fff;font-weight:700;text-decoration:underline">{dist.label}</a>.</p>
+  ) : (
+    <p class="mt-3 max-w-2xl text-[#D7D7E6]">
+      Il <strong>Centro Pratiche Flaiano</strong>, CAF UNSIC e Patronato ENASC a Roma Vigne Nuove, ti segue passo passo. Prenoti un appuntamento, porti i documenti, alle scartoffie pensiamo noi.
+    </p>
+  )}
   <div class="mt-6 flex flex-wrap gap-3">
     <a
       href={BOOKING.arcanisGroup}
@@ -19,8 +42,14 @@ import { Icon } from "astro-icon/components";
       class="btn btn-lime"
     >
       <Icon name="heroicons:calendar-days" class="size-4" />
-      Prenota appuntamento
+      {dist ? "Prenota a Vigne Nuove" : "Prenota appuntamento"}
     </a>
+    {dist && (
+      <a href={waHref} target="_blank" rel="noopener" class="btn" style="background:#25D366;border-color:#25D366;color:#14142B">
+        <Icon name="heroicons:chat-bubble-left-right" class="size-4" />
+        A distanza: scrivici su WhatsApp
+      </a>
+    )}
     <a
       href={`tel:${CONTACT.phone.landlineRaw}`}
       class="btn" style="border-color:#33334D;color:#fff"
