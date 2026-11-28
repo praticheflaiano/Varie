@@ -27,6 +27,8 @@ interface Props {
   bodyClass?: string;
   /** Fascia "Condividi" in fondo alla pagina: automatica sulle pagine di servizio. */
   share?: boolean;
+  /** Barra fissa su telefono: pulsante principale e testo WhatsApp propri della pagina (es. /naspi). */
+  mobileBar?: { href: string; label: string; waText?: string };
 }
 
 const {
@@ -41,6 +43,7 @@ const {
   author,
   tags,
   hideWhatsAppFab = false,
+  mobileBar,
   bodyClass = "",
   share,
 } = Astro.props;
@@ -105,7 +108,7 @@ const ogAuto = ogSlug && fs.existsSync(`public/og/p-${ogSlug}.jpg`) ? `/og/p-${o
     </main>
     <Footer />
     {!hideWhatsAppFab && <WhatsAppFab />}
-    {!hideWhatsAppFab && <MobileActionBar />}
+    {!hideWhatsAppFab && <MobileActionBar {...(mobileBar ?? {})} />}
     <Analytics />
   </body>
 </html>

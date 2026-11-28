@@ -3,7 +3,7 @@
  * /prezzi - Prezzi delle pratiche (27/11/2026).
  * Solo i prezzi già pubblicati nelle pagine servizio e confermati da Antonio (regola del 26/11/2026:
  * "Naspi a parte, per tutto il resto se credi sia gratis o non sai non mettere"). Fonti interne:
- * /isee (gratis), /naspi (gratis), /invalidita-104 (1° incontro gratis), /730 (30 € ufficio, 35 € online),
+ * /isee (gratis), /naspi (gratis), /anticipo-naspi (gratis, confermato da Antonio il 28/11/2026), /invalidita-104 (1° incontro gratis), /730 (30 € ufficio, 35 € online),
  * /assegno-unico (15 €, 10 € con tessera), /dimissioni-online (prezzi del 9/11/2026), /successioni (600 € tutto compreso),
  * consts.ts TESSERAMENTO (30 €/anno). Tutto il resto: preventivo prima. Se cambia un prezzo, cambiarlo anche qui.
  * Ricerche coperte: "quanto costa ... al caf/patronato", "listino prezzi caf", "prezzi patronato".
@@ -21,6 +21,7 @@ const T = TESSERAMENTO.annual.price;
 const prezzi = [
   { nome: "ISEE (DSU)", prezzo: "Gratis", nota: "Anche l'ISEE corrente.", href: "/isee" },
   { nome: "Domanda NASpI", prezzo: "Gratis", nota: "La presenta il Patronato ENASC.", href: "/naspi" },
+  { nome: "Domanda di anticipo NASpI", prezzo: "Gratis", nota: "Per chi apre un'attività. La presenta il Patronato ENASC.", href: "/anticipo-naspi" },
   { nome: "Invalidità civile e 104", prezzo: "Primo incontro gratis", nota: "Poi ti diciamo il costo prima di iniziare.", href: "/invalidita-104" },
   { nome: "Modello 730", prezzo: "da 30 €", nota: "In ufficio da 30 €, online da casa da 35 €, in base alla tua situazione.", href: "/730" },
   { nome: "Assegno Unico", prezzo: "15 €", nota: `Domanda, rinnovo o variazione: 10 € con la tessera.`, href: "/assegno-unico" },

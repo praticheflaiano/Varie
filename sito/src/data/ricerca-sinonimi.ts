@@ -33,13 +33,13 @@ function gruppo(parole: string[], ...links: Link[]): VoceRicerca[] {
 export const VOCI_RICERCA: VoceRicerca[] = [
   // Lavoro e disoccupazione
   ...gruppo(
-    ["naspi", "disoccupazione", "sussidio di disoccupazione", "sussidio", "indennita di disoccupazione", "ho perso il lavoro", "perso il lavoro", "licenziato", "licenziata", "fine contratto", "nasp", "naspy", "naspi domanda", "disocupazione", "disoccupazzione", "disoccupata", "disoccupato"],
+    ["naspi", "disoccupazione", "sussidio di disoccupazione", "sussidio", "indennita di disoccupazione", "ho perso il lavoro", "perso il lavoro", "licenziato", "licenziata", "fine contratto", "nasp", "naspy", "naspi domanda", "disocupazione", "disoccupazzione", "disoccupata", "disoccupato", "naspi online", "domanda naspi online", "naspi senza spid", "naspi gratis", "patronato naspi online"],
     ["NASpI: la domanda di disoccupazione", "/naspi", "servizio", true],
     ["Calcolo NASpI: quanto ti spetta e per quanto", "/calcolo-naspi", "calcolatore"],
   ),
   // "calcolo naspi" & simili: prima il calcolatore, poi la pagina del servizio (27/11/2026)
   ...gruppo(["calcolo naspi", "calcolare naspi", "naspi calcolo", "calcolatore naspi", "simulatore naspi", "simulazione naspi", "quanto prendo naspi", "quanto spetta naspi", "importo naspi", "stima naspi"], ["Calcolo NASpI: quanto ti spetta e per quanto", "/calcolo-naspi", "calcolatore"]),
-  ...gruppo(["anticipo naspi", "calcolo anticipo naspi", "naspi anticipata", "naspi in un unica soluzione", "aprire partita iva con la naspi"], ["Anticipo NASpI: calcolo delle due rate", "/anticipo-naspi", "calcolatore"]),
+  ...gruppo(["anticipo naspi", "calcolo anticipo naspi", "naspi anticipata", "naspi in un unica soluzione", "aprire partita iva con la naspi", "domanda anticipo naspi", "anticipo naspi patronato"], ["Anticipo NASpI: calcolo e domanda gratis", "/anticipo-naspi", "calcolatore"]),
   ...gruppo(["quando arriva la naspi", "pagamento naspi", "naspi non arrivata", "naspi pagamento"], ["Quando arriva la NASpI", "/naspi/pagamento", "guida"]),
   ...gruppo(["ricorso naspi", "naspi respinta", "naspi rifiutata", "rigetto naspi"], ["Ricorso NASpI", "/naspi/ricorso", "guida"]),
   ...gruppo(["did", "did online", "immediata disponibilita", "dichiarazione di immediata disponibilita"], ["DID online: la dichiarazione di immediata disponibilità", "/naspi/did", "guida"]),
