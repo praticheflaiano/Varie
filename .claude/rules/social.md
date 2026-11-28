@@ -8,7 +8,7 @@ paths:
 Si carica quando lavori su: testi e immagini dei post in `social/`, `scripts/social-img.js`.
 
 - Procedura: skill `post-social`. Dati e scelte di fondo: `vault/riferimenti/strategia-social.md` (da rivedere ogni 2-3 mesi).
-- Nessun post pubblico senza l'ok esplicito di Antonio su testo e immagine.
+- Post Facebook e Instagram: mai pubblicati né programmati senza l'ok esplicito di Antonio su testo e immagine. Post della scheda Google: si pubblicano appena pronti, senza ok (decisione di Antonio, 14/11/2026).
 - Canali: pagina Facebook, Instagram, scheda Google, pubblicati tramite GHL (API o caricamento CSV). Un solo argomento al giorno: prima controlla i giorni già occupati nell'agenda social.
 - Testo: solo dati già verificati in un articolo pubblicato; "tu"; prezzi solo quelli di `sito/src/pages/prezzi.astro`.
 - Google: niente numero di telefono nel testo. Instagram: il link non è cliccabile, scrivi "praticheflaiano.it, sezione Blog". Facebook: il link va nel primo commento.

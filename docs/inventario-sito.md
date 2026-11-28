@@ -171,7 +171,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/tipi-di-isee-differenze-quale-serve — Tipi di ISEE: ordinario, minorenni, università, sociosanitario, corrente. Quale ti serve (agg. 2026-11-28)
 
 ### iva
-- /blog/dichiarazione-iva-2026-scadenza-30-aprile — Dichiarazione IVA 2026: guida alla scadenza del 30 aprile (agg. 2026-11-28)
+- /blog/dichiarazione-iva-2026-scadenza-30-aprile — Dichiarazione IVA 2026: guida alla scadenza del 30 aprile (agg. 2026-04-16)
 
 ### lavoro-domestico
 - /blog/assumere-colf-badante-roma-2026-come-fare — Assumere una colf o una badante nel 2026: passi, documenti, contratto e INPS (agg. 2026-11-26)

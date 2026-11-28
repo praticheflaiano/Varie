@@ -9,6 +9,8 @@ severity: medio
 
 # Bundle handoff Anthropic Design (api.anthropic.com/v1/design/h/<hash>)
 
+> Nota del 28/11/2026: i file del sito citati qui sono di aprile (`Hero.astro` e lo stile "Adriatic Blue" non esistono più). Vale il metodo per aprire il pacchetto; dove sta lo stile oggi: `vault/procedure/03-redesign-frontend.md`.
+
 ## Contesto
 
 L'utente ha condiviso un URL del tipo:

@@ -31,7 +31,7 @@ Dettagli tecnici di GHL (API e caricamento CSV): `.claude/skills/post-social/ghl
 
 ## 3. Immagine
 - Quadrata o per Google, stile delle copertine del sito: `python3 sito/scripts/genera-og-card.py content/<categoria>/<file>.md --formato quadrato --testo "<testo breve>"` (o `--formato google`) → `social/immagini/<slug>-<formato>.jpg`.
-- Verticale 1080x1350: `node scripts/social-img.js <dati.json>` (Playwright del sistema; esempio di dati `social/2026-11-10-bonus-mamme-immagine.json`; i font vanno in `scripts/fonts/`, cartella ignorata da git).
+- Verticale 1080x1350: `node scripts/social-img.js <dati.json>` (Playwright del sistema; esempio di dati `social/2026-11-10-bonus-mamme-immagine.json`; i font Bricolage Grotesque e Inter vanno nella cartella fonts accanto allo script, ignorata da git).
 - Per avere un URL pubblico copia l'immagine in `sito/public/social/` e pubblica il sito (skill `pubblica-sito`), oppure caricala nella libreria media di GHL (`ghl.md`).
 - Le grafiche sono originali (Instagram premia i contenuti originali): mai immagini prese da altri.
 

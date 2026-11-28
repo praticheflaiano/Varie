@@ -59,3 +59,16 @@
 | 01/10/2027 | 730/2027 scaduto il 30/09 | `content/730-redditi/2026-04-13-guida-730-2026.md`; `sito/src/pages/730.astro` | agenziaentrate.gov.it |
 | 15/11/2027 | Giro di fine anno: decreto di perequazione 2028, legge di bilancio 2028, scadenze del 30/11/2027, ISEE 2028. Rifare per il 2028 le righe di dicembre e gennaio di questa tabella | tutte le righe da 01/12/2026 a 31/01/2027 | Gazzetta Ufficiale; inps.it |
 | 01/12/2028 | Nuovi coefficienti di trasformazione 2029-2030 (oggi valgono quelli 2027-2028) | `sito/api/_pensione/conteggi_pensione.py` (PARAMS "coeff", "fonti"); `sito/api/stima/elabora.py` (riga 543) | decreto direttoriale Ministero del Lavoro-MEF sui coefficienti 2029-2030 |
+
+## Pulizie
+
+Lavori senza data: si fanno quando si tocca il file (o in un giro dedicato, dopo l'ok di Antonio). Chi ne fa una toglie la riga.
+
+| Cosa | Dove | Come si controlla |
+|---|---|---|
+| Avvertenza doppia: 79 articoli su 86 (al 28/11/2026) hanno in fondo un'avvertenza e la firma scritte nel markdown, ma `ArticleLayout.astro` aggiunge già `Disclaimer.astro`. Quando si aggiorna un articolo, togliere il blocco finale (da `---` in poi) | `content/*/*.md` | `for f in content/*/*.md; do tail -15 "$f" \| grep -qiE "carattere (puramente )?informativo\|non costituisc" && echo "$f"; done` |
+| Titolo della sezione servizio nelle 7 guide NASpI: "Come ti aiutiamo" invece di "Come ti aiuta il Centro Pratiche Flaiano a Roma" | `sito/src/pages/naspi/{domanda,did,fondo-garanzia-tfr,nuovo-lavoro,pagamento,ricorso,sospensione}.astro` | `grep -rn "Come ti aiutiamo" sito/src/pages/naspi` |
+| Codice non usato (0 import): da togliere in una PR solo di pulizia, dopo build e axe | `sito/src/fragments/successioni.html`, `sito/src/components/ui/{Accordion.svelte,Badge.astro,Card.astro}`, `sito/src/components/illustrations/{DocumentStack,FamilyShield,ZoneMap}.astro`, regole `body[data-density=…]` in `sito/src/styles/global.css` | `grep -rn "<Nome>" sito/src sito/astro.config.mjs` |
+| Variabili d'ambiente dichiarate e mai lette (Turnstile, Resend, email contatti); manca `PUBLIC_STIMA_PENSIONE_API`, che invece si usa | `sito/src/env.d.ts` | `grep -rn "import.meta.env" sito/src` |
+| `npm run type-check` fallisce (2 errori TS7006 in `thinTaxonomy`) | `sito/astro.config.mjs` | `cd sito && npm run type-check` |
+| Calendario "da remoto" (`BOOKING.arcanisRemote`) segnato come disattivato ma ancora usato | `sito/src/consts.ts`, `BookingCTA.astro`, `/prenota`, `/contatti` | chiedere ad Antonio se riattivarlo o toglierlo |

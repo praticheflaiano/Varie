@@ -9,6 +9,8 @@ severity: alto
 
 # Vercel Deployment Protection (SSO) blocca production di default
 
+> Nota del 28/11/2026: vale per il progetto `praticheflaiano-sito` (anteprime delle PR e funzioni), non per la produzione `info-praticheflaiano` (skill `pubblica-sito`).
+
 ## Contesto
 
 Primo deploy production riuscito (status `READY`), ma tutte le URL pubbliche rispondono `503 Authentication Required`.

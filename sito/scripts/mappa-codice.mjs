@@ -174,5 +174,14 @@ for (const v of voci) {
   if (v.dir !== dir) { dir = v.dir; out.push("", `## ${dir}/`); }
   out.push(`- \`${v.rel}\` — ${v.desc}`);
 }
-fs.writeFileSync(path.join(root, "docs/mappa-codice.md"), out.join("\n") + "\n");
-console.log(`docs/mappa-codice.md: ${voci.length} file, ${senza.length} senza descrizione`);
+// Riscrive il file solo se cambia qualcosa oltre alla data (la build gira spesso: niente modifiche inutili da committare)
+const outFile = path.join(root, "docs/mappa-codice.md");
+const testo = out.join("\n") + "\n";
+const senzaData = (s) => s.replace(/ il \d{4}-\d{2}-\d{2}\./, ".");
+const vecchio = fs.existsSync(outFile) ? fs.readFileSync(outFile, "utf8") : "";
+if (senzaData(vecchio) === senzaData(testo)) {
+  console.log(`docs/mappa-codice.md già aggiornato: ${voci.length} file, ${senza.length} senza descrizione`);
+} else {
+  fs.writeFileSync(outFile, testo);
+  console.log(`docs/mappa-codice.md: ${voci.length} file, ${senza.length} senza descrizione`);
+}

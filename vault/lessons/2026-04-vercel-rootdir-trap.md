@@ -9,6 +9,8 @@ severity: critico
 
 # Vercel rootDirectory mancante = articoli invisibili in produzione
 
+> Nota del 28/11/2026: vale per il progetto `praticheflaiano-sito` (anteprime delle PR e funzioni), non per la produzione `info-praticheflaiano`, che costruisce da `build.sh` (skill `pubblica-sito`).
+
 ## Contesto
 
 Pubblicato il primo articolo `published` sul blog (Precompilata 2026, 28 aprile). Aspettativa: la URL `https://praticheflaiano-sito.vercel.app/blog/precompilata-2026-30-aprile-14-maggio` rispondeva con l'articolo. Realta: 404.

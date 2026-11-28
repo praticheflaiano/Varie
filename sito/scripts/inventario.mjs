@@ -8,7 +8,7 @@
  * rigenerare il file (lo fa anche `npm run build`, nel prebuild). Uso (dalla radice del repo):
  *   node sito/scripts/inventario.mjs            -> riscrive docs/inventario-sito.md (solo se cambia qualcosa oltre la data)
  *   node sito/scripts/inventario.mjs assegno    -> stampa solo le righe che contengono "assegno"
- * Non esce mai con errore per un file o una cartella mancante: avvisa e va avanti (non deve fermare la build).
+ * Non esce mai con errore per un file o una cartella mancante: avvisa, non riscrive l'elenco e va avanti (non deve fermare la build).
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -117,7 +117,9 @@ const senzaData = (t) => t.split("\n").filter((r) => !r.startsWith("Generato da 
 try {
   const prima = fs.existsSync(outFile) ? fs.readFileSync(outFile, "utf8") : "";
   const sintesi = `${calc.length} calcolatori, ${pagine.length} pagine, ${articoli.length} articoli`;
-  if (senzaData(prima) === senzaData(testo)) {
+  if (avvisi.length) {
+    console.error(`inventario: docs/inventario-sito.md NON riscritto (mancano file: un elenco incompleto cancellerebbe quello buono)`);
+  } else if (senzaData(prima) === senzaData(testo)) {
     console.log(`docs/inventario-sito.md già aggiornato: ${sintesi}`);
   } else {
     fs.mkdirSync(path.dirname(outFile), { recursive: true });
