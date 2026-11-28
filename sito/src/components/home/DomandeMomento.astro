@@ -1,0 +1,105 @@
+---
+/**
+ * "Le domande del momento" (28/11/2026): le domande più cercate del mese con la risposta in una riga
+ * e il link all'articolo. Dati e regole di aggiornamento in ~/data/domande-momento.ts (da aggiornare ogni mese).
+ * Usato in home (dopo "Cosa ti è successo?") e in fondo a /pagamenti-inps.
+ *
+ * Props:
+ * - classe: classe del contenitore (default "wrap"; in /pagamenti-inps "c46" come le altre sezioni);
+ * - escludi: indirizzi da non mostrare perché la pagina risponde già alla stessa domanda.
+ */
+import { DOMANDE_MOMENTO, MESE } from "~/data/domande-momento";
+import { getVisibleArticles } from "~/utils/articles";
+
+interface Props {
+  classe?: string;
+  escludi?: string[];
+}
+const { classe = "wrap", escludi = [] } = Astro.props;
+
+// Se un articolo viene rinominato o tolto, la build si ferma (come per le pagine "Cosa ti è successo?").
+const slugs = new Set((await getVisibleArticles()).map((a) => `/blog/${a.data.slug}`));
+for (const d of DOMANDE_MOMENTO) {
+  if (!slugs.has(d.href)) throw new Error(`Domande del momento: l'articolo "${d.href}" non esiste o non è pubblicato.`);
+}
+
+const voci = DOMANDE_MOMENTO.filter((d) => !escludi.includes(d.href));
+// Su telefono si vedono le prime 4; le altre stanno in un riquadro apribile (sempre nell'HTML).
+const prime = voci.slice(0, 4);
+const altre = voci.slice(4);
+/** Divide "testo **grassetto** testo" in pezzi; i pezzi dispari vanno in grassetto. */
+const pezzi = (s: string) => s.split("**");
+---
+
+{voci.length > 0 && (
+  <section class={`${classe} dm`} aria-labelledby="dm-titolo">
+    <div class="dm-head">
+      <h2 id="dm-titolo" class="dm-h2">Le domande del momento</h2>
+      <p class="dm-sub">Le risposte che cercate di più a {MESE}, in una riga. Tocca per leggere tutto.</p>
+    </div>
+    {[prime, altre].map((gruppo, g) => {
+      const lista = (
+        <ul class="dm-grid">
+          {gruppo.map((d) => (
+            <li class="dm-card">
+              <p class="dm-q">{d.domanda}</p>
+              <p class="dm-a">
+                {pezzi(d.risposta).map((p, i) => (i % 2 === 1 ? <strong>{p}</strong> : p))}
+              </p>
+              <a class="dm-link" href={d.href} aria-label={`Leggi la risposta: ${d.domanda}`}>Leggi la risposta →</a>
+            </li>
+          ))}
+        </ul>
+      );
+      if (g === 0) return lista;
+      if (gruppo.length === 0) return null;
+      return (
+        <details class="dm-more">
+          <summary class="dm-sum">Altre {gruppo.length} domande</summary>
+          {lista}
+        </details>
+      );
+    })}
+  </section>
+)}
+
+<script>
+  // Su schermi da 640px in su le domande sono tutte visibili: il riquadro "Altre domande" si apre da solo
+  // e il suo pulsante sparisce (CSS). Su telefono resta chiuso per non allungare troppo la pagina.
+  const mq = window.matchMedia("(min-width: 640px)");
+  const apri = () => {
+    if (mq.matches) document.querySelectorAll<HTMLDetailsElement>(".dm-more").forEach((d) => (d.open = true));
+  };
+  apri();
+  mq.addEventListener("change", apri);
+</script>
+
+<style>
+  .dm { padding-bottom: 40px; gap: 0; }
+  .dm-head { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+  .dm-h2 { margin: 0; font-size: clamp(1.7rem, 3vw, 2.3rem); }
+  .dm-sub { margin: 0; font-size: 16px; line-height: 1.5; color: #3F3F5A; }
+  .dm-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: 1fr; }
+  .dm-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; background: #F7F7FB; border: 2px solid #E4E4EE; border-radius: 22px; padding: 18px 20px; }
+  .dm-q { margin: 0; font-weight: 800; font-size: 18px; line-height: 1.3; color: #14142B; }
+  .dm-a { margin: 0; font-size: 15px; line-height: 1.5; color: #3F3F5A; }
+  .dm-a strong { color: #14142B; }
+  .dm-link { margin-top: auto; align-self: flex-start; display: inline-block; padding: 4px 0; font-weight: 800; font-size: 15px; color: #4B2FE0; text-decoration: underline; text-underline-offset: 2px; }
+  .dm-link:hover, .dm-link:focus-visible { color: #14142B; }
+  .dm-more { margin-top: 12px; }
+  .dm-sum { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 20px; border-radius: 999px; border: 2px solid #14142B; background: #fff; color: #14142B; font-weight: 800; font-size: 16px; cursor: pointer; list-style: none; }
+  .dm-sum::-webkit-details-marker { display: none; }
+  .dm-sum::after { content: "▾"; content: "▾" / ""; margin-left: 8px; }
+  .dm-more[open] > .dm-sum { margin-bottom: 12px; }
+  .dm-more[open] > .dm-sum::after { content: "▴"; content: "▴" / ""; }
+  .dm-sum:focus-visible { outline: 3px solid #5B3DF5; outline-offset: 2px; }
+  @media (max-width: 639px) {
+    .dm-card { padding: 16px; gap: 6px; }
+    .dm-q { font-size: 17px; }
+  }
+  @media (min-width: 640px) {
+    .dm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .dm-more[open] > .dm-sum { display: none; }
+  }
+  @media (min-width: 1024px) { .dm-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+</style>

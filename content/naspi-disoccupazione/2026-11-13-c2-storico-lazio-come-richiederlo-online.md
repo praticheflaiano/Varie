@@ -3,7 +3,7 @@ title: "C2 storico online nel Lazio: come richiederlo sul Portale Lazio Lavoro o
 seo_title: "Portale Lazio Lavoro C2 storico online: come richiederlo"
 slug: "c2-storico-lazio-come-richiederlo-online"
 date: 2026-11-13
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "naspi-disoccupazione"
 tags: ["disoccupazione", "lavoro", "centro-impiego", "guida", "regione-lazio"]
 meta_description: "C2 storico online Lazio: sul Portale Lazio Lavoro con SPID, CIE o CNS, da Richieste documenti > Nuova richiesta, poi lo scarichi. Ti aiutiamo a Roma."
@@ -21,11 +21,13 @@ image_alt: "C2 storico nel Lazio: come richiederlo"
 
 # C2 storico online nel Lazio: come richiederlo sul Portale Lazio Lavoro o al Centro per l'impiego
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 Il **C2 storico** è il certificato del **Centro per l'impiego** che attesta lo **stato di disoccupazione** e riporta i periodi di lavoro registrati negli anni. Te lo chiedono spesso per bandi, graduatorie, case popolari, alcune agevolazioni o pratiche legali.
 
-Nel Lazio, dal **15 giugno 2026**, si chiede anche **online** dal **Portale Lazio Lavoro** e si scarica lì quando è pronto. Ecco i passaggi, come li indica la Regione, e cosa fare se vivi a Roma e non te la senti di farlo da solo.
+**Come si chiede il C2 storico online nel Lazio?** Dal **15 giugno 2026** sul **Portale Lazio Lavoro** (sil.regione.lazio.it), con **SPID, CIE o CNS**: Scrivania > Richieste documenti > Nuova richiesta > C2 Storico. Quando è pronto ti arriva un'email o un SMS e lo scarichi lì (Regione Lazio).
+
+Ecco i passaggi, come li indica la Regione, e cosa fare se vivi a Roma e non te la senti di farlo da solo.
 
 ## In breve
 

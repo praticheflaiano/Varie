@@ -3,7 +3,7 @@ title: "ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servo
 slug: "isee-2027-documenti-quando-rinnovare-roma"
 seo_title: "ISEE 2027: a che anno si riferisce, quando farlo e documenti"
 date: 2026-11-08
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "assegno-unico", "guida"]
 meta_description: "ISEE 2027: redditi 2025, saldi e giacenza media 2025. Si fa dal 1° gennaio 2027, entro febbraio per l'Assegno Unico pieno. ISEE gratis a Roma."
@@ -26,11 +26,13 @@ image_alt: "ISEE 2027 a Roma: documenti e scadenze"
 
 # ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 L'**ISEE 2026 scade il 31 dicembre 2026**. Dal 1° gennaio 2027 serve una nuova DSU (Dichiarazione Sostitutiva Unica, il modulo da cui l'INPS calcola l'ISEE) per continuare a ricevere Assegno Unico, bonus nido, Assegno di inclusione, sconti sulle tariffe e le altre prestazioni legate al reddito.
 
 In questa guida trovi **quando fare l'ISEE 2027**, **a che anno si riferiscono redditi e patrimoni**, i **documenti** da preparare e cosa cambia per le famiglie di **Roma**.
+
+**ISEE 2027: a che anno si riferisce e quando farlo?** Si riferisce al **2025**: redditi 2025 e patrimonio al 31 dicembre 2025. Si fa **dal 1° gennaio 2027**, perché l'ISEE 2026 scade il 31 dicembre 2026 (INPS, Portale unico ISEE).
 
 ## In breve: ISEE 2027 in 5 risposte
 

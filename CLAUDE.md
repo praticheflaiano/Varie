@@ -17,6 +17,12 @@ Base URL blog: https://praticheflaiano.it/blog/
 - **Patronato**: Pensioni, Legge 104/invalidita, Accompagno, Assegno Unico, Maternita/bonus nido, ADI/SFL, NASpI
 - **Generali**: PEC, Rateizzazioni, Utenze, Assicurazioni, Cambio residenza, Certificati, Comunicazioni AdE
 
+## ⚡ Conoscenza sempre aggiornata (regola di Antonio, 28/11/2026)
+
+1. **Prima di pianificare o creare** una pagina, un articolo o uno strumento: cercare nell'inventario `node sito/scripts/inventario.mjs <parola>` (pagine, calcolatori, articoli) e leggere `docs/inventario-sito.md`. Mai dire "manca" senza averlo controllato lì, in `sito/src/pages` e in `content/*/`.
+2. **Dopo ogni modifica** che aggiunge, rinomina o toglie pagine, articoli o strumenti: rigenerare `docs/inventario-sito.md` (`node sito/scripts/inventario.mjs`) nello stesso commit.
+3. **Aggiornare la conoscenza mentre si lavora, non alla fine**: questo CLAUDE.md, il vault (procedure e lessons), i documenti del progetto claude.ai "AGENzIA SITO WEB PRATICHE FLAIANO" e la memoria. Ogni decisione di Antonio, prezzo, regola o errore nuovo va scritto subito.
+
 ## ⚡ Knowledge Base — Vault Obsidian (CONSULTARE PRIMA)
 
 **`vault/` contiene la mappa di conoscenza operativa del progetto.** Prima di affrontare un task non triviale, **leggere `vault/00-INDEX.md`** e identificare la nota pertinente. Riduce drasticamente il context-burn rispetto al rileggere transcript.
@@ -120,19 +126,19 @@ Prima di eseguire questi task, leggere la procedura corrispondente:
 |---|---|
 | Scrivere e pubblicare un articolo dalla A alla Z | `vault/procedure/04-pubblicazione-articolo.md` |
 | Workflow editoriale completo (panoramica) | `vault/procedure/01-workflow-editoriale.md` |
-| Deploy o redeploy Vercel | `vault/procedure/02-deploy-vercel.md` |
+| Pubblicare una modifica (PR, deploy di produzione, IndexNow, Search Console) | `vault/procedure/02-deploy-vercel.md` (riscritta il 28/11/2026) |
 | Modificare design system del sito | `vault/procedure/03-redesign-frontend.md` |
 | Mantenere il vault stesso | `vault/procedure/05-knowledge-base-vault.md` |
 | Ottimizzare con i dati di Search Console (domande reali) | `vault/procedure/08-ottimizzazione-search-console.md` + `docs/regole-contenuto.md` 4-ter |
 | Radar novità: bonus che tornano ogni anno, misure non ancora coperte, fonti in più | `docs/radar-bonus-ricorrenti.md` |
 
-## Stato infrastruttura (2026-04-28)
+## Stato infrastruttura e pubblicazione (aggiornato 28/11/2026)
 
-- **Sito web**: live su https://praticheflaiano-sito.vercel.app (Astro 5 + Tailwind v4 + Svelte islands, design "Adriatic Blue")
-- **Vercel project**: `praticheflaiano-sito`, rootDirectory `sito`, SSO disattivata
-- **GitHub**: repo `praticheflaiano/Varie`, branch attivo `claude/identify-project-ULhhV`, PR draft #1 aperta
-- **Articoli published**: 4 (Precompilata 2026, Guida 730/2026, IVA 2026, Rottamazione Quinquies 2026)
-- **Token Vercel temporanei usati e da revocare**: vedi `vault/riferimenti/credenziali-deploy.md`
+- Sito: https://praticheflaiano.it (Astro 5 + Tailwind v4 + Svelte; React solo in `sito/src/naspi/`). Repo `praticheflaiano/Varie`, ramo **`nuova-grafica-info`** (il ramo main è vecchio).
+- Produzione: progetto Vercel **`info-praticheflaiano`**, non collegato a git: dopo l'unione serve un deploy di produzione con i file `build.sh` e `vercel.json` (sha e passi in `vault/procedure/02-deploy-vercel.md`). Il progetto `praticheflaiano-sito` fa solo le anteprime delle PR.
+- Flusso: ramo `claude/...` → build + axe → inventario e conoscenza aggiornati → PR con `gh api` → **unione fatta da Antonio** (dal 28/11/2026 l'unione da parte di Claude è bloccata) → deploy di produzione → verifica online → IndexNow → Search Console.
+- Inventario aggiornato di pagine, calcolatori e articoli: `docs/inventario-sito.md` (rigenerare con `node sito/scripts/inventario.mjs`).
+- Token: mai nel repo; vedi `vault/riferimenti/credenziali-deploy.md` (solo indicazioni, nessun segreto).
 
 ## Pagine calcolatore impaginate come articoli (dal 26/11/2026)
 Regola di Antonio: anche le pagine con un calcolatore seguono l'impaginazione degli articoli. Usare `sito/src/layouts/ToolGuideLayout.astro` (props: title, description, path, h1, kicker, crumbs, category, prenota, updated, published, image, imageAlt, sources, faq, related; slot intro = "In breve", tool = calcolatore, testo nel slot predefinito). Esempi: `/calcolo-tfr-colf-badanti`, `/calcolo-costo-colf-badante`.
@@ -141,7 +147,9 @@ Regola di Antonio: anche le pagine con un calcolatore seguono l'impaginazione de
 - Le prenotazioni arrivano soprattutto dalle ricerche di zona ("caf vicino a me", "caf vigne nuove", "caf roma"): curare per prime le pagine zona, la home e le pagine servizio.
 - Pagine zona (`sito/src/components/zone/ZonaPage.astro`): sezione "Domande frequenti" con dati FAQPage = domande della zona (prop `faqs`, solo fatti già scritti nella pagina) + domande comuni (orari, sabato chiuso, appuntamento, ISEE gratis, telefono) in `FAQ_COMUNI`.
 - FAQ fuori dagli articoli: usare `sito/src/components/ui/FaqList.astro` (`<details>`, risposta sempre nell'HTML, niente JavaScript). `Accordion.svelte` non si usa più.
-- Pagina `/prezzi` (`sito/src/pages/prezzi.astro`): solo prezzi già pubblicati e confermati. Se cambia un prezzo in una pagina servizio, cambiarlo anche lì.
+- Immagini grandi in Google Discover (28/11/2026): `SEO.astro` mette `<meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">` su tutte le pagine indicizzabili (le noindex tengono solo `noindex, follow`). Copertine `public/og/` sempre 1200x630; l'Article JSON-LD usa la copertina dell'articolo (`image`).
+- "Le domande del momento" (28/11/2026): riquadro in home (dopo "Cosa ti è successo?") e in fondo a `/pagamenti-inps`, componente `sito/src/components/home/DomandeMomento.astro`. **Ogni mese** aggiornare `MESE` e le voci in `sito/src/data/domande-momento.ts` con le domande più cercate in Search Console (risposta in una riga copiata dall'articolo; se lo slug non esiste la build si ferma). Negli articoli citati, prima di "In breve", un paragrafo che inizia con la domanda in grassetto e dà la risposta con la fonte (max ~40 parole).
+- Pagina `/prezzi` (`sito/src/pages/prezzi.astro`): solo prezzi già pubblicati e confermati. Se cambia un prezzo in una pagina servizio, cambiarlo anche lì. Elenco al 28/11/2026: ISEE gratis; NASpI e anticipo NASpI gratis; domanda di pensione gratis (anche reversibilità; a pagamento solo calcolo approfondito e stima); invalidità e 104 primo incontro gratis; 730 da 30 € (35 € online); Assegno Unico 15 € in ufficio (10 € tesserati), 19 € online (15 € tesserati); dimissioni online da 15 €; Disability Card 15 € (10 € tesserati); SIISL fatto da noi 25 € (20 € tesserati); successione 600 € tutto compreso; tessera 30 €/anno.
 - NASpI e anticipo NASpI (28/11/2026, Antonio): entrambi gratis; promessa "carichiamo subito la domanda appena riceviamo i documenti"; senza SPID (la presenta il patronato); online da tutta Italia. La pagina `/naspi` ha in cima lo strumento delle scadenze (`ScadenzeNaspi`, il frammento è diviso dal segnaposto `<!--STRUMENTO-->`), il confronto "da solo / con noi" (senza nominare concorrenti), l'elenco documenti da spuntare e la barra fissa su telefono personalizzata (prop `mobileBar` di BaseLayout). Niente conti alla rovescia finti e niente "importo pieno entro 8 giorni": cambia solo il giorno da cui parte la NASpI. Recensioni Google: scrivere "oltre 300" (309 al 28/11/2026).
 
 ## Calcolatore Assegno di inclusione (dal 27/11/2026)

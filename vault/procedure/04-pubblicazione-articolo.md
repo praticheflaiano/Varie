@@ -8,6 +8,8 @@ related: [[procedure/01-workflow-editoriale]], [[procedure/02-deploy-vercel]]
 
 # Pubblicare un nuovo articolo dalla A alla Z
 
+> **Aggiornamento 28/11/2026 — vale questo, non l'esempio di aprile sotto.** Flusso attuale: (1) `node sito/scripts/inventario.mjs <parola>` per evitare doppioni; (2) fonti ufficiali e regole di `docs/regole-contenuto.md` 4-bis/4-ter (titoletti-domanda, risposta in una riga); (3) struttura come `content/naspi-disoccupazione/2026-11-26-dimissioni-online-senza-spid-come-fare.md` (In breve, pulsante Prenota, FAQ, articoli correlati); brief per agenti in scratchpad `brief-articoli.md`; (4) copertina con `python3 sito/scripts/genera-og-card.py <file>`; (5) revisione indipendente sui fatti; (6) voce in `sito/src/data/ricerca-sinonimi.ts`; (7) pubblicazione con [[procedure/02-deploy-vercel]]. Gli articoli vivono su praticheflaiano.it, non su GHL.
+
 ## Quando applicarla
 
 L'utente chiede "scrivi e pubblica un articolo su X". Workflow end-to-end concreto, riproducibile.

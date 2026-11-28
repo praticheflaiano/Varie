@@ -83,6 +83,7 @@ const showToc = tocItems.length >= 4;
     dateModified={toISODate(lastUpdated)}
     authorName={article.data.author}
     url={url}
+    image={article.data.image}
     isNews={article.data.type === "novita"}
     category={cat?.label}
     keywords={[...article.data.tags]}

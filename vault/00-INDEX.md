@@ -9,6 +9,9 @@ created: 2026-04-28
 
 > Mappa di conoscenza centrale del progetto. Vault Obsidian-style: navigazione via wikilink `[[note]]`. Vive nel git repo (`/home/user/Varie/vault/`), persiste tra sessioni Claude Code.
 
+## Inventario del sito
+- `docs/inventario-sito.md` — elenco aggiornato di pagine, calcolatori e articoli (`node sito/scripts/inventario.mjs <parola>` per cercare). Da consultare PRIMA di proporre o creare qualcosa.
+
 ## Cos'e questo vault
 
 Repository di **procedure operative**, **lessons learned** e **riferimenti** per chi (umano o AI) lavora su `praticheflaiano/Varie` e su `praticheflaiano-sito.vercel.app`. Pensato per **ridurre il context-window-burn** delle sessioni: invece di rileggere transcript lunghi, si consultano qui le procedure consolidate.
@@ -38,6 +41,7 @@ I markdown del blog (in `content/`) alimentano il sito tramite **Content Layer A
 
 ## Lessons learned (errori incontrati e risoluzioni)
 
+- [[lessons/2026-11-controllare-inventario-prima-di-creare]] - **CRITICO**: prima di creare una pagina/articolo/strumento cercare nell'inventario (`node sito/scripts/inventario.mjs <parola>`)
 - [[lessons/2026-11-artefatti-niente-download-esterni]] - Artefatti claude.ai: fetch verso altri siti bloccato (Pyodide va incluso nella pagina)
 - [[lessons/2026-11-vercel-blob-cache-lettura]] - Vercel Blob: dopo una sovrascrittura la lettura torna il file vecchio (usare ?cache=0)
 - [[lessons/2026-11-ghl-cloudflare-user-agent]] - API GHL: 403 di Cloudflare con lo user-agent predefinito di Python
