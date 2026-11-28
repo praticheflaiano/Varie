@@ -3,7 +3,7 @@ title: "Tipi di ISEE: ordinario, minorenni, università, sociosanitario, corrent
 seo_title: "Tipi di ISEE: quanti sono, differenze e quale ti serve"
 slug: "tipi-di-isee-differenze-quale-serve"
 date: 2026-11-10
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "disabilita", "universita", "bonus"]
 meta_description: "Quanti tipi di ISEE ci sono: ordinario, minorenni, università, sociosanitario, residenze, corrente e ISEE famiglie. Quale ti serve, gratis al CAF a Roma."
@@ -19,6 +19,8 @@ sources:
   - "FISCOeTASSE, DSU nuovo modello 2026 - https://www.fiscoetasse.com/new-rassegna-stampa/3653-dsu-per-isee-2026-ecco-il-nuovo-modello.html"
   - "INPS, Circolare n. 45 del 10 aprile 2026 (bonus nuovi nati: ISEE minorenni e neutralizzazione dell'Assegno unico)"
   - "INPS, Messaggio n. 96 del 13 gennaio 2020 (redditi e patrimoni del secondo anno precedente)"
+  - "INPS, Circolare n. 7 del 30 gennaio 2026 (Assegno unico: importi minimi senza ISEE da marzo, soglia massima 2026 di 46.582,71 euro) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15152/Allegati/16548_Circolare-numero-7-del-30-01-2026.pdf"
+  - "INPS, FAQ Attestazione ISEE con omissioni o difformità - https://servizi.inps.it/servizi/Iseeriforma/docs/info/Faq/FAQ%20attestazione%20ISEE%20omissioni.pdf"
 status: published
 type: guida
 image: "/og/tipi-di-isee-differenze-quale-serve.jpg"
@@ -27,7 +29,7 @@ image_alt: "Tipi di ISEE: differenze e quale ti serve"
 
 # Tipi di ISEE: ordinario, minorenni, università, sociosanitario, corrente. Quale ti serve
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 L'ISEE non è uno solo. Con la stessa dichiarazione (la **DSU**) l'INPS calcola valori diversi, perché ogni aiuto guarda una famiglia diversa: per un bonus per i figli può contare anche il genitore che non vive con loro, per l'università può contare la famiglia d'origine, per una RSA contano anche i figli che vivono altrove.
 
@@ -159,7 +161,19 @@ Dal **1° gennaio 2026** la legge di bilancio (legge 199/2025, art. 1, comma 208
 
 Per una famiglia di Roma con casa di proprietà e due figli, questo calcolo può abbassare l'ISEE in modo sensibile e far ottenere un Assegno unico più alto.
 
-## Per cosa NON serve l'ISEE
+## Quando non conviene fare l'ISEE?
+
+L'ISEE **non è obbligatorio**: non serve farlo se chiedi solo aiuti che **non dipendono dall'ISEE** (NASpI, pensioni, invalidità, 104). Per l'Assegno unico invece conviene sempre: senza ISEE prendi il **minimo**.
+
+Tre cose da sapere prima di decidere:
+
+- **Senza ISEE alcuni aiuti spettano lo stesso, ma al minimo.** L'Assegno unico senza ISEE si paga all'importo minimo (nel 2026 **58,30 €** al mese per figlio minorenne, circolare INPS n. 7/2026). Se il tuo ISEE sarebbe comunque sopra la soglia massima (**46.582,71 €** nel 2026), il risultato non cambia.
+- **Se il tuo ISEE sarebbe sopra la soglia di un bonus**, farlo non ti dà quell'aiuto. Ogni bando indica la sua soglia: la controlliamo insieme prima della DSU.
+- **L'ISEE non si "sceglie" per pagare meno.** La DSU è una dichiarazione sostitutiva: redditi, conti e componenti devono essere quelli veri. I dati vengono confrontati con quelli dell'Agenzia delle Entrate e, se non tornano, l'attestazione riporta **omissioni o difformità**; l'ente che paga l'aiuto può chiederti i documenti (DPCM 159/2013; INPS, FAQ sull'attestazione con omissioni).
+
+Nel dubbio facciamo i conti insieme: al nostro CAF l'ISEE è **gratis**, quindi provarlo non ti costa nulla.
+
+### Per cosa non serve l'ISEE
 
 Molte prestazioni guardano il **reddito** o lo stato di salute, non l'ISEE:
 
@@ -213,6 +227,9 @@ Facciamo **tutti i tipi di ISEE gratis**. Prima di inviare la DSU controlliamo q
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
+
+**Quanti tipi di ISEE ci sono?**
+Sei: ordinario, minorenni, università, sociosanitario (anche ristretto), sociosanitario per le residenze e corrente. Dal 2026 c'è in più il calcolo per le prestazioni familiari e l'inclusione, che l'INPS fa dalla stessa DSU.
 
 **Quando non conviene fare l'ISEE?**
 L'ISEE non è obbligatorio: serve solo per chiedere aiuti e sconti legati all'ISEE. Senza ISEE l'Assegno unico si paga all'importo minimo e il bonus nido vale 1.500 €: se il tuo ISEE supererebbe comunque le soglie (per l'Assegno unico 2026 oltre 46.582,71 €, per il bonus nido oltre 40.000 €), il risultato non cambia. Nel dubbio facciamo i conti insieme, gratis.

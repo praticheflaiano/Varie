@@ -3,7 +3,7 @@ title: "Pensione di reversibilità: quanto spetta, a chi e come fare domanda"
 seo_title: "Pensione di reversibilità: quanto spetta, a chi e documenti"
 slug: "pensione-reversibilita-quanto-spetta-domanda"
 date: 2026-11-12
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "pensioni"
 tags: ["pensione-reversibilita", "pensione-indiretta", "superstiti", "inps", "patronato", "successione", "pensioni", "roma"]
 meta_description: "Pensione di reversibilità: 60% al coniuge, tagli con reddito oltre 23.862 €, quando si perde, documenti (serve lo stato di famiglia?). Patronato a Roma."
@@ -20,6 +20,7 @@ sources:
   - "INPS, scheda La dichiarazione della situazione reddituale (RED): https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.la-dichiarazione-della-situazione-reddituale-red--50574.la-dichiarazione-della-situazione-reddituale-red-.html"
   - "Legge 7 agosto 1990, n. 241 (termine ordinario di 30 giorni per i procedimenti INPS)"
   - "D.P.R. 28 dicembre 2000, n. 445, art. 46, comma 1, lett. f) e cc) (stato di famiglia e vivenza a carico dichiarati con autocertificazione) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2000-12-28;445"
+  - "INPS, Circolare n. 47 del 27 marzo 2012 (art. 15 legge 183/2011: l'INPS non può chiedere né accettare certificati, che sono sempre sostituiti dalle dichiarazioni sostitutive degli artt. 46 e 47 del D.P.R. 445/2000; acquisizione d'ufficio dei dati) - https://servizi2.inps.it/CircolariZIP/Circolare%20numero%2047%20del%2027-03-2012.pdf"
   - "INPS, notizia del 27 dicembre 2023 Pensione ai superstiti e redditi aggiuntivi: nuovi limiti di cumulabilità - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2023.12.pensione-ai-superstiti-e-redditi-aggiuntivi-nuovi-limiti-cumulabilit-.html"
 status: published
 type: guida
@@ -29,7 +30,7 @@ image_alt: "Pensione di reversibilità: quanto spetta al coniuge e ai figli e co
 
 # Pensione di reversibilità: quanto spetta, a chi e come fare domanda
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 Quando muore una persona di famiglia, oltre al dolore arrivano le pratiche. Una delle più importanti è la **pensione di reversibilità**: una parte della pensione del defunto passa ai familiari rimasti, cioè i **superstiti**. Al coniuge spetta di regola il **60%**.
 
@@ -203,9 +204,11 @@ La domanda si presenta all'INPS in tre modi:
 
 Il termine ordinario per la risposta dell'INPS è di **30 giorni** (Legge 241/1990). Per alcuni casi l'INPS prevede tempi più lunghi.
 
-## Documenti per la reversibilità: serve lo stato di famiglia?
+## Serve lo stato di famiglia per la pensione di reversibilità?
 
-**Il certificato di stato di famiglia non serve**: nella domanda la composizione del nucleo si **dichiara con un'autocertificazione** (art. 46 del D.P.R. 445/2000), e l'INPS la controlla.
+**No, il certificato di stato di famiglia non serve**: la famiglia si dichiara nella domanda con un'**autocertificazione** e l'INPS non può chiedere né accettare certificati (circolare INPS n. 47/2012).
+
+Dal 2012 le pubbliche amministrazioni, INPS compreso, non possono più chiedere certificati ai cittadini: al loro posto valgono le dichiarazioni sostitutive, come l'autocertificazione dello stato di famiglia (artt. 40 e 46 del D.P.R. 445/2000, con le modifiche della legge 183/2011). I dati dichiarati l'INPS li verifica d'ufficio presso le altre amministrazioni (art. 43 del D.P.R. 445/2000).
 
 La domanda online chiede infatti la **composizione del nucleo familiare**, il **rapporto di parentela** con il defunto e i **redditi degli ultimi due anni** del defunto e del coniuge (manuale della procedura INPS di domanda di pensione online). Quando la prepariamo in ufficio, questi dati li raccogliamo noi con te.
 
@@ -247,6 +250,12 @@ Vuoi sapere prima quanto ti spetterà? Con il servizio **[Stima e Calcolo della 
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
+
+**Quanto è la pensione di reversibilità?**
+Al coniuge solo spetta il 60% della pensione del defunto; con un figlio l'80%, con due o più figli il 100%. Se il coniuge ha redditi oltre 23.862,15 euro l'anno (soglia 2026) l'importo si riduce del 25%, 40% o 50%.
+
+**Serve lo stato di famiglia per la pensione di reversibilità?**
+No. La composizione della famiglia si dichiara nella domanda con un'autocertificazione: l'INPS non può chiedere né accettare certificati (circolare INPS n. 47/2012).
 
 **Quanto costa la domanda di reversibilità al patronato?**
 Niente: la domanda di pensione con il nostro patronato è gratuita, anche per la reversibilità. A Roma ci trovi a Vigne Nuove, oppure in videochiamata.

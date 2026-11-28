@@ -3,7 +3,7 @@ title: "Detrazioni spese mediche 730/2026: cosa scaricare e come"
 slug: "detrazioni-spese-mediche-730-2026-guida-completa"
 seo_title: "Detrazioni spese mediche 2026: 19% oltre 129,11 € nel 730"
 date: 2026-04-30
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "detrazioni-deduzioni"
 tags: ["guida", "730", "spese mediche", "detrazioni", "IRPEF", "tessera sanitaria"]
 meta_description: "Spese mediche nel 730/2026: detrazione del 19% sopra la franchigia di 129,11 €, scontrino parlante e pagamento tracciabile. Ti aiutiamo a Roma."
@@ -11,6 +11,7 @@ author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Agenzia delle Entrate - Istruzioni 730/2026, Quadro E righi E1-E3, E6"
   - "DPR 917/1986 (TUIR) art. 15 comma 1 lett. c (detrazione spese sanitarie)"
+  - "Agenzia delle Entrate, guida Le agevolazioni fiscali sulle spese sanitarie (detrazione del 19% per la parte eccedente 129,11 euro, la cosiddetta franchigia) - https://www1.agenziaentrate.gov.it/web_app_entrate/spese_sanitarie.html"
   - "DL 26 ottobre 2019 n. 124 art. 1 conv. L. 19 dicembre 2019 n. 157 (obbligo pagamento tracciabile)"
   - "AdE Circolare 7/E/2024 (raccolta detrazioni e deduzioni)"
   - "AdE Circolare 40/E/2009 (scontrino parlante, codice AIC vs denominazione farmaco)"
@@ -23,7 +24,7 @@ image_alt: "Illustrazione editoriale: scontrini farmacia, croce sanitaria stiliz
 
 # Detrazioni spese mediche 730/2026: cosa scaricare e come
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 **Nota (13 novembre 2026):** le scadenze per presentare il 730/2026 (30 settembre 2026) e il modello Redditi PF (2 novembre 2026) sono passate. Se non hai ancora dichiarato le spese mediche del 2025, [contattaci](/730): vediamo insieme come regolarizzare.
 
@@ -44,6 +45,17 @@ Le spese sanitarie godono di una **detrazione IRPEF del 19%** prevista dall'**ar
 **Dove si indicano:** Quadro E del 730, righi **E1, E2, E3** (e rigo **E6** per le rate)
 **Documenti base:** ricevute, fatture, scontrini parlanti + prova del **pagamento tracciabile** (eccezioni piu sotto)
 **Termine 730/2026 ordinario:** 30 settembre 2026
+
+## Qual è la franchigia delle spese mediche nel 2026?
+
+La franchigia è di **129,11 euro** l'anno: la detrazione del 19% si calcola solo sulla parte di spesa che supera questa cifra (art. 15 del TUIR).
+
+- Vale per le spese del **2025**, che vanno nel 730/2026, e, con la norma di oggi, anche per quelle pagate nel **2026**, che vanno nel **730/2027**.
+- È **una sola all'anno** per ogni contribuente, non per ogni scontrino: si sommano tutte le spese sanitarie e si toglie 129,11 euro una volta.
+- **Non si applica** alle spese per le persone con disabilità del rigo E3 (vedi più sotto).
+- Sotto i 129,11 euro di spese nell'anno la detrazione è **zero**.
+
+La cifra è indicata anche nella guida dell'Agenzia delle Entrate "Le agevolazioni fiscali sulle spese sanitarie".
 
 ## Come si calcola la detrazione: esempio pratico
 
@@ -206,6 +218,9 @@ Errore comune: pensare che ogni spesa "di salute" sia detraibile. Ecco le **prin
 6. **Sbagliare il rigo per la Legge 104**: le spese del disabile riconosciuto vanno in **E3** (no franchigia), NON in E1 (con franchigia). Errore costoso.
 
 ## Domande frequenti
+
+**Qual è la franchigia per le spese mediche nel 2026?**
+129,11 euro l'anno per ogni contribuente: si detrae il 19% solo della parte di spesa che supera questa cifra. Le spese pagate nel 2026 vanno nel 730/2027.
 
 **Posso detrarre le spese mediche pagate per i miei genitori anziani?**
 Solo se sono **fiscalmente a carico**, cioe con reddito non superiore a 2.840,51 euro nel 2025. Se hanno una pensione superiore (anche minima INPS oltre soglia), non sono a carico e le loro spese mediche le detraggono loro stessi nel proprio 730 o REDDITI PF.

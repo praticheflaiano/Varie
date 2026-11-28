@@ -3,12 +3,13 @@ title: "Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non pren
 seo_title: "Assegno unico 2027: quando fare domanda, ISEE e cosa cambia"
 slug: "assegno-unico-2027-rinnovo-isee-scadenze"
 date: 2026-11-08
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "assegno-unico"
 tags: ["assegno-unico", "isee", "famiglie", "inps", "scadenza"]
 meta_description: "Assegno unico 2027: nessuna nuova domanda, ma l'ISEE va rinnovato entro febbraio. Senza ISEE da marzo spetta il minimo. Scadenze e novità a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
+  - "INPS, notizia del 2 febbraio 2026 Assegno Unico 2026: presentazione domanda e aggiornamento importi (rivalutazione dell'1,4%, importo minimo da marzo senza ISEE) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.assegno-unico-2026-presentazione-domanda-e-aggiornamento-importi.html"
   - "D.Lgs. 29 dicembre 2021, n. 230 (Assegno unico e universale per i figli a carico), art. 4, comma 11 (adeguamento annuale al costo della vita)"
   - "INPS, Circolare n. 7 del 30 gennaio 2026 (domanda valida negli anni successivi, nuovo figlio nella domanda esistente, importi minimi senza ISEE da marzo, arretrati con DSU entro il 30 giugno 2026, rivalutazione 2026 dell'1,4%) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15152/Allegati/16548_Circolare-numero-7-del-30-01-2026.pdf"
   - "INPS, Messaggio n. 15 del 2 gennaio 2024 (continuità della domanda, ISEE, importo minimo da marzo, arretrati con DSU entro il 30 giugno)"
@@ -22,7 +23,7 @@ image_alt: "Assegno unico 2027: rinnovo ISEE e scadenze"
 
 # Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non prendere il minimo
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 Se prendi già l'**Assegno unico** per i tuoi figli, nel 2027 **non devi rifare la domanda**: continua da sola. Devi però **rinnovare l'ISEE**, perché quello del 2026 scade il 31 dicembre. Senza un ISEE valido, da marzo l'INPS ti paga solo l'**importo minimo**.
 
@@ -60,9 +61,20 @@ Devi però **modificare la domanda** se cambia qualcosa nella famiglia, per esem
 
 Per un **figlio nato** basta aggiungere la sua scheda nella domanda che hai già (circolare INPS n. 7/2026). Se hai un figlio in arrivo, leggi anche il [bonus nuovi nati da 1.000 euro](/blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni), che ha una scadenza propria.
 
-## Assegno unico 2027 senza ISEE: quanto spetta?
+## Assegno unico 2027 senza ISEE: quanto prendi?
 
-Senza ISEE, da **marzo 2027** l'Assegno unico si paga all'**importo minimo**: nel 2026 era **58,30 euro al mese** per ogni figlio minorenne. Il minimo 2027 non è ancora stato pubblicato.
+Senza ISEE, da **marzo 2027** prendi l'**importo minimo**: nel 2026 è **58,30 € al mese** per ogni figlio minorenne (circolare INPS n. 7/2026). Il minimo 2027 arriva con la circolare INPS di inizio 2027.
+
+| Figlio | Minimo senza ISEE nel 2026 |
+|---|---|
+| Minorenne | **58,30 €** al mese |
+| Da 18 a 21 anni (con i requisiti) | **29,10 €** al mese |
+
+Sono gli importi del **2026**: valgono anche per chi ha un ISEE sopra **46.582,71 €**. Quelli del **2027** saranno rivalutati con l'inflazione (art. 4, comma 11, D.Lgs. 230/2021) e li pubblica l'INPS con la circolare di inizio anno: nel 2026 è uscita il 30 gennaio. Appena esce, aggiorniamo la tabella.
+
+### Simulazione Assegno unico 2027: come stimarlo oggi?
+
+Finché l'INPS non pubblica gli importi 2027, puoi fare una **stima con gli importi 2026**: trovi tutte le fasce nella [tabella dell'Assegno unico 2026 per ISEE](/blog/assegno-unico-2026-importi-tabella-isee). Il valore 2027 sarà un po' più alto per la rivalutazione, ma la percentuale non è ancora nota.
 
 L'importo dell'Assegno unico dipende dall'**ISEE**. Ogni ISEE vale **fino al 31 dicembre** dell'anno in cui lo presenti, quindi a gennaio va rifatto. Con le regole applicate finora:
 
@@ -116,6 +128,9 @@ Facciamo **ISEE e domanda nello stesso appuntamento**, controlliamo che le nuove
 > **Consiglio:** prenota a dicembre per un appuntamento nelle prime settimane di gennaio. A febbraio i CAF di Roma sono pieni.
 
 ## Domande frequenti
+
+**Assegno unico 2027 senza ISEE: quanto prendo?**
+Da marzo 2027 l'importo minimo. Nel 2026 il minimo è 58,30 € al mese per figlio minorenne e 29,10 € per i figli da 18 a 21 anni; gli importi 2027 arrivano con la circolare INPS di inizio anno.
 
 **Devo rifare la domanda di Assegno unico nel 2027?**
 No, se la domanda è ancora attiva continua da sola. Va solo modificata se cambia qualcosa nella famiglia.

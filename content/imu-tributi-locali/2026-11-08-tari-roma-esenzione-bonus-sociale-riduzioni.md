@@ -3,7 +3,7 @@ title: "TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e 
 slug: "tari-roma-esenzione-bonus-sociale-riduzioni"
 seo_title: "TARI Roma 2026: scadenze rate, esenzione e bonus 25%"
 date: 2026-11-08
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "imu-tributi-locali"
 tags: ["tari", "tributi-locali", "famiglie", "isee", "bonus"]
 meta_description: "TARI Roma 2026: rate al 31 marzo, 31 maggio, 31 agosto e 30 novembre. Esenzione con ISEE fino a 6.500 € e bonus 25%. Aiuto al CAF di Vigne Nuove."
@@ -25,7 +25,7 @@ image_alt: "TARI Roma: esenzione e bonus sociale rifiuti"
 
 # TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 La **TARI** è la tassa sui rifiuti. A **Roma** la decide Roma Capitale e la gestisce **AMA**, che manda gli avvisi di pagamento. Molte famiglie romane pagano più del dovuto perché non sanno di avere diritto all'**esenzione** o al **bonus sociale del 25%**, oppure perché l'avviso ha metri quadri o occupanti sbagliati.
 
@@ -58,6 +58,18 @@ Se a novembre hai ricevuto un **avviso suppletivo** o di **conguaglio**, control
 
 L'avviso TARI di Roma arriva **a inizio anno**, prima della prima rata del 31 marzo. Per il 2026 gli avvisi riportano come data di emissione **gennaio 2026**. Se a febbraio non hai ricevuto nulla, controlla la tua posizione sul portale di AMA o vieni da noi: l'avviso non arrivato non cancella il debito.
 
+## Esenzioni e riduzioni TARI a Roma: cosa puoi chiedere?
+
+A Roma ci sono **due aiuti legati all'ISEE**: l'**esenzione totale** con ISEE fino a **6.500 €** (domanda entro il 28 febbraio) e il **bonus sociale del 25%**, automatico con ISEE basso.
+
+| Aiuto | Chi lo ha | Come si chiede |
+|---|---|---|
+| **Esenzione totale** (casa in cui vivi) | ISEE ordinario fino a **6.500 €**, utenza intestata a te, nessun debito TARI | domanda a Roma Capitale **entro il 28 febbraio**, online o tramite CAF (regolamento TARI di Roma Capitale) |
+| **Bonus sociale rifiuti: -25%** | ISEE fino a **9.796 €** (20.000 € con almeno 4 figli a carico) | **automatico** con la DSU; lo sconto arriva l'anno dopo (D.P.C.M. 24/2025 e ARERA) |
+| **Correzione dell'avviso** | chi ha metri quadri o occupanti sbagliati | dichiarazione di variazione ad AMA |
+
+Esenzione e bonus non si sommano: con ISEE fino a 6.500 € conviene l'esenzione, che azzera la tassa. Le altre riduzioni previste dal regolamento di Roma Capitale vanno chieste con domanda documentata e decorrono dal giorno dopo la richiesta: le trovi più sotto e le verifichiamo sul tuo caso.
+
 ## Esenzione TARI a Roma: chi non paga?
 
 Non paga la TARI della casa in cui vive chi ha un **ISEE ordinario fino a 6.500 euro** e ha fatto la domanda di esenzione a Roma Capitale **entro il 28 febbraio**.
@@ -70,7 +82,7 @@ Roma Capitale prevede l'**esenzione totale** dalla TARI per l'abitazione princip
 
 La domanda va presentata **online entro il 28 febbraio** dell'anno per cui chiedi l'esenzione, sul portale dei servizi di Roma Capitale (sezione "Servizi Tributari") con SPID o CIE, oppure tramite un **CAF**. Non devi allegare l'ISEE: il Comune lo controlla nella banca dati dell'INPS.
 
-### Esenzione TARI 2027: entro quando fare domanda?
+### Esenzione TARI (AMA) 2027: entro quando fare domanda?
 
 Per non pagare la TARI 2027 la domanda va presentata **entro il 28 febbraio 2027**. Una volta ottenuta, l'esenzione **continua negli anni successivi** senza nuova domanda, a patto che tu abbia ogni anno un **ISEE valido entro il 28 febbraio** e mantenga i requisiti. Quindi: rinnova l'ISEE a gennaio 2027 e, se è la prima volta, presenta la domanda entro il 28 febbraio 2027.
 
@@ -85,7 +97,7 @@ Dal 2025 esiste anche un **bonus nazionale** sulla TARI (D.P.C.M. 24/2025): uno 
 - Spetta con **ISEE ordinario fino a 9.796 euro** (soglia aggiornata da ARERA dal 1° gennaio 2026);
 - con **almeno quattro figli a carico** la soglia sale a **20.000 euro**;
 - è **automatico**: non serve una domanda, basta presentare la **DSU** all'INPS. Lo sconto arriva grazie allo scambio di dati tra INPS e gestori;
-- si applica **l'anno dopo** la DSU: per esempio, con la DSU presentata nel 2025 lo sconto arriva nel 2026. Secondo ARERA va nell'avviso emesso entro giugno; se l'avviso esce dopo, il bonus viene pagato a parte (per esempio con bonifico);
+- si applica **l'anno dopo** la DSU: per esempio, con la DSU presentata nel 2025 lo sconto arriva nel 2026. Quindi il bonus della **TARI 2026** dipende dall'ISEE del **2025** (allora la soglia era **9.530 euro**, secondo ARERA); con la DSU del 2026 e ISEE fino a 9.796 euro lo sconto arriva nella TARI 2027. Secondo ARERA va nell'avviso emesso entro giugno; se l'avviso esce dopo, il bonus viene pagato a parte (per esempio con bonifico);
 - vale per **una sola utenza domestica**, quella dell'indirizzo indicato nella DSU, intestata a un componente del nucleo ISEE.
 
 L'esenzione e il bonus non si sommano: se hai l'ISEE sotto i 6.500 euro conviene l'esenzione totale, che azzera la tassa.
@@ -149,6 +161,9 @@ No, è automatico se hai un ISEE valido fino a 9.796 euro (20.000 euro con almen
 
 **Entro quando si chiede l'esenzione TARI 2027 a Roma?**
 Entro il 28 febbraio 2027, online sul portale di Roma Capitale o tramite un CAF. Serve un ISEE ordinario fino a 6.500 euro.
+
+**Esenzione AMA 2027: è la stessa cosa dell'esenzione TARI?**
+Sì. A Roma la TARI la gestisce AMA per conto di Roma Capitale, per questo molti la chiamano "AMA". L'esenzione per il 2027 si chiede a Roma Capitale entro il 28 febbraio 2027, con ISEE ordinario fino a 6.500 euro.
 
 **L'esenzione va rinnovata ogni anno?**
 No, continua da sola se mantieni i requisiti, ma devi avere un ISEE valido entro il 28 febbraio di ogni anno.
