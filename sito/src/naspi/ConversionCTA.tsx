@@ -1,3 +1,4 @@
+// Riquadro "Vuoi che ci pensiamo noi?" del calcolatore NASpI (telefono e WhatsApp scritti qui).
 import React from 'react';
 import { ArrowRight, CheckCircle2, Phone, MessageCircle } from 'lucide-react';
 

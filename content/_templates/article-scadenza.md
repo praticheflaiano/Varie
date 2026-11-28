@@ -1,107 +1,108 @@
 ---
-title: "[TITOLO: Scadenza + argomento + anno + Roma se pertinente]"
+title: "[Titolo con le parole che la gente cerca: argomento + scadenza + data + anno]"
+seo_title: "[Max 60 caratteri: inizia con la ricerca con più impressioni]"
 slug: "[slug-breve-con-keyword]"
-date: YYYY-MM-DD
-last_updated: YYYY-MM-DD
-category: "[nome-categoria]"
+date: AAAA-MM-GG
+last_updated: AAAA-MM-GG
+category: "[una delle 13 categorie = cartella di content/]"
 tags: ["scadenza", "tag2", "tag3"]
-meta_description: "[Max 155 caratteri. Scadenza + argomento + 'Roma' o 'CAF Roma']"
+meta_description: "[120-155 caratteri: cosa scade, quando + Roma]"
 author: "Redazione Centro Pratiche Flaiano"
 sources:
-  - "[Fonte normativa che stabilisce la scadenza - con link]"
-deadline: YYYY-MM-DD
+  - "[Fonte primaria che fissa la scadenza - https://link-ufficiale]"
+deadline: AAAA-MM-GG
 status: draft
 type: scadenza
+image: "/og/[slug-breve-con-keyword].jpg"
+image_alt: "[Descrizione breve della copertina]"
 ---
+<!-- Modello: content/naspi-disoccupazione/2026-11-26-dimissioni-online-senza-spid-come-fare.md.
+     Regole: .claude/rules/articoli.md e docs/regole-contenuto.md (4-bis, 4-ter). Prezzi solo da sito/src/pages/prezzi.astro.
+     deadline = data vera della scadenza (dopo, l'articolo scende in fondo agli elenchi). Aggiungi una riga in
+     docs/aggiornamenti-programmati.md per il giorno dopo la scadenza.
+     status: published solo dopo la revisione indipendente dei fatti. Copertina: python3 sito/scripts/genera-og-card.py <questo file>.
+     I commenti HTML come questo spariscono dal sito: toglili comunque prima di pubblicare. -->
 
-# [Titolo H1: Scadenza + argomento]
+# [Titolo H1 uguale a title]
 
 **Ultimo aggiornamento: [GG mese AAAA]**
 
+[Introduzione di 2-3 frasi in "tu": cosa scade, entro quando, chi deve farlo. Una volta "Roma".]
+
 ## In breve
-
-- **[Domanda principale, es. quando/scadenza]:** [risposta diretta in una riga]
-- **A chi spetta / chi deve farlo:** [risposta]
-- **Importo o costo:** [solo se verificato]
-- **Come si fa / dove:** [risposta]
-- **Cosa serve:** [documenti principali]
-
-
-**SCADENZA: [data completa] - [argomento]**
-*(Fonte: [riferimento normativo che stabilisce la scadenza])*
-
-[Introduzione: 2-3 frasi che spiegano cosa scade, chi e coinvolto, e perche e importante rispettare la scadenza.]
-
-## La scadenza in breve
 
 | | |
 |---|---|
-| **Cosa** | [Descrizione dell'adempimento] |
-| **Chi** | [Chi e tenuto all'adempimento] |
-| **Quando** | [Data esatta con fonte normativa] |
-| **Come** | [Modalita di presentazione/pagamento] |
+| **Scadenza** | **[data completa]** ([fonte]) |
+| **Cosa** | [adempimento] |
+| **Chi** | [chi è tenuto] |
+| **Come** | [modalità di presentazione o pagamento] |
+| **Se la salti** | [conseguenza prevista dalla legge, senza esagerare] |
+| **Da noi** | [servizio; prezzo solo se è in /prezzi, altrimenti "ti diciamo il costo prima"] |
 
-## Cosa bisogna fare
+> [Prenota: [lo facciamo noi prima della scadenza]](/prenota): a Roma Vigne Nuove o in videochiamata.
 
-[Spiegazione chiara dell'adempimento richiesto]
+## Qual è la scadenza di [argomento] [anno]?
+
+**[Risposta in una riga con la data in grassetto]** ([fonte con link]). [Eventuali proroghe solo se ufficiali; se la data non è ancora ufficiale, scriverlo in chiaro.]
+
+## Chi deve [fare l'adempimento]?
+
+**[Risposta in una riga.]**
+
+- [Categoria 1]
+- [Categoria 2]
+
+## Cosa devi fare?
+
+**[Risposta in una riga.]**
 
 1. [Passo 1]
 2. [Passo 2]
 3. [Passo 3]
 
-## Cosa succede se non si rispetta la scadenza
+## Cosa succede se non rispetti la scadenza?
 
-[Spiegare le conseguenze con riferimenti normativi PRECISI. NON esagerare le conseguenze per creare urgenza artificiale. Riportare solo le sanzioni effettive previste dalla legge.]
+**[Risposta in una riga: la conseguenza reale.]** [Solo le sanzioni previste dalla legge, con il riferimento normativo; ravvedimento operoso o sanatoria se esistono. Niente urgenze finte.]
 
-- [Conseguenza 1 con riferimento normativo]
-- [Conseguenza 2 se applicabile]
-
-[Se esistono possibilita di ravvedimento operoso o sanatoria, menzionarle]
-
-## Documenti da portare al CAF
+## Quali documenti servono?
 
 - [ ] [Documento 1]
 - [ ] [Documento 2]
 - [ ] [Documento 3]
 
-## Perche rivolgersi al Centro Pratiche Flaiano
+<!-- Solo se c'è uno strumento pertinente: un pulsante, citazione con UN solo link. Esempio:
+> [calcolatore delle imposte di successione](/calcolo-imposte-successione): scopri quanto paghi. -->
 
-Operiamo a **Roma Nord**, zona **Vigne Nuove** (Municipio III Montesacro), come CAF autorizzato **UNSIC** e Patronato **ENASC**. Serviamo contribuenti da Tufello, Conca d'Oro, Bufalotta, Porta di Roma e tutto il Municipio III.
+## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
-I nostri operatori si occuperanno di [descrizione del servizio specifico], verificando che tutto sia in regola prima dell'invio.
+Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, nel Municipio III di **Roma**, vicino a [una o due zone di ZONE_SERVITE in sito/src/consts.ts].
 
-## [CTA contestuale all'argomento]
+- [Cosa facciamo per te prima della scadenza]
+- [Cosa controlliamo per evitarti errori e sanzioni]
+- [Se si può fare anche online o in videochiamata]
 
-[Esempio per IMU: "Non perda la scadenza IMU - prepariamo noi il modello F24 per Lei"]
-[Esempio per 730: "Prenoti il Suo 730 - il nostro visto di conformita e garantito"]
-
-**Prenoti prima della scadenza:**
-- **Online:** https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1
-- **Telefono:** 0697845429
-- **WhatsApp:** 3716230690
-- **Sede:** Via Filoteo Alberini 25 int 10, 00139 Roma
-
-> **Consiglio:** Non aspetti l'ultimo giorno. Prenoti con almeno [N] giorni di anticipo per raccogliere tutti i documenti con calma.
-
-**Articoli correlati:**
-- [Titolo articolo correlato 1](https://praticheflaiano.it/blog/slug-articolo-1)
-- [Titolo articolo correlato 2](https://praticheflaiano.it/blog/slug-articolo-2)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualita delle informazioni presso le fonti ufficiali (agenziaentrate.gov.it, inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di prenotare un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC*
-*Via Filoteo Alberini 25 int 10, 00139 Roma | Tel: 0697845429 | WhatsApp: 3716230690 | info@praticheflaiano.it*
-*Prenotazioni online: https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1*
+Tutti i dettagli sono nella pagina [nome del servizio](/[pagina-servizio]).
 
 ## Domande frequenti
 
 ### [Domanda 1 scritta come la cerca la gente]?
-[Risposta breve]
+[Risposta breve, con il dato chiave.]
 
 ### [Domanda 2]?
-[Risposta breve]
+[Risposta breve.]
 
 ### [Domanda 3]?
-[Risposta breve]
+[Risposta breve.]
+
+### [Domanda 4]?
+[Risposta breve.]
+
+### [Domanda 5]?
+[Risposta breve.]
+
+## Articoli correlati
+
+- [Titolo articolo correlato 1](/blog/[slug-1])
+- [Titolo articolo correlato 2](/blog/[slug-2])
+- [Titolo articolo correlato 3](/blog/[slug-3])

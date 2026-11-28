@@ -1,4 +1,5 @@
 <script lang="ts">
+  // Vecchie FAQ apribili in Svelte, sostituite da FaqList.astro (27/11/2026): nessun import, non usare.
   interface Item {
     question: string;
     answer: string;

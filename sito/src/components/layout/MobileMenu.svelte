@@ -1,4 +1,5 @@
 <script lang="ts">
+  // Menu a tendina per telefono (isola Svelte, client:load in Navbar.astro), voci da NAV di consts.ts.
   interface NavItem {
     label: string;
     href: string;

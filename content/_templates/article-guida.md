@@ -1,111 +1,105 @@
 ---
-title: "[TITOLO: Come fare + argomento + anno + Roma se pertinente]"
+title: "[Titolo con le parole che la gente cerca: come fare + argomento + anno]"
+seo_title: "[Max 60 caratteri: inizia con la ricerca con più impressioni]"
 slug: "[slug-breve-con-keyword]"
-date: YYYY-MM-DD
-last_updated: YYYY-MM-DD
-category: "[nome-categoria]"
+date: AAAA-MM-GG
+last_updated: AAAA-MM-GG
+category: "[una delle 13 categorie = cartella di content/]"
 tags: ["guida", "tag2", "tag3"]
-meta_description: "[Max 155 caratteri. 'Come fare X' + 'Roma' o 'CAF Roma']"
+meta_description: "[120-155 caratteri: come si fa in breve + Roma]"
 author: "Redazione Centro Pratiche Flaiano"
 sources:
-  - "[Fonte normativa 1 con link]"
-  - "[Fonte normativa 2 con link]"
+  - "[Fonte primaria con cosa dice - https://link-ufficiale]"
+  - "[Fonte primaria - https://link-ufficiale]"
 status: draft
 type: guida
+image: "/og/[slug-breve-con-keyword].jpg"
+image_alt: "[Descrizione breve della copertina]"
 ---
+<!-- Modello: content/naspi-disoccupazione/2026-11-26-dimissioni-online-senza-spid-come-fare.md (è una guida).
+     Regole: .claude/rules/articoli.md e docs/regole-contenuto.md (4-bis, 4-ter). Prezzi solo da sito/src/pages/prezzi.astro.
+     status: published solo dopo la revisione indipendente dei fatti. Copertina: python3 sito/scripts/genera-og-card.py <questo file>.
+     I commenti HTML come questo spariscono dal sito: toglili comunque prima di pubblicare. -->
 
-# [Titolo H1: Come fare + argomento - Guida completa]
+# [Titolo H1 uguale a title]
 
 **Ultimo aggiornamento: [GG mese AAAA]**
 
+[Introduzione di 2-3 frasi in "tu": il problema di chi legge ("vuoi fare X ma…"), la risposta in breve, cosa trova nella guida. Una volta "Roma".]
+
 ## In breve
 
-- **[Domanda principale, es. quando/scadenza]:** [risposta diretta in una riga]
-- **A chi spetta / chi deve farlo:** [risposta]
-- **Importo o costo:** [solo se verificato]
-- **Come si fa / dove:** [risposta]
-- **Cosa serve:** [documenti principali]
+| | |
+|---|---|
+| **[Si può fare? / Domanda principale?]** | **[risposta diretta]** |
+| **Da solo** | [come, con SPID/CIE o altro] |
+| **Tramite noi** | [come] |
+| **Quanto tempo** | [se verificato] |
+| **Attenzione a** | [l'errore più costoso] |
+| **Da noi** | [servizio; prezzo solo se è in /prezzi, altrimenti "ti diciamo il costo prima"] |
 
+> [Prenota: [lo facciamo noi per te]](/prenota): a Roma Vigne Nuove o in videochiamata.
 
-[Introduzione: 2-3 frasi che descrivono il problema del lettore e cosa trovera in questa guida. Il lettore probabilmente ha cercato "come fare X" su Google - rispondi subito alla sua domanda.]
+## [Domanda principale scritta come la cerca la gente]?
 
-## Panoramica
+**[Risposta in una riga: max ~30 parole, dato chiave in grassetto.]** [Dettagli e fonte con link.]
 
-[Breve spiegazione di cosa e [argomento], a cosa serve, e perche potrebbe essere necessario. Definire i termini tecnici.]
+## Cosa ti serve prima di iniziare?
 
-**Tempo stimato:** [Se applicabile, quanto tempo richiede la procedura]
-**Costo:** [Se applicabile, costo della pratica - con fonte]
-**Dove:** [Dove si presenta la pratica: online, al CAF, all'INPS, ecc.]
+**[Risposta in una riga.]**
 
-## Prima di iniziare: cosa serve
+- [ ] [Documento o requisito 1]
+- [ ] [Documento o requisito 2]
+- [ ] [Documento o requisito 3]
 
-Verifichi di avere a disposizione:
+## Come si fa [argomento], passo per passo
 
-- [ ] [Documento/requisito 1]
-- [ ] [Documento/requisito 2]
-- [ ] [Documento/requisito 3]
-- [ ] [Documento/requisito 4]
+**[Risposta in una riga: chi lo fa e come.]** I passaggi:
 
-## Guida passo per passo
+1. **[Passo 1]**: [cosa fare, concreto]
+2. **[Passo 2]**: [cosa fare]
+3. **[Passo 3]**: [cosa fare]
+4. **[Passo 4]**: [cosa ricevi alla fine]
 
-### Passo 1: [Titolo del passo]
+## Quali errori evitare?
 
-[Descrizione dettagliata di cosa fare. Essere specifici e concreti.]
+**[Risposta in una riga: l'errore che costa di più.]**
 
-### Passo 2: [Titolo del passo]
+- **[Errore 1]**: [perché succede e come evitarlo]
+- **[Errore 2]**: [perché succede e come evitarlo]
 
-[Descrizione dettagliata.]
+<!-- Solo se c'è uno strumento pertinente: un pulsante, citazione con UN solo link. Esempio:
+> [calcolo NASpI 2026](/calcolo-naspi): stima quanto prendi al mese e per quanti mesi. -->
 
-### Passo 3: [Titolo del passo]
+## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
-[Descrizione dettagliata.]
+Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, nel Municipio III di **Roma**, vicino a [una o due zone di ZONE_SERVITE in sito/src/consts.ts].
 
-### Passo 4: [Titolo del passo]
+- [Cosa facciamo per te in questa procedura]
+- [Cosa controlliamo per evitarti errori]
+- [Se si può fare anche online o in videochiamata]
 
-[Descrizione dettagliata.]
-
-## Errori comuni da evitare
-
-[Elenco degli errori piu frequenti che i clienti commettono, basati sull'esperienza del CAF]
-
-1. **[Errore 1]**: [Spiegazione e come evitarlo]
-2. **[Errore 2]**: [Spiegazione e come evitarlo]
-3. **[Errore 3]**: [Spiegazione e come evitarlo]
+Tutti i dettagli sono nella pagina [nome del servizio](/[pagina-servizio]).
 
 ## Domande frequenti
 
-### [Domanda 1]?
-[Risposta chiara e concisa con fonte normativa se necessario]
+### [Domanda 1 scritta come la cerca la gente]?
+[Risposta breve, con il dato chiave.]
 
 ### [Domanda 2]?
-[Risposta]
+[Risposta breve.]
 
 ### [Domanda 3]?
-[Risposta]
+[Risposta breve.]
 
-## Perche rivolgersi al Centro Pratiche Flaiano
+### [Domanda 4]?
+[Risposta breve.]
 
-Operiamo a **Roma Nord**, zona **Vigne Nuove** (Municipio III Montesacro), come CAF autorizzato **UNSIC** e Patronato **ENASC**. Serviamo contribuenti da Tufello, Conca d'Oro, Bufalotta, Porta di Roma e tutto il Municipio III.
+### [Domanda 5]?
+[Risposta breve.]
 
-Per [argomento] i nostri operatori si occupano dell'intera procedura: dalla raccolta dei documenti alla compilazione, fino all'invio finale.
+## Articoli correlati
 
-## [CTA contestuale all'argomento]
-
-[Esempio: "Prenoti la Sua pratica di [argomento] - Le risparmiamo tempo e Le evitiamo errori"]
-
-**Prenoti online:** https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1
-**Telefono:** 0697845429
-**WhatsApp:** 3716230690
-**Sede:** Via Filoteo Alberini 25 int 10, 00139 Roma
-
-**Articoli correlati:**
-- [Titolo articolo correlato 1](https://praticheflaiano.it/blog/slug-articolo-1)
-- [Titolo articolo correlato 2](https://praticheflaiano.it/blog/slug-articolo-2)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualita delle informazioni presso le fonti ufficiali (agenziaentrate.gov.it, inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di prenotare un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC*
-*Via Filoteo Alberini 25 int 10, 00139 Roma | Tel: 0697845429 | WhatsApp: 3716230690 | info@praticheflaiano.it*
-*Prenotazioni online: https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1*
+- [Titolo articolo correlato 1](/blog/[slug-1])
+- [Titolo articolo correlato 2](/blog/[slug-2])
+- [Titolo articolo correlato 3](/blog/[slug-3])

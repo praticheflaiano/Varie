@@ -86,7 +86,10 @@ Il titolare puo aggiornare questo file con dati reali sulla propria clientela.
 ## Indicazioni per gli Agenti
 
 Quando scrivi un articolo, considera:
-1. **Quale profilo leggera questo articolo?** Adatta il linguaggio
+1. **Quale profilo leggera questo articolo?** Adatta il linguaggio, ma sempre in **"tu"** e con frasi corte (anche per i pensionati: semplice, non formale)
 2. **Da dove arriva il lettore?** Probabilmente da una ricerca Google - il titolo deve rispondere alla sua query
 3. **Cosa fara dopo aver letto?** Idealmente, prenota un appuntamento al CAF. La CTA deve essere naturale, non forzata
 4. **Ha gia le informazioni di base?** Non dare per scontato che sappia cos'e l'ISEE o il 730. Spiega brevemente
+5. **Vuole sapere quanto costa?** Scrivi il prezzo solo se e in `sito/src/pages/prezzi.astro`; altrimenti "ti diciamo il costo prima" o preventivo su WhatsApp
+
+Le regole complete di scrittura sono in `docs/regole-contenuto.md` e in `.claude/rules/articoli.md`.

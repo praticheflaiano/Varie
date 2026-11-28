@@ -106,7 +106,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli pubblicati (82)
+## Articoli online (82, status published o ready)
 
 ### 730-redditi
 - /blog/dichiarazione-redditi-defunto-730-eredi-2026 — Dichiarazione dei redditi del defunto: 730 o Redditi, termini e rimborsi per gli eredi (agg. 2026-11-26)
@@ -117,7 +117,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### assegno-unico
 - /blog/assegno-maternita-comune-2026-roma — Assegno di maternità dei Comuni 2026: chi può averlo, soglia ISEE, importo e come fare domanda a Roma (agg. 2026-11-27)
-- /blog/assegno-unico-2026-importi-tabella-isee — Assegno Unico 2026: tabella importi per fascia ISEE (agg. 2026-11-23)
+- /blog/assegno-unico-2026-importi-tabella-isee — Assegno Unico 2026: tabella importi per fascia ISEE (agg. 2026-11-28)
 - /blog/assegno-unico-2027-rinnovo-isee-scadenze — Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non prendere il minimo (agg. 2026-11-28)
 - /blog/assegno-unico-dicembre-2026-quando-arriva-pagamento — Assegno Unico dicembre 2026: date di pagamento, prime domande e ISEE 2027 (agg. 2026-11-28)
 - /blog/bonus-figli-2027-aiuti-nascita-cosa-spetta — Bonus figli 2027: gli aiuti per chi ha un bambino, cosa c'è già e cosa arriva (agg. 2026-11-18)
@@ -171,7 +171,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/tipi-di-isee-differenze-quale-serve — Tipi di ISEE: ordinario, minorenni, università, sociosanitario, corrente. Quale ti serve (agg. 2026-11-28)
 
 ### iva
-- /blog/dichiarazione-iva-2026-scadenza-30-aprile — Dichiarazione IVA 2026: guida alla scadenza del 30 aprile (agg. 2026-04-13)
+- /blog/dichiarazione-iva-2026-scadenza-30-aprile — Dichiarazione IVA 2026: guida alla scadenza del 30 aprile (agg. 2026-04-16)
 
 ### lavoro-domestico
 - /blog/assumere-colf-badante-roma-2026-come-fare — Assumere una colf o una badante nel 2026: passi, documenti, contratto e INPS (agg. 2026-11-26)
@@ -184,12 +184,12 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 ### naspi-disoccupazione
 - /blog/bonus-donne-2026-assunzione-disoccupate — Bonus Donne 2026: chi assume una disoccupata non paga i contributi (agg. 2026-11-26)
 - /blog/c2-storico-lazio-come-richiederlo-online — C2 storico online nel Lazio: come richiederlo sul Portale Lazio Lavoro o al Centro per l'impiego (agg. 2026-11-28)
-- /blog/checklist-primi-7-giorni-perdita-lavoro-roma — Hai perso il lavoro? La checklist dei primi 7 giorni (agg. 2026-11-26)
+- /blog/checklist-primi-7-giorni-perdita-lavoro-roma — Hai perso il lavoro? La checklist dei primi 7 giorni (agg. 2026-11-28)
 - /blog/dimissioni-giusta-causa-naspi — Dimissioni per giusta causa: quando sono ammesse, come darle, preavviso e NASpI (agg. 2026-11-27)
 - /blog/dimissioni-online-senza-spid-come-fare — Dimissioni online senza SPID: come darle tramite patronato, costi, preavviso e NASpI (agg. 2026-11-26)
 - /blog/finita-naspi-cosa-spetta-adi-sfl — Finita la NASpI cosa spetta? ADI, SFL, Assegno Unico, ISEE corrente e pensione (agg. 2026-11-27)
 - /blog/malattia-durante-naspi-sospensione-60-giorni — Malattia durante la NASpI: quando si sospende, la regola dei 60 giorni e quando riprende (agg. 2026-11-28)
-- /blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa — NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF (agg. 2026-11-24)
+- /blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa — NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF (agg. 2026-11-28)
 - /blog/naspi-malattia-fine-rapporto-lavoro — In malattia l'ultimo giorno di lavoro: continuare la malattia o chiedere la NASpI? Il certificato di capacità lavorativa (agg. 2026-11-28)
 - /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma non imponibile NASpI 2026 (somma aggiuntiva): quando arriva, quanto è e arretrati (agg. 2026-11-28)
 
@@ -214,4 +214,4 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### successioni-volture
 - /blog/dichiarazione-successione-roma-documenti-tempi-costi — Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti (agg. 2026-11-28)
-- /blog/successione-solo-conto-corrente-esonero-banca — Successione con solo un conto corrente: serve la dichiarazione? Esonero, banca e imposte (agg. 2026-11-27)
+- /blog/successione-solo-conto-corrente-esonero-banca — Successione con solo un conto corrente: serve la dichiarazione? Esonero, banca e imposte (agg. 2026-11-28)

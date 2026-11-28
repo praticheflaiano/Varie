@@ -1,3 +1,4 @@
+// Verifica Fondo di garanzia INPS (TFR e ultime mensilità) nella guida /naspi/fondo-garanzia-tfr.
 import React, { useMemo, useState } from 'react';
 import { CheckCircle2, AlertTriangle, XCircle, ArrowRight, FileText, CalendarClock } from 'lucide-react';
 

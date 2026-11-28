@@ -1,3 +1,4 @@
+// Feed RSS del blog (/rss.xml) dagli articoli visibili.
 import rss from "@astrojs/rss";
 import type { APIContext } from "astro";
 import { getVisibleArticles, articlePath } from "~/utils/articles";

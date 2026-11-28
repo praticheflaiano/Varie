@@ -1,118 +1,109 @@
 ---
-title: "[TITOLO: keyword primaria + descrizione chiara + Roma se pertinente]"
+title: "[Titolo con le parole che la gente cerca: argomento + anno + domanda principale]"
+seo_title: "[Max 60 caratteri: inizia con la ricerca con più impressioni]"
 slug: "[slug-breve-con-keyword]"
-date: YYYY-MM-DD
-last_updated: YYYY-MM-DD
-category: "[nome-categoria da topic-taxonomy.md]"
+date: AAAA-MM-GG
+last_updated: AAAA-MM-GG
+category: "[una delle 13 categorie = cartella di content/]"
 tags: ["tag1", "tag2", "tag3"]
-meta_description: "[Max 155 caratteri. Keyword primaria + 'Roma' o 'CAF Roma' + CTA implicita]"
+meta_description: "[120-155 caratteri: risposta chiave + Roma]"
 author: "Redazione Centro Pratiche Flaiano"
 sources:
-  - "[Fonte normativa 1: es. Circolare INPS n. X del GG/MM/AAAA - link ufficiale]"
-  - "[Fonte normativa 2: es. Art. X D.Lgs. Y/AAAA - link Gazzetta Ufficiale]"
+  - "[Fonte primaria: es. Circolare INPS n. X del GG/MM/AAAA (cosa dice) - https://link-ufficiale]"
+  - "[Fonte primaria: es. art. X D.Lgs. Y/AAAA - https://link-gazzetta-ufficiale]"
 status: draft
 type: informativo
-deadline: null  # Compilare solo se articolo tipo scadenza
+image: "/og/[slug-breve-con-keyword].jpg"
+image_alt: "[Descrizione breve della copertina]"
 ---
+<!-- Modello: content/naspi-disoccupazione/2026-11-26-dimissioni-online-senza-spid-come-fare.md.
+     Regole: .claude/rules/articoli.md e docs/regole-contenuto.md (4-bis, 4-ter). Prezzi solo da sito/src/pages/prezzi.astro.
+     status: published solo dopo la revisione indipendente dei fatti. Copertina: python3 sito/scripts/genera-og-card.py <questo file>.
+     I commenti HTML come questo spariscono dal sito: toglili comunque prima di pubblicare. -->
 
-# [Titolo H1 con keyword primaria]
+# [Titolo H1 uguale a title]
 
 **Ultimo aggiornamento: [GG mese AAAA]**
 
+[Introduzione di 2-3 frasi in "tu": la domanda di chi legge, la risposta in breve, cosa trova nell'articolo. Una volta "Roma".]
+
 ## In breve
 
-- **[Domanda principale, es. quando/scadenza]:** [risposta diretta in una riga]
-- **A chi spetta / chi deve farlo:** [risposta]
-- **Importo o costo:** [solo se verificato]
-- **Come si fa / dove:** [risposta]
-- **Cosa serve:** [documenti principali]
+| | |
+|---|---|
+| **[Domanda principale?]** | **[risposta diretta]** |
+| **A chi spetta** | [risposta] |
+| **Quanto** | [importo con fonte, solo se ufficiale] |
+| **Come si chiede** | [risposta] |
+| **Cosa serve** | [documenti principali] |
+| **Da noi** | [servizio; prezzo solo se è in /prezzi, altrimenti "ti diciamo il costo prima"] |
 
+> [Prenota: [cosa facciamo per te]](/prenota): a Roma Vigne Nuove o in videochiamata.
 
-[Introduzione: 2-3 frasi che spiegano DI COSA si tratta e PERCHE il lettore dovrebbe continuare a leggere. Includere la keyword primaria e almeno un riferimento geografico (es. "a Roma", "Municipio III", "zona Vigne Nuove").]
+## Cos'è [argomento]?
 
-## Cos'e [argomento]
+**[Risposta in una riga: max ~30 parole, dato chiave in grassetto.]** [Spiegazione semplice; termini tecnici spiegati tra parentesi; fonte con link.]
 
-[Spiegazione chiara e semplice dell'argomento. Definire i termini tecnici tra parentesi al primo utilizzo. Citare la fonte normativa di riferimento con LINK cliccabile.]
+## A chi spetta [argomento]?
 
-## Chi ne ha diritto
+**[Risposta in una riga.]**
 
-[Elenco dei requisiti necessari. Usare elenchi puntati per chiarezza.]
+- [Requisito 1, con riferimento normativo]
+- [Requisito 2]
+- [Requisito 3]
 
-- Requisito 1: [descrizione con riferimento normativo]
-- Requisito 2: [descrizione]
-- Requisito 3: [descrizione]
+## Come si chiede [argomento]?
 
-[Se ci sono soglie di reddito o importi, citare SEMPRE la fonte e la data di aggiornamento]
-
-## Come funziona / Come fare domanda
-
-[Spiegazione della procedura, passo dopo passo se necessario]
+**[Risposta in una riga.]**
 
 1. [Primo passo]
 2. [Secondo passo]
 3. [Terzo passo]
 
-## Documenti necessari
+## Quali documenti servono?
 
-Per [argomento] e necessario presentare:
+**[Risposta in una riga.]**
 
 - [ ] [Documento 1]
 - [ ] [Documento 2]
 - [ ] [Documento 3]
-- [ ] [Documento 4]
-- [ ] [Documento 5]
 
-> **Nota:** L'elenco documenti puo variare in base alla situazione specifica. Al nostro CAF in zona Vigne Nuove verifichiamo la completezza della documentazione direttamente al momento dell'appuntamento.
+## Entro quando va fatto?
 
-## Scadenze
+**[Data verificata in grassetto]** ([fonte con link]). [Se la data non è ancora ufficiale, scriverlo in chiaro.]
 
-[Indicare la scadenza con data VERIFICATA e fonte normativa]
+<!-- Solo se c'è uno strumento pertinente: un pulsante, citazione con UN solo link. Esempio:
+> [calcolatore dell'Assegno Unico](/calcolo-assegno-unico): scopri quanto ti spetta al mese. -->
 
-**Scadenza:** [data] (Fonte: [riferimento normativo con link])
+## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
-[Se la scadenza e soggetta a possibili proroghe, segnalarlo]
+Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, nel Municipio III di **Roma**, vicino a [una o due zone di ZONE_SERVITE in sito/src/consts.ts].
 
-## Perche rivolgersi al Centro Pratiche Flaiano
+- [Cosa facciamo in concreto per questa pratica]
+- [Cosa controlliamo per evitarti errori]
+- [Se si può fare anche online o in videochiamata]
 
-Operiamo nel cuore di **Roma Nord**, in zona **Vigne Nuove** (Municipio III Montesacro), come CAF autorizzato **UNSIC** e Patronato **ENASC**. Serviamo contribuenti da Tufello, Conca d'Oro, Bufalotta, Porta di Roma e tutto il Municipio III.
-
-Per [argomento] i nostri operatori:
-- Verificano la completezza della documentazione
-- Compilano la pratica secondo le normative vigenti
-- [Aggiungere vantaggio specifico all'argomento trattato, es. "appongono il visto di conformita" per il 730]
-- Seguono l'iter fino alla conclusione
-
-## [CTA contestuale all'argomento - esempio: "Prenoti il Suo [servizio]"]
-
-[CTA specifica e non generica. Esempi:
-- per articoli 730: "Prenoti il Suo 730 - verifichiamo insieme tutte le detrazioni a cui ha diritto"
-- per articoli ISEE: "Rinnovi l'ISEE senza pensieri - inviamo noi la DSU all'INPS"
-- per articoli successione: "Prenoti una consulenza per la successione - Le spieghiamo passo passo cosa fare"]
-
-**Prenoti online:** https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1
-**Telefono:** 0697845429
-**WhatsApp:** 3716230690
-**Sede:** Via Filoteo Alberini 25 int 10, 00139 Roma (Centro Acquisti Flaiano, zona Vigne Nuove)
-
-**Articoli correlati:**
-- [Titolo articolo correlato 1](https://praticheflaiano.it/blog/slug-articolo-1)
-- [Titolo articolo correlato 2](https://praticheflaiano.it/blog/slug-articolo-2)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualita delle informazioni presso le fonti ufficiali (agenziaentrate.gov.it, inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di prenotare un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC*
-*Via Filoteo Alberini 25 int 10, 00139 Roma | Tel: 0697845429 | WhatsApp: 3716230690 | info@praticheflaiano.it*
-*Prenotazioni online: https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1*
+Tutti i dettagli sono nella pagina [nome del servizio](/[pagina-servizio]).
 
 ## Domande frequenti
 
 ### [Domanda 1 scritta come la cerca la gente]?
-[Risposta breve]
+[Risposta breve, con il dato chiave.]
 
 ### [Domanda 2]?
-[Risposta breve]
+[Risposta breve.]
 
 ### [Domanda 3]?
-[Risposta breve]
+[Risposta breve.]
+
+### [Domanda 4]?
+[Risposta breve.]
+
+### [Domanda 5]?
+[Risposta breve.]
+
+## Articoli correlati
+
+- [Titolo articolo correlato 1](/blog/[slug-1])
+- [Titolo articolo correlato 2](/blog/[slug-2])
+- [Titolo articolo correlato 3](/blog/[slug-3])

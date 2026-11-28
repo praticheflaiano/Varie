@@ -1,3 +1,4 @@
+// Tipi ed enum condivisi dagli strumenti NASpI (motivo della cessazione, modalità, dati del calcolo).
 export enum TerminationReason {
     INVOLUNTARY = 'Licenziamento Involontario / Scadenza Contratto',
     VOLUNTARY = 'Dimissioni Volontarie',

@@ -1,4 +1,5 @@
 /// <reference path="../.astro/types.d.ts" />
+// Tipi delle variabili d'ambiente (import.meta.env) del sito; esempi in sito/.env.example.
 
 interface ImportMetaEnv {
   readonly PUBLIC_SITE_URL: string;

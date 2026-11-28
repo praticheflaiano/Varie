@@ -1,114 +1,107 @@
 ---
-title: "[TITOLO: Novita/Nuova norma + argomento + anno + Roma se pertinente]"
+title: "[Titolo con le parole che la gente cerca: novità + argomento + anno]"
+seo_title: "[Max 60 caratteri: inizia con la ricerca con più impressioni]"
 slug: "[slug-breve-con-keyword]"
-date: YYYY-MM-DD
-last_updated: YYYY-MM-DD
-category: "[nome-categoria]"
+date: AAAA-MM-GG
+last_updated: AAAA-MM-GG
+category: "[una delle 13 categorie = cartella di content/]"
 tags: ["novita", "tag2", "tag3"]
-meta_description: "[Max 155 caratteri. Cosa cambia + 'Roma' o 'CAF Roma']"
+meta_description: "[120-155 caratteri: cosa cambia, per chi, da quando + Roma]"
 author: "Redazione Centro Pratiche Flaiano"
 sources:
-  - "[Norma che introduce la novita: D.L., L., Circolare - con link]"
-  - "[Eventuale fonte secondaria - con link]"
-effective_date: YYYY-MM-DD
+  - "[Norma che introduce la novità (D.L., legge, circolare) - https://link-ufficiale]"
+  - "[Altra fonte primaria - https://link-ufficiale]"
 status: draft
 type: novita
+image: "/og/[slug-breve-con-keyword].jpg"
+image_alt: "[Descrizione breve della copertina]"
 ---
+<!-- Modello: content/naspi-disoccupazione/2026-11-26-dimissioni-online-senza-spid-come-fare.md.
+     Regole: .claude/rules/articoli.md e docs/regole-contenuto.md (4-bis, 4-ter). Prezzi solo da sito/src/pages/prezzi.astro.
+     Norma non ancora definitiva (DDL, bozza di decreto): scriverlo in chiaro e aggiungere una riga in docs/aggiornamenti-programmati.md.
+     status: published solo dopo la revisione indipendente dei fatti. Copertina: python3 sito/scripts/genera-og-card.py <questo file>.
+     I commenti HTML come questo spariscono dal sito: toglili comunque prima di pubblicare. -->
 
-# [Titolo H1: Novita su + argomento]
+# [Titolo H1 uguale a title]
 
 **Ultimo aggiornamento: [GG mese AAAA]**
 
+[Introduzione di 2-3 frasi in "tu": cosa è cambiato, per chi, da quando. Una volta "Roma".]
+
 ## In breve
 
-- **[Domanda principale, es. quando/scadenza]:** [risposta diretta in una riga]
-- **A chi spetta / chi deve farlo:** [risposta]
-- **Importo o costo:** [solo se verificato]
-- **Come si fa / dove:** [risposta]
-- **Cosa serve:** [documenti principali]
+| | |
+|---|---|
+| **Cosa cambia** | **[la novità in una riga]** |
+| **Per chi** | [chi è interessato] |
+| **Da quando** | **[data di entrata in vigore verificata]** |
+| **Norma** | [riferimento completo] |
+| **Cosa devi fare** | [azione concreta, o "niente, è automatico"] |
+| **Da noi** | [servizio; prezzo solo se è in /prezzi, altrimenti "ti diciamo il costo prima"] |
 
+> [Prenota: [verifichiamo se ti riguarda]](/prenota): a Roma Vigne Nuove o in videochiamata.
 
-**Fonte normativa:** [Riferimento completo alla norma che introduce la novita]
-**In vigore dal:** [Data di entrata in vigore - VERIFICATA]
+## Cosa cambia con [norma o misura]?
 
-[Introduzione: 2-3 frasi che spiegano cosa e cambiato e perche interessa al lettore. Essere diretti: la novita e X e riguarda chi fa Y.]
-
-## La novita in breve
-
-[Riassunto in 3-5 punti della novita. Il lettore che ha poco tempo deve poter capire tutto da questa sezione.]
-
-- [Punto 1: cosa cambia]
-- [Punto 2: per chi]
-- [Punto 3: da quando]
-- [Punto 4: cosa fare]
-
-## Cosa cambia rispetto a prima
-
-[Confronto dettagliato tra la normativa precedente e quella nuova. Se possibile, usare una tabella.]
+**[Risposta in una riga: max ~30 parole, dato chiave in grassetto.]**
 
 | | Prima | Adesso |
 |---|---|---|
-| [Aspetto 1] | [Come era] | [Come e ora] |
-| [Aspetto 2] | [Come era] | [Come e ora] |
-| [Aspetto 3] | [Come era] | [Come e ora] |
+| [Aspetto 1] | [com'era] | [com'è ora] |
+| [Aspetto 2] | [com'era] | [com'è ora] |
 
-*(Fonte: [riferimento normativo])*
+*(Fonte: [riferimento normativo con link])*
 
-## Chi e interessato
+## Chi è interessato?
 
-[Elenco chiaro delle categorie di persone coinvolte dalla novita]
+**[Risposta in una riga.]**
 
-- [Categoria 1]: [come sono impattati]
-- [Categoria 2]: [come sono impattati]
+- [Categoria 1]: [cosa cambia per loro]
+- [Categoria 2]: [cosa cambia per loro]
 
-## Da quando si applica
+## Da quando si applica?
 
-[Data di entrata in vigore con eventuale periodo transitorio. VERIFICARE la data su Gazzetta Ufficiale.]
+**[Data in grassetto]** ([fonte con link]). [Fasi o periodo transitorio, se ci sono. Se manca un decreto attuativo o una circolare, scriverlo in chiaro.]
 
-[Se ci sono fasi di applicazione progressiva, spiegarle chiaramente]
+## Cosa devi fare adesso?
 
-## Cosa fare adesso
-
-[Azioni concrete che il lettore deve intraprendere alla luce della novita]
+**[Risposta in una riga.]**
 
 1. [Azione 1]
 2. [Azione 2]
-3. [Azione 3]
 
-## Il punto di vista del Centro Pratiche Flaiano
+<!-- Solo se c'è uno strumento pertinente: un pulsante, citazione con UN solo link. Esempio:
+> [calcolatore del bollo auto](/calcolo-bollo-auto): scopri se sei esente e quanto paghi. -->
 
-[Breve commento su come questa novita impatta i clienti del CAF e come il Centro puo assistere nella transizione. NON esprimere opinioni politiche sulla norma, limitarsi agli aspetti pratici.]
+## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
-Operiamo a **Roma Nord**, zona **Vigne Nuove** (Municipio III Montesacro), come CAF autorizzato **UNSIC** e Patronato **ENASC**. Per chiarimenti su come questa novita impatta la Sua situazione personale, i nostri operatori sono a disposizione.
+Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, nel Municipio III di **Roma**, vicino a [una o due zone di ZONE_SERVITE in sito/src/consts.ts]. Nessuna opinione politica sulla norma: solo cosa cambia per te in pratica.
 
-## [CTA contestuale alla novita]
+- [Come ti aiutiamo a capire se la novità ti riguarda]
+- [Quale pratica facciamo per te, se serve]
+- [Se si può fare anche online o in videochiamata]
 
-[Esempio: "Vuole sapere se questa novita La riguarda? Prenoti una verifica gratuita"]
-
-**Prenoti online:** https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1
-**Telefono:** 0697845429
-**WhatsApp:** 3716230690
-**Sede:** Via Filoteo Alberini 25 int 10, 00139 Roma
-
-**Articoli correlati:**
-- [Titolo articolo correlato 1](https://praticheflaiano.it/blog/slug-articolo-1)
-- [Titolo articolo correlato 2](https://praticheflaiano.it/blog/slug-articolo-2)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualita delle informazioni presso le fonti ufficiali (agenziaentrate.gov.it, inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di prenotare un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC*
-*Via Filoteo Alberini 25 int 10, 00139 Roma | Tel: 0697845429 | WhatsApp: 3716230690 | info@praticheflaiano.it*
-*Prenotazioni online: https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1*
+Tutti i dettagli sono nella pagina [nome del servizio](/[pagina-servizio]).
 
 ## Domande frequenti
 
 ### [Domanda 1 scritta come la cerca la gente]?
-[Risposta breve]
+[Risposta breve, con il dato chiave.]
 
 ### [Domanda 2]?
-[Risposta breve]
+[Risposta breve.]
 
 ### [Domanda 3]?
-[Risposta breve]
+[Risposta breve.]
+
+### [Domanda 4]?
+[Risposta breve.]
+
+### [Domanda 5]?
+[Risposta breve.]
+
+## Articoli correlati
+
+- [Titolo articolo correlato 1](/blog/[slug-1])
+- [Titolo articolo correlato 2](/blog/[slug-2])
+- [Titolo articolo correlato 3](/blog/[slug-3])

@@ -3,7 +3,7 @@ title: "Successione con solo un conto corrente: serve la dichiarazione? Esonero,
 seo_title: "Successione solo conto corrente: serve la dichiarazione?"
 slug: "successione-solo-conto-corrente-esonero-banca"
 date: 2026-11-27
-last_updated: 2026-11-27
+last_updated: 2026-11-28
 category: "successioni-volture"
 tags: ["successione", "esonero", "conto-corrente", "banca", "eredita", "guida"]
 meta_description: "Ereditate solo un conto corrente? Fino a 100.000 € a coniuge e figli, senza case, niente dichiarazione di successione. Cosa chiede la banca. CAF a Roma."
@@ -24,7 +24,7 @@ image_alt: "Successione con solo un conto corrente: esonero dalla dichiarazione 
 
 # Successione con solo un conto corrente: serve la dichiarazione? Esonero, banca e imposte
 
-**Ultimo aggiornamento: 27 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 Un tuo familiare ha lasciato **solo un conto corrente** o un libretto postale, niente case né terreni? Ti spieghiamo quando **non serve la dichiarazione di successione**, cosa chiede la banca per **sbloccare il conto** e quanto si paga.
 
@@ -139,7 +139,7 @@ Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne
 
 **Cosa portare:** documento e codice fiscale tuo e del defunto, certificato di morte, testamento (se c'è), estratto conto o attestazione del saldo alla data del decesso, eventuali lettere della banca.
 
-**Prezzi:** la dichiarazione di successione completa costa **da 600 €** (pagina [Successioni](/successioni)). Per il solo esonero e le pratiche per sbloccare il conto **ti diciamo il costo prima**, anche con un preventivo su WhatsApp.
+**Prezzi:** la dichiarazione di successione completa costa **600 € tutto compreso**: dichiarazione, volture e documenti per la banca; imposte e bolli a parte (pagina [Successioni](/successioni)). Per il solo esonero e le pratiche per sbloccare il conto **ti diciamo il costo prima**, anche con un preventivo su WhatsApp.
 
 - **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
@@ -153,7 +153,7 @@ No, se gli eredi sono coniuge e figli (o genitori, nonni, nipoti in linea retta)
 No. L'esonero vale solo per coniuge e parenti in linea retta. Se eredita un fratello la dichiarazione serve, anche per un conto piccolo; il fratello paga il 6% solo oltre 100.000 euro.
 
 ### Quanto costa la successione se c'è solo un conto?
-Con coniuge e figli di solito zero imposte. Da noi la dichiarazione completa costa da 600 €; per il solo esonero ti diciamo il costo prima.
+Con coniuge e figli di solito zero imposte. Da noi la dichiarazione completa costa 600 € tutto compreso (imposte e bolli a parte); per il solo esonero ti diciamo il costo prima.
 
 ### Serve il notaio per sbloccare il conto?
 Di solito no: basta la dichiarazione sostitutiva di atto notorio autenticata. Alcuni casi o alcune banche chiedono l'atto notorio del notaio: verificalo con la tua banca.

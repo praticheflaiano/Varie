@@ -3,12 +3,12 @@ title: "Riferimento: NASpI 2026 - codici UNILAV, importi, scadenze, requisiti"
 type: riferimento
 tags: [naspi, inps, codici-cessazione, importi, scadenze]
 created: 2026-04-29
-updated: 2026-04-29
+updated: 2026-11-28
 ---
 
 # NASpI 2026: codici UNILAV, importi, requisiti
 
-Riferimento operativo per chi scrive contenuti NASpI sui due siti del Centro Pratiche Flaiano. Dati aggiornati al 2026 (rivalutazione ISTAT +1,4%).
+Riferimento di aprile 2026 per chi scrive contenuti NASpI. Corretto il 28/11/2026 (riduzione del 3%). Gli importi in vigore stanno in `sito/src/naspi/constants.ts` (fonte unica, aggiornata ogni gennaio): i valori qui sotto vanno riverificati sulla circolare INPS dell'anno prima di riusarli, come la tabella dei codici UNILAV. Dal 25/11/2026 le guide NASpI vivono su praticheflaiano.it (rule `.claude/rules/naspi.md`).
 
 ## Codici cessazione UNILAV → diritto NASpI
 
@@ -47,8 +47,7 @@ Fonte: INPS, parametri NASpI ufficiali 2026.
 | **Massimale mensile lordo** | 1.584,70 € |
 | **Aliquota base** | 75% della retribuzione media |
 | **Aliquota eccedenza** (sopra soglia) | 25% della differenza |
-| **Decurtazione mensile** dopo il 6° mese | -3% al mese |
-| **Decurtazione mensile** dopo l'8° mese (over 55) | -3% al mese |
+| **Riduzione** | -3% al mese dal 6° mese di fruizione (151° giorno); dall'8° mese (211° giorno) se alla data della domanda hai almeno 55 anni (circ. INPS 2/2022) |
 | **Stima tassazione separata** (a fini calcolo netto) | 23% |
 
 ## Requisiti accesso NASpI
@@ -65,7 +64,7 @@ Fonte: INPS, parametri NASpI ufficiali 2026.
 
 - 1 mese di indennita ogni 2 settimane di contribuzione
 - **Massimo 24 mesi** (104 settimane)
-- Decurtazione 3% al mese dal 7° mese (9° per over 55)
+- Riduzione del 3% al mese dal 6° mese (151° giorno), dall'8° mese (211° giorno) con almeno 55 anni alla data della domanda (circ. INPS 2/2022; logica in `sito/src/naspi/calculations.ts`)
 
 Esempi:
 - 26 settimane contributi → 13 mesi NASpI
@@ -108,58 +107,13 @@ Trattamento parallelo a NASpI per i collaboratori coordinati e continuativi:
 - **Importi**: simili NASpI ma proporzionati alla diversa durata
 - **Stesso meccanismo SIISL e PAD**
 
-## Convenzioni e gratuita
+## Cosa costa da noi
 
-| Servizio | Costo cittadino | Riferimento |
-|---|---|---|
-| **Domanda NASpI al Patronato** | Gratis | L. 152/2001 art. 1 |
-| **Domanda DIS-COLL al Patronato** | Gratis | L. 152/2001 |
-| **Anticipo NASpI al Patronato** | Gratis | L. 152/2001 |
-| **Iscrizione SIISL + PAD al Patronato** | Gratis | L. 152/2001 |
-| **Ricorsi amministrativi al Patronato** | Gratis | L. 152/2001 |
-| **ISEE/DSU prima presentazione annuale al CAF** | Gratis | D.M. 7/5/1999 n. 164 (convenzione INPS-CAF) |
-| **730 al CAF** | Da 30 € (agevolato soci) | Tariffario CAF |
-| **Avvocato per ricorso giudiziale Tribunale Lavoro** | A pagamento | Indipendente da Patronato |
+Solo quello che è scritto in `sito/src/pages/prezzi.astro` (fonte unica dei prezzi; per esempio il SIISL fatto dall'ufficio è a pagamento anche se la domanda NASpI è gratis). Qui non si tengono elenchi di prezzi.
 
-## Cluster contenuto: chi tratta cosa tra i due siti
+## Pagine NASpI
 
-### Sito principale (mappa)
-
-- `naspi-disoccupazione/checklist-primi-7-giorni-perdita-lavoro-roma.md` (procedurale)
-- `naspi-disoccupazione/naspi-2026-patronato-vs-caf-cosa-fa-cosa.md` (chiarezza ruoli)
-
-### Portale NASpI (dettaglio)
-
-#### Pagine top-level
-- `/calcolatore` - importo NASpI
-- `/anticipo` - anticipo unica soluzione
-- `/dis-coll` - DIS-COLL
-- `/manuale` - guida completa
-- `/richiedi` - form pratica online
-- `/faq` - FAQ generale
-
-#### `/obblighi/`
-- `cpi.astro` - Centro per l'Impiego
-- `formazione.astro` - corsi
-- `gol.astro` - 4 percorsi GOL
-- `siisl.astro` - SIISL e PAD
-- `naspi-com.astro` - comunicazioni con INPS
-- `redditi.astro` - dichiarazione redditi durante NASpI
-- `sanzioni.astro` - sanzioni decadenza
-
-#### `/guida/`
-Dimissioni: cessione-azienda, giusta-causa, maternita, mobbing, stipendio-non-pagato, trasferimento, **periodo-prova** (nuovo 2026-04)
-
-NASpI casi: **dopo-licenziamento** (nuovo 2026-04), **fine-contratto-termine** (nuovo 2026-04), sospensione-naspi, nuovo-lavoro-durante-naspi, presentare-domanda, ricorso, estero-u2, maternita-malattia, fiscalita
-
-ANF: anf, did
-
-#### `/news/`
-- bonus-sar-2025-ex-somministrati
-- cisoa-novita-agricola
-- nuova-stretta-anti-abusi-13-settimane
-- pagamenti-naspi-dicembre-2025-anticipati
-- **naspi-anticipo-autoimpiego-2-rate-2026** (nuovo)
+La vecchia strategia "due siti" (mappa sul sito principale, dettaglio sul portale) è superata dalla decisione del 25/11/2026: guide e strumenti NASpI si spostano su praticheflaiano.it e il portale rimanda pagina per pagina. Pagine e articoli che esistono oggi: `node sito/scripts/inventario.mjs naspi`. Le pagine del portale (`/obblighi/cpi`, `/guida/...`, `/news/...`) non sono pagine di questo sito.
 
 ## Aggiornamento di questo riferimento
 
@@ -170,7 +124,6 @@ Questo file va rivisitato:
 
 ## Vedi anche
 
-- [[procedure/01-workflow-editoriale]]
-- [[lessons/2026-04-anti-ripetizione-due-siti]]
-- [[riferimenti/dati-ufficio]]
+- `.claude/rules/naspi.md`
+- `sito/src/naspi/constants.ts`
 - File originale al sito principale: `sito/src/utils/categories.ts` definizione categoria `naspi-disoccupazione`
