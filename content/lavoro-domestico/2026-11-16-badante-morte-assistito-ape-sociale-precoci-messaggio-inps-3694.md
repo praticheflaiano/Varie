@@ -112,9 +112,3 @@ Se è stata respinta solo perché il lavoro era finito per la morte del datore, 
 - [APE sociale 2026: ultima scadenza il 30 novembre](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)
 - [Colf e badanti a Roma: contributi INPS 2026 e scadenze](/blog/colf-badanti-roma-contributi-inps-2026-scadenze)
 - [Requisiti pensione 2027: vecchiaia, anticipata e precoci](/blog/requisiti-pensione-2027-vecchiaia-anticipata)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

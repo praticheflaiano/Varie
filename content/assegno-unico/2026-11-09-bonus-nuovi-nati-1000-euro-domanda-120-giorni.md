@@ -144,9 +144,3 @@ No, si aggiunge. L'Assegno unico va chiesto o aggiornato a parte.
 - [Assegno unico 2027: rinnovo dell'ISEE e scadenze](/blog/assegno-unico-2027-rinnovo-isee-scadenze)
 - [Bonus asilo nido 2026: domanda INPS e ISEE](/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps)
 - [ISEE 2027: quando rinnovarlo e quali documenti servono](/blog/isee-2027-documenti-quando-rinnovare-roma)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

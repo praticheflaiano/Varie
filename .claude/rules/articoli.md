@@ -43,7 +43,7 @@ Modello da copiare: `content/naspi-disoccupazione/2026-11-26-dimissioni-online-s
 7. `## Come ti aiuta il Centro Pratiche Flaiano a Roma`: cosa facciamo, zona, link alla pagina servizio.
 8. `## Domande frequenti`: 5-7 domande, ognuna `### Domanda?` seguita dalla risposta breve.
 9. `## Articoli correlati`: 2-3 link `/blog/<slug>`.
-10. In fondo niente avvertenze, disclaimer o firma: li mette `ArticleLayout.astro` (`Disclaimer.astro`, `WhyFlaiano.astro`). Gli articoli vecchi con l'avvertenza doppia restano finché non si toccano (sezione "pulizie" del registro).
+10. In fondo niente avvertenze, disclaimer o firma: li mette `ArticleLayout.astro` (`Disclaimer.astro`, `WhyFlaiano.astro`). Dal 29/11/2026 nessun articolo ha più l'avvertenza scritta nel markdown (tolta da 79 articoli, decisione di Antonio): non rimetterla.
 - 1.000-1.600 parole; "Roma" 2-3 volte e almeno una zona di `ZONE_SERVITE` (`sito/src/consts.ts`); prezzi solo se sono in `sito/src/pages/prezzi.astro`.
 
 ## Pulsanti e link

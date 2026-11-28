@@ -37,4 +37,4 @@ Si carica quando lavori su: pagine zona, pagine servizio, `/prezzi`, `/tesserame
 ## Dati dell'ufficio
 - Email: `consts.ts` usa l'indirizzo del dominio, gli articoli escono con la casella Gmail dell'ufficio (`sync-content.mjs`): arrivano tutte e due.
 - Contatti scritti fuori da `consts.ts` (da allineare se cambiano): `sito/src/naspi/ConversionCTA.tsx`, link WhatsApp di `sync-content.mjs`, frammenti HTML.
-- Calendari in `BOOKING`: `arcanisRemote` è segnato come disattivato (404) ma è ancora usato da `BookingCTA.astro`, `/prenota` e `/contatti`: controllalo a vista prima di linkarlo.
+- Calendari in `BOOKING`: `arcanisRemote` ("da remoto", usato da `BookingCTA.astro`, `/prenota` e `/contatti`) era disattivato (404); Antonio lo riattiva il 30/11/2026: controllo nel registro `docs/aggiornamenti-programmati.md` (riga del 01/12/2026).

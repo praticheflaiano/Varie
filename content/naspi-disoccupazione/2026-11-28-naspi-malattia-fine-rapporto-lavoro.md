@@ -156,9 +156,3 @@ No. Con il contratto a termine la malattia INPS finisce con il rapporto e i 68 g
 - [Hai perso il lavoro? La checklist dei primi 7 giorni](/blog/checklist-primi-7-giorni-perdita-lavoro-roma)
 - [Dimissioni per giusta causa: quando, come darle e NASpI](/blog/dimissioni-giusta-causa-naspi)
 - [Domanda NASpI 2026: requisiti, 68 giorni e come farla](/naspi/domanda)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, lavoro.gov.it, normattiva.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

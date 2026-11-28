@@ -154,9 +154,3 @@ Sì, online sul sito INPS con SPID, CIE o CNS. Se preferisci, RED e ACC.AS/PS li
 - [RED 2026: scadenza 1° marzo 2027 e cosa dicono i messaggi INPS 3568 e 3697](/blog/red-2026-scadenza-28-febbraio-2027-messaggio-inps-3568)
 - [Servizi di patronato](/servizi/patronato)
 - [ISEE 2027: quando rinnovarlo e documenti](/blog/isee-2027-documenti-quando-rinnovare-roma)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

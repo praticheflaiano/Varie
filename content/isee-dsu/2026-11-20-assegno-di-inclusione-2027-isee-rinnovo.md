@@ -136,9 +136,3 @@ L'ISEE da noi è gratis. Per domanda e rinnovo dell'ADI chiedi il preventivo su 
 - [ISEE 2027: documenti e quando rinnovarlo a Roma](/blog/isee-2027-documenti-quando-rinnovare-roma)
 - [ISEE corrente: quando conviene](/blog/isee-corrente-quando-conviene-roma)
 - [Tipi di ISEE: quale ti serve](/blog/tipi-di-isee-differenze-quale-serve)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di [prenotare un appuntamento](/prenota) presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690 - info@praticheflaiano.it*

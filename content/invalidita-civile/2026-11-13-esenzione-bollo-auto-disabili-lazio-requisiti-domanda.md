@@ -173,9 +173,3 @@ Il costo del nostro servizio te lo diciamo prima di iniziare: chiedi il preventi
 - [Invalidità civile a Roma: con la riforma basta il certificato del medico](/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia)
 - [RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli](/blog/red-icric-iclav-accas-ps-2026-guida)
 - [Legge sul caregiver familiare: cosa prevede](/blog/legge-caregiver-familiare-ddl-senato-contributo)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (regione.lazio.it, agenziaentrate.gov.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

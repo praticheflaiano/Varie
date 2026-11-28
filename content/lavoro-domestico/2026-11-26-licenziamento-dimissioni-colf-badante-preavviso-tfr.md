@@ -152,9 +152,3 @@ Il rapporto si chiude con il normale preavviso. I familiari conviventi rispondon
 - [Ferie, tredicesima, malattia e TFR di colf e badanti](/blog/ferie-tredicesima-malattia-tfr-colf-badanti-2026)
 - [Assumere una colf o una badante nel 2026](/blog/assumere-colf-badante-roma-2026-come-fare)
 - [Colf e badanti: contributi INPS 2026 e scadenze](/blog/colf-badanti-roma-contributi-inps-2026-scadenze)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, lavoro.gov.it, agenziaentrate.gov.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

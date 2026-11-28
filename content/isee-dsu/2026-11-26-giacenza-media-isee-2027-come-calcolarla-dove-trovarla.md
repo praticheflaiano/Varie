@@ -181,9 +181,3 @@ Da noi a Vigne Nuove l'ISEE è **gratis**, anche in videochiamata. Porta saldi e
 - [Assegno Unico 2027: rinnovo dell'ISEE e scadenze](/blog/assegno-unico-2027-rinnovo-isee-scadenze)
 - [Tipi di ISEE: differenze e quale serve](/blog/tipi-di-isee-differenze-quale-serve)
 - [ISEE corrente: quando conviene a Roma](/blog/isee-corrente-quando-conviene-roma)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, lavoro.gov.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

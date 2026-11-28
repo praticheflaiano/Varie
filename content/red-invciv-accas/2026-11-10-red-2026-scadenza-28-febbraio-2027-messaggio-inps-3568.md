@@ -244,7 +244,3 @@ Se l'INPS ti ha inserito tra i nuclei con tutti i redditi a zero nell'ultima ver
 - [Modello RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli e cosa rischi](/blog/red-icric-iclav-accas-ps-2026-guida)
 - [RED e INVCIV: lo facciamo noi](/red-invciv)
 - [Pensioni: tutti i servizi del patronato](/pensioni)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*

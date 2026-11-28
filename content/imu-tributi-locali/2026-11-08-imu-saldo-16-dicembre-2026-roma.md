@@ -209,9 +209,3 @@ Sì. Se non hai partita IVA puoi pagare in banca, alla posta, con l'home banking
 - [Scadenze 30 novembre 2026 a Roma: acconto IRPEF e TARI](/blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari)
 - [Definizione agevolata Roma Capitale: avvisi IMU e TARI senza sanzioni](/blog/definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026)
 - [Servizi CAF del Centro Pratiche Flaiano](/servizi/caf)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (agenziaentrate.gov.it, finanze.gov.it, comune.roma.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

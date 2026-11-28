@@ -160,9 +160,3 @@ Se hai aderito dall'area riservata, la riscarichi da lì con SPID, CIE o CNS. Al
 - [Rottamazione quinquies: terza rata entro il 30 novembre 2026](/blog/rottamazione-quinquies-terza-rata-30-novembre-2026)
 - [Rottamazione quinquies 2026: come funziona, rate e decadenza](/blog/rottamazione-quinquies-2026)
 - [Cartelle e rateizzazioni: il servizio](/cartelle-rateizzazione)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (agenziaentrateriscossione.gov.it, normattiva.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di [prenotare un appuntamento](/prenota) presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690 - info@praticheflaiano.it*

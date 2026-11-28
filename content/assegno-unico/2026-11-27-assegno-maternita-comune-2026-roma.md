@@ -156,9 +156,3 @@ L'ISEE da noi è gratis. Per la domanda al Comune di Roma, che presentiamo noi, 
 - [Bonus nuovi nati 1.000 €: domanda entro 120 giorni](/blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni)
 - [Bonus figli 2027: tutti gli aiuti per la nascita](/blog/bonus-figli-2027-aiuti-nascita-cosa-spetta)
 - [Maternità obbligatoria: 5 mesi, gravidanza a rischio e lavori pericolosi](/blog/maternita-obbligatoria-5-mesi-gravidanza-a-rischio-lavori-pericolosi)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, comune.roma.it, normattiva.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

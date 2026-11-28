@@ -189,9 +189,3 @@ La domanda NASpI con il Patronato è **gratuita**. Per chi non ha mai fatto doma
 - [Bonus Asilo Nido 2026 fino a 3.600 euro](/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps)
 - [Categoria: NASpI e Disoccupazione](/blog/categoria/naspi-disoccupazione)
 - **Portale NASpI dedicato** (calcolatore, OCR, 30+ guide): [domandedisoccupazione.it](https://domandedisoccupazione.it)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, lavoro.gov.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

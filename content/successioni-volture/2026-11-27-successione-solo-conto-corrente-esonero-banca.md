@@ -163,9 +163,3 @@ Di solito no: basta la dichiarazione sostitutiva di atto notorio autenticata. Al
 - [Dichiarazione di successione a Roma: costi, imposte, tempi e documenti](/blog/dichiarazione-successione-roma-documenti-tempi-costi)
 - [Dichiarazione dei redditi del defunto: 730 o Redditi per gli eredi](/blog/dichiarazione-redditi-defunto-730-eredi-2026)
 - [Pensione di reversibilità: quanto spetta e come fare domanda](/blog/pensione-reversibilita-quanto-spetta-domanda)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (agenziaentrate.gov.it, normattiva.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di [prenotare un appuntamento](/prenota) presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690 - info@praticheflaiano.it*

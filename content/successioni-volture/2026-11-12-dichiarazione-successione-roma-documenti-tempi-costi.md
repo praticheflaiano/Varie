@@ -273,9 +273,3 @@ Sì, ed è meglio farlo prima possibile. Paghi una sanzione, ridotta con il ravv
 - [Pensione di reversibilità: quanto spetta e come fare domanda](/blog/pensione-reversibilita-quanto-spetta-domanda)
 - [IMU saldo 16 dicembre 2026 a Roma: chi paga, aliquote e F24](/blog/imu-saldo-16-dicembre-2026-roma)
 - [TARI Roma: esenzione, bonus sociale del 25% e come pagare meno](/blog/tari-roma-esenzione-bonus-sociale-riduzioni)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (agenziaentrate.gov.it, inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di [prenotare un appuntamento](/prenota) presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690 - info@praticheflaiano.it*

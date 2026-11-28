@@ -345,10 +345,3 @@ Si. Se nel corso del 2025 sono state effettuate operazioni rilevanti ai fini IVA
 **Articoli correlati:**
 - [Dichiarazione dei Redditi 730/2026: guida completa con documenti e scadenze](/blog/guida-730-2026-documenti-scadenze)
 - [Rottamazione Quinquies 2026: come aderire entro il 30 aprile](/blog/rottamazione-quinquies-2026)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualita delle informazioni presso le fonti ufficiali (agenziaentrate.gov.it, inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di prenotare un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC*
-*Via Filoteo Alberini 25 int 10, 00139 Roma | Tel: 0697845429 | WhatsApp: 3716230690*

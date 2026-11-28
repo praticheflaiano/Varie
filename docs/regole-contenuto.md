@@ -230,7 +230,7 @@ Ogni riferimento normativo ha il **link cliccabile alla fonte ufficiale** nel ca
 
 Decisione del 28/11/2026: **negli articoli nuovi non si scrivono avvertenze, disclaimer o firma in fondo al markdown.** Le aggiunge `ArticleLayout.astro` con il riquadro "Avvertenze" (`Disclaimer.astro`, testo `DISCLAIMER` in `sito/src/consts.ts`, con la data di ultimo aggiornamento) e il riquadro "Vuoi che ce ne occupiamo noi?" (`WhyFlaiano.astro`).
 
-Gli articoli vecchi che hanno ancora l'avvertenza scritta (doppia sulla pagina) restano così per ora: la pulizia è nella sezione "pulizie" di `docs/aggiornamenti-programmati.md`. Se si aggiorna uno di quegli articoli, si toglie l'avvertenza scritta.
+Il 29/11/2026 l'avvertenza scritta a mano (doppia sulla pagina) è stata tolta da tutti i 79 articoli che l'avevano, su decisione di Antonio: non rimetterla.
 
 ---
 

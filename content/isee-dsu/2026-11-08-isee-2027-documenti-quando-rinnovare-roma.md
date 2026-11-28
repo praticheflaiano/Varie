@@ -187,9 +187,3 @@ La prima presentazione dell'anno al CAF è gratuita. Da noi l'ISEE è gratis, an
 - [ISEE corrente: quando conviene a Roma](/blog/isee-corrente-quando-conviene-roma)
 - [Giacenza media ISEE 2027: come si calcola e dove trovarla](/blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla)
 - [ISEE gratis al CAF di Vigne Nuove](/isee)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, lavoro.gov.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

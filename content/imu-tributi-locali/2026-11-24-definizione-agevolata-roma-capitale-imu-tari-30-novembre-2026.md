@@ -201,9 +201,3 @@ No. Per i debiti di Roma Capitale già affidati all'AdER dal 2000 al 2023 c'è l
 - [TARI Roma: esenzione, bonus sociale e riduzioni](/blog/tari-roma-esenzione-bonus-sociale-riduzioni)
 - [Scadenze del 30 novembre 2026 a Roma: acconto IRPEF e TARI](/blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari)
 - [Rottamazione quinquies: terza rata entro il 30 novembre 2026](/blog/rottamazione-quinquies-terza-rata-30-novembre-2026)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale o legale professionale. Si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (comune.roma.it e definizioneagevolata.aequaroma.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

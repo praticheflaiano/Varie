@@ -177,9 +177,3 @@ Va presentata una dichiarazione di variazione ad AMA. Controlliamo noi la visura
 - [IMU saldo 16 dicembre 2026 a Roma](/blog/imu-saldo-16-dicembre-2026-roma)
 - [Scadenze 30 novembre 2026: acconto IRPEF, TARI e rottamazione](/blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari)
 - [Servizi vari: utenze, residenza e pratiche quotidiane](/servizi/servizi-vari)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (comune.roma.it, amaroma.it, arera.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*
