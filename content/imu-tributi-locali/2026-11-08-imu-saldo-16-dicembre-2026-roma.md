@@ -3,7 +3,7 @@ title: "Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24"
 seo_title: "Scadenza IMU dicembre 2026: saldo mercoledì 16, Roma"
 slug: "imu-saldo-16-dicembre-2026-roma"
 date: 2026-11-08
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "imu-tributi-locali"
 tags: ["imu", "scadenza", "f24", "proprietari", "tributi-locali"]
 meta_description: "Scadenza IMU dicembre 2026: saldo entro mercoledì 16 dicembre. A Roma si usano le aliquote 2025 (nessun prospetto 2026). Calcolo e F24 H501 al CAF."
@@ -27,7 +27,9 @@ image_alt: "Saldo IMU 16 dicembre 2026 a Roma"
 
 # Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
+
+**Quando scade l'IMU a dicembre 2026?** Il **saldo IMU 2026** si paga entro **mercoledì 16 dicembre 2026**, senza slittamenti. A Roma valgono le aliquote 2025, perché non c'è un prospetto 2026: seconde case **1,14%** (legge 160/2019, art. 1, commi 762 e 767).
 
 > **In breve**
 >

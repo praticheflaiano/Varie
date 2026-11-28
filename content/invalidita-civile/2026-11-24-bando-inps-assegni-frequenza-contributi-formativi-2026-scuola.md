@@ -3,7 +3,7 @@ title: "Bando INPS assegni di frequenza e contributi formativi 2026: per chi è 
 seo_title: "Bando INPS assegni di frequenza e contributi formativi 2026"
 slug: "bando-inps-assegni-frequenza-contributi-formativi-2026-scuola"
 date: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-11-28
 category: "invalidita-civile"
 tags: ["inps", "bandi-inps", "disabilita", "legge-104", "scuola", "docenti", "ata", "orfani"]
 meta_description: "Bando INPS 2026 per figli di insegnanti e personale ATA: fino a 1.000 euro per orfani e figli con disabilità. Domande dal 30/11 al 30/12/2026. Aiuto a Roma."
@@ -21,9 +21,11 @@ image_alt: "Bando INPS assegni di frequenza e contributi formativi 2026"
 
 # Bando INPS assegni di frequenza e contributi formativi 2026: per chi è e come si chiede
 
-**Ultimo aggiornamento: 24 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 Il 24 novembre 2026 l'INPS ha pubblicato il bando **"Assegni di frequenza e contributi formativi 2026"**. In questi giorni gira molto sui social con la scritta "per persone con disabilità", ma **non è per tutti**: è riservato alle famiglie del **personale della scuola**.
+
+**Bando INPS assegni di frequenza e contributi formativi 2026: a chi spetta?** Agli **orfani** e ai **figli con disabilità** di **insegnanti e personale ATA**: da **600 a 1.000 euro** a figlio. La domanda si fa online dalle 12:00 del **30 novembre** alle 12:00 del **30 dicembre 2026** (bando INPS del 24 novembre 2026).
 
 ## In breve
 

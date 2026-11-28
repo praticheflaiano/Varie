@@ -3,7 +3,7 @@ title: "Bonus nido 2026: domanda entro il 31 dicembre, importi fino a 3.600 € 
 seo_title: "Bonus nido 2026 INPS: importi, quando pagano e domanda"
 slug: "bonus-asilo-nido-2026-3600-euro-domanda-inps"
 date: 2026-04-29
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "bonus-fiscali"
 tags: ["bonus", "guida", "famiglie", "inps", "asilo-nido", "isee"]
 meta_description: "Bonus nido 2026 INPS: fino a 3.600 € l'anno, pagato dopo il controllo di ogni ricevuta. Domanda entro il 31 dicembre 2026. Ti aiutiamo a Roma."
@@ -30,7 +30,9 @@ image_alt: "Bonus nido 2026: domanda INPS entro il 31 dicembre e importi fino a 
 
 # Bonus nido 2026: domanda entro il 31 dicembre, importi e ricevute
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
+
+**Bonus nido 2026: entro quando la domanda e quando pagano?** La domanda si fa entro il **31 dicembre 2026**. L'INPS rimborsa fino a **3.600 € l'anno** e paga ogni mese **dopo aver controllato la ricevuta**, senza una data fissa ([circolare INPS n. 29 del 27 marzo 2026](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf)).
 
 ## In breve
 

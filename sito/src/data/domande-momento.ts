@@ -1,0 +1,75 @@
+/**
+ * "Le domande del momento" (28/11/2026): riquadro in home e in fondo a /pagamenti-inps
+ * (componente src/components/home/DomandeMomento.astro).
+ *
+ * AGGIORNARE OGNI MESE (entro i primi giorni del mese):
+ * - cambiare MESE;
+ * - scegliere le domande più cercate del mese da Search Console (Rendimento > Query, ultimi 28 giorni);
+ * - ogni risposta è UNA riga copiata dal riquadro "In breve" (o dalla prima riga) dell'articolo:
+ *   nessun dato nuovo, nessun importo o data che nell'articolo non c'è già con la sua fonte;
+ * - href = /blog/<slug> di un articolo pubblicato: se lo slug non esiste la build si ferma;
+ * - il testo tra **due asterischi** viene mostrato in grassetto (il dato chiave).
+ */
+
+/** Mese a cui si riferiscono le domande, mostrato sotto il titolo. */
+export const MESE = "dicembre 2026";
+
+export interface DomandaMomento {
+  /** La domanda, scritta come la cercano le persone. */
+  domanda: string;
+  /** Risposta in una riga, presa dall'articolo. **testo** = grassetto. */
+  risposta: string;
+  /** Articolo con la risposta completa: sempre /blog/<slug>. */
+  href: string;
+}
+
+export const DOMANDE_MOMENTO: DomandaMomento[] = [
+  {
+    domanda: "Quando arriva l'Assegno Unico di dicembre 2026?",
+    risposta:
+      "L'INPS lo paga il **16 e 17 dicembre 2026** a chi lo prende già senza cambiamenti; prima domanda e conguagli di norma nell'ultima settimana del mese.",
+    href: "/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento",
+  },
+  {
+    domanda: "Cedolino pensione di dicembre 2026: quando si paga e cosa c'è?",
+    risposta:
+      "La pensione si paga **martedì 1° dicembre 2026** con la tredicesima; niente addizionali e bonus di 154,94 € a chi ha redditi bassi.",
+    href: "/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo",
+  },
+  {
+    domanda: "ISEE 2027: a che anno si riferisce e quando farlo?",
+    risposta:
+      "Si riferisce ai **redditi 2025** e al patrimonio al 31 dicembre 2025. Si fa **dal 1° gennaio 2027**: l'ISEE 2026 scade il 31 dicembre.",
+    href: "/blog/isee-2027-documenti-quando-rinnovare-roma",
+  },
+  {
+    domanda: "Somma non imponibile NASpI: quando arriva?",
+    risposta:
+      "L'INPS la paga in automatico **da novembre 2026**, con gli arretrati dal 1° gennaio: il 7,1%, 5,3% o 4,8% di quanto hai ricevuto.",
+    href: "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026",
+  },
+  {
+    domanda: "IMU: quando scade il saldo di dicembre 2026?",
+    risposta:
+      "Il saldo IMU 2026 si paga entro **mercoledì 16 dicembre 2026**. A Roma valgono le aliquote 2025 (seconde case 1,14%).",
+    href: "/blog/imu-saldo-16-dicembre-2026-roma",
+  },
+  {
+    domanda: "Bonus nido 2026: entro quando la domanda?",
+    risposta:
+      "Entro il **31 dicembre 2026**, sul sito INPS o tramite patronato. L'INPS paga ogni mese dopo aver controllato la ricevuta.",
+    href: "/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps",
+  },
+  {
+    domanda: "Come si chiede il C2 storico online nel Lazio?",
+    risposta:
+      "Sul **Portale Lazio Lavoro** con SPID, CIE o CNS: Richieste documenti > Nuova richiesta > C2 Storico. Poi lo scarichi lì.",
+    href: "/blog/c2-storico-lazio-come-richiederlo-online",
+  },
+  {
+    domanda: "Bando INPS assegni di frequenza e contributi formativi: chi può chiederlo?",
+    risposta:
+      "Orfani e figli con disabilità di insegnanti e personale ATA. Domanda online dal **30 novembre al 30 dicembre 2026**.",
+    href: "/blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola",
+  },
+];

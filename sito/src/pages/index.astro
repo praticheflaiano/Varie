@@ -5,6 +5,7 @@ import GoogleReviews from "~/components/ui/GoogleReviews.astro";
 import BookingCTA from "~/components/home/BookingCTA.astro";
 import OpenNow from "~/components/home/OpenNow.astro";
 import BannerPagamenti from "~/components/ui/BannerPagamenti.astro";
+import DomandeMomento from "~/components/home/DomandeMomento.astro";
 import ArticleCard from "~/components/blog/ArticleCard.astro";
 import FaqList from "~/components/ui/FaqList.astro";
 import JsonLdFaq from "~/components/seo/JsonLdFaq.astro";
@@ -130,6 +131,9 @@ const homeFaq = [
       @media (max-width: 639px) { .home-sit { grid-template-columns: 1fr 1fr; } .home-sit .mini { padding: 16px; } .home-sit-d { display: none; } }
     </style>
   </section>
+
+  <!-- LE DOMANDE DEL MOMENTO (28/11/2026): risposte in una riga dagli articoli più cercati. Aggiornare ogni mese in ~/data/domande-momento.ts -->
+  <DomandeMomento />
 
   <!-- CALCOLA QUANTO TI SPETTA (27/11/2026): i 4 calcolatori più usati. Dati in ~/data/calcolatori.ts (CALCOLATORI_HOME) -->
   <section class="wrap" style="padding-bottom:40px" aria-labelledby="home-calcola">
