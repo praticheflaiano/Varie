@@ -748,7 +748,8 @@ article.container-narrow > h1 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); line-he
 @layer base {
   /* nel portale (Tailwind 3) il bordo senza colore era grigio chiaro, non il colore del testo */
   .nz *, .nz ::before, .nz ::after { border-color: #E4E4EE; }
-  .nz h1, .nz h2, .nz h3, .nz h4 { letter-spacing: -0.01em; text-wrap: pretty; }
+  /* colore dal contenitore (es. text-white sui riquadri scuri): senza questo i titoli restavano scuri su scuro (28/11/2026) */
+  .nz h1, .nz h2, .nz h3, .nz h4 { letter-spacing: -0.01em; text-wrap: pretty; color: inherit; }
   .nz button { cursor: pointer; }
 }
 

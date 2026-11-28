@@ -9,8 +9,10 @@
 import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
 import PortaleNaspi from "~/components/blog/PortaleNaspi.astro";
 import AnticipoNaspi from "~/naspi/AnticipoNaspi";
+const WA = "https://wa.me/393716230690?text=" + encodeURIComponent("Ciao, vorrei fare la domanda di anticipo NASpI.");
 
 const faq = [
+  { q: "Quanto costa fare la domanda di anticipo NASpI con il patronato?", a: "Da noi è gratis, come la domanda NASpI. La presentiamo noi all'INPS, senza SPID, in ufficio a Roma Vigne Nuove oppure a distanza da tutta Italia." },
   { q: "Come viene pagato l'anticipo NASpI nel 2026?", a: "Per le domande presentate dal 1° gennaio 2026 l'anticipo è pagato in due rate: il 70% quando la domanda viene accolta e il 30% alla fine del periodo teorico della NASpI, comunque non oltre 6 mesi dalla domanda (art. 8, c. 3-bis, d.lgs. 22/2015; messaggio INPS 1215/2026)." },
   { q: "Entro quando si presenta la domanda di anticipo NASpI?", a: "Entro 30 giorni dall'inizio dell'attività autonoma o dell'impresa individuale, o dalla sottoscrizione della quota di cooperativa. Se l'attività era iniziata prima della fine del lavoro dipendente, entro 30 giorni dalla domanda NASpI." },
   { q: "Chi può chiedere l'anticipo NASpI?", a: "Chi ha diritto alla NASpI e vuole avviare un lavoro autonomo, un'impresa individuale, sottoscrivere una quota di una cooperativa in cui lavora come socio, oppure portare a tempo pieno un'attività autonoma iniziata prima della fine del lavoro dipendente." },
@@ -21,15 +23,15 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
 ---
 
 <ToolGuideLayout
-  title="Anticipo NASpI 2026: due rate 70% e 30%, calcolo"
-  description="Anticipo NASpI dal 2026: 70% subito e 30% dopo, domanda entro 30 giorni dall'avvio dell'attività. Calcolo delle due rate. Patronato a Roma."
+  title="Anticipo NASpI 2026: calcolo delle 2 rate e domanda gratis"
+  description="Anticipo NASpI dal 2026: 70% subito e 30% dopo, domanda entro 30 giorni dall'avvio dell'attività. Calcolo delle due rate e domanda gratis con il patronato, a Roma o online."
   path="/anticipo-naspi"
   h1="Anticipo NASpI 2026: come funziona e quanto ricevi"
-  kicker="Calcolatore gratuito · disoccupazione"
+  kicker="Calcolatore e domanda gratuita · disoccupazione"
   crumbs={[{ name: "NASpI", href: "/naspi" }, { name: "Anticipo NASpI", href: "/anticipo-naspi" }]}
   category="naspi-disoccupazione"
-  prenota={{ t: "Prenota: la domanda di anticipo la facciamo noi", s: "Patronato ENASC a Roma Vigne Nuove o in videochiamata da tutta Italia" }}
-  updated="2026-11-26"
+  prenota={{ t: "Prenota: la domanda di anticipo la facciamo noi, gratis", s: "Patronato ENASC a Roma Vigne Nuove o online da tutta Italia, senza SPID" }}
+  updated="2026-11-28"
   published="2026-11-25"
   image="/og/anticipo-naspi.jpg"
   imageAlt="Anticipo NASpI 2026: le due rate del 70% e del 30%"
@@ -52,12 +54,22 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
       <li><strong>Domanda entro 30 giorni</strong> dall'inizio dell'attività.</li>
       <li>Se nel frattempo <strong>trovi lavoro come dipendente</strong>, il 30% non arriva e devi restituire anche il 70%.</li>
       <li>Vale per le domande presentate <strong>dal 1° gennaio 2026</strong>. Prima l'anticipo era pagato tutto insieme.</li>
+      <li><strong>La domanda la facciamo noi, gratis</strong>: a Roma Vigne Nuove o online da tutta Italia, senza SPID.</li>
     </ul>
   </blockquote>
 
   <div slot="tool" class="nz"><AnticipoNaspi client:load /></div>
 
-  <p><strong>Ultimo aggiornamento: 26 novembre 2026.</strong></p>
+  <div class="not-prose" style="background:#14142B;color:#ffffff;border-radius:24px;padding:24px;margin:8px 0 28px;display:flex;flex-direction:column;gap:12px">
+    <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(24px,4vw,30px);line-height:1.1;color:#ffffff">Fatto il calcolo? La domanda la facciamo noi, gratis</h2>
+    <p style="margin:0;font-size:17px;line-height:1.5;color:#F1EEFF">Controlliamo requisiti e date e la carichiamo subito, appena riceviamo i documenti. Senza SPID, in ufficio a Roma o a distanza da tutta Italia.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px">
+      <a href="/prenota" style="display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:#D4FF4F;color:#14142B;font-weight:800;text-decoration:none">Prenota per l'anticipo</a>
+      <a href={WA} target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:#25D366;color:#14142B;font-weight:800;text-decoration:none">Scrivici su WhatsApp</a>
+    </div>
+  </div>
+
+  <p><strong>Ultimo aggiornamento: 28 novembre 2026.</strong></p>
 
   <h2>Chi può chiedere l'anticipo NASpI?</h2>
   <p>Chi ha diritto alla NASpI e vuole:</p>
@@ -94,7 +106,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     <li>Estremi di autorizzazioni o iscrizione all'albo, se l'attività li richiede.</li>
     <li>Per la cooperativa: iscrizione al Registro delle imprese e all'Albo delle cooperative e data di sottoscrizione della quota. Per non pagare le tasse servono anche l'estratto dell'elenco soci con la dichiarazione del presidente e la tua dichiarazione che verserai tutta la somma nel capitale.</li>
   </ul>
-  <p>La domanda si presenta online sul sito INPS, al Contact center (803 164 da fisso, 06 164 164 da cellulare) oppure tramite un patronato. Al Centro Pratiche Flaiano, patronato ENASC a <strong>Roma Vigne Nuove</strong>, controlliamo con te date e requisiti e presentiamo la domanda entro i 30 giorni, anche a distanza.</p>
+  <p>La domanda si presenta online sul sito INPS, al Contact center (803 164 da fisso, 06 164 164 da cellulare) oppure tramite un patronato. Al Centro Pratiche Flaiano, patronato ENASC a <strong>Roma Vigne Nuove</strong>, controlliamo con te date e requisiti e presentiamo la domanda entro i 30 giorni, anche a distanza da tutta Italia. <strong>Da noi la domanda di anticipo è gratis</strong> e la carichiamo appena riceviamo i documenti.</p>
 
   <h2>Non hai ancora la NASpI?</h2>
   <p>Prima calcola quanto ti spetta e per quanto tempo.</p>

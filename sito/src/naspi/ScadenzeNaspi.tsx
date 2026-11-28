@@ -90,7 +90,7 @@ const ScadenzeNaspi: React.FC = () => {
                                 <p className="text-sm text-slate-300">La NASpI parte dal</p>
                                 <p className="text-xl font-bold">{it(r.decorrenza)}</p>
                                 {r.persi > 0 ? (
-                                    <p className="flex gap-2 mt-2 text-slate-100"><AlertTriangle className="w-5 h-5 text-amber-300 shrink-0" aria-hidden="true" />Presentando la domanda entro {it(r.giornoBase)} sarebbe partita da quel giorno: con questa data perdi <strong>{r.persi} giorni</strong> di NASpI.</p>
+                                    <p className="flex gap-2 mt-2 text-slate-100"><AlertTriangle className="w-5 h-5 text-amber-300 shrink-0" aria-hidden="true" />Presentando la domanda entro {it(r.giornoBase)} sarebbe partita da quel giorno: con questa data parte <strong>{r.persi} giorni</strong> più tardi e i giorni in mezzo non sono pagati.</p>
                                 ) : (
                                     <p className="flex gap-2 mt-2 text-slate-100"><CheckCircle2 className="w-5 h-5 text-emerald-300 shrink-0" aria-hidden="true" />Domanda in tempo per non perdere nessun giorno.</p>
                                 )}
