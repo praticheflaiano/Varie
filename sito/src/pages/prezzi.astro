@@ -3,7 +3,7 @@
  * /prezzi - Prezzi delle pratiche (27/11/2026).
  * Solo i prezzi già pubblicati nelle pagine servizio e confermati da Antonio (regola del 26/11/2026:
  * "Naspi a parte, per tutto il resto se credi sia gratis o non sai non mettere"). Fonti interne:
- * /isee (gratis), /naspi (gratis), /anticipo-naspi (gratis, confermato da Antonio il 28/11/2026), /invalidita-104 (1° incontro gratis), /730 (30 € ufficio, 35 € online),
+ * /isee (gratis), /naspi (gratis), /pensioni (domanda gratis, Antonio 15/11/2026), /disability-card (15 €, 10 € tesserati, Antonio 10/11/2026), /anticipo-naspi (gratis, confermato da Antonio il 28/11/2026), /invalidita-104 (1° incontro gratis), /730 (30 € ufficio, 35 € online),
  * /assegno-unico (15 €, 10 € con tessera), /dimissioni-online (prezzi del 9/11/2026), /successioni (600 € tutto compreso),
  * consts.ts TESSERAMENTO (30 €/anno). Tutto il resto: preventivo prima. Se cambia un prezzo, cambiarlo anche qui.
  * Ricerche coperte: "quanto costa ... al caf/patronato", "listino prezzi caf", "prezzi patronato".
@@ -27,6 +27,8 @@ const prezzi = [
   { nome: "Assegno Unico", prezzo: "15 €", nota: `Domanda, rinnovo o variazione: 10 € con la tessera.`, href: "/assegno-unico" },
   { nome: "Dimissioni online", prezzo: "da 15 €", nota: "In ufficio con il tuo SPID 15 € con la tessera, 20 € senza. Senza SPID o online 20 € con la tessera, 25 € senza. Revoca entro 7 giorni: 5 €.", href: "/dimissioni-online" },
   { nome: "Successione", prezzo: "600 €", nota: "Tutto compreso: dichiarazione, volture e documenti per la banca. Imposte e bolli a parte.", href: "/successioni" },
+  { nome: "Domanda di pensione", prezzo: "Gratis", nota: "Anche la reversibilità. Si pagano solo il calcolo approfondito e la stima per chi esce più avanti: costo detto prima.", href: "/pensioni" },
+  { nome: "Disability Card", prezzo: "15 €", nota: "10 € con la tessera. La Carta in sé è gratuita: paghi solo il nostro servizio.", href: "/disability-card" },
   { nome: "Tessera associativa", prezzo: `${T} € l'anno`, nota: "Per tutto il nucleo familiare. Non è obbligatoria.", href: "/tesseramento" },
 ];
 
@@ -36,8 +38,9 @@ const faq = [
   { question: "Quanto costa la domanda di disoccupazione NASpI al patronato?", answer: "<strong>La domanda NASpI da noi è gratis.</strong> La presenta il Patronato ENASC, anche a distanza. <a href='/naspi'>Tutto sulla NASpI</a>." },
   { question: "Quanto costa la domanda di Assegno Unico?", answer: "<strong>15 €, oppure 10 € con la tessera.</strong> L'ISEE che serve per l'importo giusto lo facciamo gratis." },
   { question: "Quanto costa una dichiarazione di successione?", answer: "<strong>600 € tutto compreso</strong>: dichiarazione, volture e documenti per la banca. Imposte e bolli si pagano a parte. <a href='/successioni'>Tutto sulla successione</a>." },
+  { question: "Quanto costa la domanda di pensione al patronato?", answer: "<strong>Niente: la domanda di pensione con il nostro patronato è gratuita</strong>, anche la reversibilità. Si pagano solo il calcolo approfondito con tutte le possibilità di uscita e la stima per chi andrà in pensione più avanti: il costo te lo diciamo prima. <a href='/pensioni'>Tutto sulle pensioni</a>." },
   { question: "Devo fare la tessera per avere i vostri servizi?", answer: `<strong>No, la tessera non è obbligatoria.</strong> Costa ${T} € l'anno per tutto il nucleo familiare e dà sconti su alcune pratiche, come l'Assegno Unico e le dimissioni. <a href='/tesseramento'>Vedi la tessera</a>.` },
-  { question: "Quanto costano le altre pratiche?", answer: "<strong>Ti diciamo il costo prima di iniziare.</strong> Per pensioni, RED, colf e badanti, IMU e TARI, contratti d'affitto o cartelle scrivici su WhatsApp: ti rispondiamo con un preventivo, senza impegno." },
+  { question: "Quanto costano le altre pratiche?", answer: "<strong>Ti diciamo il costo prima di iniziare.</strong> Per il calcolo della pensione, RED, colf e badanti, IMU e TARI, contratti d'affitto o cartelle scrivici su WhatsApp: ti rispondiamo con un preventivo, senza impegno." },
 ];
 ---
 
