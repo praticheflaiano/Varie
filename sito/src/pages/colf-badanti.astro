@@ -70,7 +70,7 @@ const faqs = [
 ];
 
 const props = {
-  eyebrow: "Colf e badanti · Servizio Unsicolf",
+  eyebrow: "Colf e badanti · Servizio Unsicolf · anche a distanza",
   title: "Colf o badante?",
   highlight: "In regola tutto l'anno.",
   lead: "Contratto, assunzione all'INPS, buste paga, contributi ogni tre mesi, ferie e malattia: con un unico servizio annuale pensiamo a tutto noi. E quando hai un dubbio, ci chiami.",
@@ -126,7 +126,7 @@ const h3 = "margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:22px
 
 <BaseLayout title="Colf e badanti a Roma: contratto, INPS e buste paga" description="Colf e badanti a Roma: contratto, assunzione INPS, buste paga e contributi con un servizio annuale. Calcola il costo 2026 e chiedi il prezzo su WhatsApp.">
   <link slot="head" rel="stylesheet" href="/landing.css" />
-  <JsonLdService slot="head" slug="colf-badanti" name="Lavoro domestico: colf e badanti (Unsicolf)" description="Servizio annuale per datori di lavoro domestico: contratto, comunicazioni INPS, contratto di soggiorno, prospetti paga, contributi trimestrali, ferie, malattia, riepilogo annuale e assistenza." serviceType="Assistenza - lavoro domestico" />
+  <JsonLdService slot="head" slug="colf-badanti" area="italia" name="Lavoro domestico: colf e badanti (Unsicolf)" description="Servizio annuale per datori di lavoro domestico: contratto, comunicazioni INPS, contratto di soggiorno, prospetti paga, contributi trimestrali, ferie, malattia, riepilogo annuale e assistenza." serviceType="Assistenza - lavoro domestico" />
   <script slot="head" type="application/ld+json" set:html={faqLd} />
 
   <ServiceLanding {...props}>

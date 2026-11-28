@@ -137,6 +137,12 @@
   ],
   "redirects": [
     {
+      "source": "/:path((?!api/|_vercel/).*)",
+      "has": [{ "type": "host", "value": "praticheflaiano-sito.vercel.app" }],
+      "destination": "https://praticheflaiano.it/:path",
+      "permanent": true
+    },
+    {
       "source": "/blog/fondo-garanzia-inps-tfr-stipendi-non-pagati-roma",
       "destination": "/naspi/fondo-garanzia-tfr",
       "permanent": true

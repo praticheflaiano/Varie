@@ -55,7 +55,7 @@ const faqLd = JSON.stringify({
 ---
 <BaseLayout title={"730 a Roma: CAF Vigne Nuove, a partire da 30 €"} description={"Modello 730 a partire da 30 € al CAF di Vigne Nuove, Roma: ogni detrazione controllata, in ufficio o da casa. Documenti, tempi e prezzo bloccato per chi torna."}>
   <link slot="head" rel="stylesheet" href="/landing.css" />
-  <JsonLdService slot="head" slug="730" name="Modello 730" description={"Compilazione e invio del modello 730, anche da remoto. In ufficio da 30 €, online a partire da 35 €; per chi torna l'anno dopo il prezzo resta invariato."} serviceType="Assistenza fiscale - dichiarazione dei redditi" offers={[{ name: "Modello 730 in ufficio (prezzo di partenza)", price: 30 }, ...DACASA["730"].offerte]} onlineUrl="#da-casa" />
+  <JsonLdService slot="head" slug="730" area="italia" name="Modello 730" description={"Compilazione e invio del modello 730, anche da remoto. In ufficio da 30 €, online a partire da 35 €; per chi torna l'anno dopo il prezzo resta invariato."} serviceType="Assistenza fiscale - dichiarazione dei redditi" offers={[{ name: "Modello 730 in ufficio (prezzo di partenza)", price: 30 }, ...DACASA["730"].offerte]} onlineUrl="#da-casa" />
   <script slot="head" type="application/ld+json" set:html={faqLd} />
   <div class="lp"><Fragment set:html={part1} /></div>
   <div class="lp"><div class="c36"><DaCasa slug="730" aggiornato="14 novembre 2026" /></div></div>

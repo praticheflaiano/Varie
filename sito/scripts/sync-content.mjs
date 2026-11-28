@@ -26,16 +26,16 @@ const targetDir = resolve(projectRoot, ".content-mirror");
 const INLINE_CTA = {
   "730-redditi": { t: "Il 730 lo facciamo noi", d: "Da 30 € in ufficio a Vigne Nuove, da 35 € se lo fai da casa. Se torni l'anno dopo il prezzo non cambia.", h: "/730", b: "Scopri il 730" },
   "detrazioni-deduzioni": { t: "Non perdere nessuna detrazione", d: "Controlliamo spese e ricevute e le mettiamo nel 730. Da 30 €.", h: "/730", b: "Fai il 730 con noi" },
-  "isee-dsu": { t: "L'ISEE da noi è gratis", d: "Redditi e CU li recuperiamo noi. In ufficio o in videochiamata.", h: "/isee", b: "Fai l'ISEE gratis" },
+  "isee-dsu": { t: "L'ISEE da noi è gratis", d: "Redditi e CU li recuperiamo noi. In ufficio a Roma Vigne Nuove.", h: "/isee", b: "Fai l'ISEE gratis" },
   "bonus-fiscali": { t: "Per quasi ogni bonus serve l'ISEE", d: "Da noi è gratis e ti diciamo a quali aiuti hai diritto.", h: "/isee", b: "Fai l'ISEE gratis" },
   "assegno-unico": { t: "Assegno Unico senza pensieri", d: "Domanda e variazioni da 10 € con la tessera, ISEE gratis.", h: "/assegno-unico", b: "Scopri come funziona" },
-  "naspi-disoccupazione": { t: "Hai perso il lavoro?", d: "La domanda NASpI da noi è gratis. Non perdere i giorni.", h: "/naspi", b: "Chiedi la NASpI" },
-  "imu-tributi-locali": { t: "IMU e TARI: controlliamo noi", d: "Calcolo, F24, avvisi AMA e richieste di esenzione.", h: "/prenota", b: "Prenota un appuntamento" },
+  "naspi-disoccupazione": { t: "Hai perso il lavoro?", d: "La domanda NASpI da noi è gratis, anche a distanza da tutta Italia. Non perdere i giorni.", h: "/naspi", b: "Chiedi la NASpI" },
+  "imu-tributi-locali": { t: "IMU e TARI: controlliamo noi", d: "Calcolo, F24, avvisi AMA e richieste di esenzione, anche a distanza.", h: "/prenota", b: "Prenota un appuntamento" },
   "red-invciv-accas": { t: "Dichiarazioni INPS: le inviamo noi", d: "RED, ICRIC, ICLAV e ACC.AS/PS senza rischiare la pensione.", h: "/pensioni", b: "Patronato pensioni" },
-  "pensioni": { t: "Quando puoi andare in pensione?", d: "Controlliamo il tuo estratto contributivo e ti diciamo le strade possibili.", h: "/pensioni", b: "Patronato pensioni" },
-  "invalidita-civile": { t: "Invalidità e 104 in un solo posto", d: "Medico certificatore e patronato nello stesso ufficio. Il primo incontro è gratis.", h: "/invalidita-104", b: "Scopri come funziona" },
-  "successioni-volture": { t: "Successione: ti seguiamo noi", d: "Dichiarazione, volture e pratiche con banche e catasto.", h: "/successioni", b: "Scopri il servizio" },
-  "lavoro-domestico": { t: "Colf e badanti in regola", d: "Assunzione, contributi e chiusura del rapporto all'INPS.", h: "/colf-badanti", b: "Scopri il servizio" },
+  "pensioni": { t: "Quando puoi andare in pensione?", d: "Controlliamo il tuo estratto contributivo e ti diciamo le strade possibili. Anche a distanza.", h: "/pensioni", b: "Patronato pensioni" },
+  "invalidita-civile": { t: "Invalidità e 104 in un solo posto", d: "Medico certificatore e patronato nello stesso ufficio, oppure a distanza. Il primo incontro è gratis.", h: "/invalidita-104", b: "Scopri come funziona" },
+  "successioni-volture": { t: "Successione: ti seguiamo noi", d: "600 € tutto compreso, anche da casa: dichiarazione, volture e pratiche con banche e catasto.", h: "/successioni", b: "Scopri il servizio" },
+  "lavoro-domestico": { t: "Colf e badanti in regola", d: "Assunzione, contributi e chiusura del rapporto all'INPS, anche a distanza.", h: "/colf-badanti", b: "Scopri il servizio" },
   "iva": { t: "Partita IVA e dichiarazioni", d: "Ti diciamo cosa ti serve e quanto costa prima di iniziare.", h: "/prenota", b: "Prenota un appuntamento" },
 };
 const ctaHtml = (c) =>
