@@ -26,7 +26,7 @@ Si carica quando lavori su: pagine zona, pagine servizio, `/prezzi`, `/tesserame
 - Tessera: si pubblicizza solo l'annuale (`TESSERAMENTO` in `sito/src/consts.ts`); la semestrale no (decisione 19/11/2026). La tessera dà sconti su alcune pratiche, non rende tutto gratis.
 
 ## Servizi a distanza (decisione di Antonio, 29/11/2026)
-- Anche a distanza, da tutta Italia: NASpI e anticipo NASpI, successioni, contratti di colf e badanti, dichiarazione dei redditi (730 e Redditi), IMU, TARI e avvisi AMA, pensioni, invalidità civile e 104.
+- Anche a distanza, da tutta Italia: NASpI e anticipo NASpI, successioni, contratti di colf e badanti, dichiarazione dei redditi (730 e Redditi), IMU, TARI e avvisi AMA, pensioni, invalidità civile e 104, contratti d'affitto (registrazione, cedolare secca) e asseverazione dei contratti a canone concordato (aggiunti da Antonio il 29/11/2026; per l'asseverazione non scrivere "da tutta Italia" finché Antonio non dice per quali comuni si fa).
 - Solo in ufficio: ISEE (non conviene farlo a distanza), RED. Per servizi non in elenco chiedere ad Antonio prima di scrivere "a distanza".
 - Dove si vede: riquadro in fondo ad articoli e guide (`sito/src/components/blog/WhyFlaiano.astro`, per categoria), `INLINE_CTA` di `sito/scripts/sync-content.mjs`, occhiello delle pagine servizio, `area="italia"` di `JsonLdService`.
 
