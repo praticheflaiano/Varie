@@ -17,6 +17,12 @@ Base URL blog: https://praticheflaiano.it/blog/
 - **Patronato**: Pensioni, Legge 104/invalidita, Accompagno, Assegno Unico, Maternita/bonus nido, ADI/SFL, NASpI
 - **Generali**: PEC, Rateizzazioni, Utenze, Assicurazioni, Cambio residenza, Certificati, Comunicazioni AdE
 
+## ⚡ Conoscenza sempre aggiornata (regola di Antonio, 28/11/2026)
+
+1. **Prima di pianificare o creare** una pagina, un articolo o uno strumento: cercare nell'inventario `node sito/scripts/inventario.mjs <parola>` (pagine, calcolatori, articoli) e leggere `docs/inventario-sito.md`. Mai dire "manca" senza averlo controllato lì, in `sito/src/pages` e in `content/*/`.
+2. **Dopo ogni modifica** che aggiunge, rinomina o toglie pagine, articoli o strumenti: rigenerare `docs/inventario-sito.md` (`node sito/scripts/inventario.mjs`) nello stesso commit.
+3. **Aggiornare la conoscenza mentre si lavora, non alla fine**: questo CLAUDE.md, il vault (procedure e lessons), i documenti del progetto claude.ai "AGENzIA SITO WEB PRATICHE FLAIANO" e la memoria. Ogni decisione di Antonio, prezzo, regola o errore nuovo va scritto subito.
+
 ## ⚡ Knowledge Base — Vault Obsidian (CONSULTARE PRIMA)
 
 **`vault/` contiene la mappa di conoscenza operativa del progetto.** Prima di affrontare un task non triviale, **leggere `vault/00-INDEX.md`** e identificare la nota pertinente. Riduce drasticamente il context-burn rispetto al rileggere transcript.
@@ -120,19 +126,19 @@ Prima di eseguire questi task, leggere la procedura corrispondente:
 |---|---|
 | Scrivere e pubblicare un articolo dalla A alla Z | `vault/procedure/04-pubblicazione-articolo.md` |
 | Workflow editoriale completo (panoramica) | `vault/procedure/01-workflow-editoriale.md` |
-| Deploy o redeploy Vercel | `vault/procedure/02-deploy-vercel.md` |
+| Pubblicare una modifica (PR, deploy di produzione, IndexNow, Search Console) | `vault/procedure/02-deploy-vercel.md` (riscritta il 28/11/2026) |
 | Modificare design system del sito | `vault/procedure/03-redesign-frontend.md` |
 | Mantenere il vault stesso | `vault/procedure/05-knowledge-base-vault.md` |
 | Ottimizzare con i dati di Search Console (domande reali) | `vault/procedure/08-ottimizzazione-search-console.md` + `docs/regole-contenuto.md` 4-ter |
 | Radar novità: bonus che tornano ogni anno, misure non ancora coperte, fonti in più | `docs/radar-bonus-ricorrenti.md` |
 
-## Stato infrastruttura (2026-04-28)
+## Stato infrastruttura e pubblicazione (aggiornato 28/11/2026)
 
-- **Sito web**: live su https://praticheflaiano-sito.vercel.app (Astro 5 + Tailwind v4 + Svelte islands, design "Adriatic Blue")
-- **Vercel project**: `praticheflaiano-sito`, rootDirectory `sito`, SSO disattivata
-- **GitHub**: repo `praticheflaiano/Varie`, branch attivo `claude/identify-project-ULhhV`, PR draft #1 aperta
-- **Articoli published**: 4 (Precompilata 2026, Guida 730/2026, IVA 2026, Rottamazione Quinquies 2026)
-- **Token Vercel temporanei usati e da revocare**: vedi `vault/riferimenti/credenziali-deploy.md`
+- Sito: https://praticheflaiano.it (Astro 5 + Tailwind v4 + Svelte; React solo in `sito/src/naspi/`). Repo `praticheflaiano/Varie`, ramo **`nuova-grafica-info`** (il ramo main è vecchio).
+- Produzione: progetto Vercel **`info-praticheflaiano`**, non collegato a git: dopo l'unione serve un deploy di produzione con i file `build.sh` e `vercel.json` (sha e passi in `vault/procedure/02-deploy-vercel.md`). Il progetto `praticheflaiano-sito` fa solo le anteprime delle PR.
+- Flusso: ramo `claude/...` → build + axe → inventario e conoscenza aggiornati → PR con `gh api` → **unione fatta da Antonio** (dal 28/11/2026 l'unione da parte di Claude è bloccata) → deploy di produzione → verifica online → IndexNow → Search Console.
+- Inventario aggiornato di pagine, calcolatori e articoli: `docs/inventario-sito.md` (rigenerare con `node sito/scripts/inventario.mjs`).
+- Token: mai nel repo; vedi `vault/riferimenti/credenziali-deploy.md` (solo indicazioni, nessun segreto).
 
 ## Pagine calcolatore impaginate come articoli (dal 26/11/2026)
 Regola di Antonio: anche le pagine con un calcolatore seguono l'impaginazione degli articoli. Usare `sito/src/layouts/ToolGuideLayout.astro` (props: title, description, path, h1, kicker, crumbs, category, prenota, updated, published, image, imageAlt, sources, faq, related; slot intro = "In breve", tool = calcolatore, testo nel slot predefinito). Esempi: `/calcolo-tfr-colf-badanti`, `/calcolo-costo-colf-badante`.
