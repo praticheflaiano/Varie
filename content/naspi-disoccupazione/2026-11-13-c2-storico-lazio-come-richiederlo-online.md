@@ -123,9 +123,3 @@ Documento d'identità e codice fiscale.
 - [NASpI 2026: patronato o CAF, chi fa cosa](/blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa)
 - [Dimissioni online senza SPID: come darle tramite patronato](/blog/dimissioni-online-senza-spid-come-fare)
 - [Colf e badanti a Roma: contributi INPS e scadenze](/blog/colf-badanti-roma-contributi-inps-2026-scadenze)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (regione.lazio.it, inps.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

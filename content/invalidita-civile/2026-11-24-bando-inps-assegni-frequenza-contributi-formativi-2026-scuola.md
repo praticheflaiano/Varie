@@ -127,9 +127,3 @@ No. Contano nido, infanzia, elementari, le prime due classi delle medie e, solo 
 - [ISEE 2027: documenti e quando rinnovarlo](/blog/isee-2027-documenti-quando-rinnovare-roma)
 - [Contrassegno disabili CUDE: le novità](/blog/contrassegno-disabili-cude-novita-10-anni-riforma)
 - [Congedo parentale: quanti mesi e quanto è pagato](/blog/congedo-parentale-guida-mesi-80-per-cento-domanda)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre il testo del bando sul sito inps.it. Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC e Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

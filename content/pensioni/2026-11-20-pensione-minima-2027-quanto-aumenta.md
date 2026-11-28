@@ -98,9 +98,3 @@ Dalla rata di gennaio 2027, per tutti i pensionati (INPS, notizia dell'11 novemb
 - [Rivalutazione pensioni 2027: +3,2% da gennaio e nuove fasce](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce)
 - [Cedolino pensione dicembre 2026: data, tredicesima e trattenute](/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo)
 - [Requisiti pensione 2027: vecchiaia e anticipata](/blog/requisiti-pensione-2027-vecchiaia-anticipata)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di [prenotare un appuntamento](/prenota) presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690 - info@praticheflaiano.it*

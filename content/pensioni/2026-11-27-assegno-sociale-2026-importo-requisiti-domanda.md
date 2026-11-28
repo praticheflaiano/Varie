@@ -168,9 +168,3 @@ Prima di iniziare ti diciamo il costo, oppure chiedi un preventivo su WhatsApp a
 - [Pensione minima 2027: quanto aumenta](/blog/pensione-minima-2027-quanto-aumenta)
 - [Pensione di reversibilità: quanto spetta e come fare domanda](/blog/pensione-reversibilita-quanto-spetta-domanda)
 - [RED e ACC.AS/PS: guida alle dichiarazioni INPS](/blog/red-icric-iclav-accas-ps-2026-guida)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, gazzettaufficiale.it, normattiva.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

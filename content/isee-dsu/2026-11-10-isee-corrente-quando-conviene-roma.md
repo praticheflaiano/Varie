@@ -132,9 +132,3 @@ No. La NASpI non dipende dall'ISEE e si chiede a parte, entro 68 giorni dalla fi
 - [ISEE 2027: quando rinnovarlo e quali documenti servono](/blog/isee-2027-documenti-quando-rinnovare-roma)
 - [NASpI: cosa fa il patronato e cosa fa il CAF](/blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa)
 - [Assegno unico 2027: rinnovo dell'ISEE e scadenze](/blog/assegno-unico-2027-rinnovo-isee-scadenze)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, lavoro.gov.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

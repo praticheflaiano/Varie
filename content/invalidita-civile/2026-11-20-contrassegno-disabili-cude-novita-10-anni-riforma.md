@@ -117,9 +117,3 @@ I costi del Comune di Roma (6,16 € oppure 22,16 € più 16 € di bollo) li t
 
 - [Esenzione bollo auto disabili nel Lazio: requisiti e domanda](/blog/esenzione-bollo-auto-disabili-lazio-requisiti-domanda)
 - [Trasporto disabili Roma: domanda per la lista d'attesa 2027](/blog/trasporto-disabili-roma-lista-attesa-2027-domanda)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di [prenotare un appuntamento](/prenota) presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690 - info@praticheflaiano.it*

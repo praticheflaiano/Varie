@@ -153,9 +153,3 @@ Sì. Il contratto prevede che la famiglia anticipi, su richiesta, fino al 70% de
 - [Badante convivente 2026: orari, riposi, ferie, vitto e alloggio](/blog/badante-convivente-2026-orari-riposi-ferie-vitto-alloggio)
 - [Licenziamento e dimissioni di colf e badanti: preavviso e TFR](/blog/licenziamento-dimissioni-colf-badante-preavviso-tfr)
 - [Assumere una colf o una badante nel 2026](/blog/assumere-colf-badante-roma-2026-come-fare)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, lavoro.gov.it, agenziaentrate.gov.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

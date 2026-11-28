@@ -143,9 +143,3 @@ Al **Centro Pratiche Flaiano** di Vigne Nuove, nel Municipio III, controlliamo l
 - Guida generale: [Rottamazione quinquies 2026: come funziona](/blog/rottamazione-quinquies-2026)
 - Le date del 2027: [Rottamazione quinquies, rate 2027: tutte le scadenze](/blog/rottamazione-quinquies-rate-2027-scadenze)
 - Altre scadenze di fine mese: [Scadenze 30 novembre 2026: acconto IRPEF, TARI Roma e APE sociale](/blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (agenziaentrateriscossione.gov.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

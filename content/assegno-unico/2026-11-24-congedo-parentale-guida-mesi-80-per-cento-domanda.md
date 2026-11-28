@@ -228,9 +228,3 @@ No, il congedo parentale non spetta ai lavoratori domestici.
 - [Bonus asilo nido: fino a 3.600 euro](/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps)
 - [Bonus nuovi nati: 1.000 euro](/blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni)
 - [Assegno Unico 2027: rinnovo ISEE e scadenze](/blog/assegno-unico-2027-rinnovo-isee-scadenze)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, lavoro.gov.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC e Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

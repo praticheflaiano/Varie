@@ -158,9 +158,3 @@ Se nella seconda parte del 2026 sono venute meno le condizioni per averla, l'INP
 - [Bonus 154,94 euro sulla pensione di dicembre 2026: a chi spetta](/blog/importo-aggiuntivo-154-euro-pensione-dicembre-2026)
 - [Cedolino pensione dicembre 2026: data, tredicesima e trattenute](/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo)
 - [Modello RED 2026: scadenza 1° marzo 2027](/blog/red-2026-scadenza-28-febbraio-2027-messaggio-inps-3568)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

@@ -148,9 +148,3 @@ Al **Centro Pratiche Flaiano** di Vigne Nuove (Patronato ENASC): portaci il mess
 - [Falso sito dell'Agenzia delle Entrate e falso aggiornamento dell'app IO: come difendersi](https://praticheflaiano.it/blog/falso-sito-agenzia-entrate-app-io-truffa-novembre-2026)
 - [Indebiti INPS dal 2027 con SEND: le lettere di restituzione arrivano in digitale](https://praticheflaiano.it/blog/indebiti-inps-send-notifica-digitale-2027-messaggio-3801)
 - [Raccomandata SEND: cos'è e come ritirarla](/raccomandata-send)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (agenziaentrate.gov.it, inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di prenotare un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int 10, 00139 Roma - Tel: 0697845429 | WhatsApp: 3716230690 | info@praticheflaiano.it - Prenotazioni online: https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1*

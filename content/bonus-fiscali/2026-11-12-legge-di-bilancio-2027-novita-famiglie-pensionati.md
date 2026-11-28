@@ -150,9 +150,3 @@ Il bonus madri, i voucher per autonomi e la carta non contano per l'ISEE. Per il
 - [ISEE 2027: documenti e quando rinnovarlo a Roma](/blog/isee-2027-documenti-quando-rinnovare-roma)
 - [Bollo auto 2027 gratis fino a 80 kW](/blog/bollo-auto-2027-esenzione-80-kw-legge-209-2026)
 - [Congedo parentale: mesi all'80% e domanda](/blog/congedo-parentale-guida-mesi-80-per-cento-domanda)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (agenziaentrate.gov.it, inps.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, si consiglia di [prenotare un appuntamento](/prenota) presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690 - info@praticheflaiano.it*

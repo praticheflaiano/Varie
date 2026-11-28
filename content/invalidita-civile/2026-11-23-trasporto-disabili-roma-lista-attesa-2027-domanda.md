@@ -157,9 +157,3 @@ Scegli un operatore dall'elenco di Roma Mobilità e prenoti per telefono o app i
 - [Contrassegno disabili CUDE: cosa cambia con la riforma](/blog/contrassegno-disabili-cude-novita-10-anni-riforma)
 - [Esenzione bollo auto per disabili nel Lazio](/blog/esenzione-bollo-auto-disabili-lazio-requisiti-domanda)
 - [Riforma disabilità a Roma: il certificato introduttivo](/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche da parte del legislatore; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (romamobilita.it, comune.roma.it). Per una valutazione personalizzata della propria situazione, si consiglia di [prenotare un appuntamento](/prenota) presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690 - info@praticheflaiano.it*

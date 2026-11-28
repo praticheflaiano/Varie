@@ -172,9 +172,3 @@ Con la legge della Regione Lazio n. 5 del 2024: si chiede al Punto Unico di Acce
 - [Invalidità civile a Roma: con la riforma basta il certificato del medico](/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia)
 - [APE sociale 2026: ultima scadenza il 30 novembre](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)
 - [Tipi di ISEE: differenze e quale serve](/blog/tipi-di-isee-differenze-quale-serve)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. L'articolo descrive un disegno di legge non ancora approvato in via definitiva: requisiti, importi e date possono cambiare durante l'esame al Senato. Lo aggiorneremo quando la legge sarà pubblicata in Gazzetta Ufficiale. Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

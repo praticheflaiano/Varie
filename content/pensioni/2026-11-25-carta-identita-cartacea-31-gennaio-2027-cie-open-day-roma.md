@@ -148,9 +148,3 @@ No, dal 3 agosto 2026 la carta cartacea non si può più usare per attivare nuov
 - [Indebiti INPS con SEND: cosa cambia dal 2027](/blog/indebiti-inps-send-notifica-digitale-2027-messaggio-3801)
 - [Cedolino pensione novembre e dicembre 2026: come leggerlo](/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo)
 - [Falso sito dell'Agenzia delle Entrate e finto aggiornamento dell'app IO](/blog/falso-sito-agenzia-entrate-app-io-truffa-novembre-2026)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza legale professionale. Sedi, orari e modalità di prenotazione possono cambiare: verifica sempre le notizie aggiornate su comune.roma.it e sull'Agenda CIE del Ministero dell'Interno. Per una valutazione personalizzata della tua situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

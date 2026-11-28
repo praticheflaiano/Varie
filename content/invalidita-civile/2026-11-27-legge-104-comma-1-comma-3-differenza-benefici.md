@@ -181,9 +181,3 @@ Te lo diciamo prima di iniziare, senza impegno: chiedi il preventivo su WhatsApp
 - [Contrassegno disabili CUDE: le novità della riforma](/blog/contrassegno-disabili-cude-novita-10-anni-riforma)
 - [Caregiver familiare a Roma: aiuti e permessi](/caregiver)
 - [RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli](/blog/red-icric-iclav-accas-ps-2026-guida)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, agenziaentrate.gov.it, gazzettaufficiale.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

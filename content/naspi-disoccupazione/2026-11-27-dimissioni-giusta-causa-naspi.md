@@ -162,9 +162,3 @@ Sì, come tutte le dimissioni online: entro 7 giorni dall'invio, con la stessa p
 - [Dimissioni online senza SPID: come darle tramite patronato](/blog/dimissioni-online-senza-spid-come-fare)
 - [Hai perso il lavoro? La checklist dei primi 7 giorni](/blog/checklist-primi-7-giorni-perdita-lavoro-roma)
 - [NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF](/blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (lavoro.gov.it, inps.it, ispettorato.gov.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

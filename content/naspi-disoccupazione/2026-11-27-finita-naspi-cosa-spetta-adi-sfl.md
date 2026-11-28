@@ -168,9 +168,3 @@ Con dimissioni volontarie no, per 12 mesi. Con dimissioni per giusta causa sì, 
 - [Assegno di inclusione 2027: rinnovo ISEE e prima rata al 50%](/blog/assegno-di-inclusione-2027-isee-rinnovo)
 - [ISEE corrente: quando conviene se hai perso il lavoro](/blog/isee-corrente-quando-conviene-roma)
 - [Hai perso il lavoro? La checklist dei primi 7 giorni](/blog/checklist-primi-7-giorni-perdita-lavoro-roma)
-
----
-
-*Le informazioni contenute in questo articolo hanno carattere puramente informativo e non costituiscono consulenza fiscale, legale o previdenziale professionale. Le normative, gli importi e le scadenze citati sono soggetti a modifiche; si invita a verificare sempre l'attualità delle informazioni presso le fonti ufficiali (inps.it, lavoro.gov.it, siisl.lavoro.gov.it). Per una valutazione personalizzata della propria situazione, prenota un appuntamento presso il nostro Centro.*
-
-*Centro Pratiche Flaiano - CAF UNSIC | Patronato ENASC - Via Filoteo Alberini 25 int. 10, 00139 Roma - Tel. 06 9784 5429 - WhatsApp 371 623 0690*

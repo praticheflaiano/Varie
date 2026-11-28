@@ -21,6 +21,7 @@ Si carica quando lavori su: pagine zona, pagine servizio, `/prezzi`, `/tesserame
 - Un prezzo cambia: prima trovalo ovunque con `grep -rn "N €\|N euro" sito/src sito/scripts content` (N = prezzo vecchio, anche quello con la tessera), poi cambialo in tutti i posti. Posti tipici (prova del 28/11/2026 sull'Assegno Unico): `/prezzi` (voce, commento in testa, FAQ); pagina servizio (`title`, `description`, stringa `ld` della FAQPage, `offers` di `JsonLdService`); frammento HTML, compresi i risparmi scritti a mano ("Conviene: -4 €"); `sito/src/data/dacasa.ts`; `sito/src/data/bonus.json` (`prezzo_testo`); `INLINE_CTA` di `sito/scripts/sync-content.mjs`; `tag` di `LANDING` in `sito/src/consts.ts`; tag della home in `sito/src/pages/index.astro`; tabella di `sito/src/pages/tesseramento.astro`; calcolatori e articoli che citano il servizio.
 - Alcune pagine `.astro` cercano frasi del loro frammento alla lettera e fermano la build se non le trovano (es. `assegno-unico.astro`, `throw new Error`): se cambi quelle frasi nel frammento, cambiale anche nella pagina.
 - Nei titoli e nei tag "da N €" = il prezzo più basso (con la tessera), come oggi; il testo della pagina dice sempre anche il prezzo pieno. Se cambia solo il prezzo in ufficio, chiedi ad Antonio se cambia anche quello online.
+- Eccezione (Antonio, 29/11/2026): il prezzo della DSU rifatta resta solo come è scritto su /isee e non va in /prezzi.
 - Senza un prezzo pubblicato: "ti diciamo il costo prima" o preventivo su WhatsApp. Mai "gratis" se /prezzi non lo dice. Usa la formula esatta di /prezzi (es. successione "tutto compreso", mai "a partire da").
 - Tessera: si pubblicizza solo l'annuale (`TESSERAMENTO` in `sito/src/consts.ts`); la semestrale no (decisione 19/11/2026). La tessera dà sconti su alcune pratiche, non rende tutto gratis.
 
@@ -37,4 +38,4 @@ Si carica quando lavori su: pagine zona, pagine servizio, `/prezzi`, `/tesserame
 ## Dati dell'ufficio
 - Email: `consts.ts` usa l'indirizzo del dominio, gli articoli escono con la casella Gmail dell'ufficio (`sync-content.mjs`): arrivano tutte e due.
 - Contatti scritti fuori da `consts.ts` (da allineare se cambiano): `sito/src/naspi/ConversionCTA.tsx`, link WhatsApp di `sync-content.mjs`, frammenti HTML.
-- Calendari in `BOOKING`: `arcanisRemote` è segnato come disattivato (404) ma è ancora usato da `BookingCTA.astro`, `/prenota` e `/contatti`: controllalo a vista prima di linkarlo.
+- Calendari in `BOOKING`: `arcanisRemote` ("da remoto", usato da `BookingCTA.astro`, `/prenota` e `/contatti`) era disattivato (404); Antonio lo riattiva il 30/11/2026: controllo nel registro `docs/aggiornamenti-programmati.md` (riga del 01/12/2026).
