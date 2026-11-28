@@ -1,0 +1,67 @@
+# Glossario dei termini interni
+
+Parole che si usano nel lavoro sul sito praticheflaiano.it, in ordine alfabetico (simboli ignorati). Percorsi relativi alla radice del repo. Aggiornato il 28/11/2026.
+Una parola nuova si aggiunge qui nello stesso commit in cui si comincia a usarla (skill `aggiorna-conoscenza`).
+
+- **4-bis / 4-ter**: sezioni di `docs/regole-contenuto.md`: struttura per Google e risposte AI (dal 15/11/2026) / domande reali e risposta in una riga (dal 26/11/2026). Le attività programmate le cercano con questo nome.
+- **ADI / SFL**: Assegno di inclusione / Supporto per la formazione e il lavoro. Calcolatore `/calcolo-assegno-inclusione`, soglie in `sito/src/lib/adi.ts`.
+- **AltriCalcolatori**: riquadro in fondo a ogni calcolatore, costruito dai dati di `sito/src/data/calcolatori.ts`.
+- **ArticleLayout / ToolGuideLayout / NaspiGuideLayout**: layout in `sito/src/layouts/` di articoli del blog, pagine calcolatore impaginate come articoli, guide `/naspi/*`. Aggiungono da soli Avvertenze, "Vuoi che ce ne occupiamo noi?", correlati e `PageAside`.
+- **Avvertenze (Disclaimer)**: riquadro `sito/src/components/blog/Disclaimer.astro` con il testo `DISCLAIMER` di `sito/src/consts.ts`; lo mette il layout, negli articoli nuovi non si scrive.
+- **CAF UNSIC / Patronato ENASC**: le due sigle sotto cui lavora l'ufficio (pratiche fiscali / pratiche previdenziali e di lavoro).
+- **`.cl`**: classe di `sito/src/styles/calcolatori-larghi.css` per i sei calcolatori con impaginazione propria su schermi larghi.
+- **conoscenza (livelli)**: livello 1 `CLAUDE.md` (sempre caricato); livello 2 regole `.claude/rules/*.md` (si caricano da sole con `paths:`); livello 3 skill `.claude/skills/<nome>/SKILL.md` (su richiesta); indici generati (`docs/inventario-sito.md`, `docs/mappa-codice.md`).
+- **coordinatore**: la sessione che divide il lavoro tra agenti e fa git, build, PR e deploy.
+- **copertina / og card**: immagine 1200x630 in `sito/public/og/<slug>.jpg`, fatta con `python3 sito/scripts/genera-og-card.py <file.md>`; per le pagine non articolo `sito/public/og/p-<percorso>.jpg`.
+- **`.cta-inline`**: riquadro di invito che `sito/scripts/sync-content.mjs` inserisce negli articoli prima del 3° h2, scelto per categoria (`INLINE_CTA`, contiene prezzi).
+- **`cta-tool`**: pulsante grande (icona, titolo, sottotitolo, freccia) per calcolatori, PDF e Prenota; negli articoli lo genera `remark-cta.mjs`, nelle pagine `.astro` si scrive l'HTML uguale.
+- **DaCasa**: blocco "pratiche da casa" (`sito/src/components/ui/DaCasa.astro`, dati in `sito/src/data/dacasa.ts`) in 730, ISEE, Assegno Unico, successioni, dimissioni online.
+- **domandedisoccupazione.it (portale)**: vecchio sito NASpI (repo `domande-disoccupazione-web`), in dismissione dal 25/11/2026: rimanda pagina per pagina a praticheflaiano.it e ospita ancora la funzione `/api/analyze-document`.
+- **Domande del momento**: riquadro `sito/src/components/home/DomandeMomento.astro` (home e `/pagamenti-inps`), dati in `sito/src/data/domande-momento.ts`, da aggiornare ogni mese da Search Console.
+- **DSU**: Dichiarazione Sostitutiva Unica, serve per l'ISEE.
+- **FaqList / `faq-item`**: domande frequenti in `<details>` con la risposta sempre nell'HTML (dati FAQPage). Fuori dagli articoli `sito/src/components/ui/FaqList.astro`; negli articoli le crea `rehype-faq.mjs`.
+- **frammenti (fragments)**: `sito/src/fragments/*.html`, HTML grezzo delle pagine servizio 730, isee, assegno-unico, invalidita-104, naspi, richiesta, grazie (`successioni.html` non è più usato), con le classi `c0…c87` di `sito/public/landing.css`.
+- **GHL (GoHighLevel)**: il CRM dell'ufficio (calendari, moduli, pagamenti, social). Il blog non si pubblica più su GHL dal 13/11/2026.
+- **In breve**: riquadro iniziale dell'articolo: `## In breve`, tabella a 2 colonne con 4-7 risposte dirette; subito sotto il pulsante Prenota.
+- **IndexNow**: avviso ai motori di ricerca (Bing e altri) delle pagine cambiate, dopo ogni deploy; la chiave è pubblica per natura (file `.txt` in `sito/public/`).
+- **info-praticheflaiano**: progetto Vercel che serve praticheflaiano.it (produzione). Non collegato a git: deploy con i file `build.sh` e `vercel.json` di `vault/riferimenti/vercel-produzione/`.
+- **info.praticheflaiano.it**: vecchio sottodominio, rimanda con 308. Non si linka mai.
+- **inventario**: `docs/inventario-sito.md`, elenco generato di pagine, calcolatori e articoli; `node sito/scripts/inventario.mjs <parola>` cerca, senza parola lo riscrive.
+- **LANDING**: elenco delle pagine servizio in `sito/src/consts.ts` (etichetta, `tag` breve con il prezzo, colonna `area` del piè di pagina).
+- **link.arcanis.it**: dominio dei calendari di prenotazione GHL (`BOOKING` in `sito/src/consts.ts`); negli articoli si usa `/prenota`.
+- **mappa del codice**: `docs/mappa-codice.md`, generata da `node sito/scripts/mappa-codice.mjs` dai commenti in testa ai file.
+- **mirror (`.content-mirror`)**: copia di `content/` dentro `sito/`, creata da `sync-content.mjs` a ogni build; se esiste, anche `npm run dev` legge quella.
+- **`mobileBar`**: prop di `BaseLayout` per la barra fissa personalizzata su telefono.
+- **nuova-grafica-info**: ramo git di produzione, base di ogni PR; `build.sh` costruisce la sua testa. Il ramo `main` è vecchio.
+- **`.nz`**: contenitore obbligatorio degli strumenti React NASpI (colori in fondo a `sito/src/styles/global.css`).
+- **Pagefind**: motore della ricerca interna `/cerca`; l'indice nasce dopo la build (`pagefind --site dist`).
+- **PageAside**: colonna laterale fissa da 1200 px (indice, Prenota, Calcolatori) in articoli, calcolatori e guide NASpI; ha `data-pagefind-ignore`.
+- **`pdf-btn`**: classe di `sito/public/landing.css` per i pulsanti grandi dentro i frammenti HTML.
+- **`.pl` / `.pl-main` / `.pl-head`**: classi delle pagine elenco su schermi larghi (oggi `/faq`, `/prezzi`, `/stima-pensione`), sezione "SCHERMI LARGHI" di `global.css`.
+- **praticheflaiano-sito**: altro progetto Vercel: anteprime delle PR e funzioni server (stima pensione, report persona) su `praticheflaiano-sito.vercel.app`. Non è la produzione.
+- **praticheflaiano.it**: il sito in produzione (Astro, cartella `sito/`).
+- **`.ps` / `--ps-*`**: contenitore delle pagine con `PageAside` e variabili CSS degli scaglioni di larghezza (1200 / 1320 / 1440).
+- **radar novità**: attività programmata giornaliera che legge le fonti ufficiali e propone articoli o aggiornamenti; report `reviews/fact-check-radar-*`, immagini in `social/radar/`; misure ricorrenti in `docs/radar-bonus-ricorrenti.md`.
+- **RED**: dichiarazione dei redditi dei pensionati all'INPS.
+- **regola (rule)**: file `.claude/rules/<gruppo>.md` con `paths:`; Claude Code la carica da solo quando si apre un file che corrisponde.
+- **`remark-cta.mjs`**: plugin (`sito/src/lib/`) che trasforma una citazione markdown con un solo link a `/calcolo-*`, `/calcolatore*`, `/assegno-vedovanza`, un PDF, `/anticipo-naspi`, `/naspi/domanda`, `/naspi/fondo-garanzia-tfr`, `/prenota` o un calendario `link.arcanis.it` in `cta-tool`. Non copre `/quale-isee`, `/stima-pensione`, `/calcolatori`.
+- **Report persona / area riservata**: `/riservata/report-persona`, pagina del titolare per chiedere documenti a Openapi (`vault/procedure/07-report-persona.md`).
+- **revisore indipendente (`revisore-fatti`)**: agente che ricontrolla i fatti di un testo che non ha scritto, in sola lettura; report `reviews/AAAA-MM-GG-fatti-<slug>.md`.
+- **ricerche lunghe**: query di 6 o più parole; in Search Console filtro regex `^(?:\S+\s+){5,}\S+$`.
+- **`ricerca-sinonimi.ts`**: parole comuni e "Forse cerchi" della ricerca interna (`sito/src/data/ricerca-sinonimi.ts`); la voce generica /calcolatori resta in fondo.
+- **richiesta di indicizzazione**: in Search Console dal browser integrato, circa 10 al giorno.
+- **risposta in una riga**: prima frase sotto un titoletto-domanda, ≤30 parole, dato chiave in grassetto (4-ter).
+- **ServiceLanding / ServiceBlock**: componenti di `sito/src/components/ui/` per le pagine servizio senza frammento HTML (16 pagine) e per `/servizi/*`.
+- **SIISL**: Sistema informativo per l'inclusione sociale e lavorativa, la piattaforma di lavoro dopo la NASpI (pagina `/siisl`).
+- **situazioni / "Cosa ti è successo?"**: pagine `/situazioni/<slug>` con i passi da fare; ogni dato copiato da una pagina del sito con il link "Dove lo diciamo" (`sito/src/data/situazioni.ts`).
+- **skill**: procedura lunga in `.claude/skills/<nome>/SKILL.md`, caricata su richiesta (es. `scrivi-articolo`, `pubblica-sito`, `squadra-agenti`, `domande-persone`, `aggiorna-conoscenza`, `post-social`).
+- **status**: campo del frontmatter: `published` (online, dopo la revisione dei fatti), `draft` (fuori dal sito); `ready` va online come `published`. Gli altri stati (`review`, `fact-checked`, `seo-optimized`) non si usano più.
+- **Stima pensione / calcolatore d'ufficio / `conteggi-pensionistici`**: servizio a pagamento su `/stima-pensione`; lo stesso motore vive in 3 posti (sito, artefatto, skill) da tenere uguali.
+- **`<!--STRUMENTO-->`**: segnaposto in `sito/src/fragments/naspi.html` dove entra `ScadenzeNaspi`.
+- **`sync-content.mjs`**: primo passo della build: copia `content/` nel mirror e riscrive link, email, H1, commenti e riquadro `.cta-inline`.
+- **tessera / tesserati**: tessera associativa annuale per tutto il nucleo (`TESSERAMENTO` in `sito/src/consts.ts`, prezzo in `/prezzi`); dà sconti su alcune pratiche, non rende tutto gratis. La semestrale non si pubblicizza.
+- **vault**: cartella `vault/` con procedure lunghe ancora valide, lessons (errori e soluzioni) e riferimenti; i file usano ancora i collegamenti `[[...]]` di Obsidian.
+- **`vercel-produzione`**: `vault/riferimenti/vercel-produzione/` con `build.sh` e `vercel.json` (rimandi 301/308, rewrite) della produzione; un semplice redeploy non li rilegge.
+- **WhyFlaiano**: riquadro scuro "Vuoi che ce ne occupiamo noi?" (Prenota e telefono) che il layout mette in fondo ad articoli e guide.
+- **worktree**: copia del repo per un agente (`git worktree add`), per lavorare in parallelo senza toccarsi i file.
+- **zone servite**: `ZONE_SERVITE` in `sito/src/consts.ts` (5 primarie e 5 secondarie) e pagine `/zone/caf-patronato-*`; nessuna copia dell'elenco altrove.

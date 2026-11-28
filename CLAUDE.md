@@ -13,7 +13,7 @@ Indirizzo, telefoni, email, orari, chiusure, zone servite, tessera, calendari: f
 2. **Prima cerca, poi crea**: `node sito/scripts/inventario.mjs <parola>` prima di proporre o creare pagine, articoli o strumenti; se il tema c'è già, aggiorna quello. Se aggiungi, rinomini o togli qualcosa: `node sito/scripts/inventario.mjs` nello stesso commit.
 3. **Prezzi solo da `sito/src/pages/prezzi.astro`**: mai elenchi di prezzi altrove, mai "gratis" se lì non c'è; se manca: "ti diciamo il costo prima" o preventivo su WhatsApp. Prezzo cambiato in una pagina = cambiato anche in /prezzi.
 4. **Pulsanti grandi**: calcolatori, PDF e Prenota solo come pulsante (negli articoli citazione con un solo link; nell'HTML `cta-tool` o `pdf-btn`), mai come link nel testo.
-5. **Accessibilità**: zero errori axe (`wcag2a`, `wcag2aa`, `best-practice`) a 390 e 1366 px sulle pagine toccate, prima della PR.
+5. **Accessibilità**: zero errori con `npm run axe -- /pagina` (WCAG A/AA e best-practice, a 390 e 1366 px) sulle pagine toccate, prima della PR.
 6. **Build verde**: `npm run build` in `sito/` senza errori prima di ogni PR.
 7. **Indirizzi intoccabili**: mai cambiare lo slug di pagine e articoli esistenti; `/certificazioni` resta uguale (indirizzo e modulo) e la società esterna non si nomina.
 8. **Mai** link a `info.praticheflaiano.it`, mai nomi di concorrenti, mai urgenze finte (conti alla rovescia, "entro X giorni").

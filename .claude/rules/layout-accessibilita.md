@@ -9,7 +9,7 @@ paths:
 Si carica quando lavori su: pagine e componenti `.astro`, `.svelte`, `.tsx`, fogli CSS, frammenti HTML di `sito/src/fragments/`, `landing.css`.
 
 ## Accessibilità (regola di Antonio del 24/11/2026: tutte le pagine, nuove e vecchie)
-- Prima della PR, in `sito/`: `npm run axe -- /pagina1 /pagina2` (wcag2a, wcag2aa, best-practice, a 390 e 1366 px) = 0 errori sulle pagine toccate.
+- Prima della PR, in `sito/`: `npm run axe -- /pagina1 /pagina2` (WCAG 2.0-2.2 A/AA e best-practice, a 390 e 1366 px) = 0 errori sulle pagine toccate. Su una build: `SITO_BASE` verso un server della cartella `dist` (istruzioni in testa a `sito/scripts/controlli/axe.mjs`).
 - Testo piccolo con contrasto ≥4,5:1. Coppie verificate: bianco su viola `#5B3DF5`; bianco su rosa `#DB2E6B` (mai bianco su `#FF5C8A`); sottotitoli `#F1EEFF` su viola (mai `#DCD5FF`); `#14142B` sul verde WhatsApp `#25D366` (mai bianco); bianco su verde `#15803D`; grigio `#A3A3BD` su `#14142B`.
 - Colori di categoria in `sito/src/utils/categories.ts`: solo toni scuri (es. `#B81F56`, `#B03A0A`, `#0E7038`).
 - Link nei testi sempre sottolineati (il CSS lo fa per i link senza classe dentro `main` e `.lp`); link con una classe o fuori da p/li/td: aggiungi `text-decoration:underline`.

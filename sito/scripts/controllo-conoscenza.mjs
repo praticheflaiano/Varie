@@ -59,7 +59,12 @@ function globRe(g) {
     if (!m) return [s];
     return m[1].split(",").flatMap((alt) => esp(s.replace(m[0], alt)));
   };
-  return esp(g).map((x) => new RegExp("^" + x.replace(/[.+^$()|[\]\\]/g, "\\$&").replace(/\*\*\//g, "(?:.*/)?").replace(/\*\*/g, ".*").replace(/\*/g, "[^/]*").replace(/\?/g, "[^/]") + "$"));
+  // segnaposto per ** prima di convertire * e ?, altrimenti si riscrivono anche i gruppi già creati
+  return esp(g).map((x) => new RegExp("^" + x
+    .replace(/[.+^$()|[\]\\]/g, "\\$&")
+    .replace(/\*\*\//g, "\u0001").replace(/\*\*/g, "\u0002")
+    .replace(/\*/g, "[^/]*").replace(/\?/g, "[^/]")
+    .replace(/\u0001/g, "(?:.*/)?").replace(/\u0002/g, ".*") + "$"));
 }
 for (const f of walk(path.join(root, ".claude/rules")).filter((x) => x.endsWith(".md"))) {
   const txt = fs.readFileSync(f, "utf8");

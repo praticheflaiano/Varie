@@ -20,11 +20,15 @@ Ogni articolo appartiene a UNA categoria principale. La categoria determina la d
 | Detrazioni e Deduzioni | `detrazioni-deduzioni/` | Spese mediche, interessi mutuo, istruzione, familiari a carico | detrazioni, deduzioni, risparmio fiscale, spese |
 | Lavoro Domestico | `lavoro-domestico/` | Assunzione colf/badanti, contributi INPS, contratto, TFR | colf, badanti, lavoro domestico, contributi |
 
+Le 13 categorie sono ripetute anche nel codice (`sito/src/content.config.ts`, `sito/src/utils/categories.ts`, `INLINE_CTA` di `sito/scripts/sync-content.mjs`, `PAG_CATEGORIE` di `sito/src/data/pagamenti.ts`): una categoria nuova va aggiunta in tutti questi posti e qui.
+
 ## Tag
 
 I tag sono trasversali alle categorie e permettono di collegare articoli correlati.
 
-### Tag Tematici
+**Tag liberi (decisione del 28/11/2026)**: da 1 a 8 per articolo (limite dello schema in `sito/src/content.config.ts`), in minuscolo, scelti come le parole che la gente cerca. Non c'è una lista chiusa: gli elenchi qui sotto sono solo esempi di tag già usati spesso. Prima di inventare un tag nuovo, riusa quello già esistente con lo stesso significato (es. `pensione` e non `pensioni-inps`).
+
+### Tag Tematici (esempi)
 - `730` - Tutto cio che riguarda la dichiarazione dei redditi modello 730
 - `isee` - Articoli sull'ISEE e la DSU
 - `naspi` - Indennita di disoccupazione
@@ -38,7 +42,7 @@ I tag sono trasversali alle categorie e permettono di collegare articoli correla
 - `detrazioni` - Detrazioni e deduzioni fiscali
 - `colf-badanti` - Lavoro domestico
 
-### Tag Funzionali
+### Tag Funzionali (esempi)
 - `scadenza` - Articoli legati a una scadenza specifica
 - `guida` - Guide passo-passo
 - `novita` - Novita normative e legislative
@@ -48,19 +52,18 @@ I tag sono trasversali alle categorie e permettono di collegare articoli correla
 - `inps` - Pratiche che coinvolgono l'INPS
 - `agenzia-entrate` - Pratiche che coinvolgono l'Agenzia delle Entrate
 
-### Tag Audience
+### Tag Audience (esempi)
 - `dipendenti` - Per lavoratori dipendenti
 - `pensionati` - Per pensionati
 - `famiglie` - Per nuclei familiari con figli
 - `disoccupati` - Per chi ha perso il lavoro
 - `proprietari` - Per proprietari di immobili
 
-## Regole di Tagging
+## Uso dei tag
 
-1. Ogni articolo deve avere almeno 2 tag e massimo 6
-2. Almeno 1 tag tematico e 1 tag funzionale
-3. Il tag audience e opzionale ma consigliato
-4. Usare i tag per suggerire link interni: articoli con tag in comune sono candidati per il cross-linking
+- Le vecchie regole rigide (2-6 tag, almeno un tematico e un funzionale) sono tolte il 28/11/2026: valgono solo i limiti dello schema (1-8).
+- Il sito crea una pagina `/blog/tag/<tag>` per ogni tag; oggi tutte le pagine dei tag restano fuori dalla sitemap (`TAGS_IN_SITEMAP = false` in `sito/astro.config.mjs`) e quelle con meno di 3 articoli sono noindex.
+- Articoli con tag in comune sono candidati per i link interni.
 
 ## Cross-Linking
 
