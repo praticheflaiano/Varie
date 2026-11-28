@@ -1,3 +1,4 @@
+// Immagine social 1080x1350 da un JSON con Playwright (font in scripts/fonts): node scripts/social-img.js f.json
 const { chromium } = require('playwright');
 const fs = require('fs');
 const F = __dirname + '/fonts/node_modules/@fontsource/';

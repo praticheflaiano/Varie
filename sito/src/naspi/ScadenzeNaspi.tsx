@@ -1,3 +1,4 @@
+// Scadenze della domanda NASpI e decorrenza dalla data di cessazione: /naspi e /naspi/domanda.
 import React, { useMemo, useState } from 'react';
 import { CalendarClock, AlertTriangle, CheckCircle2, ArrowRight } from 'lucide-react';
 

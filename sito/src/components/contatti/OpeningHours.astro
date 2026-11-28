@@ -1,4 +1,5 @@
 ---
+// Orari di apertura e prossime chiusure (HOURS, CLOSURES di consts.ts) nella pagina /contatti.
 import { HOURS, CLOSURES } from "~/consts";
 const oggiBuild = new Date().toISOString().slice(0, 10);
 const prossime = CLOSURES.filter((c) => c.to >= oggiBuild);

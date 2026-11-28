@@ -1,3 +1,4 @@
+// Articoli della collezione: visibili per stato (ready/published), correlati, tag, percorso /blog/<slug>.
 import { getCollection, type CollectionEntry } from "astro:content";
 
 export type Article = CollectionEntry<"articles">;

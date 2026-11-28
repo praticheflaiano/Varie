@@ -1,3 +1,4 @@
+// Avvertenze del calcolatore NASpI con la data LAST_UPDATED di constants.ts (usato da NaspiCalculator).
 import React from 'react';
 import { AlertTriangle } from 'lucide-react';
 import { LAST_UPDATED, REFERENCE_YEAR } from './constants';
