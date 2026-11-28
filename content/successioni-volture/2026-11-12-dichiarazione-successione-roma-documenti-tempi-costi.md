@@ -1,9 +1,9 @@
 ---
 title: "Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti"
-seo_title: "Dichiarazione di successione: costi al CAF, imposte e tempi"
+seo_title: "Dichiarazione di successione al CAF: quanto costa e tempi"
 slug: "dichiarazione-successione-roma-documenti-tempi-costi"
 date: 2026-11-12
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "successioni-volture"
 tags: ["successione", "dichiarazione-di-successione", "imposta-di-successione", "voltura-catastale", "eredita", "agenzia-entrate", "successione-roma", "guida"]
 meta_description: "Quanto costa la successione a Roma: al nostro CAF 600 € tutto compreso, più imposte (ipotecaria, catastale, bollo). Tempi, documenti ed esempi di calcolo."
@@ -31,7 +31,7 @@ image_alt: "Dichiarazione di successione a Roma: documenti, tempi e imposte da p
 
 # Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 Quando muore una persona cara, oltre al dolore arrivano anche le pratiche. Una delle più importanti è la **dichiarazione di successione**: serve a comunicare all'Agenzia delle Entrate cosa lascia il defunto e a chi va. Si presenta **entro 12 mesi** dalla data del decesso, quasi sempre online.
 
@@ -57,7 +57,7 @@ In questa guida trovi, spiegato in modo semplice, quanto costa (il servizio e le
 
 ## Quanto costa fare la successione al CAF?
 
-Al Centro Pratiche Flaiano la dichiarazione di successione costa **600 euro tutto compreso**: dichiarazione, volture catastali e documenti per sbloccare i conti in banca. Le **imposte dello Stato sono a parte** e te le mostriamo prima della firma.
+Da noi la successione costa **600 € tutto compreso**: dichiarazione, volture catastali e documenti per sbloccare i conti in banca. Le **imposte dello Stato sono a parte** e te le mostriamo prima della firma.
 
 Il prezzo non cambia con il valore dell'eredità né con il numero degli eredi. Si paga un **acconto di 150 euro** alla consegna dei documenti e il saldo alla consegna della pratica. Solo per casi particolari, con molte proprietà, facciamo un preventivo scritto. I dettagli sono nella pagina [Successioni](/successioni).
 
@@ -248,7 +248,7 @@ Sappiamo che è un momento delicato. Ti spieghiamo con calma ogni passaggio, rac
 ## Domande frequenti
 
 **Quanto costa la successione al CAF?**
-Da noi 600 euro tutto compreso (dichiarazione, volture e documenti per la banca). Le imposte dello Stato sono a parte: per coniuge e figli l'imposta di successione è spesso zero; con una casa si pagano ipotecaria e catastale (2% e 1%, oppure 200 + 200 euro con la prima casa), più 120 euro di tasse e 85 euro di bollo.
+Da noi **600 € tutto compreso** (dichiarazione, volture e documenti per la banca). Le imposte dello Stato sono a parte: per coniuge e figli l'imposta di successione è spesso zero; con una casa si pagano ipotecaria e catastale (2% e 1%, oppure 200 + 200 euro con la prima casa), più 120 euro di tasse e 85 euro di bollo.
 
 **C'è un programma gratis per calcolare le imposte di successione?**
 Sì, il nostro calcolatore delle imposte di successione è gratuito: lo trovi più sopra in questa pagina. Calcola imposta di successione per ogni erede, ipotecaria, catastale, tasse e bollo.

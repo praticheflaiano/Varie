@@ -3,7 +3,7 @@ title: "ISEE corrente: quando conviene se hai perso il lavoro o guadagni meno"
 seo_title: "ISEE corrente: quanto dura, quando si può fare e se conviene"
 slug: "isee-corrente-quando-conviene-roma"
 date: 2026-11-10
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "lavoro", "bonus"]
 meta_description: "ISEE corrente: si chiede se hai perso il lavoro o il reddito è sceso di oltre il 25%. Quanto dura, documenti e quando conviene. Gratis al CAF a Roma Nord."
@@ -21,7 +21,7 @@ image_alt: "ISEE corrente: quando conviene e quanto dura"
 
 # ISEE corrente: quando conviene se hai perso il lavoro o guadagni meno
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 L'ISEE ordinario guarda ai **redditi di due anni prima**. Se nel frattempo hai **perso il lavoro**, ti hanno ridotto l'orario o il reddito della famiglia è sceso molto, quell'ISEE ti fa sembrare più ricco di quanto sei oggi. E rischi di perdere bonus o di prendere meno Assegno unico.
 
@@ -78,7 +78,7 @@ Non sempre però il guadagno c'è. Di solito **non conviene** quando:
 - l'ISEE ordinario è già sotto la soglia dell'aiuto che ti interessa: un valore più basso non cambia nulla;
 - l'aiuto che ti serve non dipende dall'ISEE, come la NASpI.
 
-Prima di presentarlo facciamo i conti e ti diciamo se ne vale la pena.
+Prima di presentarlo facciamo i conti e ti diciamo se ne vale la pena. Se invece ti chiedi quando non conviene fare l'ISEE ordinario, la risposta è nella guida ai [tipi di ISEE e quando non conviene farlo](/blog/tipi-di-isee-differenze-quale-serve).
 
 ### ISEE corrente nel 2027
 
@@ -108,6 +108,9 @@ In un solo appuntamento facciamo **ISEE ordinario e corrente gratis**, ti diciam
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
+
+**Quanto dura l'ISEE corrente?**
+6 mesi dalla presentazione se aggiorni solo i redditi; fino al 31 dicembre dello stesso anno se aggiorni il patrimonio. Se nel frattempo trovi lavoro, va aggiornato entro 2 mesi.
 
 **Cos'è l'ISEE corrente?**
 È un aggiornamento dell'ISEE ordinario con i redditi o il patrimonio più recenti. Si usa quando la situazione della famiglia è peggiorata rispetto a quella di due anni prima.
