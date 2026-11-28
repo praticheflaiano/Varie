@@ -111,15 +111,15 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 ### 730-redditi
 - /blog/dichiarazione-redditi-defunto-730-eredi-2026 — Dichiarazione dei redditi del defunto: 730 o Redditi, termini e rimborsi per gli eredi (agg. 2026-11-26)
 - /blog/falso-sito-agenzia-entrate-app-io-truffa-novembre-2026 — Falso sito dell'Agenzia delle Entrate e falso aggiornamento dell'app IO: la truffa di novembre 2026 e come difendersi (agg. 2026-11-28)
-- /blog/guida-730-2026-documenti-scadenze — Dichiarazione dei Redditi 730/2026: Guida Completa con Documenti e Scadenze (agg. 2026-11-26)
+- /blog/guida-730-2026-documenti-scadenze — Dichiarazione dei Redditi 730/2026: Guida Completa con Documenti e Scadenze (agg. 2026-11-28)
 - /blog/precompilata-2026-30-aprile-14-maggio — 730 Precompilato 2026: 30 aprile e 14 maggio (agg. 2026-04-28)
 - /blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari — Scadenze 30 novembre 2026: acconto IRPEF, TARI Roma, rottamazione e APE sociale (agg. 2026-11-26)
 
 ### assegno-unico
 - /blog/assegno-maternita-comune-2026-roma — Assegno di maternità dei Comuni 2026: chi può averlo, soglia ISEE, importo e come fare domanda a Roma (agg. 2026-11-27)
 - /blog/assegno-unico-2026-importi-tabella-isee — Assegno Unico 2026: tabella importi per fascia ISEE (agg. 2026-11-23)
-- /blog/assegno-unico-2027-rinnovo-isee-scadenze — Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non prendere il minimo (agg. 2026-11-26)
-- /blog/assegno-unico-dicembre-2026-quando-arriva-pagamento — Assegno Unico dicembre 2026: date di pagamento, prime domande e ISEE 2027 (agg. 2026-11-26)
+- /blog/assegno-unico-2027-rinnovo-isee-scadenze — Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non prendere il minimo (agg. 2026-11-28)
+- /blog/assegno-unico-dicembre-2026-quando-arriva-pagamento — Assegno Unico dicembre 2026: date di pagamento, prime domande e ISEE 2027 (agg. 2026-11-28)
 - /blog/bonus-figli-2027-aiuti-nascita-cosa-spetta — Bonus figli 2027: gli aiuti per chi ha un bambino, cosa c'è già e cosa arriva (agg. 2026-11-18)
 - /blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni — Bonus nuovi nati: 1.000 euro per ogni figlio, domanda entro 120 giorni (agg. 2026-11-26)
 - /blog/congedo-parentale-guida-mesi-80-per-cento-domanda — Congedo parentale: quanti mesi spettano, quanto è pagato e come si chiede (agg. 2026-11-24)
@@ -128,7 +128,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### bonus-fiscali
 - /blog/bollo-auto-2027-esenzione-80-kw-legge-209-2026 — Bollo auto 2027 gratis per un'auto a benzina o diesel fino a 80 kW: ora è legge. Chi non paga (agg. 2026-11-26)
-- /blog/bonus-asilo-nido-2026-3600-euro-domanda-inps — Bonus nido 2026: domanda entro il 31 dicembre, importi fino a 3.600 € e ricevute (agg. 2026-11-26)
+- /blog/bonus-asilo-nido-2026-3600-euro-domanda-inps — Bonus nido 2026: domanda entro il 31 dicembre, importi fino a 3.600 € e ricevute (agg. 2026-11-28)
 - /blog/bonus-dopo-diploma-2026-agevolazioni-neodiplomati — Bonus dopo il diploma 2026: 10 agevolazioni per neodiplomati a Roma (agg. 2026-04-30)
 - /blog/canone-rai-2027-esenzione-over-75-non-detenzione — Esenzione canone RAI 2027: over 75, dichiarazione di non detenzione, scadenze e costo (agg. 2026-11-26)
 - /blog/carta-acquisti-2026-80-euro-differenza-carta-dedicata-a-te — Carta Acquisti 2026: 80 euro ogni due mesi, chi la prende e differenza con Carta Dedicata a te e Carta di inclusione (agg. 2026-11-27)
@@ -138,21 +138,21 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### detrazioni-deduzioni
 - /blog/bonus-ristrutturazione-convivente-2026-detrazione — Bonus ristrutturazione 2026 per il convivente: quanto spetta e a quali condizioni (agg. 2026-11-26)
-- /blog/detrazioni-spese-mediche-730-2026-guida-completa — Detrazioni spese mediche 730/2026: cosa scaricare e come (agg. 2026-11-26)
+- /blog/detrazioni-spese-mediche-730-2026-guida-completa — Detrazioni spese mediche 730/2026: cosa scaricare e come (agg. 2026-11-28)
 - /blog/lavori-condominio-pagati-da-un-condomino-detrazione-50-principio-4-2026 — Lavori in condominio pagati da un solo condòmino: detrazione al 50% se è la tua abitazione principale (agg. 2026-11-28)
 - /blog/spese-detraibili-entro-31-dicembre-2026-730-2027 — Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027 (agg. 2026-11-24)
 
 ### imu-tributi-locali
 - /blog/definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026 — Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026 (agg. 2026-11-24)
 - /blog/imu-acconto-16-giugno-2026 — IMU Acconto 16 giugno 2026: chi paga, calcolo e F24 (agg. 2026-11-08)
-- /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-11-26)
+- /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-11-28)
 - /blog/rottamazione-quinquies-2026 — Rottamazione quinquies 2026: come funziona, rate, scadenze e decadenza (agg. 2026-11-26)
 - /blog/rottamazione-quinquies-rate-2027-scadenze — Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa succede se ne salti una (agg. 2026-11-27)
 - /blog/rottamazione-quinquies-terza-rata-30-novembre-2026 — Rottamazione quinquies: terza rata entro il 30 novembre 2026, cosa succede se non paghi (agg. 2026-11-27)
-- /blog/tari-roma-esenzione-bonus-sociale-riduzioni — TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno (agg. 2026-11-26)
+- /blog/tari-roma-esenzione-bonus-sociale-riduzioni — TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno (agg. 2026-11-28)
 
 ### invalidita-civile
-- /blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola — Bando INPS assegni di frequenza e contributi formativi 2026: per chi è e come si chiede (agg. 2026-11-24)
+- /blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola — Bando INPS assegni di frequenza e contributi formativi 2026: per chi è e come si chiede (agg. 2026-11-28)
 - /blog/contrassegno-disabili-cude-novita-10-anni-riforma — Contrassegno disabili CUDE: 10 anni, gratis e ZTL. Cosa cambia davvero (e cosa non è ancora legge) (agg. 2026-11-26)
 - /blog/esenzione-bollo-auto-disabili-lazio-requisiti-domanda — Esenzione bollo auto per disabili nel Lazio: chi ne ha diritto e come fare domanda (agg. 2026-11-26)
 - /blog/esenzione-ticket-invalidita-104-lazio-codici — Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentuali e come chiederla a Roma (agg. 2026-11-27)
@@ -162,13 +162,13 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/trasporto-disabili-roma-lista-attesa-2027-domanda — Trasporto disabili Roma: domanda per la lista d'attesa 2027 entro il 15 gennaio (agg. 2026-11-23)
 
 ### isee-dsu
-- /blog/assegno-di-inclusione-2027-isee-rinnovo — Assegno di inclusione 2027: rinnovo dell'ISEE, rinnovo senza mese di stop e prima rata al 50% (agg. 2026-11-26)
+- /blog/assegno-di-inclusione-2027-isee-rinnovo — Assegno di inclusione 2027: rinnovo dell'ISEE, rinnovo senza mese di stop e prima rata al 50% (agg. 2026-11-28)
 - /blog/bonus-bollette-2027-isee-luce-gas-acqua — Bonus bollette 2027: soglie ISEE, importi e cosa fare se il bonus sociale luce e gas non arriva (agg. 2026-11-27)
 - /blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla — Giacenza media ISEE 2027: cos'è, come si calcola e dove trovarla (agg. 2026-11-26)
 - /blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico — ISEE 2026 e DSU entro il 30 giugno per gli arretrati AUU (agg. 2026-04-29)
-- /blog/isee-2027-documenti-quando-rinnovare-roma — ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma (agg. 2026-11-26)
-- /blog/isee-corrente-quando-conviene-roma — ISEE corrente: quando conviene se hai perso il lavoro o guadagni meno (agg. 2026-11-26)
-- /blog/tipi-di-isee-differenze-quale-serve — Tipi di ISEE: ordinario, minorenni, università, sociosanitario, corrente. Quale ti serve (agg. 2026-11-26)
+- /blog/isee-2027-documenti-quando-rinnovare-roma — ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma (agg. 2026-11-28)
+- /blog/isee-corrente-quando-conviene-roma — ISEE corrente: quando conviene se hai perso il lavoro o guadagni meno (agg. 2026-11-28)
+- /blog/tipi-di-isee-differenze-quale-serve — Tipi di ISEE: ordinario, minorenni, università, sociosanitario, corrente. Quale ti serve (agg. 2026-11-28)
 
 ### iva
 - /blog/dichiarazione-iva-2026-scadenza-30-aprile — Dichiarazione IVA 2026: guida alla scadenza del 30 aprile (agg. 2026-04-13)
@@ -183,7 +183,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### naspi-disoccupazione
 - /blog/bonus-donne-2026-assunzione-disoccupate — Bonus Donne 2026: chi assume una disoccupata non paga i contributi (agg. 2026-11-26)
-- /blog/c2-storico-lazio-come-richiederlo-online — C2 storico online nel Lazio: come richiederlo sul Portale Lazio Lavoro o al Centro per l'impiego (agg. 2026-11-26)
+- /blog/c2-storico-lazio-come-richiederlo-online — C2 storico online nel Lazio: come richiederlo sul Portale Lazio Lavoro o al Centro per l'impiego (agg. 2026-11-28)
 - /blog/checklist-primi-7-giorni-perdita-lavoro-roma — Hai perso il lavoro? La checklist dei primi 7 giorni (agg. 2026-11-26)
 - /blog/dimissioni-giusta-causa-naspi — Dimissioni per giusta causa: quando sono ammesse, come darle, preavviso e NASpI (agg. 2026-11-27)
 - /blog/dimissioni-online-senza-spid-come-fare — Dimissioni online senza SPID: come darle tramite patronato, costi, preavviso e NASpI (agg. 2026-11-26)
@@ -191,7 +191,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/malattia-durante-naspi-sospensione-60-giorni — Malattia durante la NASpI: quando si sospende, la regola dei 60 giorni e quando riprende (agg. 2026-11-28)
 - /blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa — NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF (agg. 2026-11-24)
 - /blog/naspi-malattia-fine-rapporto-lavoro — In malattia l'ultimo giorno di lavoro: continuare la malattia o chiedere la NASpI? Il certificato di capacità lavorativa (agg. 2026-11-28)
-- /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma non imponibile NASpI 2026 (somma aggiuntiva): quando arriva, quanto è e arretrati (agg. 2026-11-26)
+- /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma non imponibile NASpI 2026 (somma aggiuntiva): quando arriva, quanto è e arretrati (agg. 2026-11-28)
 
 ### pensioni
 - /blog/ape-sociale-2026-ultima-scadenza-30-novembre — APE sociale 2026: ultima scadenza il 30 novembre per la domanda (agg. 2026-11-26)
@@ -204,7 +204,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/importo-aggiuntivo-tredicesima-non-arrivati-cosa-fare — Importo aggiuntivo di 154,94 € o tredicesima non arrivati o più bassi: perché succede e cosa fare (agg. 2026-11-28)
 - /blog/indebiti-inps-send-notifica-digitale-2027-messaggio-3801 — Indebiti INPS dal 2027 con SEND: le lettere di restituzione arrivano in digitale (messaggio 3801) (agg. 2026-11-26)
 - /blog/pensione-minima-2027-quanto-aumenta — Pensione minima 2027: importo, quanto aumenta con il 3,2% e l'aumento extra dell'1,3% (agg. 2026-11-26)
-- /blog/pensione-reversibilita-quanto-spetta-domanda — Pensione di reversibilità: quanto spetta, a chi e come fare domanda (agg. 2026-11-26)
+- /blog/pensione-reversibilita-quanto-spetta-domanda — Pensione di reversibilità: quanto spetta, a chi e come fare domanda (agg. 2026-11-28)
 - /blog/requisiti-pensione-2027-vecchiaia-anticipata — Requisiti pensione 2027: vecchiaia a 67 anni e 1 mese, anticipata e precoci (agg. 2026-11-26)
 - /blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce — Rivalutazione pensioni 2027: aumento del 3,2% da gennaio e nuove fasce in manovra (agg. 2026-11-26)
 
@@ -213,5 +213,5 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/red-icric-iclav-accas-ps-2026-guida — Modello RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli e cosa rischi se li salti (agg. 2026-11-26)
 
 ### successioni-volture
-- /blog/dichiarazione-successione-roma-documenti-tempi-costi — Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti (agg. 2026-11-26)
+- /blog/dichiarazione-successione-roma-documenti-tempi-costi — Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti (agg. 2026-11-28)
 - /blog/successione-solo-conto-corrente-esonero-banca — Successione con solo un conto corrente: serve la dichiarazione? Esonero, banca e imposte (agg. 2026-11-27)
