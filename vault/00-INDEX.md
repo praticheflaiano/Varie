@@ -36,7 +36,7 @@ Il vault non si legge più per primo: le regole arrivano da sole. Dove sta cosa:
 - **Procedure di servizi** (riferimento lungo): `vault/procedure/06-stima-pensione.md` con il registro `vault/riferimenti/stima-pensione-registro.md` (leggere per primo); `vault/procedure/07-report-persona.md`; `vault/procedure/03-redesign-frontend.md` (cambiare colori, font, componenti).
 - **Procedure spostate in skill** (file di 3-5 righe con il rimando): 01, 02, 04, 05, 06-post-social, 08.
 - **Riferimenti**: `vault/riferimenti/vercel-produzione/` (file di produzione e LEGGIMI), `vault/riferimenti/credenziali-deploy.md` (solo nomi delle variabili), `vault/riferimenti/strategia-social.md`, `vault/riferimenti/naspi-mappa-codici-importi.md` (codici UNILAV da riverificare).
-- **Lessons** (`vault/lessons/`): controllare l'inventario prima di creare; Vercel Blob letto dalla cache; user-agent bloccato da Cloudflare su GHL; artefatti senza download esterni; due agenti sullo stesso file; agente in timeout; licenze delle skill di terzi; Vercel rootDirectory e protezione SSO (solo `praticheflaiano-sito`); pacchetto di Claude Design.
+- **Lessons** (`vault/lessons/`): controllare l'inventario prima di creare; le regole per cartella si caricano solo con Read; Vercel Blob letto dalla cache; user-agent bloccato da Cloudflare su GHL; artefatti senza download esterni; due agenti sullo stesso file; agente in timeout; licenze delle skill di terzi; Vercel rootDirectory e protezione SSO (solo `praticheflaiano-sito`); pacchetto di Claude Design.
 - **Modello di lesson**: `vault/template/lesson-template.md`.
 - **Archivio** (`vault/archivio/`): file superati, da non usare (vedi il suo LEGGIMI).
 

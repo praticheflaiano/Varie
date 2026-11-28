@@ -41,7 +41,7 @@ Dentro `sito/` (sempre da lì: alcuni percorsi del sito sono relativi alla carte
 5. Deploy di produzione (progetto Vercel `info-praticheflaiano`), verifica online, IndexNow, Search Console: skill `pubblica-sito`.
 
 ## Per questo lavoro → guarda qui
-Le regole di `.claude/rules/` si caricano da sole quando apri un file che corrisponde ai loro `paths`: articoli, layout-accessibilita, naspi, calcolatori, ricerca-navigazione, seo-locale-prezzi, build-deploy, stima-pensione, report-persona, social, conoscenza.
+Le regole di `.claude/rules/` si caricano da sole quando apri un file che corrisponde ai loro `paths`: articoli, layout-accessibilita, naspi, calcolatori, ricerca-navigazione, seo-locale-prezzi, build-deploy, stima-pensione, report-persona, social, conoscenza. Si caricano solo se apri il file con lo strumento di lettura (Read/Edit), non con `cat`, `sed` o `grep` nella shell: per i file che cambi, leggili sempre così.
 
 | Lavoro | Dove |
 |---|---|

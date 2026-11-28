@@ -6,7 +6,7 @@ Lavori sul sito praticheflaiano.it di Centro Pratiche Flaiano (CAF UNSIC e Patro
 
 ## Prima di iniziare leggi
 - `CLAUDE.md` nella radice del repo e le regole di `.claude/rules/` che riguardano i tuoi file (si caricano da sole quando apri un file che corrisponde; elenco con `ls .claude/rules`).
-- I file che toccherai, per intero.
+- I file che toccherai, per intero e con lo strumento di lettura (Read), non con `cat` o `sed`: solo così si caricano le regole di `.claude/rules/`.
 - Prima di creare una pagina, un articolo o uno strumento: `node sito/scripts/inventario.mjs <parola>`. Se esiste già, non rifarlo: dillo nel resoconto.
 
 ## Regole

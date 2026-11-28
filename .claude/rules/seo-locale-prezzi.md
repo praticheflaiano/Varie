@@ -18,7 +18,9 @@ Si carica quando lavori su: pagine zona, pagine servizio, `/prezzi`, `/tesserame
 
 ## Prezzi (decisione del 28/11/2026)
 - Fonte unica: `sito/src/pages/prezzi.astro`, solo prezzi pubblicati e confermati da Antonio. Nei file di conoscenza nessun elenco di prezzi, solo il rimando a /prezzi.
-- Un prezzo cambia: cambialo in tutti i posti dove compare: `/prezzi`, la pagina servizio, il frammento HTML, `sito/src/data/dacasa.ts`, `INLINE_CTA` di `sito/scripts/sync-content.mjs`, `tag` di `LANDING` in `sito/src/consts.ts`, `offers` di `JsonLdService.astro`.
+- Un prezzo cambia: prima trovalo ovunque con `grep -rn "N €\|N euro" sito/src sito/scripts content` (N = prezzo vecchio, anche quello con la tessera), poi cambialo in tutti i posti. Posti tipici (prova del 28/11/2026 sull'Assegno Unico): `/prezzi` (voce, commento in testa, FAQ); pagina servizio (`title`, `description`, stringa `ld` della FAQPage, `offers` di `JsonLdService`); frammento HTML, compresi i risparmi scritti a mano ("Conviene: -4 €"); `sito/src/data/dacasa.ts`; `sito/src/data/bonus.json` (`prezzo_testo`); `INLINE_CTA` di `sito/scripts/sync-content.mjs`; `tag` di `LANDING` in `sito/src/consts.ts`; tag della home in `sito/src/pages/index.astro`; tabella di `sito/src/pages/tesseramento.astro`; calcolatori e articoli che citano il servizio.
+- Alcune pagine `.astro` cercano frasi del loro frammento alla lettera e fermano la build se non le trovano (es. `assegno-unico.astro`, `throw new Error`): se cambi quelle frasi nel frammento, cambiale anche nella pagina.
+- Nei titoli e nei tag "da N €" = il prezzo più basso (con la tessera), come oggi; il testo della pagina dice sempre anche il prezzo pieno. Se cambia solo il prezzo in ufficio, chiedi ad Antonio se cambia anche quello online.
 - Senza un prezzo pubblicato: "ti diciamo il costo prima" o preventivo su WhatsApp. Mai "gratis" se /prezzi non lo dice. Usa la formula esatta di /prezzi (es. successione "tutto compreso", mai "a partire da").
 - Tessera: si pubblicizza solo l'annuale (`TESSERAMENTO` in `sito/src/consts.ts`); la semestrale no (decisione 19/11/2026). La tessera dà sconti su alcune pratiche, non rende tutto gratis.
 

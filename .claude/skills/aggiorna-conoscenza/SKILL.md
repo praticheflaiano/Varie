@@ -50,5 +50,8 @@ node sito/scripts/controllo-conoscenza.mjs  # percorsi citati inesistenti, CLAUD
 `npm run build` rigenera già inventario e mappa e mostra gli avvisi del controllo, ma il controllo va lanciato a mano prima della PR finché non dice "tutto a posto".
 Poi, se è cambiato qualcosa che interessa le sessioni di claude.ai (decisioni, stato, prezzi): aggiorna il documento del progetto corrispondente e, per i fatti su Antonio, la memoria.
 
+## Dopo un cambio grosso della struttura (prova a freddo)
+Lancia un agente piccolo (modello economico) che conosce solo il repo, in sola lettura, con 2-3 compiti veri (es. cambiare un prezzo, aggiungere una FAQ a un articolo, pubblicare). Chiedigli: file letti, regole di `.claude/rules/` comparse da sole, cosa era poco chiaro o contraddittorio. Correggi i buchi trovati. Prima prova: 28/11/2026 (`vault/lessons/2026-11-regole-si-caricano-solo-con-read.md`).
+
 ## Manutenzione che ricorre
 Non tenerla a memoria: sta in `docs/aggiornamenti-programmati.md` (sezione "Ogni mese" e righe per data). Chi fa un aggiornamento toglie la riga fatta o sposta la data al giro dopo.
