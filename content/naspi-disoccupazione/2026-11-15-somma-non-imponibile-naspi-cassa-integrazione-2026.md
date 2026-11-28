@@ -3,7 +3,7 @@ title: "Somma non imponibile NASpI 2026 (somma aggiuntiva): quando arriva, quant
 seo_title: "Somma non imponibile NASpI 2026 (somma aggiuntiva): quando arriva"
 slug: "somma-non-imponibile-naspi-cassa-integrazione-2026"
 date: 2026-11-15
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "naspi-disoccupazione"
 tags: ["disoccupazione", "inps", "bonus", "novita", "lavoro"]
 meta_description: "Somma non imponibile (somma aggiuntiva) NASpI: l'INPS la paga da novembre 2026 con gli arretrati da gennaio, il 7,1%, 5,3% o 4,8%. Controllo a Roma."
@@ -22,11 +22,11 @@ image_alt: "Somma non imponibile su NASpI e cassa integrazione dal novembre 2026
 
 # Somma non imponibile NASpI 2026 (somma aggiuntiva): quando arriva, quanto è e arretrati
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 Se nel 2026 hai preso la **NASpI**, la **disoccupazione agricola** o la **cassa integrazione** pagata dall'INPS, da **novembre 2026** puoi ricevere una **somma in più, senza tasse**. Si chiama "**somma non imponibile**", ma molti la cercano come **somma aggiuntiva NASpI** o "bonus NASpI di novembre": è la stessa cosa.
 
-L'INPS ha spiegato come la paga con il **messaggio n. 3649 del 10 novembre 2026**. Qui trovi le risposte alle domande che ci fate più spesso allo sportello di Roma.
+**Somma non imponibile NASpI: quando arriva?** L'INPS la paga in automatico **da novembre 2026**, con gli **arretrati dal 1° gennaio 2026**: è il **7,1%, 5,3% o 4,8%** di quanto hai ricevuto, con reddito fino a 20.000 euro (messaggio INPS n. 3649 del 10 novembre 2026).
 
 ## In breve
 

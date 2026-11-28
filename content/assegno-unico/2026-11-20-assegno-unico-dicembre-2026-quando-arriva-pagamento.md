@@ -3,7 +3,7 @@ title: "Assegno Unico dicembre 2026: date di pagamento, prime domande e ISEE 202
 seo_title: "Assegno Unico dicembre 2026: pagamento il 16 e 17 dicembre"
 slug: "assegno-unico-dicembre-2026-quando-arriva-pagamento"
 date: 2026-11-20
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "assegno-unico"
 tags: ["assegno-unico", "inps", "famiglie", "scadenza", "isee"]
 meta_description: "Assegno Unico dicembre 2026: le date di pagamento INPS sono il 16 e 17 dicembre. Prime domande e conguagli a fine mese. ISEE 2027 gratis a Roma."
@@ -22,9 +22,9 @@ image_alt: "Assegno Unico dicembre 2026: pagamento il 16 e 17 dicembre"
 
 # Assegno Unico dicembre 2026: date di pagamento, prime domande e ISEE 2027
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
-L'**Assegno Unico di dicembre 2026** viene pagato dall'INPS **mercoledì 16 e giovedì 17 dicembre 2026**, prima di Natale. Sono le date del calendario ufficiale dei pagamenti 2026 ([messaggio INPS n. 3931 del 24 dicembre 2025](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15121/Allegati/16503_Messaggio-numero-3931-del-24-12-2025.pdf)). Il giorno preciso dell'accredito sul conto dipende dalla tua banca o da Poste.
+**Quando arriva l'Assegno Unico di dicembre 2026?** L'INPS lo paga **mercoledì 16 e giovedì 17 dicembre 2026** a chi lo prende già senza cambiamenti; prima domanda e conguagli arrivano di norma nell'ultima settimana di dicembre ([messaggio INPS n. 3931 del 24 dicembre 2025](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15121/Allegati/16503_Messaggio-numero-3931-del-24-12-2025.pdf)). Il giorno preciso dell'accredito sul conto dipende dalla tua banca o da Poste.
 
 ## In breve
 
