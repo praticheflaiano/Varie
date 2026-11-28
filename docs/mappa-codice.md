@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-11-28. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-221 file, 3 senza descrizione.
+224 file, 3 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -182,7 +182,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/pagamenti-inps.astro` — Pagina fissa "Pagamenti INPS": l'URL resta /pagamenti-inps, cambia solo il mese.
 - `sito/src/pages/pensioni.astro` — Pagina servizio patronato pensioni (ServiceLanding).
 - `sito/src/pages/prenota.astro` — Pagina /prenota: scelta tra ufficio, videochiamata e richiesta online, poi link ai servizi.
-- `sito/src/pages/prezzi.astro` — /prezzi - Prezzi delle pratiche (27/11/2026).
+- `sito/src/pages/prezzi.astro` — /prezzi - Prezzi delle pratiche (27/11/2026, aggiornato il 28/11/2026).
 - `sito/src/pages/privacy.astro` — Privacy policy (testo legale).
 - `sito/src/pages/quale-isee.astro` — Strumento interattivo "Quale ISEE ti serve": domande a scelta, risultato con tipo di ISEE, spiegazione, documenti e contatti.
 - `sito/src/pages/raccomandata-send.astro` — Pagina servizio ritiro raccomandate SEND (ServiceLanding).
@@ -295,9 +295,14 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/scripts/genera-og-card.py` — Genera le immagini OG 1200x630 degli articoli con lo stesso stile delle schede già pubblicate (fondo viola o blu notte, etichetta categoria verde lime, badge rosa del tipo, titolo bianco).
 - `sito/scripts/generate-og-via-openrouter.py` — Genera immagini OG (Open Graph) per gli articoli del blog via OpenRouter + Google Gemini 2.5 Flash Image (Nano Banana).
 - `sito/scripts/generate-team-hero.py` — Genera l'illustrazione editoriale del team CAF Centro Pratiche Flaiano per la sezione hero della home (4 persone in ufficio).
-- `sito/scripts/inventario.mjs` — Inventario del sito: tutte le pagine (sito/src/pages), i calcolatori (src/data/calcolatori.ts) e gli articoli del blog (content/<categoria>/*.md) con titolo e data di aggiornamento.
+- `sito/scripts/inventario.mjs` — Inventario del sito: tutte le pagine (sito/src/pages), i calcolatori (src/data/calcolatori.ts) e gli articoli online del blog (content/<categoria>/*.md con status published o ready) con titolo e data di aggiornamento.
 - `sito/scripts/mappa-codice.mjs` — Mappa del codice: una riga "percorso — scopo" per ogni file di sito/src, sito/api, sito/scripts e scripts/, raggruppata per cartella.
 - `sito/scripts/sync-content.mjs` — Mirror dei contenuti markdown da ../content -> .content-mirror
+
+## sito/scripts/controlli/
+- `sito/scripts/controlli/_comune.mjs` — Parti comuni degli script di controllo `axe.mjs` e `larghezza.mjs`: Playwright del sistema, indirizzo di base, elenco delle pagine.
+- `sito/scripts/controlli/axe.mjs` — Controllo di accessibilità con axe-core sulle pagine indicate, a 390 e 1366 px di larghezza.
+- `sito/scripts/controlli/larghezza.mjs` — Misura della larghezza del contenuto e dello scorrimento orizzontale delle pagine indicate, a 390, 1366 e 1920 px.
 
 ## scripts/
 - `scripts/factcheck-via-openrouter.py` — Fact-check fallback via OpenRouter / DeepSeek V4 Pro.

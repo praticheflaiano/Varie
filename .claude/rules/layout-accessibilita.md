@@ -1,0 +1,37 @@
+---
+paths:
+  - "sito/src/**/*.{astro,svelte,tsx,css}"
+  - "sito/src/fragments/*.html"
+  - "sito/public/landing.css"
+---
+# Impaginazione e accessibilità
+
+Si carica quando lavori su: pagine e componenti `.astro`, `.svelte`, `.tsx`, fogli CSS, frammenti HTML di `sito/src/fragments/`, `landing.css`.
+
+## Accessibilità (regola di Antonio del 24/11/2026: tutte le pagine, nuove e vecchie)
+- Prima della PR, in `sito/`: `npm run axe -- /pagina1 /pagina2` (wcag2a, wcag2aa, best-practice, a 390 e 1366 px) = 0 errori sulle pagine toccate.
+- Testo piccolo con contrasto ≥4,5:1. Coppie verificate: bianco su viola `#5B3DF5`; bianco su rosa `#DB2E6B` (mai bianco su `#FF5C8A`); sottotitoli `#F1EEFF` su viola (mai `#DCD5FF`); `#14142B` sul verde WhatsApp `#25D366` (mai bianco); bianco su verde `#15803D`; grigio `#A3A3BD` su `#14142B`.
+- Colori di categoria in `sito/src/utils/categories.ts`: solo toni scuri (es. `#B81F56`, `#B03A0A`, `#0E7038`).
+- Link nei testi sempre sottolineati (il CSS lo fa per i link senza classe dentro `main` e `.lp`); link con una classe o fuori da p/li/td: aggiungi `text-decoration:underline`.
+- Titoli in ordine: dopo l'h1 un h2, mai salti a h3/h4. Card articolo e titoli del piè di pagina sono h2. `ArticleCard` variante `compact` usa h3: non metterla in una pagina senza un h2 prima.
+- Link e pulsanti alti almeno 24 px (link di solo testo isolati: `display:inline-block;padding:4px 0`).
+- Stesso testo di link = stesso indirizzo; se no, cambia il testo o aggiungi un `aria-label` che inizia con il testo visibile (es. "Pensioni: il servizio" / "Pensioni: articoli del blog"). Mai testi generici come "la nostra pagina".
+- Ogni input, select e textarea ha `<label>` o `aria-label`.
+- FAQ fuori dagli articoli: `sito/src/components/ui/FaqList.astro` (`<details>`, risposta sempre nell'HTML, niente JavaScript). Non usare `Accordion.svelte` (non importato da nessuno). Mai componenti che scrivono la risposta solo all'apertura.
+
+## Pulsanti grandi
+- Calcolatori, PDF e Prenota nelle pagine `.astro`: pulsante `cta-tool` (stesso HTML che genera `remark-cta.mjs`). Nei frammenti HTML: classe `pdf-btn` di `landing.css` (esempio: frammento ISEE).
+
+## Schermi larghi (dal 27/11/2026)
+- Ogni pagina nuova usa uno schema esistente: `.ps` + `PageAside.astro` (articoli, calcolatori con `ToolGuideLayout`, guide NASpI); `.cl` di `sito/src/styles/calcolatori-larghi.css` (6 calcolatori con impaginazione propria); `.pl`, `.pl-main`, `.pl-head` (oggi `/faq`, `/prezzi`, `/stima-pensione`).
+- Regole nella sezione "SCHERMI LARGHI" in fondo a `sito/src/styles/global.css`; variabili `--ps-*` in cima (scaglioni 1200, 1320 da 1440, 1440 da 1680). Testo a 79-81 caratteri per riga.
+- Controllo a 1920 px: `npm run larghezza -- /pagina` in `sito/` (contenuto ~1360 px).
+- `PageAside` ha `data-pagefind-ignore`; dove c'è, da 1200 px il pulsante WhatsApp flottante è nascosto.
+
+## Trappole
+- `sito/public/landing.css` è servito così com'è (classi `c0…c87`, niente Tailwind): cambiare una classe cambia tutti i frammenti e `ServiceLanding`.
+- I testi dei frammenti `730.html`, `isee.html`, `assegno-unico.html` sono cercati alla lettera dalle pagine `.astro`: cambiare una frase o una classe ferma la build (`throw`). In `naspi.html` non togliere `<!--STRUMENTO-->` (lo strumento finirebbe in fondo senza errori).
+- React compila solo i file con `/naspi/` nel percorso: un `.tsx` altrove non viene reso.
+- `ToolGuideLayout` non avvolge lo slot `tool` in `.nz`, `NaspiGuideLayout` sì.
+- Copertina social automatica di una pagina: `public/og/p-<percorso>.jpg`, cercata da `BaseLayout` con un percorso relativo (build sempre da `sito/`).
+- Barra fissa personalizzata su telefono: prop `mobileBar` di `BaseLayout`.

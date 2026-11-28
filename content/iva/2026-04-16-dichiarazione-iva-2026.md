@@ -3,7 +3,7 @@ title: "Dichiarazione IVA 2026: guida alla scadenza del 30 aprile"
 seo_title: "Dichiarazione IVA 2026: scadenza del 30 aprile"
 slug: "dichiarazione-iva-2026-scadenza-30-aprile"
 date: 2026-04-16
-last_updated: 2026-04-13
+last_updated: 2026-04-16
 category: "iva"
 tags: ["iva", "scadenza", "agenzia-entrate", "guida", "partita-iva"]
 meta_description: "Dichiarazione IVA 2026: scadenza 30 aprile, chi deve presentarla, novita modello e sanzioni. CAF UNSIC Roma - guida completa e assistenza."
@@ -214,7 +214,7 @@ fact_check_status: "PUBBLICABILE CON CORREZIONI - correzioni applicate"
 
 # Dichiarazione IVA 2026: guida alla scadenza del 30 aprile
 
-**Ultimo aggiornamento: 13 aprile 2026**
+**Ultimo aggiornamento: 16 aprile 2026**
 
 **Nota (13 novembre 2026):** la scadenza del 30 aprile 2026 per la dichiarazione annuale IVA è passata. Se non hai ancora presentato la dichiarazione, [contattaci](/richiesta): verifichiamo con te come regolarizzare.
 
@@ -343,8 +343,8 @@ No. I contribuenti che adottano il regime forfettario sono esonerati dalla dichi
 Si. Se nel corso del 2025 sono state effettuate operazioni rilevanti ai fini IVA prima della chiusura, la dichiarazione annuale deve essere presentata.
 
 **Articoli correlati:**
-- [Dichiarazione dei Redditi 730/2026: guida completa con documenti e scadenze](/content/730-redditi/2026-04-13-guida-730-2026.md)
-- [Rottamazione Quinquies 2026: come aderire entro il 30 aprile](/content/imu-tributi-locali/2026-04-14-rottamazione-quinquies-2026.md)
+- [Dichiarazione dei Redditi 730/2026: guida completa con documenti e scadenze](/blog/guida-730-2026-documenti-scadenze)
+- [Rottamazione Quinquies 2026: come aderire entro il 30 aprile](/blog/rottamazione-quinquies-2026)
 
 ---
 

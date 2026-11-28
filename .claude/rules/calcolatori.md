@@ -1,0 +1,32 @@
+---
+paths:
+  - "sito/src/pages/calcolo-*.astro"
+  - "sito/src/pages/{anticipo-naspi,assegno-vedovanza,quale-isee,calcolatori}.astro"
+  - "sito/src/lib/*.ts"
+  - "sito/src/data/{calcolatori.ts,bonus.json}"
+  - "sito/src/scripts/bonus-engine.js"
+  - "sito/src/components/tools/**"
+  - "sito/src/components/ui/SuccessioniCalc.astro"
+  - "sito/src/layouts/ToolGuideLayout.astro"
+  - "sito/src/styles/calcolatori-larghi.css"
+  - "sito/src/naspi/calculations.ts"
+  - "sito/public/data/*.json"
+---
+# Calcolatori
+
+Si carica quando lavori su: pagine `/calcolo-*`, `/assegno-vedovanza`, `/quale-isee`, `/calcolatori`, logica in `sito/src/lib/*.ts`, `ToolGuideLayout.astro`, dati dei calcolatori.
+
+- Regola di Antonio (26/11/2026): le pagine con un calcolatore sono impaginate come articoli con `sito/src/layouts/ToolGuideLayout.astro` (slot `intro` = "In breve", `tool` = calcolatore, testo nello slot predefinito, poi `after` e `head`; props in testa al file). Esempi: `/calcolo-tfr-colf-badanti`, `/calcolo-costo-colf-badante`.
+- I 6 calcolatori con impaginazione propria (`/calcolo-assegno-unico`, `/calcolo-bollo-auto`, `/calcolo-congedo-parentale`, `/calcolo-imposte-successione`, `/calcolo-maternita-congedi`, `/assegno-vedovanza`) usano `.cl` di `sito/src/styles/calcolatori-larghi.css`, `PageAside` e `AltriCalcolatori` messi a mano.
+- Calcolatore nuovo, in questo ordine:
+  1. voce in `sito/src/data/calcolatori.ts` (elenco unico per `/calcolatori`, home e `AltriCalcolatori`);
+  2. `<AltriCalcolatori current="/url" />` nella pagina, se non usa `ToolGuideLayout` (che lo mette già);
+  3. voce in `sito/src/data/ricerca-sinonimi.ts`, prima della voce generica /calcolatori che resta in fondo;
+  4. indirizzo fuori da `/calcolo-*`: aggiungilo alla regex `TOOL` di `sito/src/lib/remark-cta.mjs`, altrimenti negli articoli resta un link (oggi esclusi `/quale-isee`, `/stima-pensione`, `/calcolatori`);
+  5. `node sito/scripts/inventario.mjs`.
+- Fonti e punti interpretativi in testa a ogni file di `sito/src/lib/`. Soglie annuali con la data di aggiornamento (es. `ADI` e `ADI_AGGIORNATO` in `sito/src/lib/adi.ts`): ogni gennaio controlla legge di bilancio e messaggio INPS; la riga sta in `docs/aggiornamenti-programmati.md`.
+- Nessuna soglia, importo o coefficiente senza fonte ufficiale: zero invenzioni vale anche per i calcoli.
+- Importi digitati: `type="text" inputMode="decimal"` letti con la virgola italiana (NASpI: `parseItNumber`).
+- I singoli calcolatori non vanno nel piè di pagina.
+- `/quale-isee` legge `sito/src/data/bonus.json` con `sito/src/scripts/bonus-engine.js` (stato e scadenza delle misure: controllo mensile); `/calcolo-assegno-unico` legge `sito/public/data/auu-2026.json`.
+- `SuccessioniCalc.astro` sta in `components/ui/`, non in `components/tools/`.

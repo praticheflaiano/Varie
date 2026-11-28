@@ -3,7 +3,7 @@ title: "Assegno Unico 2026: tabella importi per fascia ISEE"
 slug: "assegno-unico-2026-importi-tabella-isee"
 seo_title: "Tabella Assegno Unico 2026: da 58,30 a 203,80 € per figlio"
 date: 2026-04-29
-last_updated: 2026-11-23
+last_updated: 2026-11-28
 category: "assegno-unico"
 tags: ["assegno-unico", "guida", "famiglie", "inps", "isee", "disabilita"]
 meta_description: "Assegno unico 2026: da 58,30 a 203,80 € al mese per figlio minorenne in base all'ISEE, maggiorazioni e disabilità. Ti aiutiamo a Vigne Nuove, Roma."
@@ -25,7 +25,7 @@ image_alt: "Illustrazione editoriale: pattern bar-chart astratto in toni di blu 
 
 # Assegno Unico 2026: tabella importi per fascia ISEE, maggiorazioni e disabilita
 
-**Ultimo aggiornamento: 23 novembre 2026** (importi verificati sull'Allegato 1 della circolare INPS n. 7/2026)
+**Ultimo aggiornamento: 28 novembre 2026** (importi verificati sull'Allegato 1 della circolare INPS n. 7/2026)
 
 **Nota (13 novembre 2026):** la scadenza del 30 giugno 2026 per avere gli arretrati da marzo è passata. Per il rinnovo dell'ISEE e le date del 2027 leggi la [guida all'Assegno unico 2027](/blog/assegno-unico-2027-rinnovo-isee-scadenze).
 
@@ -138,7 +138,7 @@ I genitori **separati o divorziati** percepiscono l'AUU **al 50%** ciascuno (def
 
 ## Come si presenta la domanda
 
-La domanda si presenta **una sola volta** sul portale INPS (con SPID, CIE o CNS) o tramite **Patronato** (gratuito) come quello del Centro Pratiche Flaiano.
+La domanda si presenta **una sola volta** sul portale INPS (con SPID, CIE o CNS) o tramite **Patronato** come quello del Centro Pratiche Flaiano: con noi costa **15 € in ufficio** (**10 €** con la tessera), **19 € online** (**15 €** con la tessera).
 
 Documenti necessari:
 
@@ -170,7 +170,7 @@ L'ISEE corrente vale **6 mesi** (o fino a fine anno se richiesto dopo il 1° gen
 
 Operiamo a **Roma**, zona **Vigne Nuove** (Municipio III Montesacro), come **CAF UNSIC** e **Patronato ENASC** autorizzato. Serviamo famiglie da **Tufello, Conca d'Oro, Bufalotta, Porta di Roma** e tutto il **Municipio III**.
 
-La domanda di Assegno Unico con noi costa **15 € in ufficio** (**10 €** con la tessera); l'**ISEE** che serve per l'assegno è **gratuito**. I nostri operatori si occupano di:
+La domanda di Assegno Unico con noi costa **15 € in ufficio** (**10 €** con la tessera), **19 € online** (**15 €** con la tessera); l'**ISEE** che serve per l'assegno è **gratuito**. I nostri operatori si occupano di:
 
 - Calcolare correttamente l'**ISEE 2026** prima della domanda AUU
 - Verificare le **maggiorazioni applicabili** (entrambi genitori lavoratori, madre under 21, disabilita)
@@ -218,7 +218,7 @@ Di default si applica la **ripartizione 50/50** automatica tra i due genitori. S
 
 ### Devo essere socio del CAF/Patronato per fare la domanda?
 
-**No.** Le pratiche di Patronato sono **gratuite per legge** per tutti, soci e non soci.
+**No.** La tessera non è obbligatoria. La domanda di Assegno Unico con noi costa **15 €** in ufficio e **19 €** online per tutti; con la tessera costa meno: **10 €** in ufficio, **15 €** online. L'ISEE è gratis per tutti.
 
 ## Articoli correlati
 

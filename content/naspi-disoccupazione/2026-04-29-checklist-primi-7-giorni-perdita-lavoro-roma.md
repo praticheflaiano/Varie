@@ -3,7 +3,7 @@ title: "Hai perso il lavoro? La checklist dei primi 7 giorni"
 seo_title: "Hai perso il lavoro? Cosa fare nei primi 7 giorni"
 slug: "checklist-primi-7-giorni-perdita-lavoro-roma"
 date: 2026-04-29
-last_updated: 2026-11-26
+last_updated: 2026-11-28
 category: "naspi-disoccupazione"
 tags: ["naspi", "guida", "patronato", "lavoro", "isee", "famiglie"]
 meta_description: "Hai perso il lavoro a Roma? Cosa fare nei primi 7 giorni: NASpI, ISEE corrente, AUU, SIISL. La checklist del Patronato ENASC a Vigne Nuove."
@@ -25,7 +25,7 @@ image_alt: "Illustrazione editoriale: checklist astratta con primi due check com
 
 # Hai perso il lavoro? La checklist dei primi 7 giorni - dal Patronato del Centro Pratiche Flaiano
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 28 novembre 2026**
 
 **SCADENZE CRITICHE: 68 giorni per la domanda NASpI, 15 giorni per la firma del PAD su SIISL, 30 giugno per la DSU 2026 (arretrati AUU).**
 
@@ -78,7 +78,7 @@ Per il dettaglio tecnico delle 13 settimane e il calcolo importo, usa il nostro 
 
 ## Giorno 4 - Prenota appuntamento al Patronato
 
-Il Patronato e gratuito per tutti per legge (Legge 152/2001) e ti segue per:
+Il Patronato ti segue per:
 
 - Verifica del **codice cessazione** UNILAV
 - Calcolo delle **settimane di contributi** ammissibili
@@ -88,7 +88,7 @@ Il Patronato e gratuito per tutti per legge (Legge 152/2001) e ti segue per:
 - Domanda **DIS-COLL** se eri co.co.co.
 - Iscrizione e firma **PAD su SIISL** (entro 15 giorni dall'accoglimento NASpI)
 
-Al **Centro Pratiche Flaiano** prendi un appuntamento dalla pagina [prenota](/prenota) o chiamaci al 06 9784 5429. La domanda NASpI è **gratis**.
+Al **Centro Pratiche Flaiano** prendi un appuntamento dalla pagina [prenota](/prenota) o chiamaci al 06 9784 5429. La domanda NASpI e l'anticipo NASpI sono **gratis**; il SIISL, se vuoi che lo compiliamo noi in ufficio, costa 25 € (20 € con la tessera).
 
 ## Giorni 5-6 - Aggiorna ISEE e ricalibra Assegno Unico
 
@@ -101,7 +101,7 @@ Quando il reddito cala bruscamente (perdita lavoro, cassa integrazione, fine con
 
 L'ISEE ordinario fotografa i redditi di **2 anni fa** (per il 2026: redditi 2024). Se nel 2024 lavoravi ma nel 2026 no, il tuo ISEE ordinario e fittiziamente alto. L'**ISEE corrente** ricalcola sui 12 mesi reali e spesso ti fa scattare in fasce piu favorevoli.
 
-> **Bonus**: la **prima presentazione annuale dell'ISEE al CAF** (anche corrente) e **gratuita** per il cittadino - lo paga l'INPS al CAF tramite la convenzione nazionale (D.M. 7 maggio 1999 n. 164).
+> **Bonus**: da noi l'**ISEE è gratis**, anche l'ISEE corrente - lo paga l'INPS al CAF tramite la convenzione nazionale (D.M. 7 maggio 1999 n. 164).
 
 ## Giorno 7 - Iscriviti a SIISL e firma il PAD
 
@@ -127,15 +127,15 @@ Il Patronato del Centro Pratiche Flaiano puo seguirti anche per questo passaggio
 ## Cosa fa il Patronato del Centro Pratiche Flaiano
 
 - [ ] Domanda NASpI all'INPS (gratuita)
-- [ ] Domanda DIS-COLL per ex collaboratori coordinati (gratuita)
+- [ ] Domanda DIS-COLL per ex collaboratori coordinati (costo detto prima di iniziare)
 - [ ] Domanda anticipo NASpI per avvio attivita autonoma (gratuita)
 - [ ] Verifica codice cessazione UNILAV e contestazione se errato
-- [ ] Iscrizione e firma PAD su SIISL (gratuita)
+- [ ] Iscrizione e firma PAD su SIISL: da solo con SPID o CIE è gratis; se la facciamo noi in ufficio 25 € (20 € con la tessera)
 - [ ] Assistenza per **ricorsi** in caso di rigetto NASpI
 
 ## Cosa fa il CAF del Centro Pratiche Flaiano
 
-- [ ] **ISEE corrente** per ricalibrare AUU e bonus (prima presentazione gratuita)
+- [ ] **ISEE corrente** per ricalibrare AUU e bonus (gratis)
 - [ ] **730/2026** con effetto del periodo NASpI sulla dichiarazione (la NASpI fa reddito IRPEF)
 - [ ] **Bonus Asilo Nido** ricalcolato su ISEE corrente (vedi [guida bonus 2026](/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps))
 - [ ] **Detrazioni e deduzioni** per chi ha figli a carico
@@ -180,7 +180,7 @@ Se vivi a **Roma Nord**, il Centro Pratiche Flaiano è **Patronato ENASC** e **C
 
 ### Faccio meglio a fare la domanda da solo o con il Patronato?
 
-Il Patronato e **gratuito per legge**. Per chi non ha mai fatto domanda NASpI, ne ha mai gestito SIISL, o ha situazioni complesse (codici cessazione ambigui, dimissioni in periodo protetto, contributi figurativi, lavoro autonomo parallelo) il Patronato evita errori che possono portare al rigetto della domanda o alla decadenza per problemi SIISL. Per chi vuole calcolare gli importi prima di andare al Patronato, c'e il [calcolatore NASpI](/calcolo-naspi).
+La domanda NASpI con il Patronato è **gratuita**. Per chi non ha mai fatto domanda NASpI, ne ha mai gestito SIISL, o ha situazioni complesse (codici cessazione ambigui, dimissioni in periodo protetto, contributi figurativi, lavoro autonomo parallelo) il Patronato evita errori che possono portare al rigetto della domanda o alla decadenza per problemi SIISL. Per chi vuole calcolare gli importi prima di andare al Patronato, c'e il [calcolatore NASpI](/calcolo-naspi).
 
 ## Articoli correlati
 

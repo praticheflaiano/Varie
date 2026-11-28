@@ -1,0 +1,68 @@
+---
+paths:
+  - "content/**/*.md"
+  - "sito/src/lib/*.mjs"
+  - "sito/scripts/sync-content.mjs"
+  - "sito/src/content.config.ts"
+  - "sito/src/layouts/ArticleLayout.astro"
+  - "sito/src/utils/{articles,categories}.ts"
+  - "sito/src/pages/blog/**"
+---
+# Articoli del blog
+
+Si carica quando lavori su: articoli e modelli in `content/`, `sync-content.mjs`, plugin markdown di `sito/src/lib/`, `ArticleLayout.astro`, pagine `/blog`.
+
+Procedura completa: skill `scrivi-articolo`. Riferimento lungo: `docs/regole-contenuto.md` (sezioni 4-bis e 4-ter).
+Modello da copiare: `content/naspi-disoccupazione/2026-11-26-dimissioni-online-senza-spid-come-fare.md`; modelli vuoti in `content/_templates/`.
+
+## Prima di scrivere
+- `node sito/scripts/inventario.mjs <parola>`: se il tema c'è già (articolo o pagina) aggiorna quello invece di crearne uno nuovo. Un articolo per intenzione di ricerca.
+- Parti dalle query di Search Console del tema (skill `domande-persone`).
+- Fonti (decisione 28/11/2026): un dato si pubblica solo con una fonte primaria ufficiale (Gazzetta Ufficiale, norme, circolari e messaggi INPS, provvedimenti e risoluzioni AdE, ministeri, Regione, Comune), con link in `sources`. Giornali e blog fiscali servono solo a trovare la fonte primaria.
+- Se WebFetch rifiuta un sito, non aggirarlo. Una pagina ufficiale pubblica fatta in JavaScript si può leggere con il browser integrato (oppure usa il PDF della circolare o del messaggio).
+- Mai importi o scadenze di un anno per l'anno dopo; anno d'imposta ≠ anno della dichiarazione (730/2027 = redditi 2026). Dato non ancora ufficiale: scrivilo in chiaro ("l'INPS non l'ha ancora comunicato, aggiorneremo la pagina").
+- Ogni scadenza o dato annuale nuovo: riga in `docs/aggiornamenti-programmati.md` nello stesso commit.
+
+## Frontmatter (schema in `sito/src/content.config.ts`: se sbagli la build si ferma)
+- File `content/<categoria>/AAAA-MM-GG-<slug>.md`; la categoria è una delle 13 cartelle di `content/`.
+- `title` ≤120 caratteri. `seo_title` ≤60 (tetto 65 dello schema), inizia con le parole della ricerca con più impressioni. `meta_description` 120-155 con "Roma".
+- `slug` in kebab-case. Mai cambiare lo slug, `title` o `seo_title` di un articolo esistente senza un motivo dai dati di Search Console (lo slug mai).
+- `last_updated` ≥ `date` e uguale alla riga "**Ultimo aggiornamento: …**" sotto il titolo.
+- `tags`: da 1 a 8, liberi, in minuscolo (nessuna lista chiusa).
+- `type`: `informativo`, `scadenza`, `guida` o `novita`. `deadline` solo con una scadenza vera (dopo la data l'articolo scende in fondo agli elenchi).
+- `image: "/og/<slug>.jpg"` e `image_alt`; copertina con `python3 sito/scripts/genera-og-card.py <file.md>` (1200x630 in `sito/public/og/`).
+- `status: published` solo dopo la revisione indipendente dei fatti (agente `revisore-fatti`). `draft` resta fuori dal sito; `ready` va già online.
+
+## Struttura (come il modello)
+1. `# Titolo`, riga **Ultimo aggiornamento**, introduzione di 2-3 frasi in "tu" con Roma.
+2. Facoltativo negli articoli più cercati: paragrafo "**Domanda?** risposta in una riga" prima di "In breve".
+3. `## In breve`: tabella a 2 colonne (`| | |`), 4-7 righe di risposte dirette. Mai `### In breve` né `> **In breve**`.
+4. Subito sotto: un pulsante Prenota, es. `> [Prenota: …](/prenota): a Roma Vigne Nuove o in videochiamata.`
+5. Sezioni h2 scritte come domande; la prima frase sotto ognuna risponde da sola (≤30 parole, dato chiave in grassetto).
+6. Nel testo solo i pulsanti degli strumenti pertinenti (calcolatori, PDF): nessun altro Prenota. Riquadro CTA, "Vuoi che ce ne occupiamo noi?" e Avvertenze li aggiunge il layout.
+7. `## Come ti aiuta il Centro Pratiche Flaiano a Roma`: cosa facciamo, zona, link alla pagina servizio.
+8. `## Domande frequenti`: 5-7 domande, ognuna `### Domanda?` seguita dalla risposta breve.
+9. `## Articoli correlati`: 2-3 link `/blog/<slug>`.
+10. In fondo niente avvertenze, disclaimer o firma: li mette `ArticleLayout.astro` (`Disclaimer.astro`, `WhyFlaiano.astro`). Gli articoli vecchi con l'avvertenza doppia restano finché non si toccano (sezione "pulizie" del registro).
+- 1.000-1.600 parole; "Roma" 2-3 volte e almeno una zona di `ZONE_SERVITE` (`sito/src/consts.ts`); prezzi solo se sono in `sito/src/pages/prezzi.astro`.
+
+## Pulsanti e link
+- Pulsante = citazione con UN solo link: `> [calcolatore del bollo auto](/calcolo-bollo-auto): sottotitolo`. Con due link resta una citazione normale.
+- `sito/src/lib/remark-cta.mjs` (regex `TOOL` e `BOOK`) fa pulsanti per `/calcolo-*`, `/calcolatore*`, `/assegno-vedovanza`, file `.pdf`, `/anticipo-naspi`, `/naspi/domanda`, `/naspi/fondo-garanzia-tfr`, `/prenota`, `link.arcanis.it/widget/(booking|group)/…`. Non per `/quale-isee`, `/stima-pensione`, `/calcolatori`: lì resta un link (per un pulsante aggiungi l'indirizzo alla regex).
+- Prenotazioni: usa `/prenota`; i link `link.arcanis.it` stanno solo in `BOOKING` di `sito/src/consts.ts`.
+- Link interni relativi: `/blog/<slug>`, `/isee`, `/naspi`… Mai `/content/…md`, mai `info.praticheflaiano.it`, mai il portale domandedisoccupazione.it per guide già trasferite (usa `/naspi`, `/calcolo-naspi`, `/siisl`).
+
+## Dopo
+- Voce in `sito/src/data/ricerca-sinonimi.ts` (parole comuni → `/blog/<slug>`), prima della voce generica /calcolatori che resta in fondo.
+- `node sito/scripts/inventario.mjs` nello stesso commit.
+- Report della revisione: `reviews/AAAA-MM-GG-fatti-<slug>.md` e `reviews/AAAA-MM-GG-seo-<slug>.md` (i report vecchi non si rinominano). Mai report come commento HTML nell'articolo.
+- Dopo la build la pagina dell'articolo contiene "FAQPage".
+
+## Trappole della pipeline
+- `sync-content.mjs` (primo passo di `npm run build`) copia `content/` nella cartella `.content-mirror` di `sito/` e: toglie i commenti HTML e il `# Titolo` (l'h1 lo stampa il layout), riscrive `https://praticheflaiano.it/blog/` in `/blog/`, toglie le righe con `[DA PUBBLICARE`, cambia l'email del dominio nella casella Gmail dell'ufficio (arrivano entrambe), inserisce il riquadro `.cta-inline` di `INLINE_CTA` (scelto per categoria, contiene prezzi) prima del 3° h2.
+- Se la cartella `.content-mirror` esiste, `npm run dev` legge quella: dopo aver cambiato un articolo `npm run sync-content` (in `sito/`).
+- Dopo una modifica a `remark-cta.mjs`, `rehype-a11y.mjs` o `rehype-faq.mjs`: `rm -rf sito/node_modules/.astro` prima della build.
+- Le FAQ le leggono due parser (`rehype-faq.mjs` per i riquadri `<details class="faq-item">`, la regex di `ArticleLayout.astro` per FAQPage): solo `### Domanda?` o `**Domanda?**` sotto `## Domande frequenti` o `## FAQ`.
+- `rehype-a11y.mjs` sistema caselle `- [ ]`, tabelle scorrevoli e intestazioni vuote: non serve farlo a mano.
+- Le 13 categorie sono ripetute in `content.config.ts`, `utils/categories.ts`, `INLINE_CTA` di `sync-content.mjs`, `PAG_CATEGORIE` di `data/pagamenti.ts`, cartelle di `content/` e `docs/topic-taxonomy.md`: una categoria nuova va in tutti.
+- Con `SHOW_DRAFTS=true` (anteprime) si vedono anche i `draft`. Indice "In questa guida" automatico con almeno 4 h2.
