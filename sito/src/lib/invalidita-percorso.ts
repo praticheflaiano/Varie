@@ -5,13 +5,15 @@
  * solo per le malattie che DM94 contiene: fuori da lì (o per i minori e gli over 67) quelle malattie non hanno percentuale.
  * Stati di cecità: cieco parziale se l'occhio migliore vede 1/20 o meno, o se la cecità di un occhio ha l'altro sotto 1/20 (5008);
  * cieco assoluto se si vede solo la luce o con la cecità binoculare (5004). L'assoluto vince.
+ * Chi è cieco civile non ha una percentuale di invalidità (L. 118/1971 art. 2 esclude i ciechi "per i quali provvedono altre leggi"):
+ * la voce che produce la cecità (vista, 5008, 5004) resta fuori da stima() e va tra quelle senza percentuale; le altre malattie contano.
  * All'import controlla i dati (controllaPercorso): se qualcosa non torna, la build si ferma.
  */
 import { stima, VOCI, VISUS_TABELLA, VISUS_ETICHETTE, GRUPPI, percentuale, type Scelta } from "~/lib/invalidita";
 import { AREE, CONDIZIONI, condizioneDi, condizioniDi, vociSingoleDi, nomeSemplice, spiegazioneDi, portarePer, cercaGuidata, senzaVoceTrovate, areaDiGruppo } from "~/lib/invalidita-guida";
 import { BENEFICI } from "~/lib/invalidita-benefici";
 import { CHAT_MAX_CARATTERI, type RispostaChat, type MessaggioChat } from "~/lib/invalidita-chat";
-import { STATI, ETA_MINORI, ETA_OLTRE67, DM94, INFO, controllaStati, type Scheda, type IdDm94 } from "~/data/invalidita-stati";
+import { STATI, ETA_MINORI, ETA_OLTRE67, DM94, INFO, controllaStati, type Scheda, type SchedaStato, type IdDm94 } from "~/data/invalidita-stati";
 
 export type Eta = "minore" | "adulto" | "oltre67";
 export interface Profilo { eta: Eta; roma: boolean }
@@ -26,13 +28,18 @@ export interface Riga { nome: string; valore: string; da: number; largo: number;
 export interface Risultato {
   /** null = nessuna voce con percentuale */
   min: number | null; max: number | null;
-  scala: Gradino[]; righe: Riga[]; stati: Scheda[]; etaSchede: Scheda[]; dm94: { nome: string; lo: number; hi: number }[];
+  scala: Gradino[]; righe: Riga[]; stati: SchedaStato[]; etaSchede: Scheda[]; dm94: { nome: string; lo: number; hi: number }[];
   portare: string[]; info: (Scheda & { paragrafi: string[] })[]; sogliaPiuAlta: Gradino | null;
+  /** Apparati con più di una voce contata: la commissione le valuta insieme, il conto è un'approssimazione. */
+  concorso: string[];
+  /** Per la legge la persona è cieca civile (parziale o assoluta): la cecità non entra nella percentuale. */
+  cecita: boolean;
 }
 
 export const PAROLE_UDITO = /\b(sord\w*|udito|orecch\w*|apparecchi\w* acustic\w*|sento poco|sente poco)\b/i;
 const PAROLE_DM94: Partial<Record<IdDm94, RegExp>> = { autismo: /\bautis\w*/i, sclerosi: /sclerosi multipla/i };
 const GRUPPO_DM94: Record<IdDm94, string> = { diabete2: "Apparato endocrino", autismo: "Apparato psichico", sclerosi: "Sistema nervoso centrale" };
+const MOTIVO_CECITA = "Con questa vista per la legge sei cieco civile: la cecità si valuta a parte, con le sue prestazioni (guarda la scheda qui sotto), non con la percentuale di invalidità.";
 const NESSUNA_VOCE_DM94 = "Nessuna voce propria nella tabella del 1992: la commissione valuta per analogia. Il calcolo qui non può stimarla.";
 
 const voce = (codice: string) => VOCI.find((v) => v.c === codice);
@@ -89,6 +96,12 @@ export function propostaDi(chiave: Chiave): Proposta {
   const r = intervallo(chiave);
   const fascia = !r ? "secondo la gravità" : r[0] === r[1] ? `${r[0]}%` : r[1] - r[0] <= 20 ? `dal ${r[0]} al ${r[1]}%` : "secondo la gravità";
   return { chiave, nome, fascia, nota: "" };
+}
+
+/** Proposta come la vede chi ha questo profilo: l'etichetta "criteri del DM 94" c'è solo dove il DM 94 vale (adulto a Roma). */
+export function perProfilo(p: Proposta, profilo: Profilo): Proposta {
+  if (!p.chiave.startsWith("dm94:") || dm94Attivo(profilo, p.chiave.slice(5) as IdDm94)) return p;
+  return { ...p, fascia: "", nota: "" };
 }
 
 const dm94DaTesto = (testo: string): Chiave[] =>
@@ -207,6 +220,7 @@ interface Elemento { nome: string; scelta?: Scelta; motivo?: string; codice?: st
 
 function elementiDi(scelte: Chiave[], p: Profilo, risposte: Record<string, string>): Elemento[] {
   const out: Elemento[] = [];
+  const cecita = new Set(cecitaDi(scelte, risposte).chiavi);
   const senza = (nome: string, motivo: string, codice?: string) => out.push({ nome, motivo, codice });
   const dm94 = (id: IdDm94) => {
     const m = dm94Di(id)!;
@@ -216,6 +230,10 @@ function elementiDi(scelte: Chiave[], p: Profilo, risposte: Record<string, strin
     out.push({ nome: m.nome, scelta: { voce: { c: `DM94-${id}`, t: m.nome, g, lo: f.lo, hi: f.hi } } });
   };
   for (const k of unici(scelte)) {
+    if (cecita.has(k)) {
+      senza(propostaDi(k).nome, MOTIVO_CECITA, k === "vista" ? "5031" : k.startsWith("v:") ? k.slice(2) : risposte[k]);
+      continue;
+    }
     if (k === "udito") senza(sordita().nome, "La tabella che trasforma i decibel in percentuale è solo un'immagine nella Gazzetta Ufficiale: questa stima non la calcola. Portaci l'audiometria.", "4004");
     else if (k === "vista") {
       const dx = Number(risposte["vista-dx"]), sx = Number(risposte["vista-sx"]);
@@ -252,22 +270,32 @@ function elementiDi(scelte: Chiave[], p: Profilo, risposte: Record<string, strin
   return out;
 }
 
-function statiDi(scelte: Chiave[], risposte: Record<string, string>): Scheda[] {
-  const out: Scheda[] = [];
+/** Cecità civile di chi risponde: stato (parziale/assoluto) e chiavi delle voci che l'hanno prodotta (fuori dal conto della percentuale). */
+function cecitaDi(scelte: Chiave[], risposte: Record<string, string>): { assoluto: boolean; parziale: boolean; chiavi: Chiave[] } {
   let parziale = false, assoluto = false;
+  const chiavi: Chiave[] = [];
   if (scelte.includes("vista")) {
     const dx = Number(risposte["vista-dx"]), sx = Number(risposte["vista-sx"]);
-    if (risposte["vista-dx"] !== undefined && risposte["vista-sx"] !== undefined && Math.min(dx, sx) >= VISUS_ETICHETTE.length - 2) parziale = true;
-    if (risposte["vista-luce"] === "si") assoluto = true;
+    let c = false;
+    if (risposte["vista-dx"] !== undefined && risposte["vista-sx"] !== undefined && Math.min(dx, sx) >= VISUS_ETICHETTE.length - 2) { parziale = true; c = true; }
+    if (risposte["vista-luce"] === "si") { assoluto = true; c = true; }
+    if (c) chiavi.push("vista");
   }
-  if (scelte.includes("c:cecita-mono") && risposte["c:cecita-mono"] === "5008") parziale = true;
-  if (scelte.includes("v:5004")) assoluto = true;
-  if (assoluto) out.push(STATI["cieco-assoluto"]);
-  else if (parziale) out.push(STATI["cieco-parziale"]);
+  if (scelte.includes("c:cecita-mono") && risposte["c:cecita-mono"] === "5008") { parziale = true; chiavi.push("c:cecita-mono"); }
+  if (scelte.includes("v:5004")) { assoluto = true; chiavi.push("v:5004"); }
+  return { assoluto, parziale, chiavi };
+}
+
+function statiDi(scelte: Chiave[], risposte: Record<string, string>, p: Profilo): SchedaStato[] {
+  const out: SchedaStato[] = [];
+  const c = cecitaDi(scelte, risposte);
+  if (c.assoluto) out.push(STATI["cieco-assoluto"]);
+  else if (c.parziale) out.push(STATI["cieco-parziale"]);
   if (scelte.includes("udito")) {
     const q = risposte["udito-quando"], db = risposte["udito-db"];
     if (q === "dopo" || (q === "prima" && db === "meno60")) out.push(STATI["non-sordo"]);
     else if (q === "prima" && db === "75") out.push(STATI["sordo"]);
+    else if (q === "prima" && db === "60" && p.eta === "minore") out.push(STATI["sordo-comunicazione"]);
     else out.push(STATI["udito-da-misurare"]);
   }
   return out;
@@ -298,11 +326,12 @@ export function risultato(scelte: Chiave[], p: Profilo, risposte: Record<string,
   const righe: Riga[] = ordinate.map((e, i) => {
     const v = e.scelta!.voce, lo = e.scelta!.valore ?? v.lo;
     const tot = stima(ordinate.slice(0, i + 1).map((x) => x.scelta!)).min;
-    const largo = Math.max(0, tot - prima);
+    const esclusa = escluse.has(v.c);
+    const largo = esclusa ? 0 : Math.max(0, tot - prima);
     const fonte = v.c.startsWith("DM94-") ? { da: "Il decreto 94/2025 dà", fissa: "Percentuale fissa del decreto 94/2025." } : { da: "La tabella dà", fissa: "Percentuale fissa della tabella." };
     const r: Riga = { nome: e.nome, valore: `${lo}%`, da: prima, largo, spiega: v.lo !== v.hi && e.scelta!.valore === undefined ? `${fonte.da} ${pct(v.lo, v.hi)}: qui si parte dal minimo.` : fonte.fissa };
-    if (escluse.has(v.c)) r.spiega = "Fino al 10% e da sola nel suo apparato: non si conta.";
-    prima = Math.max(prima, tot);
+    if (esclusa) r.spiega = "Fino al 10% e da sola nel suo apparato: non si conta.";
+    else prima = Math.max(prima, tot);
     return r;
   });
   for (const e of el) if (!e.scelta) righe.push({ nome: e.nome, valore: "nessuna percentuale", da: 0, largo: 0, spiega: e.motivo ?? "" });
@@ -315,19 +344,20 @@ export function risultato(scelte: Chiave[], p: Profilo, risposte: Record<string,
   const raggiunte = scala.filter((g) => g.stato === "raggiunta");
 
   return {
-    min, max, scala, righe, stati: statiDi(scelte, risposte),
+    min, max, scala, righe, stati: statiDi(scelte, risposte, p),
     etaSchede: p.eta === "minore" ? ETA_MINORI : p.eta === "oltre67" ? ETA_OLTRE67 : [],
     dm94: dm94r, portare: portarePer(codici), info, sogliaPiuAlta: raggiunte.length ? raggiunte[raggiunte.length - 1] : null,
+    concorso: s ? s.concorso : [], cecita: cecitaDi(scelte, risposte).chiavi.length > 0,
   };
 }
 
 /** Testo da mandare su WhatsApp: malattie scelte, stima (solo adulti: per minori e over 67 non c'è una percentuale) e stati. */
 export function testoWhatsApp(scelte: Chiave[], p: Profilo, r: Risultato): string {
   const righe = ["Ciao, ho fatto la stima dell'invalidità civile sul sito praticheflaiano.it e vorrei un appuntamento.", ""];
-  righe.push(`Per: ${p.eta === "minore" ? "un minore" : p.eta === "oltre67" ? "una persona sopra i 67 anni" : "un adulto"}${p.roma ? ", a Roma o provincia" : ""}`);
+  righe.push(`Per: ${p.eta === "minore" ? "un minore" : p.eta === "oltre67" ? "una persona sopra i 67 anni" : "un adulto"}${p.roma ? ", a Roma o provincia" : ", fuori Roma"}`);
   righe.push("Malattie:", ...scelte.map((k) => `- ${propostaDi(k).nome}`));
   if (p.eta === "adulto") righe.push(r.min === null || r.max === null ? "Stima: nessuna percentuale calcolabile con la tabella." : `Stima: ${r.min === r.max ? `${r.min}%` : `da ${r.min}% a ${r.max}%`} (stima, decide la commissione).`);
-  if (r.stati.length) righe.push("Situazioni: " + r.stati.map((s) => s.titolo).join(", "));
+  if (r.stati.length) righe.push("Situazioni: " + r.stati.map((s) => s.breve).join(", "));
   return righe.join("\n");
 }
 

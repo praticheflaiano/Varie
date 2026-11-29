@@ -8,7 +8,7 @@
    */
   import { tick } from "svelte";
   import {
-    aggiungi, togli, propostaDi, proposteDaChat, proposteDaArea, proposteDaRicerca, domandeDi, risultato, testoWhatsApp, messaggiPerChat,
+    aggiungi, togli, propostaDi, perProfilo, proposteDaChat, proposteDaArea, proposteDaRicerca, domandeDi, risultato, testoWhatsApp, messaggiPerChat,
     type Eta, type Profilo, type Chiave, type Proposta, type Domanda, type Gradino,
   } from "~/lib/invalidita-percorso";
   import { chiediVoci, CHAT_AVVISO, CHAT_MAX_CARATTERI, CHAT_MAX_MESSAGGI, type MessaggioChat } from "~/lib/invalidita-chat";
@@ -95,13 +95,17 @@
   const trovate = $derived(parole ? proposteDaRicerca(cerca) : []);
   const senzaVoce = $derived(parole ? senzaVoceTrovate(cerca) : []);
   const ultima = $derived(domande.length === 0 || qi >= domande.length - 1);
-  const avantiOk = $derived(passo === 1 ? eta !== null && roma !== null : passo === 2 ? scelte.length > 0 : passo === 3 ? !dom || risposto(dom) : false);
+  const avantiOk = $derived(passo === 1 ? eta !== null && roma !== null : passo === 2 ? scelte.length > 0 && !attesa : passo === 3 ? !dom || risposto(dom) : false);
   const waHref = $derived(ris ? `${CONTACT.whatsapp.link}?text=${encodeURIComponent(testoWhatsApp(scelte, profilo, ris))}` : CONTACT.whatsapp.link);
 
   // Risultato: barra, scala e conto
   const pct = (lo: number, hi: number) => (lo === hi ? `${lo}%` : `tra ${lo}% e ${hi}%`);
   const conPct = $derived(ris ? ris.righe.filter((r) => /%$/.test(r.valore)) : []);
   const senzaPct = $derived(ris ? ris.righe.filter((r) => !/%$/.test(r.valore)) : []);
+  const elencoDm94 = $derived.by(() => {
+    const n = ris ? ris.dm94.map((m) => m.nome) : [];
+    return n.length > 1 ? `${n.slice(0, -1).join(", ")} e ${n[n.length - 1]}` : (n[0] ?? "");
+  });
   const apertaN = $derived(aperta ?? ris?.sogliaPiuAlta?.n ?? ris?.scala[0]?.n ?? null);
   const banda = $derived.by(() => {
     if (!ris || ris.min === null || ris.max === null) return null;
@@ -195,6 +199,38 @@
       fab.style.transform = "";
       fab.style.transition = transizione;
       sistemaFab = () => {};
+    };
+  });
+  /**
+   * Banner dei cookie (Analytics.astro, fisso in basso, sopra tutto): finché è visibile alza barra e avvisi della sua altezza,
+   * con la variabile --ip-cookie sull'elemento html (usata dalla barra e dallo scroll-padding qui sotto). Non tocca il banner.
+   */
+  $effect(() => {
+    const box = document.getElementById("pf-cookie");
+    if (!box) return;
+    const html = document.documentElement;
+    let raf = 0;
+    const misura = () => {
+      raf = 0;
+      if (box.hidden) html.style.removeProperty("--ip-cookie");
+      else html.style.setProperty("--ip-cookie", `${Math.ceil(box.getBoundingClientRect().height) + 20}px`);
+      sistemaFab();
+    };
+    const chiedi = () => {
+      if (!raf) raf = requestAnimationFrame(misura);
+    };
+    const ro = new ResizeObserver(chiedi);
+    ro.observe(box);
+    const mo = new MutationObserver(chiedi);
+    mo.observe(box, { attributes: true, attributeFilter: ["hidden"] });
+    addEventListener("resize", chiedi);
+    chiedi();
+    return () => {
+      removeEventListener("resize", chiedi);
+      ro.disconnect();
+      mo.disconnect();
+      cancelAnimationFrame(raf);
+      html.style.removeProperty("--ip-cookie");
     };
   });
   $effect(() => {
@@ -352,7 +388,8 @@
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10" /></svg>
 {/snippet}
 
-{#snippet scheda(p: Proposta, chiave: string)}
+{#snippet scheda(prop: Proposta, chiave: string)}
+  {@const p = perProfilo(prop, profilo)}
   {@const dentro = scelte.includes(p.chiave)}
   <div class="ip-carta" class:ip-dentro={dentro}>
     <div class="ip-carta-su">
@@ -361,9 +398,9 @@
         {#if p.nota}<span class="ip-piccolo">{p.nota}</span>{/if}
         <span class="ip-piccolo">{aiuto(p)}</span>
       </div>
-      <span class="ip-chip">{p.fascia}</span>
+      {#if p.fascia}<span class="ip-chip">{p.fascia}</span>{/if}
     </div>
-    <button type="button" class="ip-si" aria-pressed={dentro} aria-describedby={chiave} onclick={() => alterna(p)}>
+    <button type="button" class="ip-si" aria-pressed={dentro} aria-describedby={chiave} onclick={() => alterna(prop)}>
       {#if dentro}{@render spunta()}Aggiunta (tocca per togliere){:else}Sì, ce l'ho{/if}
     </button>
   </div>
@@ -410,14 +447,15 @@
   </fieldset>
 {/snippet}
 
-{#snippet riga(p: Proposta, chiave: string)}
+{#snippet riga(prop: Proposta, chiave: string)}
+  {@const p = perProfilo(prop, profilo)}
   {@const dentro = scelte.includes(p.chiave)}
   <li class="ip-riga" class:ip-dentro={dentro}>
     <span class="ip-riga-testo">
       <strong id={chiave}>{p.nome}</strong>
-      <span class="ip-piccolo">{p.fascia}{p.nota ? ` · ${p.nota}` : ""}</span>
+      <span class="ip-piccolo">{[p.fascia, p.nota].filter(Boolean).join(" · ")}</span>
     </span>
-    <button type="button" class="ip-agg" aria-pressed={dentro} aria-describedby={chiave} onclick={() => alterna(p)}>
+    <button type="button" class="ip-agg" aria-pressed={dentro} aria-describedby={chiave} onclick={() => alterna(prop)}>
       {#if dentro}{@render spunta()}Aggiunta{:else}Aggiungi{/if}
     </button>
   </li>
@@ -473,7 +511,7 @@
             </label>
           {/each}
         </div>
-        <p class="ip-piccolo">A Roma dal 1 marzo 2026 c'è la riforma della disabilità: il certificato del medico vale come domanda e per alcune malattie i criteri sono nuovi.</p>
+        <p class="ip-piccolo">A Roma dal 1 marzo 2026 c'è la riforma della disabilità: il certificato del medico vale come domanda e per alcune malattie i criteri sono nuovi. Vivi in un'altra provincia dove la riforma è già partita? Le regole sono le stesse: puoi rispondere «Sì».</p>
       </fieldset>
     {:else if passo === 2}
       <div class="ip-intro">
@@ -552,10 +590,8 @@
         <div class="ip-cerca">
           <label for="ip-cerca" class="ip-forte">Cerca per nome</label>
           <input id="ip-cerca" type="search" autocomplete="off" placeholder="es. infarto, ictus, protesi d'anca, depressione" bind:value={cerca} />
+          <p class="ip-piccolo" aria-live="polite">{#if parole}{trovate.length ? (trovate.length === 1 ? "1 voce trovata" : `${trovate.length} voci trovate`) : senzaVoce.length ? "" : "Nessuna voce trovata: prova con un'altra parola o scegli la parte del corpo."}{/if}</p>
           {#if parole}
-            <p class="ip-piccolo" aria-live="polite">
-              {trovate.length ? (trovate.length === 1 ? "1 voce trovata" : `${trovate.length} voci trovate`) : senzaVoce.length ? "" : "Nessuna voce trovata: prova con un'altra parola o scegli la parte del corpo."}
-            </p>
             {#each senzaVoce as x}
               <p class="ip-avviso">«{x.testo}» non ha una voce propria nella tabella del 1992: la commissione la valuta per analogia con le voci più simili.{x.area.avviso ? ` ${x.area.avviso}` : ""}</p>
             {/each}
@@ -596,7 +632,7 @@
       </div>
     {:else if passo === 3}
       <div class="ip-intro">
-        <h2 class="ip-h2" tabindex="-1" data-titolo>Quanto è grave?</h2>
+        <h2 class="ip-h2" tabindex="-1" data-titolo>Quanto è grave?{#if domande.length}<span class="ip-sr"> Domanda {qi + 1} di {domande.length}</span>{/if}</h2>
         <p>{dom ? "Scegli la risposta più vicina: se non sei sicuro, va bene lo stesso. Puoi sempre tornare indietro." : "Nessuna domanda in più."}</p>
       </div>
       {#if dom}
@@ -631,7 +667,7 @@
         {/if}
         <p class="ip-stima-sotto">
           {#if adulto}
-            {#if ris.min === null}Per le malattie che hai scelto questa stima non trova una percentuale: le trovi spiegate qui sotto.{:else}Stima con la tabella del DM Sanità 5/2/1992. La percentuale la decide la commissione dopo la visita: può aggiungere o togliere fino a 5 punti.{/if}
+            {#if ris.min === null}Per le malattie che hai scelto questa stima non trova una percentuale: le trovi spiegate qui sotto.{:else if ris.dm94.length}Stima con la tabella del 1992 e, per {elencoDm94}, con i criteri del DM 94/2025. La percentuale la decide la commissione dopo la visita: può aggiungere o togliere fino a 5 punti.{:else}Stima con la tabella del DM Sanità 5/2/1992. La percentuale la decide la commissione dopo la visita: può aggiungere o togliere fino a 5 punti.{/if}
           {:else}
             Per {profilo.eta === "minore" ? "i minori" : "chi ha più di 67 anni"} la commissione non guarda la capacità di lavoro, ma le difficoltà persistenti a fare le cose della propria età.
             {#if ris.min !== null && ris.max !== null}Con la tabella del 1992 le malattie peserebbero {pct(ris.min, ris.max)}: serve solo a capire quanto contano.{/if}
@@ -642,6 +678,7 @@
       {#if adulto && ris.min !== null}
         <div class="ip-box">
           <h3 id="ip-scala-titolo" class="ip-h3">Cosa ti spetta</h3>
+          {#if ris.cecita}<p class="ip-avviso">Per la cecità valgono le prestazioni della scheda qui sotto, non quelle dell'invalidità civile. La scala riguarda solo le altre malattie.</p>{/if}
           <p class="ip-piccolo">Tocca una soglia per leggere cosa dà. Importi e limiti di reddito del 2026.</p>
           <ol class="ip-scala">
             {#each ris.scala as g (g.n)}
@@ -698,6 +735,7 @@
                 {#if r.largo > 0}<span class="ip-conto-pezzo" style="left:{r.da}%;width:{r.largo}%;background:{COLORI[i % COLORI.length]}"></span>{/if}
               {/each}
             </div>
+            {#if ris.concorso.length}<p class="ip-avviso">Più malattie della stessa parte del corpo: la commissione le valuta insieme, quindi qui il conto è solo un'approssimazione.</p>{/if}
             <ul class="ip-legenda">
               {#each conPct as r, i}
                 <li>
@@ -962,7 +1000,7 @@
   .ip-ricomincia { min-height: 48px; border: 0; background: transparent; color: #4b2fe0; font-size: 15px; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; align-self: center; padding: 0 16px; }
 
   /* Barra fissa in fondo al componente (sopra la barra del sito su telefono) */
-  .ip-barra { position: sticky; bottom: 0; z-index: 41; background: #fff; border-top: 1px solid #e4e4ee; padding: 12px 16px; transition: background 0.3s; }
+  .ip-barra { position: sticky; bottom: var(--ip-cookie, 0px); z-index: 41; background: #fff; border-top: 1px solid #e4e4ee; padding: 12px 16px; transition: background 0.3s; }
   .ip-barra.ip-lampo { background: #f8ffe3; }
   .ip-barra-riga { display: flex; align-items: center; gap: 10px; }
   .ip-barra-due { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -987,10 +1025,10 @@
   @keyframes ip-entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
   /* Il fuoco da tastiera non finisce sotto la barra (e su telefono sotto la barra del sito, alta 67 px: MobileActionBar.astro) */
-  :global(html) { scroll-padding-bottom: 100px; }
+  :global(html) { scroll-padding-bottom: calc(100px + var(--ip-cookie, 0px)); }
   @media (max-width: 767px) {
-    .ip-barra { bottom: calc(66px + env(safe-area-inset-bottom)); }
-    :global(html) { scroll-padding-bottom: calc(170px + env(safe-area-inset-bottom)); }
+    .ip-barra { bottom: max(calc(66px + env(safe-area-inset-bottom)), var(--ip-cookie, 0px)); }
+    :global(html) { scroll-padding-bottom: calc(170px + env(safe-area-inset-bottom) + var(--ip-cookie, 0px)); }
   }
   @media (min-width: 600px) {
     .ip-corpo { padding: 22px 24px 28px; }
