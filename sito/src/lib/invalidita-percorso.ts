@@ -299,7 +299,8 @@ export function risultato(scelte: Chiave[], p: Profilo, risposte: Record<string,
     const v = e.scelta!.voce, lo = e.scelta!.valore ?? v.lo;
     const tot = stima(ordinate.slice(0, i + 1).map((x) => x.scelta!)).min;
     const largo = Math.max(0, tot - prima);
-    const r: Riga = { nome: e.nome, valore: `${lo}%`, da: prima, largo, spiega: v.lo !== v.hi && e.scelta!.valore === undefined ? `La tabella dà ${pct(v.lo, v.hi)}: qui si parte dal minimo.` : "Percentuale fissa della tabella." };
+    const fonte = v.c.startsWith("DM94-") ? { da: "Il decreto 94/2025 dà", fissa: "Percentuale fissa del decreto 94/2025." } : { da: "La tabella dà", fissa: "Percentuale fissa della tabella." };
+    const r: Riga = { nome: e.nome, valore: `${lo}%`, da: prima, largo, spiega: v.lo !== v.hi && e.scelta!.valore === undefined ? `${fonte.da} ${pct(v.lo, v.hi)}: qui si parte dal minimo.` : fonte.fissa };
     if (escluse.has(v.c)) r.spiega = "Fino al 10% e da sola nel suo apparato: non si conta.";
     prima = Math.max(prima, tot);
     return r;
@@ -320,12 +321,12 @@ export function risultato(scelte: Chiave[], p: Profilo, risposte: Record<string,
   };
 }
 
-/** Testo da mandare su WhatsApp: malattie scelte, stima e stati. */
+/** Testo da mandare su WhatsApp: malattie scelte, stima (solo adulti: per minori e over 67 non c'è una percentuale) e stati. */
 export function testoWhatsApp(scelte: Chiave[], p: Profilo, r: Risultato): string {
   const righe = ["Ciao, ho fatto la stima dell'invalidità civile sul sito praticheflaiano.it e vorrei un appuntamento.", ""];
   righe.push(`Per: ${p.eta === "minore" ? "un minore" : p.eta === "oltre67" ? "una persona sopra i 67 anni" : "un adulto"}${p.roma ? ", a Roma o provincia" : ""}`);
   righe.push("Malattie:", ...scelte.map((k) => `- ${propostaDi(k).nome}`));
-  righe.push(r.min === null || r.max === null ? "Stima: nessuna percentuale calcolabile con la tabella." : `Stima: ${r.min === r.max ? `${r.min}%` : `da ${r.min}% a ${r.max}%`} (stima, decide la commissione).`);
+  if (p.eta === "adulto") righe.push(r.min === null || r.max === null ? "Stima: nessuna percentuale calcolabile con la tabella." : `Stima: ${r.min === r.max ? `${r.min}%` : `da ${r.min}% a ${r.max}%`} (stima, decide la commissione).`);
   if (r.stati.length) righe.push("Situazioni: " + r.stati.map((s) => s.titolo).join(", "));
   return righe.join("\n");
 }

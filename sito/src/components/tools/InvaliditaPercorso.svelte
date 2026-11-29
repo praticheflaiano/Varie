@@ -15,6 +15,12 @@
   import { AREE, senzaVoceTrovate } from "~/lib/invalidita-guida";
   import { CONTACT } from "~/consts";
 
+  interface Props {
+    /** false = niente chat (interruttore CHAT_ATTIVA della pagina): il passo 2 parte da ricerca e parti del corpo. */
+    chatAttiva?: boolean;
+  }
+  let { chatAttiva = true }: Props = $props();
+
   const PASSI = ["Per chi è", "Malattie", "Gravità", "Risultato"];
   const ETA: { id: Eta; t: string }[] = [
     { id: "minore", t: "Meno di 18 anni" },
@@ -61,7 +67,8 @@
   /** Cresce a ogni "Ricomincia": una risposta della chat arrivata dopo non conta. */
   let giro = 0;
 
-  let sfoglia = $state(false);
+  // svelte-ignore state_referenced_locally
+  let sfoglia = $state(!chatAttiva);
   let area = $state<string | null>(null);
   let cerca = $state("");
   let lista = $state(false);
@@ -140,6 +147,61 @@
   }
   $effect(() => () => clearTimeout(timer));
 
+  /**
+   * Pulsante WhatsApp flottante del sito (WhatsAppFab.astro, si vede tra 768 e 1199 px): quando toccherebbe la barra in fondo
+   * (o l'elenco aperto sopra la barra) sale sopra di lei, poi torna al suo posto. Solo su questa pagina, solo con uno spostamento in linea.
+   */
+  let sistemaFab = () => {};
+  $effect(() => {
+    const fab = document.querySelector<HTMLElement>(".whatsapp-fab");
+    if (!fab || !radice) return;
+    let su = 0;
+    let raf = 0;
+    const transizione = fab.style.transition;
+    fab.style.transition = "box-shadow 200ms ease";
+    const sposta = () => {
+      raf = 0;
+      const barra = radice.querySelector<HTMLElement>(".ip-barra");
+      let nuovo = 0;
+      if (barra && getComputedStyle(fab).display !== "none") {
+        const b = barra.getBoundingClientRect();
+        const lista = radice.querySelector<HTMLElement>(".ip-lista:not([hidden])");
+        const alto = lista ? Math.min(b.top, lista.getBoundingClientRect().top) : b.top;
+        const f = fab.getBoundingClientRect();
+        const top0 = f.top + su;
+        const fondo0 = f.bottom + su;
+        const tocca = f.left < b.right + 8 && f.right > b.left - 8 && top0 < b.bottom + 8 && fondo0 > alto - 8;
+        if (tocca) nuovo = Math.ceil(fondo0 - alto + 12);
+      }
+      if (nuovo !== su) {
+        su = nuovo;
+        fab.style.transform = su ? `translateY(${-su}px)` : "";
+      }
+    };
+    const chiedi = () => {
+      if (!raf) raf = requestAnimationFrame(sposta);
+    };
+    sistemaFab = chiedi;
+    const ro = new ResizeObserver(chiedi);
+    ro.observe(radice);
+    addEventListener("scroll", chiedi, { passive: true });
+    addEventListener("resize", chiedi);
+    chiedi();
+    return () => {
+      removeEventListener("scroll", chiedi);
+      removeEventListener("resize", chiedi);
+      ro.disconnect();
+      cancelAnimationFrame(raf);
+      fab.style.transform = "";
+      fab.style.transition = transizione;
+      sistemaFab = () => {};
+    };
+  });
+  $effect(() => {
+    void [lista, passo, scelte.length];
+    tick().then(() => sistemaFab());
+  });
+
   // Passi
   async function mostraTitolo() {
     await tick();
@@ -187,7 +249,7 @@
     inviati = 0;
     testo = "";
     attesa = false;
-    sfoglia = false;
+    sfoglia = !chatAttiva;
     area = null;
     cerca = "";
     aperta = null;
@@ -415,10 +477,16 @@
       </fieldset>
     {:else if passo === 2}
       <div class="ip-intro">
-        <h2 class="ip-h2" tabindex="-1" data-titolo>Raccontaci le malattie</h2>
-        <p>Scrivi come lo diresti al medico. Trovo io le voci della tabella: tu tocchi <strong>Sì, ce l'ho</strong>.</p>
+        {#if chatAttiva}
+          <h2 class="ip-h2" tabindex="-1" data-titolo>Raccontaci le malattie</h2>
+          <p>Scrivi come lo diresti al medico. Trovo io le voci della tabella: tu tocchi <strong>Sì, ce l'ho</strong>.</p>
+        {:else}
+          <h2 class="ip-h2" tabindex="-1" data-titolo>Scegli le malattie</h2>
+          <p>Cerca una malattia per nome o scegli la parte del corpo: tu tocchi <strong>Aggiungi</strong>.</p>
+        {/if}
       </div>
 
+      {#if chatAttiva}
       <div class="ip-chat">
         {#each bolle as b (b.id)}
           <div class="ip-msg" class:ip-tu={b.chi === "tu"}>
@@ -479,6 +547,7 @@
         Preferisci scegliere da solo? Sfoglia
         <svg class:ip-giu={sfoglia} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
       </button>
+      {/if}
       <div id="ip-sfoglia" class="ip-sfoglia-dentro" hidden={!sfoglia}>
         <div class="ip-cerca">
           <label for="ip-cerca" class="ip-forte">Cerca per nome</label>
@@ -888,7 +957,7 @@
   .ip-info { background: #fff; border: 1px solid #e4e4ee; border-radius: 16px; }
   .ip-info summary { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 56px; padding: 0 16px; font-size: 16px; font-weight: 800; cursor: pointer; list-style: none; border-radius: 16px; }
   .ip-info-dentro { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #3d3d55; }
-  .ip-spunta { display: flex; align-items: flex-start; gap: 10px; min-height: 40px; cursor: pointer; color: #14142b; }
+  .ip-spunta { display: flex; align-items: flex-start; gap: 10px; min-height: 44px; cursor: pointer; color: #14142b; }
   .ip-spunta input { width: 22px; height: 22px; margin: 0; flex: none; accent-color: #5b3df5; }
   .ip-ricomincia { min-height: 48px; border: 0; background: transparent; color: #4b2fe0; font-size: 15px; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; align-self: center; padding: 0 16px; }
 

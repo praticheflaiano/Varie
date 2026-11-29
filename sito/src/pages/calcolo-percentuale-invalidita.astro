@@ -17,8 +17,8 @@ import { ZONE_SERVITE } from "~/consts";
 /**
  * Chat in cui la persona racconta le sue malattie e l'AI propone le voci (funzione api/trova-invalidita del repo
  * domande-disoccupazione-web, raggiunta con il rimando /api/invalidita/trova del vercel.json di produzione).
- * Accesa il 29/11/2026 dopo la prova con 25 descrizioni (reviews/2026-11-29-prova-chat-invalidita.md). Dal percorso a passi
- * (29/11/2026) la chat sta sempre nel componente: questo valore cambia solo il testo della prima FAQ.
+ * Accesa il 29/11/2026 dopo la prova con 25 descrizioni (reviews/2026-11-29-prova-chat-invalidita.md). Per spegnerla: false
+ * (il percorso a passi non mostra la chat e il passo 2 parte da ricerca e parti del corpo; cambia anche la prima FAQ).
  */
 const CHAT_ATTIVA = true;
 
@@ -88,7 +88,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   </blockquote>
 
   <div slot="tool">
-    <InvaliditaPercorso client:load />
+    <InvaliditaPercorso client:load chatAttiva={CHAT_ATTIVA} />
     <noscript><p style="margin:12px 0 0;font-weight:700;color:#14142B">Il calcolo ha bisogno di JavaScript: puoi leggere la tabella completa qui sotto.</p></noscript>
   </div>
 
