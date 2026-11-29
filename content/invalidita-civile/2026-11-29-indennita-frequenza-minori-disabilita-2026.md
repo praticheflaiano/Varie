@@ -165,4 +165,4 @@ L'indennità finisce. Nei sei mesi prima dei 18 anni puoi chiedere le prestazion
 
 - [Invalidità civile a Roma: con la riforma basta il certificato del medico](/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia)
 - [Bando INPS assegni di frequenza e contributi formativi 2026: per chi è e come si chiede](/blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola)
-- [Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà](/blog/legge-104-comma-1-comma-3-differenza-benefici)
+- [Indennità di accompagnamento 2026: chi ne ha diritto, importo, requisiti e come si chiede a Roma](/blog/indennita-accompagnamento-2026-requisiti-importo-domanda)

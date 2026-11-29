@@ -154,5 +154,5 @@ No, dal 1° marzo 2026 il certificato avvia la pratica. L'eccezione sono le pers
 ## Articoli correlati
 
 - [Invalidità civile a Roma: con la riforma basta il certificato del medico](/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia)
-- [Esenzione bollo auto per disabili nel Lazio: chi ne ha diritto e come fare domanda](/blog/esenzione-bollo-auto-disabili-lazio-requisiti-domanda)
+- [Indennità mensile di frequenza 2026 per minori con disabilità: requisiti, 340,71 € al mese e domanda a Roma](/blog/indennita-frequenza-minori-disabilita-2026)
 - [Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentuali e come chiederla a Roma](/blog/esenzione-ticket-invalidita-104-lazio-codici)

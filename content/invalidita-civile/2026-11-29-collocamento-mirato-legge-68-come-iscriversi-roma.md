@@ -168,3 +168,4 @@ No: i datori di lavoro devono conservare il posto a chi, non essendo disabile al
 
 - [Invalidità civile a Roma: con la riforma basta il certificato del medico](/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia)
 - [Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà](/blog/legge-104-comma-1-comma-3-differenza-benefici)
+- [Ciechi civili e sordi civili 2026: chi è, cosa spetta, importi e come si chiede a Roma](/blog/ciechi-sordi-civili-2026-importi-requisiti)

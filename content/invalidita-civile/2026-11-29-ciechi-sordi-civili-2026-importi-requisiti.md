@@ -159,4 +159,4 @@ Sì, l'INPS li aggiorna ogni gennaio. Quelli di questa guida sono del 2026 e li 
 
 - [Invalidità civile a Roma: con la riforma basta il certificato del medico](/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia)
 - [Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà](/blog/legge-104-comma-1-comma-3-differenza-benefici)
-- [Esenzione ticket per invalidità e legge 104 nel Lazio](/blog/esenzione-ticket-invalidita-104-lazio-codici)
+- [Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Roma e quali quote devono rispettare le aziende](/blog/collocamento-mirato-legge-68-come-iscriversi-roma)
