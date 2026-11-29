@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-11-29. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-234 file, 4 senza descrizione.
+237 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -71,6 +71,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
 ## sito/src/components/tools/
 - `sito/src/components/tools/AltriCalcolatori.astro` — Riquadro "Altri calcolatori gratuiti" (27/11/2026) da mettere in fondo alle pagine, dopo il testo.
+- `sito/src/components/tools/InvaliditaPercorso.svelte` — Calcolo della percentuale di invalidità a 4 passi (Per chi è, Malattie con la chat, Gravità, Risultato) nello slot "tool" di /calcolo-percentuale-invalidita, montato con client:load.
 
 ## sito/src/components/ui/
 - `sito/src/components/ui/Accordion.svelte` — Vecchie FAQ apribili in Svelte, sostituite da FaqList.astro (27/11/2026): nessun import, non usare.
@@ -98,6 +99,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/domande-momento.ts` — "Le domande del momento" (28/11/2026): riquadro in home e in fondo a /pagamenti-inps (componente src/components/home/DomandeMomento.astro).
 - `sito/src/data/invalidita-dm-1992.json` — (senza descrizione)
 - `sito/src/data/invalidita-guida-dati.ts` — Percorso guidato di /calcolo-percentuale-invalidita (29/11/2026, richiesta di Antonio): parti del corpo (aree), condizioni con una domanda facile sulla gravità, nome semplice di ognuna delle 428 voci del DM 5/2/1992.
+- `sito/src/data/invalidita-stati.ts` — Fatti verificati per il percorso guidato di /calcolo-percentuale-invalidita: cecità, sordità, minori, over 67, criteri del DM 94/2025 (diabete di tipo 2, autismo, sclerosi multipla), domanda a Roma, over 70, legge 104.
 - `sito/src/data/pagamenti.ts` — Banner "Prossimi pagamenti INPS" (home e articoli) e mese principale della pagina /pagamenti-inps.
 - `sito/src/data/recensioni.ts` — Recensioni lasciate dai clienti sulla scheda Google dell'ufficio, trascritte così come sono (controllo del 10/11/2026: 5,0 su 299 recensioni).
 - `sito/src/data/ricerca-sinonimi.ts` — Parole comuni → pagine del sito.
@@ -125,6 +127,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/lib/invalidita-benefici.ts` — Cosa spetta in base alla percentuale di invalidità civile (adulti in età da lavoro), usato da /calcolo-percentuale-invalidita.
 - `sito/src/lib/invalidita-chat.ts` — Chat di /calcolo-percentuale-invalidita (29/11/2026): la persona racconta le sue malattie, la funzione api/trova-invalidita (repo domande-disoccupazione-web, chiave OpenRouter già lì) propone codici …
 - `sito/src/lib/invalidita-guida.ts` — Percorso guidato di /calcolo-percentuale-invalidita: aree, condizioni, nomi semplici, ricerca e "cosa portare".
+- `sito/src/lib/invalidita-percorso.ts` — Logica del percorso a passi di /calcolo-percentuale-invalidita (Per chi è, Malattie, Gravità, Risultato), senza interfaccia.
 - `sito/src/lib/invalidita.ts` — Stima della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (pagina /calcolo-percentuale-invalidita).
 - `sito/src/lib/rehype-a11y.mjs` — Accessibilita degli articoli (regola del 24/11/2026): vale per tutto il markdown.
 - `sito/src/lib/rehype-faq.mjs` — Domande frequenti degli articoli come riquadri apribili (richiesta di Antonio del 26/11/2026).
