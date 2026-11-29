@@ -16,7 +16,8 @@
  * - la commissione può aumentare fino a 5 punti (incidenza sulle occupazioni confacenti e sulla capacità specifica)
  *   o ridurre fino a 5 punti (nessuna incidenza) (punto 1); protesi ben tollerate possono ridurre la percentuale (punto 4).
  *   La stima non applica queste variazioni: la pagina le spiega.
- * Il risultato si arrotonda all'intero più vicino.
+ * Il risultato si arrotonda all'intero più vicino, una volta alla fine: è una scelta del calcolatore, il DM rimanda alla
+ * "tavola di calcolo combinato" senza regole di arrotondamento.
  */
 import dati from "~/data/invalidita-dm-1992.json";
 

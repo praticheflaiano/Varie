@@ -3,7 +3,7 @@ paths:
   - "sito/src/pages/calcolo-*.astro"
   - "sito/src/pages/{anticipo-naspi,assegno-vedovanza,quale-isee,calcolatori}.astro"
   - "sito/src/lib/*.ts"
-  - "sito/src/data/{calcolatori.ts,bonus.json}"
+  - "sito/src/data/{calcolatori.ts,bonus.json,invalidita-dm-1992.json}"
   - "sito/src/scripts/bonus-engine.js"
   - "sito/src/components/tools/**"
   - "sito/src/components/ui/SuccessioniCalc.astro"
@@ -30,3 +30,4 @@ Si carica quando lavori su: pagine `/calcolo-*`, `/assegno-vedovanza`, `/quale-i
 - I singoli calcolatori non vanno nel piè di pagina.
 - `/quale-isee` legge `sito/src/data/bonus.json` con `sito/src/scripts/bonus-engine.js` (stato e scadenza delle misure: controllo mensile); `/calcolo-assegno-unico` legge `sito/public/data/auu-2026.json`.
 - `SuccessioniCalc.astro` sta in `components/ui/`, non in `components/tools/`.
+- `/calcolo-percentuale-invalidita` (29/11/2026): i dati `sito/src/data/invalidita-dm-1992.json` non si toccano a mano, si rigenerano con `python3 sito/scripts/tabella-invalidita.py` dal testo della Gazzetta in `vault/riferimenti/dm-5-2-1992/`; le correzioni verificate sulla stampa stanno nello script (CODICI, VALORI, TESTI). Revisioni: `reviews/2026-11-29-dati-calcolo-percentuale-invalidita.md` e `reviews/2026-11-29-fatti-calcolo-percentuale-invalidita.md`.

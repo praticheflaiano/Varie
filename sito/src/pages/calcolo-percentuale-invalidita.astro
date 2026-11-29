@@ -17,11 +17,11 @@ const nVoci = VOCI.filter((v) => !v.speciale).length;
 const perGruppo = GRUPPI.map((nome, g) => ({ nome, voci: VOCI.filter((v) => v.g === g && !v.speciale).sort((a, b) => b.hi - a.hi || a.t.localeCompare(b.t)) }));
 const faqs = [
   { q: "Come si calcola la percentuale di invalidità se ho più malattie?", a: "Le percentuali non si sommano. Se le malattie colpiscono organi o apparati diversi la commissione usa il calcolo riduzionistico previsto dalla tabella del 1992: per esempio 20% e 15% fanno 32%, non 35%. Se colpiscono lo stesso apparato fa una valutazione complessiva." },
-  { q: "Che percentuale serve per l'assegno di invalidità?", a: "Per l'assegno mensile di assistenza serve un'invalidità dal 74% al 99%, un'età tra 18 e 67 anni, non lavorare e un reddito personale 2026 fino a 5.852,21 €. L'importo 2026 è di 340,71 € al mese. Al 100% c'è invece la pensione di inabilità." },
+  { q: "Che percentuale serve per l'assegno di invalidità?", a: "Per l'assegno mensile di assistenza serve un'invalidità dal 74% al 99%, un'età tra 18 e 67 anni, nessuna attività lavorativa (come la definisce l'art. 12-ter del decreto-legge 146/2021) e un reddito personale 2026 fino a 5.852,21 €. L'importo 2026 è di 340,71 € al mese. Al 100% c'è invece la pensione di inabilità." },
   { q: "Con quale percentuale di invalidità non si paga il ticket?", a: "Dal 67%: con il codice C03 dal 67% al 99%, con C01 o C02 al 100%." },
-  { q: "Le tabelle di invalidità sono cambiate con la riforma?", a: "Non ancora. La riforma della disabilità (decreto legislativo 62/2024) prevede criteri e tabelle nuove basati sulla classificazione ICF, ma a giugno 2026 l'INPS scriveva che non erano ancora stati emanati. Per ora la percentuale si dà con la tabella del 1992; solo per autismo, diabete di tipo 2 e sclerosi multipla la sperimentazione usa criteri nuovi." },
+  { q: "Le tabelle di invalidità sono cambiate con la riforma?", a: "Non ancora. La riforma della disabilità (decreto legislativo 62/2024, art. 12) prevede criteri e tabelle nuovi basati sulle classificazioni ICD e ICF, ma nelle pubblicazioni dell'INPS di giugno e settembre 2026 non risultavano ancora emanati. Per ora la percentuale si dà con la tabella del 1992; solo per autismo, diabete di tipo 2 e sclerosi multipla, nelle province della riforma (Roma compresa), valgono criteri nuovi." },
   { q: "La legge 104 ha una percentuale?", a: "No. La legge 104 non dà una percentuale: la commissione valuta quanto sostegno serve alla persona. Con la riforma la situazione di gravità si lega al bisogno di un sostegno intensivo." },
-  { q: "La percentuale stimata è quella che darà l'INPS?", a: "No, è una stima. La decide la commissione dell'INPS dopo la visita: può scegliere un valore diverso dentro la fascia, aggiungere o togliere fino a 5 punti e valutare in modo complessivo le malattie dello stesso apparato." },
+  { q: "La percentuale stimata è quella che darà l'INPS?", a: "No, è una stima. La decide la commissione medica dopo la visita (a Roma quella dell'INPS): può scegliere un valore diverso dentro la fascia, aggiungere o togliere fino a 5 punti e valutare in modo complessivo le malattie dello stesso apparato." },
   { q: "Quanto costa il certificato medico per l'invalidità?", a: "Da noi il primo incontro è gratis e il certificato medico introduttivo costa 130 €: lo prepara e lo invia all'INPS il nostro medico in sede, a Roma Vigne Nuove." },
 ];
 const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo della percentuale di invalidità civile", url: "https://praticheflaiano.it/calcolo-percentuale-invalidita", applicationCategory: "HealthApplication", operatingSystem: "Web", isAccessibleForFree: true, inLanguage: "it", offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" } });
@@ -51,8 +51,13 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     { t: "Legge 12 marzo 1999, n. 68, art. 1 (collocamento mirato)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68" },
     { t: "Decreto legislativo 18 luglio 2011, n. 119, art. 7 (congedo per cure)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-07-18;119" },
     { t: "Decreto legislativo 3 maggio 2024, n. 62 (riforma della disabilità), art. 12", url: "https://www.normattiva.it/eli/id/2024/05/14/24G00079/CONSOLIDATED" },
-    { t: "DM Salute 10 aprile 2025, n. 94 (criteri per autismo, diabete di tipo 2 e sclerosi multipla nella sperimentazione)", url: "https://www.normattiva.it/eli/id/2025/06/27//25G00098/CONSOLIDATED" },
+    { t: "DM Salute 10 aprile 2025, n. 94 (criteri per autismo, diabete di tipo 2 e sclerosi multipla nella sperimentazione)", url: "https://www.normattiva.it/eli/id/2025/06/27/25G00098/CONSOLIDATED" },
+    { t: "INPS, Riforma della disabilità: al via la terza fase sperimentale (24 febbraio 2026; messaggi n. 635, 637 e 639 del 23/02/2026)", url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.riforma-della-disabilit-al-via-la-terza-fase-sperimentale.html" },
+    { t: "INPS, Disabilità over 70: le novità dal 1° giugno (messaggio n. 1750 del 27/05/2026)", url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.05.disabilit-over-70-le-novit-dal-1-giugno.html" },
     { t: "INPS, Rassegna di medicina legale n. 1, giugno 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/inpscomunica/pubblicazioni/Rassegna_di_medicina_legale_numero_1_giugno_2026.pdf" },
+    { t: "INPS, Rassegna di medicina legale n. 2, settembre 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/inpscomunica/pubblicazioni/Rassegna_medicina_legale_n2_sett-2026.pdf" },
+    { t: "INPS, scheda Indennità di accompagnamento agli invalidi civili (aggiornata al 20 luglio 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-di-accompagnamento-agli-invalidi-civili.html" },
+    { t: "DM Sanità 1 febbraio 1991, art. 6 (esenzione dal ticket per invalidità; GU n. 32 del 7/2/1991)", url: "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1991-02-07&atto.codiceRedazionale=091A0626&elenco30giorni=false" },
     { t: "INPS, brochure Riforma della disabilità, quarta edizione, maggio 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/schede-servizio/documents/Brochure_Riforma_Disabilit%C3%A0.pdf" },
   ]}
   faq={faqs}
@@ -62,7 +67,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   <blockquote slot="intro">
     <p><strong>In breve</strong></p>
     <ul>
-      <li>La percentuale la decide la <strong>commissione dell'INPS</strong>. Qui fai una <strong>stima</strong> con la tabella ufficiale del 1992, che si usa ancora.</li>
+      <li>La percentuale la decide la <strong>commissione medica</strong> (a Roma quella dell'INPS). Qui fai una <strong>stima</strong> con la tabella ufficiale del 1992, che si usa ancora.</li>
       <li>Per ogni malattia la tabella dà una <strong>percentuale fissa</strong> o una <strong>fascia</strong> (per esempio da 41% a 50%).</li>
       <li>Con più malattie le percentuali <strong>non si sommano</strong>: 20% e 15% fanno <strong>32%</strong>.</li>
       <li>Le soglie che contano: <strong>34%</strong>, <strong>46%</strong>, <strong>67%</strong> (niente ticket), <strong>74%</strong> (assegno), <strong>100%</strong> (pensione).</li>
@@ -102,7 +107,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
         <ul id="iv-sel" class="iv-sel" aria-label="Malattie scelte"><li class="cc-h">Nessuna voce scelta.</li></ul>
       </div>
       <div id="iv-out" aria-live="polite"></div>
-      <p style="margin:0;font-size:14px;color:#3F3F5A">Stima indicativa: la percentuale la decide la commissione dell'INPS dopo la visita.</p>
+      <p style="margin:0;font-size:14px;color:#3F3F5A">Stima indicativa: la percentuale la decide la commissione medica dopo la visita.</p>
     </form>
   </div>
 
@@ -113,7 +118,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     <li><strong>Più malattie di organi o apparati diversi.</strong> Si usa il <strong>calcolo riduzionistico</strong>: in decimali, totale = prima + seconda − (prima × seconda). Con 20% e 15%: 0,20 + 0,15 − 0,03 = 0,32, cioè <strong>32%</strong>. Con più di due malattie si ripete il calcolo.</li>
     <li><strong>Più malattie dello stesso organo o apparato.</strong> La commissione fa una <strong>valutazione complessiva</strong>, che di norma non è la somma. Il calcolatore usa anche qui il calcolo riduzionistico: è un'approssimazione.</li>
     <li><strong>Le malattie fino al 10%</strong>, quando ce ne sono altre, non contano, se non concorrono con altre dello stesso organo o apparato.</li>
-    <li><strong>Più o meno 5 punti.</strong> La commissione può aggiungere fino a 5 punti se la malattia pesa anche sul tuo lavoro o sui lavori adatti a te, o toglierne fino a 5 se non pesa. Le <strong>protesi</strong> ben tollerate possono abbassare la percentuale.</li>
+    <li><strong>Più o meno 5 punti.</strong> La commissione può aggiungere fino a 5 punti se la malattia pesa anche sul tuo lavoro o sui lavori adatti a te, o toglierne fino a 5 se non pesa né sull'uno né sugli altri. Le <strong>protesi</strong> ben tollerate ed efficaci possono abbassare la percentuale.</li>
   </ol>
   <p>Per la perdita dell'udito la tabella usa un punteggio da una tabella pubblicata come immagine nella Gazzetta: questa voce non è nel calcolatore, chiedila al medico.</p>
 
@@ -125,15 +130,16 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
       {BENEFICI.map((b) => <tr><td style="white-space:nowrap"><strong>{b.da === b.a ? `${b.da}%` : b.a === 100 ? `dal ${b.da}%` : `dal ${b.da}% al ${b.a}%`}</strong></td><td><strong>{b.titolo}.</strong> {b.testo}</td></tr>)}
     </tbody>
   </table></div>
-  <p>Per i <strong>minori di 18 anni</strong> e per chi ha <strong>più di 65 anni</strong> la legge non guarda la capacità di lavoro ma le difficoltà persistenti a svolgere i compiti e le funzioni proprie dell'età (legge 118/1971, art. 2; decreto legislativo 509/1988, art. 6): per loro la stima vale solo come orientamento.</p>
+  <p>Per i <strong>minori di 18 anni</strong> la legge non guarda la capacità di lavoro ma le «difficoltà persistenti a svolgere i compiti e le funzioni proprie della loro età». Lo stesso criterio vale per gli <strong>anziani</strong>, ma solo per l'assistenza socio-sanitaria e l'indennità di accompagnamento: la legge dice «ultrasessantacinquenni», l'INPS oggi «ultra-sessantasettenni» (legge 118/1971, art. 2, modificato dal decreto legislativo 509/1988, art. 6; messaggio INPS n. 2550 del 4 agosto 2026). Per loro la stima vale solo come orientamento.</p>
 
   <p class="cta-tool-wrap"><a class="cta-tool" href="/blog/esenzione-ticket-invalidita-104-lazio-codici"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 12h8M12 8v8"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Esenzione ticket con l'invalidità</span><span class="cta-tool-s">Codici C01, C02 e C03 e come chiederla nel Lazio</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
 
   <h2>Cosa cambia con la riforma della disabilità</h2>
-  <p>A <strong>Roma</strong>, dal <strong>1° marzo 2026</strong>, l'invalidità la valuta solo l'INPS con la <strong>valutazione di base</strong>; in tutta Italia sarà così dal 1° gennaio 2027. La commissione guarda anche come la persona riesce a fare le cose di ogni giorno, con la classificazione ICF dell'Organizzazione mondiale della sanità.</p>
+  <p>A <strong>Roma</strong>, dal <strong>1° marzo 2026</strong>, l'invalidità la valuta l'INPS con la <strong>valutazione di base</strong>; in tutta Italia sarà così dal 1° gennaio 2027. La commissione guarda anche come la persona riesce a fare le cose di ogni giorno, con la classificazione ICF dell'Organizzazione mondiale della sanità.</p>
+  <p>Eccezione: dal 1° giugno 2026 chi ha <strong>70 anni o più</strong>, con malattie croniche e perdita di autonomia indicate nel certificato, segue ancora la procedura di prima, con la domanda entro 90 giorni (messaggio INPS n. 1750 del 27 maggio 2026).</p>
   <ul>
-    <li><strong>Le tabelle nuove non ci sono ancora.</strong> La riforma (decreto legislativo 62/2024, art. 12) prevede criteri e tabelle nuove. A giugno 2026 l'INPS scriveva che non erano ancora stati emanati: per ora la percentuale si dà con la tabella del 1992.</li>
-    <li><strong>Tre eccezioni.</strong> Per <strong>disturbi dello spettro autistico</strong>, <strong>diabete di tipo 2</strong> e <strong>sclerosi multipla</strong> la sperimentazione usa criteri nuovi (decreto 94/2025), con il questionario WHODAS per gli adulti: per queste malattie la stima con la tabella del 1992 non è affidabile.</li>
+    <li><strong>Le tabelle nuove non ci sono ancora.</strong> La riforma (decreto legislativo 62/2024, art. 12) prevede criteri e tabelle nuovi basati sulle classificazioni ICD e ICF. A giugno 2026 l'INPS scriveva che non erano ancora stati emanati, e a settembre 2026 citava ancora la tabella del 1992: per ora la percentuale si dà con questa.</li>
+    <li><strong>Tre eccezioni.</strong> Per <strong>disturbi dello spettro autistico</strong>, <strong>diabete di tipo 2</strong> e <strong>sclerosi multipla</strong>, nelle province della riforma (Roma compresa), valgono criteri nuovi (decreto 94/2025), con il questionario WHODAS per gli adulti: per queste malattie la stima con la tabella del 1992 non è affidabile.</li>
   </ul>
   <p>Leggi la guida: <a href="/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia">invalidità civile a Roma con la riforma</a>.</p>
 
@@ -255,7 +261,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     if (r.escluse.length) note.push("Non contano le voci fino al 10% che non si sommano ad altre dello stesso apparato: " + r.escluse.map((v) => esc(v.t)).join("; ") + ".");
     if (r.concorso.length) note.push("Più voci dello stesso apparato (" + r.concorso.map(esc).join(", ") + "): la commissione fa una valutazione complessiva, qui approssimata con il calcolo riduzionistico.");
     if (scelte.some((s) => s.valore === undefined && s.voce.lo !== s.voce.hi)) note.push("Per le voci a fascia la stima va dal minimo al massimo: scegli un valore per restringerla.");
-    if (scelte.some((s) => /diabete mellito/i.test(s.voce.t))) note.push("Per il diabete di tipo 2 la sperimentazione della riforma usa criteri nuovi (decreto 94/2025): la stima con la tabella del 1992 può non corrispondere.");
+    if (scelte.some((s) => /diabete mellito/i.test(s.voce.t))) note.push("Se è diabete di tipo 2: nelle province della riforma, Roma compresa, valgono criteri nuovi (decreto 94/2025) e la stima con la tabella del 1992 può non corrispondere.");
     note.push("La commissione può aggiungere o togliere fino a 5 punti.");
     const extra = r.max > r.min ? beneficiPer(r.max).filter((b) => !beneficiPer(r.min).includes(b)) : [];
     const msg = "Ciao, ho usato il calcolatore della percentuale di invalidità: stima " + pc + " (" + scelte.map((s) => s.voce.c).join(", ") + "). Vorrei parlarne con il medico.";
@@ -263,7 +269,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
       `<p style="margin:0">Con ${r.min}% (per chi ha tra 18 e 67 anni):</p>${elenco(r.min)}` +
       (extra.length ? `<p style="margin:8px 0 0">Se arrivi al ${r.max}% si aggiunge: ${extra.map((x) => "<strong>" + esc(x.titolo) + "</strong>").join(", ")}.</p>` : "") +
       `<ul style="margin:10px 0 0;padding-left:20px;font-size:15px">${note.map((n) => "<li>" + n + "</li>").join("")}</ul>` +
-      `<p style="margin:10px 0 0;font-size:15px">È una stima con la tabella del 1992: la percentuale la decide la commissione dell'INPS dopo la visita. Per autismo, diabete di tipo 2 e sclerosi multipla con la riforma valgono criteri nuovi.</p>` +
+      `<p style="margin:10px 0 0;font-size:15px">È una stima con la tabella del 1992: la percentuale la decide la commissione medica dopo la visita (a Roma quella dell'INPS). Per autismo, diabete di tipo 2 e sclerosi multipla, nelle province della riforma, valgono criteri nuovi.</p>` +
       `<p style="margin:0"><a class="cc-btn" style="background:#25D366;color:#14142B" target="_blank" rel="noopener" href="${CONTACT.whatsapp.link}?text=${encodeURIComponent(msg)}">Parlane con noi su WhatsApp</a><a class="cc-btn" style="background:#14142B;color:#fff" href="/prenota">Prenota il primo incontro gratis</a></p></div>`;
   }
 </script>
