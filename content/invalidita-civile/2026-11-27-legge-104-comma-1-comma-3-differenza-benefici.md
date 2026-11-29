@@ -3,7 +3,7 @@ title: "Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà"
 seo_title: "104 comma 1 e comma 3: differenza e benefici"
 slug: "legge-104-comma-1-comma-3-differenza-benefici"
 date: 2026-11-27
-last_updated: 2026-11-27
+last_updated: 2026-11-29
 category: "invalidita-civile"
 tags: ["legge-104", "invalidita", "permessi", "agevolazioni-fiscali", "guida"]
 meta_description: "104 comma 1 o comma 3? Solo il comma 3 dà permessi e congedo, il comma 1 dà agevolazioni fiscali. Differenza con l'invalidità e come chiederla a Roma."
@@ -24,7 +24,7 @@ image_alt: "Legge 104 comma 1 e comma 3: differenza e benefici"
 
 # Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà
 
-**Ultimo aggiornamento: 27 novembre 2026**
+**Ultimo aggiornamento: 29 novembre 2026**
 
 Sul verbale c'è scritto "art. 3 comma 1" oppure "art. 3 comma 3" e non sai cosa cambia? Questa guida è per te e per chi in famiglia ti assiste. Ti spieghiamo cosa vuol dire ciascun comma, quali benefici dà, che differenza c'è con l'invalidità civile e come si chiede oggi la 104 a **Roma**.
 
@@ -44,13 +44,13 @@ Sul verbale c'è scritto "art. 3 comma 1" oppure "art. 3 comma 3" e non sai cosa
 
 ## Che differenza c'è tra 104 comma 1 e comma 3?
 
-**Il comma 1 riconosce una disabilità; il comma 3 la riconosce grave, cioè tale da richiedere un sostegno intensivo, permanente, continuativo e globale.** Solo il comma 3 dà i benefici sul lavoro.
+**Il comma 1 riconosce una disabilità; il comma 3 la riconosce grave, cioè tale da richiedere un intervento assistenziale permanente, continuativo e globale: il sostegno è intensivo.** Solo il comma 3 dà i benefici sul lavoro.
 
 Lo dice l'articolo 3 della legge 104/1992, riscritto dalla riforma della disabilità (D.Lgs. 62/2024). Per il **comma 1** è persona con disabilità chi ha **compromissioni durature** fisiche, mentali, intellettive o sensoriali che, con le barriere che incontra, possono ostacolarne la partecipazione alla vita sociale.
 
 ## Cosa si intende per disabilità grave?
 
-**È la condizione del comma 3: l'autonomia è ridotta al punto da richiedere un sostegno intensivo, permanente, continuativo e globale.** Prima si chiamava "handicap in situazione di gravità".
+**È la condizione del comma 3: l'autonomia è ridotta al punto da richiedere un intervento assistenziale permanente, continuativo e globale, cioè un sostegno intensivo.** Prima si chiamava "handicap in situazione di gravità".
 
 La riforma ha cambiato le parole, non i diritti (art. 4 del D.Lgs. 62/2024). Nei documenti nuovi puoi trovare:
 

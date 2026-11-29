@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-11-28. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-11-29. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-224 file, 3 senza descrizione.
+229 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -95,6 +95,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/calcolatori.ts` — Calcolatori e test gratuiti del sito (27/11/2026).
 - `sito/src/data/dacasa.ts` — Dati del blocco "Fallo da casa" (componente ui/DaCasa.astro), 14/11/2026.
 - `sito/src/data/domande-momento.ts` — "Le domande del momento" (28/11/2026): riquadro in home e in fondo a /pagamenti-inps (componente src/components/home/DomandeMomento.astro).
+- `sito/src/data/invalidita-dm-1992.json` — (senza descrizione)
 - `sito/src/data/pagamenti.ts` — Banner "Prossimi pagamenti INPS" (home e articoli) e mese principale della pagina /pagamenti-inps.
 - `sito/src/data/recensioni.ts` — Recensioni lasciate dai clienti sulla scheda Google dell'ufficio, trascritte così come sono (controllo del 10/11/2026: 5,0 su 299 recensioni).
 - `sito/src/data/ricerca-sinonimi.ts` — Parole comuni → pagine del sito.
@@ -119,6 +120,8 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/src/lib/
 - `sito/src/lib/adi.ts` — Calcolo dell'Assegno di inclusione (ADI): valori e regole in vigore nel 2026 (verificati il 27/11/2026).
 - `sito/src/lib/costo-colf.ts` — Costo di colf, badanti e baby sitter 2026 (lavoro domestico).
+- `sito/src/lib/invalidita-benefici.ts` — Cosa spetta in base alla percentuale di invalidità civile (adulti in età da lavoro), usato da /calcolo-percentuale-invalidita.
+- `sito/src/lib/invalidita.ts` — Stima della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (pagina /calcolo-percentuale-invalidita).
 - `sito/src/lib/rehype-a11y.mjs` — Accessibilita degli articoli (regola del 24/11/2026): vale per tutto il markdown.
 - `sito/src/lib/rehype-faq.mjs` — Domande frequenti degli articoli come riquadri apribili (richiesta di Antonio del 26/11/2026).
 - `sito/src/lib/remark-cta.mjs` — Trasforma in un grande pulsante i rimandi a calcolatori e documenti scaricabili.
@@ -153,6 +156,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/calcolo-imposte-successione.astro` — Calcolatore imposte di successione (SuccessioniCalc), impaginazione da calcolatori-larghi.css.
 - `sito/src/pages/calcolo-maternita-congedi.astro` — Calcolo maternità e congedi: calendario completo (maternità all'80%, paternità al 100%, congedo parentale all'80% e al 30%).
 - `sito/src/pages/calcolo-naspi.astro` — Calcolo NASpI (strumento arrivato dal portale domandedisoccupazione.it il 25/11/2026; dal 26/11/2026 impaginato come gli articoli con ToolGuideLayout e logica ricontrollata).
+- `sito/src/pages/calcolo-percentuale-invalidita.astro` — Calcolo (stima) della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (29/11/2026, richiesta di Antonio).
 - `sito/src/pages/calcolo-tfr-colf-badanti.astro` — Calcolatore del TFR di colf, badanti e baby sitter (26/11/2026).
 - `sito/src/pages/caregiver.astro` — Caregiver familiare: cosa spetta, distinto per livello (Stato/INPS, fisco, Regione Lazio, Roma Capitale).
 - `sito/src/pages/cartelle-rateizzazione.astro` — Pagina servizio cartelle esattoriali e rateizzazione (ServiceLanding).
@@ -298,6 +302,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/scripts/inventario.mjs` — Inventario del sito: tutte le pagine (sito/src/pages), i calcolatori (src/data/calcolatori.ts) e gli articoli online del blog (content/<categoria>/*.md con status published o ready) con titolo e data di aggiornamento.
 - `sito/scripts/mappa-codice.mjs` — Mappa del codice: una riga "percorso — scopo" per ogni file di sito/src, sito/api, sito/scripts e scripts/, raggruppata per cartella.
 - `sito/scripts/sync-content.mjs` — Mirror dei contenuti markdown da ../content -> .content-mirror
+- `sito/scripts/tabella-invalidita.py` — Tabella delle percentuali di invalidità civile (DM Sanità 5 febbraio 1992, GU n. 47 del 26/02/1992, S.O. n. 43) → sito/src/data/invalidita-dm-1992.json, usato da /calcolo-percentuale-invalidita.
 
 ## sito/scripts/controlli/
 - `sito/scripts/controlli/_comune.mjs` — Parti comuni degli script di controllo `axe.mjs` e `larghezza.mjs`: Playwright del sistema, indirizzo di base, elenco delle pagine.
