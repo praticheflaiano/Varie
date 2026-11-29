@@ -20,9 +20,10 @@ const DISTANZA: Record<string, Distanza> = {
   "imu-tributi-locali": { t: "IMU e TARI: controlliamo noi", d: "Calcolo dell'IMU con F24, avvisi AMA ed esenzioni TARI: in ufficio a Roma Vigne Nuove oppure a distanza. Ti diciamo il costo prima di iniziare.", href: "/imu-tari", label: "IMU e TARI: il servizio", wa: "Vorrei un aiuto per IMU o TARI, a distanza" },
 };
 DISTANZA["detrazioni-deduzioni"] = DISTANZA["730-redditi"];
-// Articoli sulle dimissioni (categoria NASpI): riquadro delle dimissioni online. Prezzi come /prezzi.
+// Articoli sulle dimissioni della categoria NASpI: riquadro delle dimissioni online. Prezzi come /prezzi.
+// Solo NASpI: colf e badanti (lavoro domestico) non usano le dimissioni online e tengono il loro riquadro.
 const DIMISSIONI: Distanza = { t: "Le dimissioni online le inviamo noi", d: "Anche senza SPID e a distanza da tutta Italia: 20 € con la tessera, 25 € senza. In ufficio a Roma Vigne Nuove con il tuo SPID da 15 €. Ti diciamo prima se ci sono preavviso o giusta causa.", href: "/dimissioni-online", label: "Dimissioni online", wa: "Vorrei dare le dimissioni online a distanza" };
-const dist = /dimission/.test(slug) ? DIMISSIONI : DISTANZA[category];
+const dist = category === "naspi-disoccupazione" && /dimission/.test(slug) ? DIMISSIONI : DISTANZA[category];
 const waHref = dist ? `${CONTACT.whatsapp.link}?text=${encodeURIComponent(dist.wa)}` : "";
 ---
 
