@@ -3,32 +3,51 @@
  * Calcolo (stima) della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (29/11/2026,
  * richiesta di Antonio). Dati: src/data/invalidita-dm-1992.json (script sito/scripts/tabella-invalidita.py);
  * regole e fonti in testa a src/lib/invalidita.ts; soglie dei benefici in src/lib/invalidita-benefici.ts.
- * Percorso guidato (parti del corpo, domande facili, nomi semplici, cosa portare): src/data/invalidita-guida-dati.ts e
- * src/lib/invalidita-guida.ts; chat (spenta finché non è provata): CHAT_ATTIVA qui sotto e src/lib/invalidita-chat.ts.
+ * Calcolatore: percorso a 4 passi (per chi è, malattie, gravità, risultato) in src/components/tools/InvaliditaPercorso.svelte,
+ * logica in src/lib/invalidita-percorso.ts, testi per età e stati in src/data/invalidita-stati.ts; guida in invalidita-guida-dati.ts; chat in invalidita-chat.ts.
  * Quando esce il regolamento con le tabelle nuove (D.Lgs. 62/2024, art. 12) la pagina va rifatta:
  * controllo in docs/aggiornamenti-programmati.md.
  */
 import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
-import Spieg from "~/components/ui/InvaliditaSpiegazione.astro";
-import { VOCI, GRUPPI, VISUS_ETICHETTE, percentuale } from "~/lib/invalidita";
-import { AREE, condizioniDi, vociSingoleDi, nomeSemplice } from "~/lib/invalidita-guida";
-import { CHAT_AVVISO, CHAT_MAX_CARATTERI } from "~/lib/invalidita-chat";
+import InvaliditaPercorso from "~/components/tools/InvaliditaPercorso.svelte";
+import { VOCI, GRUPPI, percentuale } from "~/lib/invalidita";
 import { BENEFICI, BENEFICI_AGGIORNATO } from "~/lib/invalidita-benefici";
 import { ZONE_SERVITE } from "~/consts";
+import { FONTI_STATI } from "~/data/invalidita-stati";
 
 /**
  * Chat in cui la persona racconta le sue malattie e l'AI propone le voci (funzione api/trova-invalidita del repo
  * domande-disoccupazione-web, raggiunta con il rimando /api/invalidita/trova del vercel.json di produzione).
- * Accesa il 29/11/2026 dopo la prova con 25 descrizioni (reviews/2026-11-29-prova-chat-invalidita.md). Per spegnerla: false.
+ * Accesa il 29/11/2026 dopo la prova con 25 descrizioni (reviews/2026-11-29-prova-chat-invalidita.md). Per spegnerla: false
+ * (il percorso a passi non mostra la chat e il passo 2 parte da ricerca e parti del corpo; cambia anche la prima FAQ).
  */
 const CHAT_ATTIVA = true;
 
+const FONTI_PAGINA = [
+  { t: "DM Sanità 5 febbraio 1992, nuova tabella indicativa delle percentuali d'invalidità (GU n. 47 del 26/02/1992, S.O. n. 43)", url: "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1992-02-26&atto.codiceRedazionale=092A0771&elenco30giorni=false" },
+  { t: "INPS, scheda Assegno mensile di assistenza (aggiornata al 2 novembre 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.assegno-mensile-di-assistenza.html" },
+  { t: "INPS, scheda Pensione di inabilità agli invalidi civili (aggiornata al 20 luglio 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.pensione-di-inabilit-agli-invalidi-civili.html" },
+  { t: "INPS, scheda Benefici in favore dei lavoratori sordomuti e invalidi (L. 388/2000, art. 80, c. 3)", url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.benefici-in-favore-dei-lavoratori-sordomuti-e-invalidi-50612.benefici-in-favore-dei-lavoratori-sordomuti-e-invalidi.html" },
+  { t: "Decreto legislativo 23 novembre 1988, n. 509, artt. 5 e 6", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1988-11-23;509" },
+  { t: "Legge 12 marzo 1999, n. 68, art. 1 (collocamento mirato)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68" },
+  { t: "Decreto legislativo 18 luglio 2011, n. 119, art. 7 (congedo per cure)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-07-18;119" },
+  { t: "Decreto legislativo 3 maggio 2024, n. 62 (riforma della disabilità), art. 12", url: "https://www.normattiva.it/eli/id/2024/05/14/24G00079/CONSOLIDATED" },
+  { t: "INPS, Riforma della disabilità: al via la terza fase sperimentale (24 febbraio 2026; messaggi n. 635, 637 e 639 del 23/02/2026)", url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.riforma-della-disabilit-al-via-la-terza-fase-sperimentale.html" },
+  { t: "INPS, Disabilità over 70: le novità dal 1° giugno (messaggio n. 1750 del 27/05/2026)", url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.05.disabilit-over-70-le-novit-dal-1-giugno.html" },
+  { t: "INPS, Rassegna di medicina legale n. 1, giugno 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/inpscomunica/pubblicazioni/Rassegna_di_medicina_legale_numero_1_giugno_2026.pdf" },
+  { t: "INPS, Rassegna di medicina legale n. 2, settembre 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/inpscomunica/pubblicazioni/Rassegna_medicina_legale_n2_sett-2026.pdf" },
+  { t: "INPS, scheda Indennità di accompagnamento agli invalidi civili (aggiornata al 20 luglio 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-di-accompagnamento-agli-invalidi-civili.html" },
+  { t: "DM Sanità 1 febbraio 1991, art. 6 (esenzione dal ticket per invalidità; GU n. 32 del 7/2/1991)", url: "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1991-02-07&atto.codiceRedazionale=091A0626&elenco30giorni=false" },
+  { t: "INPS, brochure Riforma della disabilità, quarta edizione, maggio 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/schede-servizio/documents/Brochure_Riforma_Disabilit%C3%A0.pdf" },
+];
+const urlPagina = new Set(FONTI_PAGINA.map((f) => f.url));
+const fonti = [...FONTI_PAGINA, ...FONTI_STATI.filter((f) => !urlPagina.has(f.url))];
+
 const zone = ZONE_SERVITE.filter((z) => z.primary && z.name !== "Vigne Nuove").map((z) => z.name);
-const nVoci = VOCI.filter((v) => !v.speciale).length;
 
 const perGruppo = GRUPPI.map((nome, g) => ({ nome, voci: VOCI.filter((v) => v.g === g && !v.speciale).sort((a, b) => b.hi - a.hi || a.t.localeCompare(b.t)) }));
 const faqs = [
-  { q: "Posso descrivere i miei problemi con parole mie?", a: "Sì. Puoi scegliere la parte del corpo e rispondere a domande facili sulla gravità, oppure cercare con le parole che usi tu (per esempio infarto, ictus, protesi d'anca): ogni voce della tabella ha anche un nome semplice, e per ogni parte del corpo trovi cosa guarda la commissione e cosa portare alla visita." + (CHAT_ATTIVA ? " Puoi anche raccontare i tuoi problemi in una chat: un servizio di intelligenza artificiale ti propone le voci della tabella e scegli tu quelle giuste; la percentuale la calcola sempre la tabella." : "") },
+  { q: "Come funziona il calcolo e posso descrivere i miei problemi con parole mie?", a: "Il calcolo ha 4 passi: per chi è (età e se vivi a Roma o in provincia), le malattie, la gravità di ognuna e il risultato. Per trovare le voci della tabella puoi scegliere la parte del corpo oppure cercare con le parole che usi tu (per esempio infarto, ictus, protesi d'anca): ogni voce ha anche un nome semplice, e per ogni malattia trovi cosa guarda la commissione e, nel risultato, cosa portare alla visita." + (CHAT_ATTIVA ? " Puoi anche raccontare i tuoi problemi in una chat: un servizio di intelligenza artificiale ti propone le voci della tabella e scegli tu quelle giuste; la percentuale la calcola sempre il calcolo con le tabelle ufficiali (a Roma, per tre malattie, i criteri del DM 94/2025)." : "") },
   { q: "Come si calcola la percentuale di invalidità se ho più malattie?", a: "Le percentuali non si sommano. Se le malattie colpiscono organi o apparati diversi la commissione usa il calcolo riduzionistico previsto dalla tabella del 1992: per esempio 20% e 15% fanno 32%, non 35%. Se colpiscono lo stesso apparato fa una valutazione complessiva." },
   { q: "Che percentuale serve per l'assegno di invalidità?", a: "Per l'assegno mensile di assistenza serve un'invalidità dal 74% al 99%, un'età tra 18 e 67 anni, nessuna attività lavorativa (come la definisce l'art. 12-ter del decreto-legge 146/2021) e un reddito personale 2026 fino a 5.852,21 €. L'importo 2026 è di 340,71 € al mese. Al 100% c'è invece la pensione di inabilità." },
   { q: "Con quale percentuale di invalidità non si paga il ticket?", a: "Dal 67%: con il codice C03 dal 67% al 99%, con C01 o C02 al 100%." },
@@ -54,25 +73,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   image="/og/calcolo-percentuale-invalidita.jpg"
   imageAlt="Calcolo della percentuale di invalidità civile"
   related={["riforma-disabilita-roma-certificato-introduttivo-cosa-cambia", "esenzione-ticket-invalidita-104-lazio-codici", "legge-104-comma-1-comma-3-differenza-benefici"]}
-  sources={[
-    { t: "DM Sanità 5 febbraio 1992, nuova tabella indicativa delle percentuali d'invalidità (GU n. 47 del 26/02/1992, S.O. n. 43)", url: "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1992-02-26&atto.codiceRedazionale=092A0771&elenco30giorni=false" },
-    { t: "Legge 30 marzo 1971, n. 118, art. 2 (definizione di invalido civile)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1971-03-30;118" },
-    { t: "Decreto legislativo 23 novembre 1988, n. 509, artt. 5 e 6", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1988-11-23;509" },
-    { t: "INPS, scheda Assegno mensile di assistenza (aggiornata al 2 novembre 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.assegno-mensile-di-assistenza.html" },
-    { t: "INPS, scheda Pensione di inabilità agli invalidi civili (aggiornata al 20 luglio 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.pensione-di-inabilit-agli-invalidi-civili.html" },
-    { t: "INPS, scheda Benefici in favore dei lavoratori sordomuti e invalidi (L. 388/2000, art. 80, c. 3)", url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.benefici-in-favore-dei-lavoratori-sordomuti-e-invalidi-50612.benefici-in-favore-dei-lavoratori-sordomuti-e-invalidi.html" },
-    { t: "Legge 12 marzo 1999, n. 68, art. 1 (collocamento mirato)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68" },
-    { t: "Decreto legislativo 18 luglio 2011, n. 119, art. 7 (congedo per cure)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-07-18;119" },
-    { t: "Decreto legislativo 3 maggio 2024, n. 62 (riforma della disabilità), art. 12", url: "https://www.normattiva.it/eli/id/2024/05/14/24G00079/CONSOLIDATED" },
-    { t: "DM Salute 10 aprile 2025, n. 94 (criteri per autismo, diabete di tipo 2 e sclerosi multipla nella sperimentazione)", url: "https://www.normattiva.it/eli/id/2025/06/27/25G00098/CONSOLIDATED" },
-    { t: "INPS, Riforma della disabilità: al via la terza fase sperimentale (24 febbraio 2026; messaggi n. 635, 637 e 639 del 23/02/2026)", url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.riforma-della-disabilit-al-via-la-terza-fase-sperimentale.html" },
-    { t: "INPS, Disabilità over 70: le novità dal 1° giugno (messaggio n. 1750 del 27/05/2026)", url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.05.disabilit-over-70-le-novit-dal-1-giugno.html" },
-    { t: "INPS, Rassegna di medicina legale n. 1, giugno 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/inpscomunica/pubblicazioni/Rassegna_di_medicina_legale_numero_1_giugno_2026.pdf" },
-    { t: "INPS, Rassegna di medicina legale n. 2, settembre 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/inpscomunica/pubblicazioni/Rassegna_medicina_legale_n2_sett-2026.pdf" },
-    { t: "INPS, scheda Indennità di accompagnamento agli invalidi civili (aggiornata al 20 luglio 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-di-accompagnamento-agli-invalidi-civili.html" },
-    { t: "DM Sanità 1 febbraio 1991, art. 6 (esenzione dal ticket per invalidità; GU n. 32 del 7/2/1991)", url: "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1991-02-07&atto.codiceRedazionale=091A0626&elenco30giorni=false" },
-    { t: "INPS, brochure Riforma della disabilità, quarta edizione, maggio 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/schede-servizio/documents/Brochure_Riforma_Disabilit%C3%A0.pdf" },
-  ]}
+  sources={fonti}
   faq={faqs}
 >
   <script slot="head" type="application/ld+json" set:html={appLd} />
@@ -81,7 +82,9 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     <p><strong>In breve</strong></p>
     <ul>
       <li>La percentuale la decide la <strong>commissione medica</strong> (a Roma quella dell'INPS). Qui fai una <strong>stima</strong> con la tabella ufficiale del 1992, che si usa ancora.</li>
-      <li>Scegli la <strong>parte del corpo</strong> e rispondi a <strong>domande facili</strong>: per ognuna trovi cosa guarda la commissione e cosa portare alla visita.</li>
+      {CHAT_ATTIVA
+        ? <li><strong>Racconta le malattie con parole tue</strong>, poi rispondi a <strong>poche domande</strong>: per ogni malattia trovi cosa guarda la commissione e cosa portare alla visita.</li>
+        : <li><strong>Cerca le malattie con parole tue</strong> o scegli la parte del corpo, poi rispondi a <strong>poche domande</strong>.</li>}
       <li>Per ogni malattia la tabella dà una <strong>percentuale fissa</strong> o una <strong>fascia</strong> (per esempio da 41% a 50%).</li>
       <li>Con più malattie le percentuali <strong>non si sommano</strong>: 20% e 15% fanno <strong>32%</strong>.</li>
       <li>Le soglie che contano: <strong>34%</strong>, <strong>46%</strong>, <strong>67%</strong> (niente ticket), <strong>74%</strong> (assegno), <strong>100%</strong> (pensione).</li>
@@ -90,95 +93,8 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   </blockquote>
 
   <div slot="tool">
-    <form id="iv" onsubmit="return false" novalidate class="iv">
-      <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:28px;line-height:1.1;color:#14142B">Stima la percentuale di invalidità</h2>
-      <p class="cc-h" style="margin:0">{CHAT_ATTIVA ? "Racconta i tuoi problemi di salute, scegli la parte del corpo o cerca una parola: puoi usare tutti e tre i modi." : "Scegli la parte del corpo e rispondi a domande facili, oppure cerca una parola: puoi usare tutti e due i modi."} Le voci le prendiamo dalla tabella ufficiale del 1992.</p>
-
-      {CHAT_ATTIVA && (
-        <section id="iv-chat" class="iv-box" aria-labelledby="iv-chat-h">
-          <h3 id="iv-chat-h" class="iv-h3">Raccontalo con parole tue</h3>
-          <p class="cc-h" style="margin:0 0 10px">Scrivi quali malattie hai, con le parole che usi tu. Ti propongo le voci della tabella e scegli tu quelle giuste.</p>
-          <div id="iv-chat-log" class="iv-log" aria-live="polite"></div>
-          <label class="cc-l" for="iv-chat-in">Il tuo messaggio
-            <textarea id="iv-chat-in" class="cc-in" rows="3" maxlength={CHAT_MAX_CARATTERI} placeholder="es. ho il diabete con l'insulina e mi hanno messo una protesi al ginocchio" aria-describedby="iv-chat-avv"></textarea>
-          </label>
-          <div class="iv-row" style="margin-top:8px"><small id="iv-chat-cont" class="cc-h">0/{CHAT_MAX_CARATTERI}</small><button id="iv-chat-invia" type="button" class="iv-btn">Invia</button></div>
-          <p id="iv-chat-avv" class="cc-h" style="margin:8px 0 0">{CHAT_AVVISO}</p>
-        </section>
-      )}
-
-      <section aria-labelledby="iv-aree-h">
-        <h3 id="iv-aree-h" class="iv-h3">{CHAT_ATTIVA ? "Oppure scegli la parte del corpo" : "Scegli la parte del corpo"}</h3>
-        <div class="iv-aree">
-          {AREE.map((a) => (
-            <details class="iv-area" id={`iv-a-${a.id}`} data-area={a.id}>
-              <summary><span class="iv-an">{a.nome}</span><span class="iv-ae">{a.esempi}</span></summary>
-              <div class="iv-ac">
-                <Spieg s={a.spieg} titolo={`${a.nome}: cos'è, cosa guarda la commissione, cosa portare`} />
-                {a.avviso && <p class="iv-avv">{a.avviso}</p>}
-                {condizioniDi(a.id).map((c) => (
-                  <details class="iv-cond">
-                    <summary>{c.nome}</summary>
-                    <fieldset data-cond={c.id}>
-                      <legend>{c.domanda}</legend>
-                      {c.avviso && <p class="iv-avv">{c.avviso}</p>}
-                      {c.opzioni.map((o, i) => (
-                        <label class="iv-opt"><input type="radio" name={`iv-c-${c.id}`} value={o.codice ?? ""} data-i={String(i)} /><span>{o.testo}</span></label>
-                      ))}
-                      <div class="iv-row"><button type="button" class="iv-btn" data-cond-add={c.id}>Aggiungi</button></div>
-                      <p class="iv-nota" data-cond-nota={c.id} aria-live="polite"></p>
-                    </fieldset>
-                    {c.spieg && <Spieg s={c.spieg} titolo={`${c.nome}: cos'è e cosa guarda la commissione`} />}
-                  </details>
-                ))}
-                {a.id === "vista" && (
-                  <div id="iv-visus" class="iv-visus">
-                    <p style="margin:0 0 8px;font-weight:800">Calo della vista: scegli quanto vede ogni occhio, con gli occhiali</p>
-                    <div style="display:flex;flex-wrap:wrap;gap:12px">
-                      <label class="cc-l" for="iv-vd" style="flex:1 1 180px">Occhio destro
-                        <select id="iv-vd" class="cc-in">{VISUS_ETICHETTE.map((e, i) => <option value={String(i)}>{e}</option>)}</select>
-                      </label>
-                      <label class="cc-l" for="iv-vs" style="flex:1 1 180px">Occhio sinistro
-                        <select id="iv-vs" class="cc-in">{VISUS_ETICHETTE.map((e, i) => <option value={String(i)}>{e}</option>)}</select>
-                      </label>
-                    </div>
-                    <button id="iv-vb" type="button" class="iv-btn" style="margin-top:12px">Aggiungi il calo della vista</button>
-                    <p class="cc-h" style="margin:8px 0 0">Si usano i decimi con la correzione migliore (occhiali o lenti), come nella tabella dei deficit visivi binoculari del 1992.</p>
-                  </div>
-                )}
-                {vociSingoleDi(a.id).length > 0 && (
-                  <div>
-                    <p class="iv-sub">{condizioniDi(a.id).length ? "Altre voci" : "Voci"}</p>
-                    <ul class="iv-single">
-                      {vociSingoleDi(a.id).map((v) => (
-                        <li><span><strong>{nomeSemplice(v.c)}</strong><small>{v.t} · {v.c} · {percentuale(v)}</small></span><button type="button" class="iv-add" data-add={v.c} aria-label={`Aggiungi: ${nomeSemplice(v.c)}`}>Aggiungi</button></li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-                {a.senzaVoce && <p class="cc-h" style="margin:4px 0 0">Non hanno una voce propria nella tabella del 1992: {a.senzaVoce.join(", ")}. La commissione le valuta per analogia con le voci più simili.</p>}
-              </div>
-            </details>
-          ))}
-        </div>
-      </section>
-
-      <section aria-labelledby="iv-q-l">
-        <label id="iv-q-l" class="cc-l" for="iv-q"><span class="iv-h3">Oppure cerca una parola</span>
-          <input id="iv-q" class="cc-in" type="search" autocomplete="off" placeholder="es. infarto, ictus, protesi d'anca, depressione" aria-describedby="iv-q-h" aria-controls="iv-ris">
-          <small id="iv-q-h" class="cc-h">Cerca nei nomi semplici e nei nomi ufficiali delle {nVoci} voci della tabella del 1992.</small>
-        </label>
-        <ul id="iv-ris" class="iv-ris" aria-label="Voci trovate"></ul>
-      </section>
-
-      <div>
-        <h3 class="iv-h3">Le tue malattie</h3>
-        <p id="iv-msg" class="iv-msg" aria-live="polite"></p>
-        <ul id="iv-sel" class="iv-sel" aria-label="Malattie scelte"><li class="cc-h">Nessuna voce scelta.</li></ul>
-      </div>
-      <div id="iv-out" aria-live="polite"></div>
-      <p style="margin:0;font-size:14px;color:#3F3F5A">Stima indicativa: la percentuale la decide la commissione medica dopo la visita.</p>
-    </form>
+    <InvaliditaPercorso client:load chatAttiva={CHAT_ATTIVA} />
+    <noscript><style>.ip{display:none}</style><p style="margin:12px 0 0;font-weight:700;color:#14142B">Il calcolo ha bisogno di JavaScript: puoi leggere la tabella completa qui sotto.</p></noscript>
   </div>
 
   <h2>Come calcola la percentuale la commissione</h2>
@@ -190,7 +106,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     <li><strong>Le malattie fino al 10%</strong>, quando ce ne sono altre, non contano, se non concorrono con altre dello stesso organo o apparato.</li>
     <li><strong>Più o meno 5 punti.</strong> La commissione può aggiungere fino a 5 punti se la malattia pesa anche sul tuo lavoro o sui lavori adatti a te, o toglierne fino a 5 se non pesa né sull'uno né sugli altri. Le <strong>protesi</strong> ben tollerate ed efficaci possono abbassare la percentuale.</li>
   </ol>
-  <p>Per la perdita dell'udito la tabella usa un punteggio da una tabella pubblicata come immagine nella Gazzetta: questa voce non è nel calcolatore, chiedila al medico.</p>
+  <p>Per la perdita dell'udito la tabella usa un punteggio da una tabella pubblicata come immagine nella Gazzetta: il calcolatore ti chiede l'udito per dirti se rientri tra i sordi civili, ma questa percentuale non la calcola: chiedila al medico.</p>
 
   <h2>Le soglie: cosa spetta con ogni percentuale</h2>
   <p>Per chi ha tra 18 e 67 anni. Importi e limiti di reddito del 2026, aggiornati al {BENEFICI_AGGIORNATO}.</p>
@@ -233,261 +149,8 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
 </ToolGuideLayout>
 
 <style is:global>
-  #iv-out{scroll-margin-top:90px}
-  .cc-l{display:flex;flex-direction:column;gap:6px;font-weight:800}
-  .cc-h{font-weight:400;color:#5B5B72;font-size:14px}
-  .cc-in{border:2px solid #14142B;border-radius:14px;padding:11px 12px;font-size:17px;background:#fff;width:100%;max-width:100%;font-weight:400;color:#14142B}
-  .iv{background:#F1EEFF;border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:18px;box-shadow:0 6px 0 #14142B}
-  .iv-h3{display:block;margin:0 0 8px;font-family:'Bricolage Grotesque',sans-serif;font-size:21px;line-height:1.2;color:#14142B;font-weight:800}
-  .iv-aree{display:grid;grid-template-columns:1fr;gap:8px;align-items:start}
-  @media (min-width:700px){.iv-aree{grid-template-columns:1fr 1fr}}
-  .iv-area[open]{grid-column:1/-1}
-  .iv-area{background:#fff;border:2px solid #14142B;border-radius:16px}
-  .iv-area>summary,.iv-cond>summary{list-style:none;position:relative;padding-right:46px}
-  .iv-area>summary::-webkit-details-marker,.iv-cond>summary::-webkit-details-marker{display:none}
-  .iv-area>summary::after,.iv-cond>summary::after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:800;line-height:1;color:#5B3DF5}
-  .iv-area[open]>summary::after,.iv-cond[open]>summary::after{content:"−"}
-  .iv-area>summary{cursor:pointer;padding:12px 46px 12px 14px;display:flex;flex-direction:column;gap:2px;min-height:44px}
-  .iv-area>summary .iv-an{font-weight:800;font-size:17px;color:#14142B}
-  .iv-area>summary .iv-ae{font-size:14px;color:#5B5B72}
-  .iv-area[open]>summary{border-bottom:2px solid #14142B;background:#D4FF4F;border-radius:14px 14px 0 0}
-  .iv-ac{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px}
-  .iv-cond{border:2px solid #5B3DF5;border-radius:14px;background:#fff}
-  .iv-cond>summary{cursor:pointer;padding:10px 46px 10px 12px;font-weight:800;color:#14142B;min-height:44px;display:flex;align-items:center}
-  .iv-cond[open]>summary{border-bottom:1px solid #DDD6FF}
-  .iv-cond fieldset{border:0;margin:0;padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px;min-width:0}
-  .iv-cond legend{font-weight:800;padding:0;margin-bottom:4px;color:#14142B}
-  .iv-opt{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid #C9C3E8;border-radius:12px;cursor:pointer;line-height:1.35}
-  .iv-opt input{margin-top:3px;width:20px;height:20px;flex:0 0 auto;accent-color:#5B3DF5}
-  .iv-opt:has(input:checked){border-color:#5B3DF5;background:#F1EEFF}
-  .iv-nota:empty{display:none}
-  .iv-nota{margin:0;background:#FFF4D6;border-radius:10px;padding:8px 10px;font-size:15px;color:#14142B}
-  .iv-avv{margin:0;background:#FFF4D6;border-radius:10px;padding:8px 10px;font-size:15px;color:#14142B}
-  .iv-sub{margin:4px 0 6px;font-weight:800}
-  .iv-single{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
-  .iv-single li{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid #C9C3E8;border-radius:12px;padding:8px 10px}
-  .iv-single small,.iv-ris small,.iv-item small{display:block;color:#5B5B72;font-size:13px;line-height:1.35;margin-top:2px}
-  .iv-add{flex:0 0 auto;background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:8px 14px;font-size:15px;cursor:pointer;min-height:36px}
-  .iv-sp{background:#F7F5FF;border-radius:12px}
-  .iv-sp>summary{cursor:pointer;padding:8px 10px;font-weight:800;color:#3B24C8;min-height:36px;text-decoration:underline}
-  .iv-sp-c{padding:0 12px 10px;font-size:15px;line-height:1.5}
-  .iv-sp-c p{margin:6px 0}
-  .iv-sp-c ul{margin:0 0 6px;padding-left:20px}
-  .iv-fonti{color:#5B5B72;font-size:13px}
-  .iv-visus{background:#F7F5FF;border-radius:14px;padding:12px}
-  .iv-msg:empty{display:none}
-  .iv-msg{margin:0 0 8px;font-weight:800;color:#14142B}
-  .iv-log{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
-  .iv-log:empty{display:none}
-  .iv-log .iv-m{border-radius:14px;padding:10px 12px;line-height:1.45}
-  .iv-log .iv-m-u{background:#F1EEFF;align-self:flex-end;max-width:90%}
-  .iv-log .iv-m-ai{background:#fff;border:2px solid #14142B}
-  .iv-proposta{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
-  .iv-proposta li{border:1px solid #C9C3E8;border-radius:12px;padding:8px 10px}
-  textarea.cc-in{resize:vertical;font-family:inherit}
-  .iv-ris,.iv-sel{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-  .iv-ris:empty{display:none}
-  .iv-ris button{width:100%;text-align:left;background:#fff;border:2px solid #14142B;border-radius:14px;padding:10px 12px;font-size:16px;color:#14142B;cursor:pointer;display:flex;justify-content:space-between;gap:12px;min-height:44px}
-  .iv-ris button:hover,.iv-ris button:focus-visible{background:#D4FF4F}
-  .iv-ris .iv-pc{font-weight:800;white-space:nowrap}
-  .iv-sel li.iv-item{background:#fff;border-radius:14px;padding:10px 12px;border:2px solid #5B3DF5;display:flex;flex-direction:column;gap:6px}
-  .iv-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
-  .iv-row select{border:2px solid #14142B;border-radius:10px;padding:6px 8px;font-size:15px;background:#fff;color:#14142B}
-  .iv-x{background:transparent;border:2px solid #14142B;border-radius:999px;padding:6px 12px;font-weight:800;cursor:pointer;color:#14142B;min-height:32px}
-  .iv-btn{background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:12px 22px;font-size:16px;cursor:pointer}
-  .iv-box{background:#fff;border-radius:16px;padding:14px}
-  .cc-res{border-radius:20px;padding:18px 20px;line-height:1.5;margin-top:4px}
-  .cc-ok{background:#D4FF4F;color:#14142B}
-  .cc-res b.big{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:40px;line-height:1.05;margin:4px 0}
-  .cc-res a.cc-btn{display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;font-weight:800;text-decoration:none;margin:10px 10px 0 0;font-size:15px}
   .iv-tab{border:2px solid #14142B;border-radius:16px;padding:10px 14px;margin:10px 0;background:#fff}
   .iv-tab summary{font-weight:800;cursor:pointer;min-height:28px}
   .iv-tab table{font-size:15px}
 </style>
 
-<script>
-  import { stima, VOCI, GRUPPI, VISUS_ETICHETTE, VISUS_TABELLA, percentuale, type Scelta, type Voce } from "~/lib/invalidita";
-  import { cercaGuidata, senzaVoceTrovate, nomeSemplice, portarePer, spiegazioneDi, CONDIZIONI } from "~/lib/invalidita-guida";
-  import { chiediVoci, CHAT_MAX_CARATTERI, CHAT_MAX_MESSAGGI, type MessaggioChat } from "~/lib/invalidita-chat";
-  import { CONTACT } from "~/consts";
-  import { beneficiPer } from "~/lib/invalidita-benefici";
-  const $ = <T extends HTMLElement>(i: string) => document.getElementById(i) as T;
-  const q = $<HTMLInputElement>("iv-q"), ris = $<HTMLUListElement>("iv-ris"), sel = $<HTMLUListElement>("iv-sel"), out = $<HTMLDivElement>("iv-out"), msg = $<HTMLParagraphElement>("iv-msg");
-  const scelte: Scelta[] = [];
-  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-  const perCodice = new Map(VOCI.map((v) => [v.c, v]));
-  const etichetta = (v: Voce) => (v.speciale ? "tabella del visus" : percentuale(v));
-  const WA = CONTACT.whatsapp.link;
-
-  /** Aggiunge una voce a "Le tue malattie"; la stessa voce non entra due volte (il calo della vista si sostituisce). */
-  function aggiungi(v: Voce) {
-    const nome = v.c === "5031" ? "Calo della vista" : nomeSemplice(v.c);
-    const i = scelte.findIndex((s) => s.voce.c === v.c);
-    if (i >= 0 && v.c !== "5031") { msg.textContent = `«${nome}» è già nelle tue malattie.`; return; }
-    if (i >= 0) scelte.splice(i, 1);
-    scelte.push({ voce: v });
-    msg.textContent = `Aggiunta: ${nome}.`;
-    disegna();
-  }
-
-  // Ricerca
-  function mostraRisultati() {
-    const testo = q.value.trim();
-    if (!testo) { ris.innerHTML = ""; return; }
-    const voci = cercaGuidata(testo, 30);
-    const senza = senzaVoceTrovate(testo);
-    ris.innerHTML =
-      senza.map((x) => `<li class="iv-nota">«${esc(x.testo)}» non ha una voce propria nella tabella del 1992: la commissione la valuta per analogia con le voci più simili.${x.area.avviso ? " " + esc(x.area.avviso) : ""}</li>`).join("") +
-      (voci.map((v) => `<li><button type="button" data-c="${v.c}"><span><strong>${esc(v.c === "5031" ? "Calo della vista (decimi dei due occhi)" : nomeSemplice(v.c))}</strong><small>${esc(v.t)} · ${v.c}</small></span><span class="iv-pc">${etichetta(v)}</span></button></li>`).join("") ||
-        (senza.length ? "" : '<li class="cc-h">Nessuna voce trovata: prova con un\'altra parola o scegli la parte del corpo. Le malattie che non sono in tabella si valutano per analogia.</li>'));
-  }
-  q.addEventListener("input", mostraRisultati);
-  ris.addEventListener("click", (e) => {
-    const b = (e.target as HTMLElement).closest("button[data-c]") as HTMLButtonElement | null;
-    const v = b && perCodice.get(b.dataset.c!);
-    if (!v) return;
-    if (v.c === "5031") { apriVista(); return; }
-    aggiungi(v);
-    q.value = ""; ris.innerHTML = "";
-    q.focus();
-  });
-
-  function apriVista() {
-    const d = $<HTMLDetailsElement>("iv-a-vista");
-    d.open = true;
-    $<HTMLSelectElement>("iv-vd").focus();
-  }
-
-  // Parti del corpo: condizioni e voci singole
-  const iv = $<HTMLFormElement>("iv");
-  iv.addEventListener("click", (e) => {
-    const t = e.target as HTMLElement;
-    const add = t.closest("button[data-add]") as HTMLButtonElement | null;
-    if (add) { const v = perCodice.get(add.dataset.add!); if (v) aggiungi(v); return; }
-    const cb = t.closest("button[data-cond-add]") as HTMLButtonElement | null;
-    if (!cb) return;
-    const id = cb.dataset.condAdd!;
-    const nota = iv.querySelector(`[data-cond-nota="${id}"]`) as HTMLParagraphElement;
-    const r = iv.querySelector(`input[name="iv-c-${id}"]:checked`) as HTMLInputElement | null;
-    if (!r) { nota.textContent = "Scegli prima una risposta."; return; }
-    const c = CONDIZIONI.find((x) => x.id === id);
-    const o = c?.opzioni[+r.dataset.i!];
-    if (!o) return;
-    if (!o.codice) { nota.textContent = o.nota ?? ""; return; }
-    nota.textContent = "";
-    const v = perCodice.get(o.codice);
-    if (v) aggiungi(v);
-  });
-
-  $("iv-vb").addEventListener("click", () => {
-    const d = +$<HTMLSelectElement>("iv-vd").value, s = +$<HTMLSelectElement>("iv-vs").value;
-    const p = VISUS_TABELLA[d][s];
-    const g = GRUPPI.findIndex((x) => x === "Apparato visivo");
-    aggiungi({ c: "5031", t: `Perdita del visus: destro ${VISUS_ETICHETTE[d]}, sinistro ${VISUS_ETICHETTE[s]}`, g, lo: p, hi: p });
-  });
-
-  // Le tue malattie
-  function disegna() {
-    sel.innerHTML = scelte.length ? scelte.map((s, i) => {
-      const v = s.voce;
-      const nome = v.c === "5031" ? "Calo della vista" : nomeSemplice(v.c);
-      const scelta = v.lo === v.hi ? `<strong>${v.lo}%</strong>` :
-        `<label>Valore: <select data-i="${i}" aria-label="Valore per ${esc(nome)}"><option value="">tutta la fascia (${v.lo}-${v.hi}%)</option>${Array.from({ length: v.hi - v.lo + 1 }, (_, k) => v.lo + k).map((n) => `<option value="${n}"${s.valore === n ? " selected" : ""}>${n}%</option>`).join("")}</select></label>`;
-      return `<li class="iv-item"><span><strong>${esc(nome)}</strong><small>${esc(v.t)} · ${v.c} · ${esc(GRUPPI[v.g] || "")}</small></span>${v.nota ? `<small>${esc(v.nota)}</small>` : ""}<div class="iv-row">${scelta}<button type="button" class="iv-x" data-x="${i}" aria-label="Togli ${esc(nome)}">Togli</button></div></li>`;
-    }).join("") : '<li class="cc-h">Nessuna voce scelta.</li>';
-    calcola();
-  }
-  sel.addEventListener("change", (e) => {
-    const s = e.target as HTMLSelectElement;
-    if (!s.dataset.i) return;
-    scelte[+s.dataset.i].valore = s.value === "" ? undefined : +s.value;
-    calcola();
-  });
-  sel.addEventListener("click", (e) => {
-    const b = (e.target as HTMLElement).closest("button[data-x]") as HTMLButtonElement | null;
-    if (!b) return;
-    scelte.splice(+b.dataset.x!, 1);
-    msg.textContent = "";
-    disegna();
-  });
-
-  function elenco(p: number) {
-    const b = beneficiPer(p);
-    return b.length ? "<ul style=\"margin:6px 0 0;padding-left:20px\">" + b.map((x) => `<li><strong>${esc(x.titolo)}</strong></li>`).join("") + "</ul>" : "<p style=\"margin:6px 0 0\">Sotto il 34% non si è invalidi civili per la legge.</p>";
-  }
-
-  function calcola() {
-    if (!scelte.length) { out.innerHTML = ""; return; }
-    const r = stima(scelte);
-    const pc = r.min === r.max ? `${r.min}%` : `da ${r.min}% a ${r.max}%`;
-    const nome = (v: Voce) => (v.c === "5031" ? "Calo della vista" : nomeSemplice(v.c));
-    const note: string[] = [];
-    if (r.escluse.length) note.push("Non contano le voci fino al 10% che non si sommano ad altre dello stesso apparato: " + r.escluse.map((v) => esc(nome(v))).join("; ") + ".");
-    if (r.concorso.length) note.push("Più voci dello stesso apparato (" + r.concorso.map(esc).join(", ") + "): la commissione fa una valutazione complessiva, qui approssimata con il calcolo riduzionistico.");
-    if (scelte.some((s) => s.valore === undefined && s.voce.lo !== s.voce.hi)) note.push("Per le voci a fascia la stima va dal minimo al massimo: scegli un valore per restringerla.");
-    if (scelte.some((s) => /diabete mellito/i.test(s.voce.t))) note.push("Se è diabete di tipo 2: nelle province della riforma, Roma compresa, valgono criteri nuovi (decreto 94/2025) e la stima con la tabella del 1992 può non corrispondere.");
-    note.push("La commissione può aggiungere o togliere fino a 5 punti.");
-    const extra = r.max > r.min ? beneficiPer(r.max).filter((b) => !beneficiPer(r.min).includes(b)) : [];
-    const portare = portarePer(scelte.map((s) => s.voce.c));
-    const testoWa = "Ciao, ho usato il calcolatore della percentuale di invalidità: stima " + pc + ". Malattie: " + scelte.map((s) => `${nome(s.voce)} (${s.voce.c})`).join("; ") + ". Vorrei parlarne con il medico.";
-    out.innerHTML = `<div class="cc-res cc-ok">Percentuale stimata:<b class="big">${pc}</b>` +
-      `<p style="margin:0">Con ${r.min}% (per chi ha tra 18 e 67 anni):</p>${elenco(r.min)}` +
-      (extra.length ? `<p style="margin:8px 0 0">Se arrivi al ${r.max}% si aggiunge: ${extra.map((x) => "<strong>" + esc(x.titolo) + "</strong>").join(", ")}.</p>` : "") +
-      `<ul style="margin:10px 0 0;padding-left:20px;font-size:15px">${note.map((n) => "<li>" + n + "</li>").join("")}</ul>` +
-      `<p style="margin:10px 0 0;font-size:15px">È una stima con la tabella del 1992: la percentuale la decide la commissione medica dopo la visita (a Roma quella dell'INPS). Per autismo, diabete di tipo 2 e sclerosi multipla, nelle province della riforma, valgono criteri nuovi.</p>` +
-      `<p style="margin:0"><a class="cc-btn" style="background:#25D366;color:#14142B" target="_blank" rel="noopener" href="${WA}?text=${encodeURIComponent(testoWa)}">Parlane con noi su WhatsApp</a><a class="cc-btn" style="background:#14142B;color:#fff" href="/prenota">Prenota il primo incontro gratis</a></p></div>` +
-      `<div class="iv-box" style="margin-top:12px"><p style="margin:0 0 6px;font-weight:800">Cosa portare alla visita</p><ul style="margin:0;padding-left:20px">${portare.map((p) => `<li>${esc(p)}</li>`).join("")}</ul><p class="iv-fonti" style="margin:8px 0 0">Dalle linee guida INPS per l'accertamento degli stati invalidanti e dalla tabella del 1992.</p></div>`;
-  }
-
-  // Chat (solo se la pagina la mostra: CHAT_ATTIVA nel frontmatter)
-  const chat = document.getElementById("iv-chat");
-  if (chat) {
-    const log = $<HTMLDivElement>("iv-chat-log"), inp = $<HTMLTextAreaElement>("iv-chat-in"), invia = $<HTMLButtonElement>("iv-chat-invia"), cont = $<HTMLElement>("iv-chat-cont");
-    const storia: MessaggioChat[] = [];
-    let inviati = 0;
-    const bolla = (cls: string, html: string) => { const d = document.createElement("div"); d.className = `iv-m ${cls}`; d.innerHTML = html; log.appendChild(d); return d; };
-    const waBtn = (testo: string) => `<a class="cc-btn" style="background:#25D366;color:#14142B;display:inline-flex;padding:8px 14px;border-radius:999px;font-weight:800;text-decoration:none;margin-top:8px" target="_blank" rel="noopener" href="${WA}?text=${encodeURIComponent(testo)}">Scrivici su WhatsApp</a>`;
-    inp.addEventListener("input", () => { cont.textContent = `${inp.value.length}/${CHAT_MAX_CARATTERI}`; });
-    log.addEventListener("click", (e) => {
-      const t = e.target as HTMLElement;
-      const add = t.closest("button[data-chat-add]") as HTMLButtonElement | null;
-      if (add) { const v = perCodice.get(add.dataset.chatAdd!); if (v) { if (v.c === "5031") apriVista(); else aggiungi(v); } return; }
-      const no = t.closest("button[data-chat-no]") as HTMLButtonElement | null;
-      if (no) no.closest("li")?.remove();
-    });
-    async function manda() {
-      const testo = inp.value.trim().slice(0, CHAT_MAX_CARATTERI);
-      if (!testo || invia.disabled) return;
-      inviati++;
-      storia.push({ ruolo: "utente", testo });
-      bolla("iv-m-u", esc(testo));
-      inp.value = ""; cont.textContent = `0/${CHAT_MAX_CARATTERI}`;
-      invia.disabled = true; invia.textContent = "Cerco…";
-      try {
-        const r = await chiediVoci(storia);
-        const voci = r.voci.map((x) => ({ v: perCodice.get(x.codice), perche: x.perche })).filter((x) => x.v);
-        let html = `<p style="margin:0">${esc(r.risposta)}</p>`;
-        if (voci.length) html += `<ul class="iv-proposta">${voci.map(({ v, perche }) => {
-          const s = spiegazioneDi(v!.c);
-          return `<li><strong>${esc(v!.c === "5031" ? "Calo della vista (decimi dei due occhi)" : nomeSemplice(v!.c))}</strong><small>${esc(v!.t)} · ${v!.c} · ${etichetta(v!)}</small>${perche ? `<small>${esc(perche)}</small>` : ""}` +
-            `<details class="iv-sp" style="margin-top:6px"><summary>Cos'è?</summary><div class="iv-sp-c"><p>${esc(s.semplice)}</p><p>${esc(s.commissione)}</p></div></details>` +
-            `<div class="iv-row" style="margin-top:6px;justify-content:flex-start"><button type="button" class="iv-add" data-chat-add="${v!.c}">Aggiungi</button><button type="button" class="iv-x" data-chat-no="${v!.c}">Non è questa</button></div></li>`;
-        }).join("")}</ul>`;
-        if (r.domanda) html += `<p style="margin:8px 0 0"><strong>${esc(r.domanda)}</strong></p>`;
-        if (r.fuori_tabella || !voci.length) html += waBtn("Ciao, ho usato il calcolatore dell'invalidità ma non ho trovato la mia malattia nella tabella. Posso parlarne con il medico?");
-        bolla("iv-m-ai", html);
-        storia.push({ ruolo: "ai", testo: [r.risposta, voci.map((x) => x.v!.c).join(", "), r.domanda ?? ""].filter(Boolean).join(" ").slice(0, CHAT_MAX_CARATTERI) });
-      } catch {
-        bolla("iv-m-ai", `<p style="margin:0">Non riesco a rispondere adesso. Scegli la parte del corpo qui sotto, oppure scrivici su WhatsApp.</p>${waBtn("Ciao, vorrei una stima della percentuale di invalidità.")}`);
-        storia.pop();
-        inviati--;
-      } finally {
-        invia.textContent = "Invia";
-        invia.disabled = inviati >= CHAT_MAX_MESSAGGI;
-        if (inviati >= CHAT_MAX_MESSAGGI) { inp.disabled = true; bolla("iv-m-ai", `<p style="margin:0">Abbiamo fatto diverse domande: per andare avanti scrivici su WhatsApp, guardiamo insieme i tuoi referti.</p>${waBtn("Ciao, ho usato la chat del calcolatore dell'invalidità e vorrei parlarne con il medico.")}`); }
-      }
-    }
-    invia.addEventListener("click", manda);
-    inp.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); manda(); } });
-  }
-</script>
