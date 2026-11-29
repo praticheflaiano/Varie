@@ -1,0 +1,29 @@
+---
+/**
+ * Spiegazione di una parte del corpo o di una condizione in /calcolo-percentuale-invalidita: in parole semplici,
+ * cosa guarda la commissione, cosa portare alla visita, fonti. Dati in src/data/invalidita-guida-dati.ts.
+ * È un <details>: il testo resta nell'HTML (si legge senza JavaScript e da Google).
+ */
+import type { Spiegazione } from "~/lib/invalidita-guida";
+
+interface Props {
+  s: Spiegazione;
+  titolo?: string;
+}
+const { s } = Astro.props;
+---
+
+<details class="iv-sp">
+  <summary>Cos'è, cosa guarda la commissione, cosa portare</summary>
+  <div class="iv-sp-c">
+    <p><strong>In parole semplici.</strong> {s.semplice}</p>
+    <p><strong>Cosa guarda la commissione.</strong> {s.commissione}</p>
+    {s.portare.length > 0 && (
+      <>
+        <p style="margin-bottom:4px"><strong>Cosa portare alla visita</strong></p>
+        <ul>{s.portare.map((p) => <li>{p}</li>)}</ul>
+      </>
+    )}
+    <p class="iv-fonti">Fonti: {s.fonti.join("; ")}.</p>
+  </div>
+</details>
