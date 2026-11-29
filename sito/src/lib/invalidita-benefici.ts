@@ -32,7 +32,7 @@ export interface Beneficio {
 }
 
 export const BENEFICI: Beneficio[] = [
-  { da: 34, a: 100, titolo: "Riconoscimento di invalido civile", testo: "Dal 34% (almeno un terzo di riduzione della capacità di lavoro) sei invalido civile per la legge. Sotto, il riconoscimento non dà benefici." },
+  { da: 34, a: 100, titolo: "Riconoscimento di invalido civile", testo: "Dal 34% (almeno un terzo di riduzione della capacità di lavoro) sei invalido civile per la legge." },
   { da: 46, a: 100, titolo: "Collocamento mirato", testo: "Oltre il 45% puoi iscriverti alle liste del collocamento mirato (legge 68/1999), per un lavoro nelle quote riservate." },
   { da: 51, a: 100, titolo: "Congedo per cure", testo: "Oltre il 50%, se lavori, hai fino a 30 giorni l'anno di congedo per cure legate all'invalidità." },
   { da: 67, a: 100, titolo: "Esenzione dal ticket", testo: "Dal 67% non paghi il ticket su visite ed esami: codice C03 dal 67% al 99%, C01 o C02 al 100%." },

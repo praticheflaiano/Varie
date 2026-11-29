@@ -177,6 +177,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Invalidità civile e legge 104", "/invalidita-104", "servizio", true],
     ["Legge 104 comma 1 o comma 3: che differenza c'è", "/blog/legge-104-comma-1-comma-3-differenza-benefici", "guida"],
   ),
+  ...gruppo(["percentuale invalidita", "calcolo invalidita", "calcolo percentuale invalidita", "tabella invalidita", "tabelle invalidita", "tabella percentuali invalidita", "percentuali invalidita", "punteggio invalidita", "calcolo riduzionistico", "formula riduzionistica", "tabella ministeriale invalidita"], ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"]),
   ...gruppo(["comma 3", "104 comma 3", "comma 1", "104 grave", "articolo 3 comma 3"], ["Legge 104 comma 1 o comma 3: che differenza c'è", "/blog/legge-104-comma-1-comma-3-differenza-benefici", "guida"]),
   ...gruppo(
     ["caregiver", "caregiver familiare", "care giver", "assisto un familiare", "assistere un familiare", "familiare disabile"],

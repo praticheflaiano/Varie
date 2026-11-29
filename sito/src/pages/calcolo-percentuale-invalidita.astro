@@ -1,0 +1,269 @@
+---
+/**
+ * Calcolo (stima) della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (29/11/2026,
+ * richiesta di Antonio). Dati: src/data/invalidita-dm-1992.json (script sito/scripts/tabella-invalidita.py);
+ * regole e fonti in testa a src/lib/invalidita.ts; soglie dei benefici in src/lib/invalidita-benefici.ts.
+ * Quando esce il regolamento con le tabelle nuove (D.Lgs. 62/2024, art. 12) la pagina va rifatta:
+ * controllo in docs/aggiornamenti-programmati.md.
+ */
+import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
+import { VOCI, GRUPPI, VISUS_ETICHETTE, percentuale } from "~/lib/invalidita";
+import { BENEFICI, BENEFICI_AGGIORNATO } from "~/lib/invalidita-benefici";
+import { ZONE_SERVITE } from "~/consts";
+
+const zone = ZONE_SERVITE.filter((z) => z.primary && z.name !== "Vigne Nuove").map((z) => z.name);
+const nVoci = VOCI.filter((v) => !v.speciale).length;
+
+const perGruppo = GRUPPI.map((nome, g) => ({ nome, voci: VOCI.filter((v) => v.g === g && !v.speciale).sort((a, b) => b.hi - a.hi || a.t.localeCompare(b.t)) }));
+const faqs = [
+  { q: "Come si calcola la percentuale di invalidità se ho più malattie?", a: "Le percentuali non si sommano. Se le malattie colpiscono organi o apparati diversi la commissione usa il calcolo riduzionistico previsto dalla tabella del 1992: per esempio 20% e 15% fanno 32%, non 35%. Se colpiscono lo stesso apparato fa una valutazione complessiva." },
+  { q: "Che percentuale serve per l'assegno di invalidità?", a: "Per l'assegno mensile di assistenza serve un'invalidità dal 74% al 99%, un'età tra 18 e 67 anni, non lavorare e un reddito personale 2026 fino a 5.852,21 €. L'importo 2026 è di 340,71 € al mese. Al 100% c'è invece la pensione di inabilità." },
+  { q: "Con quale percentuale di invalidità non si paga il ticket?", a: "Dal 67%: con il codice C03 dal 67% al 99%, con C01 o C02 al 100%." },
+  { q: "Le tabelle di invalidità sono cambiate con la riforma?", a: "Non ancora. La riforma della disabilità (decreto legislativo 62/2024) prevede criteri e tabelle nuove basati sulla classificazione ICF, ma a giugno 2026 l'INPS scriveva che non erano ancora stati emanati. Per ora la percentuale si dà con la tabella del 1992; solo per autismo, diabete di tipo 2 e sclerosi multipla la sperimentazione usa criteri nuovi." },
+  { q: "La legge 104 ha una percentuale?", a: "No. La legge 104 non dà una percentuale: la commissione valuta quanto sostegno serve alla persona. Con la riforma la situazione di gravità si lega al bisogno di un sostegno intensivo." },
+  { q: "La percentuale stimata è quella che darà l'INPS?", a: "No, è una stima. La decide la commissione dell'INPS dopo la visita: può scegliere un valore diverso dentro la fascia, aggiungere o togliere fino a 5 punti e valutare in modo complessivo le malattie dello stesso apparato." },
+  { q: "Quanto costa il certificato medico per l'invalidità?", a: "Da noi il primo incontro è gratis e il certificato medico introduttivo costa 130 €: lo prepara e lo invia all'INPS il nostro medico in sede, a Roma Vigne Nuove." },
+];
+const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo della percentuale di invalidità civile", url: "https://praticheflaiano.it/calcolo-percentuale-invalidita", applicationCategory: "HealthApplication", operatingSystem: "Web", isAccessibleForFree: true, inLanguage: "it", offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" } });
+---
+
+<ToolGuideLayout
+  title="Calcolo percentuale invalidità civile con la tabella ufficiale"
+  description="Stima la percentuale di invalidità civile: cerca le malattie nella tabella ministeriale del 1992, il calcolo le combina come la commissione INPS. Gratis, dal CAF di Roma."
+  path="/calcolo-percentuale-invalidita"
+  h1="Calcolo della percentuale di invalidità civile: la stima con la tabella ufficiale"
+  kicker="Calcolatore gratuito · invalidità civile"
+  crumbs={[{ name: "Invalidità e 104", href: "/invalidita-104" }, { name: "Calcolo percentuale invalidità", href: "/calcolo-percentuale-invalidita" }]}
+  category="invalidita-civile"
+  prenota={{ t: "Prenota il primo incontro gratuito", s: "Medico certificatore in sede a Roma Vigne Nuove; la pratica si segue anche a distanza" }}
+  updated="2026-11-29"
+  published="2026-11-29"
+  image="/og/calcolo-percentuale-invalidita.jpg"
+  imageAlt="Calcolo della percentuale di invalidità civile"
+  related={["riforma-disabilita-roma-certificato-introduttivo-cosa-cambia", "esenzione-ticket-invalidita-104-lazio-codici", "legge-104-comma-1-comma-3-differenza-benefici"]}
+  sources={[
+    { t: "DM Sanità 5 febbraio 1992, nuova tabella indicativa delle percentuali d'invalidità (GU n. 47 del 26/02/1992, S.O. n. 43)", url: "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1992-02-26&atto.codiceRedazionale=092A0771&elenco30giorni=false" },
+    { t: "Legge 30 marzo 1971, n. 118, art. 2 (definizione di invalido civile)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1971-03-30;118" },
+    { t: "Decreto legislativo 23 novembre 1988, n. 509, artt. 5 e 6", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1988-11-23;509" },
+    { t: "INPS, scheda Assegno mensile di assistenza (aggiornata al 2 novembre 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.assegno-mensile-di-assistenza.html" },
+    { t: "INPS, scheda Pensione di inabilità agli invalidi civili (aggiornata al 20 luglio 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.pensione-di-inabilit-agli-invalidi-civili.html" },
+    { t: "INPS, scheda Benefici in favore dei lavoratori sordomuti e invalidi (L. 388/2000, art. 80, c. 3)", url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.benefici-in-favore-dei-lavoratori-sordomuti-e-invalidi-50612.benefici-in-favore-dei-lavoratori-sordomuti-e-invalidi.html" },
+    { t: "Legge 12 marzo 1999, n. 68, art. 1 (collocamento mirato)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68" },
+    { t: "Decreto legislativo 18 luglio 2011, n. 119, art. 7 (congedo per cure)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-07-18;119" },
+    { t: "Decreto legislativo 3 maggio 2024, n. 62 (riforma della disabilità), art. 12", url: "https://www.normattiva.it/eli/id/2024/05/14/24G00079/CONSOLIDATED" },
+    { t: "DM Salute 10 aprile 2025, n. 94 (criteri per autismo, diabete di tipo 2 e sclerosi multipla nella sperimentazione)", url: "https://www.normattiva.it/eli/id/2025/06/27//25G00098/CONSOLIDATED" },
+    { t: "INPS, Rassegna di medicina legale n. 1, giugno 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/inpscomunica/pubblicazioni/Rassegna_di_medicina_legale_numero_1_giugno_2026.pdf" },
+    { t: "INPS, brochure Riforma della disabilità, quarta edizione, maggio 2026", url: "https://www.inps.it/content/dam/inps-site/pdf/schede-servizio/documents/Brochure_Riforma_Disabilit%C3%A0.pdf" },
+  ]}
+  faq={faqs}
+>
+  <script slot="head" type="application/ld+json" set:html={appLd} />
+
+  <blockquote slot="intro">
+    <p><strong>In breve</strong></p>
+    <ul>
+      <li>La percentuale la decide la <strong>commissione dell'INPS</strong>. Qui fai una <strong>stima</strong> con la tabella ufficiale del 1992, che si usa ancora.</li>
+      <li>Per ogni malattia la tabella dà una <strong>percentuale fissa</strong> o una <strong>fascia</strong> (per esempio da 41% a 50%).</li>
+      <li>Con più malattie le percentuali <strong>non si sommano</strong>: 20% e 15% fanno <strong>32%</strong>.</li>
+      <li>Le soglie che contano: <strong>34%</strong>, <strong>46%</strong>, <strong>67%</strong> (niente ticket), <strong>74%</strong> (assegno), <strong>100%</strong> (pensione).</li>
+      <li>La legge 104 non ha una percentuale.</li>
+    </ul>
+  </blockquote>
+
+  <div slot="tool">
+    <form id="iv" onsubmit="return false" novalidate style="background:#F1EEFF;border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 6px 0 #14142B">
+      <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:28px;line-height:1.1;color:#14142B">Stima la percentuale di invalidità</h2>
+      <label class="cc-l" for="iv-q">1. Cerca la malattia o la menomazione
+        <input id="iv-q" class="cc-in" type="search" autocomplete="off" placeholder="es. diabete, ernia, depressione, protesi d'anca" aria-describedby="iv-q-h" aria-controls="iv-ris">
+        <small id="iv-q-h" class="cc-h">Scrivi una o più parole. Trovi le {nVoci} voci della tabella del 1992.</small>
+      </label>
+      <label class="cc-l" for="iv-g">Oppure scegli l'apparato
+        <select id="iv-g" class="cc-in" aria-controls="iv-ris">
+          <option value="">Tutti gli apparati</option>
+          {GRUPPI.map((g, i) => <option value={String(i)}>{g}</option>)}
+        </select>
+      </label>
+      <ul id="iv-ris" class="iv-ris" aria-label="Voci trovate"></ul>
+      <div id="iv-visus" class="iv-box" hidden>
+        <p style="margin:0 0 8px;font-weight:800">Perdita della vista: scegli il visus dei due occhi</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <label class="cc-l" for="iv-vd" style="flex:1 1 180px">Occhio destro
+            <select id="iv-vd" class="cc-in">{VISUS_ETICHETTE.map((e, i) => <option value={String(i)}>{e}</option>)}</select>
+          </label>
+          <label class="cc-l" for="iv-vs" style="flex:1 1 180px">Occhio sinistro
+            <select id="iv-vs" class="cc-in">{VISUS_ETICHETTE.map((e, i) => <option value={String(i)}>{e}</option>)}</select>
+          </label>
+        </div>
+        <button id="iv-vb" type="button" class="iv-btn" style="margin-top:12px">Aggiungi la perdita della vista</button>
+        <p class="cc-h" style="margin:8px 0 0">Visus corretto con gli occhiali, come nella tabella dei deficit visivi binoculari del 1992.</p>
+      </div>
+      <div>
+        <p style="margin:0 0 6px;font-weight:800">2. Le tue malattie</p>
+        <ul id="iv-sel" class="iv-sel" aria-label="Malattie scelte"><li class="cc-h">Nessuna voce scelta.</li></ul>
+      </div>
+      <div id="iv-out" aria-live="polite"></div>
+      <p style="margin:0;font-size:14px;color:#3F3F5A">Stima indicativa: la percentuale la decide la commissione dell'INPS dopo la visita.</p>
+    </form>
+  </div>
+
+  <h2>Come calcola la percentuale la commissione</h2>
+  <p>La tabella del Ministero della Sanità del 5 febbraio 1992 misura quanto una malattia riduce la <strong>capacità di lavoro</strong>. Le regole sono scritte nella prima parte della tabella:</p>
+  <ol>
+    <li><strong>Una sola malattia.</strong> Se corrisponde esattamente alla voce si usa la <strong>percentuale fissa</strong>; se la voce ha una <strong>fascia</strong> (per esempio da 41% a 50%), la commissione sceglie un valore dentro la fascia. Le malattie che non sono in tabella si valutano per analogia con quelle simili.</li>
+    <li><strong>Più malattie di organi o apparati diversi.</strong> Si usa il <strong>calcolo riduzionistico</strong>: in decimali, totale = prima + seconda − (prima × seconda). Con 20% e 15%: 0,20 + 0,15 − 0,03 = 0,32, cioè <strong>32%</strong>. Con più di due malattie si ripete il calcolo.</li>
+    <li><strong>Più malattie dello stesso organo o apparato.</strong> La commissione fa una <strong>valutazione complessiva</strong>, che di norma non è la somma. Il calcolatore usa anche qui il calcolo riduzionistico: è un'approssimazione.</li>
+    <li><strong>Le malattie fino al 10%</strong> non contano, se non si sommano ad altre dello stesso apparato.</li>
+    <li><strong>Più o meno 5 punti.</strong> La commissione può aggiungere fino a 5 punti se la malattia pesa anche sul tuo lavoro o sui lavori adatti a te, o toglierne fino a 5 se non pesa. Le <strong>protesi</strong> ben tollerate possono abbassare la percentuale.</li>
+  </ol>
+  <p>Per la perdita dell'udito la tabella usa un punteggio da una tabella pubblicata come immagine nella Gazzetta: questa voce non è nel calcolatore, chiedila al medico.</p>
+
+  <h2>Le soglie: cosa spetta con ogni percentuale</h2>
+  <p>Per chi ha tra 18 e 67 anni. Importi e limiti di reddito del 2026, aggiornati al {BENEFICI_AGGIORNATO}.</p>
+  <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Tabella: cosa spetta con ogni percentuale"><table style="display:table">
+    <thead><tr><th>Percentuale</th><th>Cosa spetta</th></tr></thead>
+    <tbody>
+      {BENEFICI.map((b) => <tr><td style="white-space:nowrap"><strong>{b.da === b.a ? `${b.da}%` : b.a === 100 ? `dal ${b.da}%` : `dal ${b.da}% al ${b.a}%`}</strong></td><td><strong>{b.titolo}.</strong> {b.testo}</td></tr>)}
+    </tbody>
+  </table></div>
+  <p>Per i <strong>minori di 18 anni</strong> e per chi ha <strong>più di 65 anni</strong> la legge non guarda la capacità di lavoro ma le difficoltà persistenti a svolgere i compiti e le funzioni proprie dell'età (legge 118/1971, art. 2; decreto legislativo 509/1988, art. 6): per loro la stima vale solo come orientamento.</p>
+
+  <p class="cta-tool-wrap"><a class="cta-tool" href="/blog/esenzione-ticket-invalidita-104-lazio-codici"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 12h8M12 8v8"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Esenzione ticket con l'invalidità</span><span class="cta-tool-s">Codici C01, C02 e C03 e come chiederla nel Lazio</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+
+  <h2>Cosa cambia con la riforma della disabilità</h2>
+  <p>A <strong>Roma</strong>, dal <strong>1° marzo 2026</strong>, l'invalidità la valuta solo l'INPS con la <strong>valutazione di base</strong>; in tutta Italia sarà così dal 1° gennaio 2027. La commissione guarda anche come la persona riesce a fare le cose di ogni giorno, con la classificazione ICF dell'Organizzazione mondiale della sanità.</p>
+  <ul>
+    <li><strong>Le tabelle nuove non ci sono ancora.</strong> La riforma (decreto legislativo 62/2024, art. 12) prevede criteri e tabelle nuove. A giugno 2026 l'INPS scriveva che non erano ancora stati emanati: per ora la percentuale si dà con la tabella del 1992.</li>
+    <li><strong>Tre eccezioni.</strong> Per <strong>disturbi dello spettro autistico</strong>, <strong>diabete di tipo 2</strong> e <strong>sclerosi multipla</strong> la sperimentazione usa criteri nuovi (decreto 94/2025), con il questionario WHODAS per gli adulti: per queste malattie la stima con la tabella del 1992 non è affidabile.</li>
+  </ul>
+  <p>Leggi la guida: <a href="/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia">invalidità civile a Roma con la riforma</a>.</p>
+
+  <h2>La legge 104 non ha una percentuale</h2>
+  <p>La <strong>legge 104</strong> non si misura in percentuale: la commissione valuta se la persona ha una disabilità e quanto <strong>sostegno</strong> le serve. Con la riforma la situazione di gravità (il vecchio "comma 3") si lega al bisogno di un <strong>sostegno intensivo</strong>. Per questo il calcolatore non fa stime sulla 104. Leggi <a href="/blog/legge-104-comma-1-comma-3-differenza-benefici">la differenza tra comma 1 e comma 3</a>.</p>
+
+  <h2>Tabella delle percentuali di invalidità per apparato</h2>
+  <p>Tutte le voci della tabella del DM 5 febbraio 1992, ordinate per apparato e dalla percentuale più alta. Il testo è quello della Gazzetta Ufficiale, scritto in minuscolo; dove la stessa Gazzetta riporta due valori diversi li trovi tutti e due.</p>
+  {perGruppo.map((g) => (
+    <details class="iv-tab">
+      <summary>{g.nome} ({g.voci.length} voci)</summary>
+      <div style="overflow-x:auto" tabindex="0" role="region" aria-label={`Tabella: ${g.nome}`}><table style="display:table">
+        <thead><tr><th>Codice</th><th>Voce</th><th>Percentuale</th></tr></thead>
+        <tbody>{g.voci.map((v) => <tr><td>{v.c}</td><td>{v.t}{v.nota && <small style="display:block;color:#5B5B72">{v.nota}</small>}</td><td style="white-space:nowrap">{percentuale(v)}</td></tr>)}</tbody>
+      </table></div>
+    </details>
+  ))}
+
+  <h2>L'invalidità te la seguiamo noi, a Roma o a distanza</h2>
+  <p>Al Centro Pratiche Flaiano, Patronato ENASC a <strong>Roma Vigne Nuove</strong> (Municipio III, vicino a {zone.slice(0, -1).join(", ")} e {zone[zone.length - 1]}), il <strong>primo incontro è gratis</strong>: leggiamo con te referti e certificati e ti diciamo cosa aspettarti. Il <strong>certificato medico introduttivo</strong> lo prepara e lo invia all'INPS il nostro <strong>medico in sede</strong> (130 €). La pratica la seguiamo anche <strong>a distanza</strong>, da tutta Italia. Guarda <a href="/invalidita-104">come lavoriamo su invalidità e 104</a>.</p>
+</ToolGuideLayout>
+
+<style is:global>
+  #iv-out{scroll-margin-top:90px}
+  .cc-l{display:flex;flex-direction:column;gap:6px;font-weight:800}
+  .cc-h{font-weight:400;color:#5B5B72;font-size:14px}
+  .cc-in{border:2px solid #14142B;border-radius:14px;padding:11px 12px;font-size:17px;background:#fff;width:100%;max-width:100%;font-weight:400;color:#14142B}
+  .iv-ris,.iv-sel{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  .iv-ris:empty{display:none}
+  .iv-ris button{width:100%;text-align:left;background:#fff;border:2px solid #14142B;border-radius:14px;padding:10px 12px;font-size:16px;color:#14142B;cursor:pointer;display:flex;justify-content:space-between;gap:12px;min-height:44px}
+  .iv-ris button:hover,.iv-ris button:focus-visible{background:#D4FF4F}
+  .iv-ris .iv-pc{font-weight:800;white-space:nowrap}
+  .iv-sel li.iv-item{background:#fff;border-radius:14px;padding:10px 12px;border:2px solid #5B3DF5;display:flex;flex-direction:column;gap:6px}
+  .iv-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .iv-row select{border:2px solid #14142B;border-radius:10px;padding:6px 8px;font-size:15px;background:#fff;color:#14142B}
+  .iv-x{background:transparent;border:2px solid #14142B;border-radius:999px;padding:6px 12px;font-weight:800;cursor:pointer;color:#14142B;min-height:32px}
+  .iv-btn{background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:12px 22px;font-size:16px;cursor:pointer}
+  .iv-box{background:#fff;border-radius:16px;padding:14px}
+  .cc-res{border-radius:20px;padding:18px 20px;line-height:1.5;margin-top:4px}
+  .cc-ok{background:#D4FF4F;color:#14142B}
+  .cc-res b.big{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:40px;line-height:1.05;margin:4px 0}
+  .cc-res a.cc-btn{display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;font-weight:800;text-decoration:none;margin:10px 10px 0 0;font-size:15px}
+  .iv-tab{border:2px solid #14142B;border-radius:16px;padding:10px 14px;margin:10px 0;background:#fff}
+  .iv-tab summary{font-weight:800;cursor:pointer;min-height:28px}
+  .iv-tab table{font-size:15px}
+</style>
+
+<script>
+  import { cerca, stima, VOCI, GRUPPI, VISUS_ETICHETTE, VISUS_TABELLA, percentuale, type Scelta, type Voce } from "~/lib/invalidita";
+  import { CONTACT } from "~/consts";
+  import { beneficiPer } from "~/lib/invalidita-benefici";
+  const $ = <T extends HTMLElement>(i: string) => document.getElementById(i) as T;
+  const q = $<HTMLInputElement>("iv-q"), gsel = $<HTMLSelectElement>("iv-g"), ris = $<HTMLUListElement>("iv-ris"), sel = $<HTMLUListElement>("iv-sel"), out = $<HTMLDivElement>("iv-out"), visus = $<HTMLDivElement>("iv-visus");
+  const scelte: Scelta[] = [];
+  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+  function mostraRisultati() {
+    const testo = q.value.trim(), g = gsel.value;
+    let voci: Voce[] = testo ? cerca(testo, 60) : g !== "" ? VOCI.filter((v) => v.g === +g && (!v.speciale || v.c === "5031")) : [];
+    if (testo && g !== "") voci = voci.filter((v) => v.g === +g);
+    ris.innerHTML = voci.slice(0, 40).map((v) => `<li><button type="button" data-c="${v.c}" data-t="${esc(v.t)}"><span>${esc(v.t)} <small style="color:#5B5B72">(${v.c})</small></span><span class="iv-pc">${v.speciale ? "tabella del visus" : percentuale(v)}</span></button></li>`).join("") ||
+      (testo ? '<li class="cc-h">Nessuna voce trovata: prova con un\'altra parola, o chiedi al medico (le malattie non in tabella si valutano per analogia).</li>' : "");
+  }
+  q.addEventListener("input", mostraRisultati);
+  gsel.addEventListener("change", mostraRisultati);
+  ris.addEventListener("click", (e) => {
+    const b = (e.target as HTMLElement).closest("button[data-c]") as HTMLButtonElement | null;
+    if (!b) return;
+    const v = VOCI.find((x) => x.c === b.dataset.c && x.t === b.dataset.t);
+    if (!v) return;
+    if (v.speciale) { visus.hidden = false; $<HTMLSelectElement>("iv-vd").focus(); return; }
+    scelte.push({ voce: v });
+    q.value = ""; ris.innerHTML = "";
+    disegna();
+    q.focus();
+  });
+  $("iv-vb").addEventListener("click", () => {
+    const d = +$<HTMLSelectElement>("iv-vd").value, s = +$<HTMLSelectElement>("iv-vs").value;
+    const p = VISUS_TABELLA[d][s];
+    const g = GRUPPI.findIndex((x) => x === "Apparato visivo");
+    scelte.push({ voce: { c: "5031", t: `Perdita del visus: destro ${VISUS_ETICHETTE[d]}, sinistro ${VISUS_ETICHETTE[s]}`, g, lo: p, hi: p } });
+    visus.hidden = true;
+    q.value = ""; ris.innerHTML = "";
+    disegna();
+  });
+
+  function disegna() {
+    sel.innerHTML = scelte.length ? scelte.map((s, i) => {
+      const v = s.voce;
+      const scelta = v.lo === v.hi ? `<strong>${v.lo}%</strong>` :
+        `<label>Valore: <select data-i="${i}" aria-label="Valore per ${esc(v.t)}"><option value="">tutta la fascia (${v.lo}-${v.hi}%)</option>${Array.from({ length: v.hi - v.lo + 1 }, (_, k) => v.lo + k).map((n) => `<option value="${n}"${s.valore === n ? " selected" : ""}>${n}%</option>`).join("")}</select></label>`;
+      return `<li class="iv-item"><span>${esc(v.t)} <small style="color:#5B5B72">(${v.c} · ${esc(GRUPPI[v.g] || "")})</small></span>${v.nota ? `<small style="color:#5B5B72">${esc(v.nota)}</small>` : ""}<div class="iv-row">${scelta}<button type="button" class="iv-x" data-x="${i}" aria-label="Togli ${esc(v.t)}">Togli</button></div></li>`;
+    }).join("") : '<li class="cc-h">Nessuna voce scelta.</li>';
+    calcola();
+  }
+  sel.addEventListener("change", (e) => {
+    const s = e.target as HTMLSelectElement;
+    if (!s.dataset.i) return;
+    scelte[+s.dataset.i].valore = s.value === "" ? undefined : +s.value;
+    calcola();
+  });
+  sel.addEventListener("click", (e) => {
+    const b = (e.target as HTMLElement).closest("button[data-x]") as HTMLButtonElement | null;
+    if (!b) return;
+    scelte.splice(+b.dataset.x!, 1);
+    disegna();
+  });
+
+  function elenco(p: number) {
+    const b = beneficiPer(p);
+    return b.length ? "<ul style=\"margin:6px 0 0;padding-left:20px\">" + b.map((x) => `<li><strong>${esc(x.titolo)}</strong></li>`).join("") + "</ul>" : "<p style=\"margin:6px 0 0\">Sotto il 34% non si è invalidi civili per la legge.</p>";
+  }
+
+  function calcola() {
+    if (!scelte.length) { out.innerHTML = ""; return; }
+    const r = stima(scelte);
+    const pc = r.min === r.max ? `${r.min}%` : `da ${r.min}% a ${r.max}%`;
+    const note: string[] = [];
+    if (r.escluse.length) note.push("Non contano le voci fino al 10% che non si sommano ad altre dello stesso apparato: " + r.escluse.map((v) => esc(v.t)).join("; ") + ".");
+    if (r.concorso.length) note.push("Più voci dello stesso apparato (" + r.concorso.map(esc).join(", ") + "): la commissione fa una valutazione complessiva, qui approssimata con il calcolo riduzionistico.");
+    if (scelte.some((s) => s.valore === undefined && s.voce.lo !== s.voce.hi)) note.push("Per le voci a fascia la stima va dal minimo al massimo: scegli un valore per restringerla.");
+    if (scelte.some((s) => /diabete mellito/i.test(s.voce.t))) note.push("Per il diabete di tipo 2 la sperimentazione della riforma usa criteri nuovi (decreto 94/2025): la stima con la tabella del 1992 può non corrispondere.");
+    note.push("La commissione può aggiungere o togliere fino a 5 punti.");
+    const extra = r.max > r.min ? beneficiPer(r.max).filter((b) => !beneficiPer(r.min).includes(b)) : [];
+    const msg = "Ciao, ho usato il calcolatore della percentuale di invalidità: stima " + pc + " (" + scelte.map((s) => s.voce.c).join(", ") + "). Vorrei parlarne con il medico.";
+    out.innerHTML = `<div class="cc-res cc-ok">Percentuale stimata:<b class="big">${pc}</b>` +
+      `<p style="margin:0">Con ${r.min}% (per chi ha tra 18 e 67 anni):</p>${elenco(r.min)}` +
+      (extra.length ? `<p style="margin:8px 0 0">Se arrivi al ${r.max}% si aggiunge: ${extra.map((x) => "<strong>" + esc(x.titolo) + "</strong>").join(", ")}.</p>` : "") +
+      `<ul style="margin:10px 0 0;padding-left:20px;font-size:15px">${note.map((n) => "<li>" + n + "</li>").join("")}</ul>` +
+      `<p style="margin:10px 0 0;font-size:15px">È una stima con la tabella del 1992: la percentuale la decide la commissione dell'INPS dopo la visita. Per autismo, diabete di tipo 2 e sclerosi multipla con la riforma valgono criteri nuovi.</p>` +
+      `<p style="margin:0"><a class="cc-btn" style="background:#25D366;color:#14142B" target="_blank" rel="noopener" href="${CONTACT.whatsapp.link}?text=${encodeURIComponent(msg)}">Parlane con noi su WhatsApp</a><a class="cc-btn" style="background:#14142B;color:#fff" href="/prenota">Prenota il primo incontro gratis</a></p></div>`;
+  }
+</script>

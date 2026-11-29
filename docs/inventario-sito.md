@@ -1,9 +1,9 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-11-28. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-11-29. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
-## Calcolatori (16)
+## Calcolatori (17)
 - /calcolo-naspi — Calcolo NASpI
 - /anticipo-naspi — Anticipo NASpI
 - /naspi/domanda — Scadenze della domanda NASpI
@@ -13,6 +13,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-congedo-parentale — Congedo parentale
 - /assegno-vedovanza — Assegno di vedovanza
 - /stima-pensione — Stima e calcolo della pensione
+- /calcolo-percentuale-invalidita — Percentuale di invalidità civile
 - /calcolo-bollo-auto — Bollo auto Lazio
 - /calcolo-imposte-successione — Imposte di successione
 - /quale-isee — Quale ISEE ti serve
@@ -21,7 +22,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (83)
+## Pagine (84)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -43,6 +44,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-imposte-successione — Calcolo imposte di successione 2026: quanto si paga
 - /calcolo-maternita-congedi — Calcolo maternità e congedi: date e importi
 - /calcolo-naspi — Calcolo NASpI 2026: importo e durata
+- /calcolo-percentuale-invalidita — Calcolo percentuale invalidità civile con la tabella ufficiale
 - /calcolo-tfr-colf-badanti — Calcolo TFR colf e badanti: quanto spetta e come si gestisce
 - /caregiver — Caregiver familiare a Roma: permessi, pensione e contributi
 - /cartelle-rateizzazione — Cartelle esattoriali: rateizzazione fino a 84 rate a Roma
