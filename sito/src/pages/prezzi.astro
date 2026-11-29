@@ -8,6 +8,8 @@
  * /siisl e /naspi (SIISL fatto da noi 25 €, 20 € con tessera, compresa la redazione del curriculum online; da solo con SPID/CIE è gratis;
  * Antonio 10/11/2026), /stima-pensione e FAQ di /pensioni (stima della pensione online 60 €, consulenza con operatore compresa,
  * +5 € se l'estratto conto lo richiediamo noi; prezzo deciso da Antonio). Voci SIISL e stima aggiunte il 28/11/2026.
+ * 29/11/2026 (Antonio): certificato del medico in sede per invalidità e 104 130 €; controllo della busta paga da 10 € (verifiche di base e
+ * spiegazioni; con la tessera compreso nelle consulenze gratuite; calcoli e consulenze approfondite a preventivo); SIISL anche a distanza, stesso prezzo.
  * consts.ts TESSERAMENTO (30 €/anno). Tutto il resto: preventivo prima. Se cambia un prezzo, cambiarlo anche qui.
  * Ricerche coperte: "quanto costa ... al caf/patronato", "listino prezzi caf", "prezzi patronato".
  */
@@ -18,15 +20,16 @@ import FaqList from "~/components/ui/FaqList.astro";
 import PageAside from "~/components/layout/PageAside.astro";
 import { CONTACT, TESSERAMENTO } from "~/consts";
 
-const AGG = "28 novembre 2026";
+const AGG = "29 novembre 2026";
 const T = TESSERAMENTO.annual.price;
 
 const prezzi = [
   { nome: "ISEE (DSU)", prezzo: "Gratis", nota: "Anche l'ISEE corrente.", href: "/isee" },
   { nome: "Domanda NASpI", prezzo: "Gratis", nota: "La presenta il Patronato ENASC.", href: "/naspi" },
   { nome: "Domanda di anticipo NASpI", prezzo: "Gratis", nota: "Per chi apre un'attività. La presenta il Patronato ENASC.", href: "/anticipo-naspi" },
-  { nome: "SIISL fatto da noi", prezzo: "25 €", nota: "20 € con la tessera. Curriculum e Patto di attivazione digitale compilati in ufficio, compresa la redazione del curriculum online. Da solo con SPID o CIE è gratis; la domanda NASpI resta gratuita.", href: "/siisl" },
-  { nome: "Invalidità civile e 104", prezzo: "Primo incontro gratis", nota: "Poi ti diciamo il costo prima di iniziare.", href: "/invalidita-104" },
+  { nome: "SIISL fatto da noi", prezzo: "25 €", nota: "20 € con la tessera. Curriculum e Patto di attivazione digitale compilati da noi, in ufficio o a distanza, compresa la redazione del curriculum online. Da solo con SPID o CIE è gratis; la domanda NASpI resta gratuita.", href: "/siisl" },
+  { nome: "Invalidità civile e 104", prezzo: "Primo incontro gratis", nota: "Poi ti diciamo il costo della pratica prima di iniziare.", href: "/invalidita-104" },
+  { nome: "Certificato medico per invalidità e 104", prezzo: "130 €", nota: "Il certificato medico introduttivo lo prepara e lo invia all'INPS il nostro medico in sede.", href: "/invalidita-104" },
   { nome: "Modello 730", prezzo: "da 30 €", nota: "In ufficio da 30 €, online da casa da 35 €, in base alla tua situazione.", href: "/730" },
   { nome: "Assegno Unico", prezzo: "15 €", nota: `In ufficio 15 € (10 € con la tessera); online 19 € (15 € con la tessera). Domanda, rinnovo o variazione.`, href: "/assegno-unico" },
   { nome: "Dimissioni online", prezzo: "da 15 €", nota: "In ufficio con il tuo SPID 15 € con la tessera, 20 € senza. Senza SPID o online 20 € con la tessera, 25 € senza. Revoca entro 7 giorni: 5 €.", href: "/dimissioni-online" },
@@ -34,6 +37,7 @@ const prezzi = [
   { nome: "Domanda di pensione", prezzo: "Gratis", nota: "Anche la reversibilità. Si pagano solo il calcolo approfondito e la stima per chi esce più avanti (online 60 €): costo detto prima.", href: "/pensioni" },
   { nome: "Stima della pensione online", prezzo: "60 €", nota: "Per chi andrà in pensione più avanti: dal tuo estratto conto INPS un prospetto in PDF con tutte le strade di uscita, date e importi stimati e alternative a confronto. Stima indicativa. Consulenza con un operatore compresa. Se l'estratto lo richiediamo noi, 5 € in più.", href: "/stima-pensione" },
   { nome: "Disability Card", prezzo: "15 €", nota: "10 € con la tessera. La Carta in sé è gratuita: paghi solo il nostro servizio.", href: "/disability-card" },
+  { nome: "Controllo della busta paga", prezzo: "da 10 €", nota: "Verifiche di base e spiegazioni per leggerla. Con la tessera è compreso nelle consulenze gratuite. Calcoli e consulenze più approfondite: preventivo prima.", href: "/tesseramento" },
   { nome: "Tessera associativa", prezzo: `${T} € l'anno`, nota: "Per tutto il nucleo familiare. Non è obbligatoria.", href: "/tesseramento" },
 ];
 
