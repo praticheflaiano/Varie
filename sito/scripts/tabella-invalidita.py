@@ -12,6 +12,8 @@ Cosa fa:
   confronta voce per voce con la "A) ordinata in fasce";
 - dove le due tabelle danno numeri diversi per la stessa voce, tiene tutti e due i valori (la stima usa il
   minimo e il massimo) e scrive una nota; dove i codici sono diversi, tiene il codice della tabella B;
+- applica le correzioni verificate sulla Gazzetta stampata (CODICI, VALORI, TESTI, GRUPPI_GIUSTI): errori della pagina
+  HTML o della stampa della tabella B, controllati dal secondo revisore il 29/11/2026;
 - scrive la voce in minuscolo con gli accenti (INVALIDITA' → invalidità), lasciando sigle e numeri romani, e corregge
   sei errori di battitura evidenti (REFUSI) solo nel testo mostrato.
 Non cambia nessun numero: le percentuali sono quelle della Gazzetta.
@@ -101,13 +103,41 @@ ROMANI = {"II", "III", "IV", "VI", "IX", "XI", "XII"}
 REFUSI = {"IPOTIRODISMO": "IPOTIROIDISMO", "ARTRIDE": "ARTRITE", "OLOPRESENCEFALIA": "OLOPROSENCEFALIA",
           "ASINTOMACA": "ASINTOMATICA", "DISTUBI": "DISTURBI", "GATRECTOMIA": "GASTRECTOMIA"}
 SIGLE = {"NYHA", "dB", "CD4", "RX"}
+# parole composte spezzate a fine riga che tengono il trattino (le altre spezzature si uniscono: "MONO- LATERALE" → "MONOLATERALE")
+COMPOSTE = {"DIGIUNO- COLICA", "INSULINO- DIPENDENTE", "LATERO- POSTERIORE", "MICRO- MACROANGIOPATICHE", "SCIATICO- POPLITEO",
+            "TARSO- METATARSICA", "TEMPORO- MANDIBOLARE"}
+PROPRI = ["Crohn", "Wilms", "Dejerine", "Klumpke", "Erb", "Duchenne", "Binder", "Hartnup", "Klinefelter", "Turner", "Edwards",
+          "Hodgkin", "Fanconi", "Cooley"]
+
+# Correzioni verificate sulla scansione PDF della Gazzetta stampata (S.O. n. 43) dal secondo revisore il 29/11/2026.
+# Dove la pagina HTML della Gazzetta sbaglia rispetto alla stampa, vale la stampa; dove sbaglia la stampa della tabella B,
+# vale il codice della tabella A e della tabella di correlazione dei codici (Quarta parte).
+CODICI = {  # (codice nella tabella B HTML, inizio della voce) → codice giusto
+    ("6003", "ISTERECTOMIA"): "6603",  # B stampata p. 107: 6603 (errore della pagina HTML)
+    ("7202", "ANCHILOSI DELLE ARTICOLAZIONI DELLA MANO"): "7201",  # B stampata p. 83: 7201 (errore HTML)
+    ("6455", "MALATTIA POLMONARE OSTRUTTIVA CRONICA-PREVALENTE BRONCHITE"): "6456",  # B stampata p. 72 sbaglia; A p. 40 e correlazione: 6456
+    ("6456", "MALATTIA POLMONARE OSTRUTTIVA CRONICA-PREVALENTE ENFISEMA"): "6457",  # idem: 6457
+    ("9007", "MICROCEFALIA"): "8007",  # A stampata p. 56 e correlazione: 8007
+}
+VALORI = {  # codice → (min, max) stampati in entrambe le tabelle; la differenza era solo nella pagina HTML
+    "2002": (46, 46),  # epilessia con crisi mensili: 46 in A (p. 46) e in B (p. 87); l'HTML della B dice 40
+    "5007": (71, 80),  # cecità monoculare, visus controlaterale 3/50-1/10: 71-80 in A (p. 39) e in B (p. 100); l'HTML della A dice 70
+}
+TESTI = {  # piccole differenze di testo tra tabella B e A/stampa
+    "SULLO ORECCHIO": "SULL'ORECCHIO",
+    "MUSCOLO CUTANEO": "MUSCOLO-CUTANEO",
+}
+GRUPPI_GIUSTI = {"APPARATO FORMATORIO": "APPARATO FONATORIO"}  # sommario e intestazione stampata p. 105
 
 
 def leggibile(s):
     for a, b in REFUSI.items():
         s = re.sub(r"\b" + a + r"\b", b, s)
-    # parole spezzate a fine riga: "COMPORTA- MENTO" → "COMPORTAMENTO"; "INSULINO- DIPENDENTE" → "INSULINO-DIPENDENTE"
-    s = re.sub(r"(\w+)- (\w)", lambda m: m.group(1) + ("-" if (m.group(1).endswith("O") and len(m.group(1)) >= 4) else "") + m.group(2), s)
+    for a, b in TESTI.items():
+        s = s.replace(a, b)
+    s = re.sub(r"\s*\(\*\)\s*$", "", s)  # rimando a una nota della stampa
+    # parole spezzate a fine riga: "COMPORTA- MENTO" → "COMPORTAMENTO"; quelle in COMPOSTE tengono il trattino
+    s = re.sub(r"(\w+)- (\w+)", lambda m: m.group(1) + ("-" if m.group(0) in COMPOSTE else "") + m.group(2), s)
     s = re.sub(r"(\d)[oO]\b", r"\1°", s)  # "40o" → "40°"
     parole = re.split(r"(\W+)", s)
     out = []
@@ -122,12 +152,13 @@ def leggibile(s):
             out.append(w.lower())
     s = "".join(out)
     s = re.sub(r"([aeiou])'(?=[\s,.;:)/-]|$)", lambda m: {"a": "à", "e": "è", "i": "ì", "o": "ò", "u": "ù"}[m.group(1)], s)
-    s = re.sub(r"'(?=\w)", "'", s)
+    for n in PROPRI:
+        s = re.sub(r"\b" + n.lower() + r"\b", n, s)
     return s[:1].upper() + s[1:]
 
 
 def nome_gruppo(g):
-    g = g.replace(" - ", ": ")
+    g = GRUPPI_GIUSTI.get(g, g).replace(" - ", ": ")
     return g[:1] + g[1:].lower()
 
 
@@ -147,10 +178,13 @@ for xb in B:
         gruppi.append(g)
     mn, mx, fi = xb["v"]
     lo, hi = (fi, fi) if fi else (mn, mx)
-    voce = {"c": xb["cod"], "t": leggibile(xb["voce"]), "g": gruppi.index(g), "lo": lo, "hi": hi}
+    cod = next((c for (b, inizio), c in CODICI.items() if b == xb["cod"] and xb["voce"].startswith(inizio)), xb["cod"])
+    voce = {"c": cod, "t": leggibile(xb["voce"]), "g": gruppi.index(g), "lo": lo, "hi": hi}
     if fi == 0 and mn == 0 and mx == 0:
         voce["speciale"] = True  # "punteggio come da tabella allegata" (udito, vista)
-    if xa and xa["v"] != xb["v"]:
+    if cod in VALORI:
+        voce["lo"], voce["hi"] = VALORI[cod]
+    elif xa and xa["v"] != xb["v"]:
         amn, amx, afi = xa["v"]
         alo, ahi = (afi, afi) if afi else (amn, amx)
         fmt = lambda a, b: f"{a}%" if a == b else f"da {a}% a {b}%"

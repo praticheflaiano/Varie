@@ -10,8 +10,9 @@
  * - menomazioni dello stesso organo o apparato (concorrenti): "valutazione complessiva", che di norma non è la somma
  *   ma un valore proporzionale alla perdita totale dell'organo o apparato. Non c'è una formula: qui si usa lo
  *   stesso calcolo riduzionistico e la pagina lo dice come stima;
- * - minorazioni tra 0 e 10% non contano, se non concorrono tra loro o con altre minorazioni (art. 5 D.Lgs. 509/1988,
- *   citato nel punto 3): qui una voce fino al 10% conta solo se c'è un'altra voce dello stesso apparato;
+ * - minorazioni tra 0 e 10% non contano nella valutazione complessiva, se non concorrono tra loro o con altre minorazioni
+ *   (art. 5 D.Lgs. 509/1988, citato nel punto 3): qui, quando le voci sono più di una, una voce fino al 10% conta solo se
+ *   c'è un'altra voce dello stesso apparato; una voce unica conta sempre (il testo non dice di azzerarla);
  * - la commissione può aumentare fino a 5 punti (incidenza sulle occupazioni confacenti e sulla capacità specifica)
  *   o ridurre fino a 5 punti (nessuna incidenza) (punto 1); protesi ben tollerate possono ridurre la percentuale (punto 4).
  *   La stima non applica queste variazioni: la pagina le spiega.
@@ -72,7 +73,7 @@ function riduzionistico(valori: number[]): number {
 export function stima(scelte: Scelta[]): Risultato {
   const perApp = new Map<string, number>();
   for (const s of scelte) perApp.set(apparato(s.voce.g), (perApp.get(apparato(s.voce.g)) ?? 0) + 1);
-  const conta = (v: number, s: Scelta) => v > 10 || (perApp.get(apparato(s.voce.g)) ?? 0) > 1;
+  const conta = (v: number, s: Scelta) => scelte.length === 1 || v > 10 || (perApp.get(apparato(s.voce.g)) ?? 0) > 1;
   const escluse = scelte.filter((s) => !conta(s.valore ?? s.voce.hi, s)).map((s) => s.voce);
   const calcola = (quale: "lo" | "hi") => {
     const vals = scelte
