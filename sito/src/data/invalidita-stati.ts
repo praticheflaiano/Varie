@@ -75,7 +75,7 @@ const F = {
     url: "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15173/Allegati/16580_Messaggio-numero-628-del-23-02-2026.pdf",
   },
   msg637: { t: "INPS, messaggio 637 del 23/2/2026 (terza fase della riforma, Roma dal 1/3/2026)", url: `${INPS}inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.02.messaggio-numero-637-del-23-02-2026_15175.html` },
-  msg1750: { t: "INPS, messaggio 1750 del 27/5/2026 (persone di 70 anni e più)", url: "https://www.informazionefiscale.it/IMG/pdf/16790_messaggio-numero-1750-del-27-05-2026.pdf" },
+  msg1750: { t: "INPS, Disabilità over 70: le novità dal 1° giugno (messaggio n. 1750 del 27 maggio 2026)", url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.05.disabilit-over-70-le-novit-dal-1-giugno.html" },
   inpsNewsTerzaFase: {
     t: "INPS, notizia del 12/3/2026: avviata la terza fase della riforma della disabilità",
     url: "https://www.inps.it/content/inps-site/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.avviata-la-terza-fase-sperimentale-della-riforma-della-disabilit.html",
@@ -143,7 +143,7 @@ export const ETA_OLTRE67: Scheda[] = [
   {
     titolo: "Indennità di accompagnamento",
     testo:
-      "Dopo i 65 anni la commissione non guarda la capacità di lavoro, ma se hai difficoltà persistenti a fare le cose della tua età. L'accompagnamento spetta anche se la domanda è dopo i 65 anni e non ha limiti di età né di reddito, ma servono le stesse condizioni di sempre: non riuscire a camminare senza l'aiuto di un accompagnatore o a fare gli atti quotidiani senza assistenza continua. Nel 2026 sono 551,53 € al mese per 12 mesi.",
+      "La legge (L. 118/1971, art. 2, e L. 508/1988) parla di persone con più di 65 anni: da lì la commissione non guarda la capacità di lavoro, ma se hai difficoltà persistenti a fare le cose della tua età. L'accompagnamento spetta anche se la domanda è dopo i 65 anni e non ha limiti di età né di reddito, ma servono le stesse condizioni di sempre: non riuscire a camminare senza l'aiuto di un accompagnatore o a fare gli atti quotidiani senza assistenza continua. Nel 2026 sono 551,53 € al mese per 12 mesi.",
     fonti: [F.l118art2, F.l508art1, F.inpsAccInv, F.msg628],
   },
   {
@@ -269,7 +269,7 @@ export const INFO: Record<IdInfo, Scheda & { paragrafi: string[] }> = {
   legge104: {
     titolo: "La legge 104 non dà una percentuale",
     testo:
-      "La legge 104 non ha percentuali: dice se sei una persona con disabilità e quanto sostegno ti serve. Con la gravità, oggi chiamata sostegno intensivo, hai permessi e congedi sul lavoro.",
+      "La legge 104 non ha percentuali: dice se sei una persona con disabilità e quanto sostegno ti serve. Con la gravità hai permessi e congedi sul lavoro. Dove la riforma è già attiva (Roma dal 1° marzo 2026) e in tutta Italia dal 1° gennaio 2027 si chiama sostegno intensivo; altrove, fino ad allora, il verbale dice ancora «connotazione di gravità» (art. 3, comma 3).",
     paragrafi: [
       "Invalidità civile e legge 104 sono due accertamenti diversi. L'invalidità civile ha una percentuale. La legge 104 no: guarda quanto sostegno ti serve.",
       "C'è la gravità quando la tua condizione ha ridotto l'autonomia in modo da rendere necessario un intervento assistenziale permanente, continuativo e globale, nella vita di ogni giorno o nelle relazioni. Con la riforma questo livello si chiama sostegno intensivo (elevato o molto elevato). Nelle norme, 'situazione di gravità' diventa 'necessità di sostegno elevato o molto elevato'.",

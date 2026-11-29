@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-11-29. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-237 file, 4 senza descrizione.
+236 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -82,7 +82,6 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/ui/DaCasa.astro` — Blocco "Fallo da casa": uguale in tutte le pagine servizio, subito prima di "Come preferisci?".
 - `sito/src/components/ui/FaqList.astro` — Domande frequenti come riquadri apribili <details> (27/11/2026): sostituisce Accordion.svelte.
 - `sito/src/components/ui/GoogleReviews.astro` — Recensioni Google trascritte, con il link per verificarle sulla scheda.
-- `sito/src/components/ui/InvaliditaSpiegazione.astro` — Spiegazione di una parte del corpo o di una condizione in /calcolo-percentuale-invalidita: in parole semplici, cosa guarda la commissione, cosa portare alla visita, fonti.
 - `sito/src/components/ui/SectionHeading.astro` — Titolo di sezione con occhiello e sottotitolo (h1/h2/h3): servizi, blog, zone, contatti, FAQ.
 - `sito/src/components/ui/ServiceBlock.astro` — Card servizio nello stile "giovane": colori a rotazione, icona viola/lime, link al funnel giusto.
 - `sito/src/components/ui/ServiceLanding.astro` — Pagina servizio nello stesso stile delle landing (ISEE, 730, NASpI...): usa le classi di /landing.css.
