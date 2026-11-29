@@ -68,9 +68,9 @@ export const PORTARE_SEMPRE: Spiegazione = {
   commissione: "",
   portare: [
     "Un documento d'identità",
-    "I referti degli esami e le lettere di dimissione dei ricoveri per ogni malattia che dichiari, i più recenti e, se li hai, quelli dei primi anni",
+    "I referti degli esami e le lettere di dimissione dei ricoveri per ogni malattia che dichiari",
   ],
-  fonti: [LG("p. 7 (cosa riporta il verbale: documento di riconoscimento, accertamenti e documentazione sanitaria)"), LG("p. 74 (certificazione storica e recente)")],
+  fonti: [LG("p. 7 (cosa riporta il verbale: documento di riconoscimento, accertamenti e documentazione sanitaria)")],
 };
 
 // Domande ripetute: stessi livelli della tabella del 1992 per più condizioni.
@@ -88,10 +88,10 @@ const nyha = (c: string[]): Opzione[] => NYHA.livelli.map((testo, i) => ({ testo
 const DIG = {
   domanda: "Quanto ti pesa la malattia? Scegli la descrizione più vicina.",
   livelli: [
-    "Disturbi e dolori ogni tanto, cure non continue, peso normale (I classe)",
-    "Disturbi non continui, cure non continue, ho perso fino al 10% del peso, ogni tanto problemi di intestino (II classe)",
-    "Disturbi molto frequenti, cure continue e dieta fissa, ho perso tra il 10% e il 20% del peso, a volte anemia (III classe)",
-    "Disturbi e cure continue che non bastano, ho perso più del 20% del peso, anemia, problemi di intestino gravi e costanti (IV classe)",
+    "Disturbi e dolori ogni tanto, cure non continue, peso giusto per la mia altezza e il mio sesso (I classe)",
+    "Disturbi non continui, cure non continue, peso fino al 10% sotto il peso giusto per la mia altezza e il mio sesso, ogni tanto problemi di intestino (II classe)",
+    "Disturbi molto frequenti, cure continue e dieta fissa, peso tra il 10% e il 20% sotto il peso giusto, a volte anemia (III classe)",
+    "Disturbi e cure continue che non bastano del tutto, peso più del 20% sotto il peso giusto, anemia, problemi di intestino gravi e costanti (IV classe)",
   ],
 };
 /** Classi I-IV dell'apparato digerente; null = livello senza voce nella tabella. */
@@ -99,7 +99,7 @@ const dig = (c: (string | null)[]): Opzione[] =>
   DIG.livelli.map((testo, i) => (c[i] ? { testo, codice: c[i]! } : { testo, nota: NON_IN_TABELLA }));
 
 const FORZA = {
-  domanda: "Quanta forza c'è nella parte colpita?",
+  domanda: "Quanto è debole la parte colpita?",
   lieve: "Poca debolezza: la sollevo, cammino senza appoggio, le dita si muovono quasi bene (deficit lieve)",
   medio: "Media: la sollevo ma non vinco una resistenza, cammino solo con un appoggio, le dita non fanno i movimenti di precisione (deficit medio)",
   grave: "Grave o paralisi: non riesco a sollevarla, le dita non si muovono (deficit grave o plegia)",
@@ -127,7 +127,7 @@ export const AREE: Area[] = [
       portare: [
         "Ecocardiogramma recente, con la frazione di eiezione",
         "Test da sforzo, eco-stress o scintigrafia del cuore, se li hai fatti",
-        "ECG dinamico (Holter)",
+        "ECG dinamico (Holter), se l'hai fatto",
         "Referti di by-pass, angioplastica o stent e dei controlli fatti dopo",
       ],
       fonti: [DM("apparato cardiocircolatorio"), LG("pp. 9-11")],
@@ -158,7 +158,7 @@ export const AREE: Area[] = [
     gruppi: [2],
     spieg: {
       semplice: "Le malattie di esofago, stomaco, intestino, fegato e pancreas, e gli esiti delle operazioni (per esempio le stomie). Contano i disturbi, le cure, la dieta e soprattutto quanto peso hai perso.",
-      commissione: "La tabella usa quattro classi: I, disturbi ogni tanto, cure non continue, peso normale; II, disturbi non continui, perdita di peso fino al 10%; III, disturbi molto frequenti, cure continue e dieta fissa, perdita di peso tra il 10 e il 20%, a volte anemia; IV, cure continue che non bastano, perdita di peso oltre il 20%, anemia, disturbi intestinali gravi e costanti. Le linee guida INPS misurano lo stato di nutrizione con l'indice di massa corporea (BMI); per il fegato guardano l'ecografia, l'elastografia e, nella cirrosi, la classe di Child-Pugh.",
+      commissione: "La tabella usa quattro classi e misura il peso rispetto a quello giusto per sesso e altezza: I, disturbi ogni tanto, cure non continue, peso ottimale; II, disturbi non continui, peso fino al 10% sotto; III, disturbi molto frequenti, cure continue e dieta fissa, peso tra il 10 e il 20% sotto, a volte anemia; IV, cure continue non del tutto efficaci, peso più del 20% sotto, anemia, disturbi intestinali gravi e costanti. Le linee guida INPS misurano lo stato di nutrizione con l'indice di massa corporea (BMI); per il fegato guardano l'ecografia, l'elastografia e, nella cirrosi, la classe di Child-Pugh.",
       portare: [
         "Il tuo peso e la tua altezza (servono per l'indice di massa corporea)",
         "Fegato: ecografia con doppler, elastografia ed eventuale biopsia",
@@ -166,7 +166,7 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparato digerente"), LG("pp. 34-35")],
     },
-    senzaVoce: ["celiachia", "reflusso gastroesofageo"],
+    senzaVoce: ["celiachia (se c'è malassorbimento con stato generale compromesso, vedi quella voce)", "reflusso gastroesofageo"],
   },
   {
     id: "reni",
@@ -182,6 +182,7 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparato urinario"), LG("p. 39")],
     },
+    senzaVoce: ["insufficienza renale cronica senza dialisi, se non è dovuta a sindrome nefrosica o glomerulonefrite"],
   },
   {
     id: "ormoni",
@@ -203,7 +204,7 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparato endocrino"), LG("pp. 44-46")],
     },
-    senzaVoce: ["ipotiroidismo e ipertiroidismo (tranne la forma grave con ritardo mentale)", "obesità senza artrosi"],
+    senzaVoce: ["ipotiroidismo e ipertiroidismo (tranne la forma grave con disabilità intellettiva)", "obesità senza artrosi", "gotta senza grave danno ai reni"],
   },
   {
     id: "gambe",
@@ -220,7 +221,7 @@ export const AREE: Area[] = [
       ],
       fonti: [LG("p. 53")],
     },
-    senzaVoce: ["artrosi", "lesioni del menisco o dei legamenti"],
+    senzaVoce: ["artrosi", "lesioni del menisco o dei legamenti (se il ginocchio resta rigido o instabile, vedi 'Ginocchio bloccato o rigido')"],
   },
   {
     id: "braccia",
@@ -238,6 +239,7 @@ export const AREE: Area[] = [
       fonti: [DM("apparato locomotore"), LG("p. 53")],
     },
     senzaVoce: ["artrosi", "tendinite della spalla"],
+    avviso: "Se è il braccio dell'altra mano, la commissione toglie da 1 a 5 punti alla percentuale fissa: qui la stima usa il valore pieno.",
   },
   {
     id: "schiena",
@@ -265,13 +267,13 @@ export const AREE: Area[] = [
       commissione: "La tabella del 1992 descrive i livelli di gravità. Forza: lieve se si vince la gravità e si cammina senza appoggio; medio se si cammina solo con un appoggio; grave se non si vince la gravità e le dita non si muovono. Parkinson: lieve con buon compenso dalla terapia, medio con compenso parziale, grave con scompenso nonostante la terapia. Per l'epilessia contano il tipo di crisi e quanto sono frequenti con la cura: le linee guida INPS vogliono che la frequenza risulti dalla documentazione.",
       portare: [
         "Risonanza o TAC del cervello",
-        "Epilessia: la documentazione delle cure e delle crisi (diario, ricoveri, Pronto soccorso)",
+        "Epilessia: la documentazione delle cure e delle crisi (ricoveri, Pronto soccorso, farmaci provati)",
         "Demenza e memoria: test neuropsicologici",
       ],
       fonti: [DM("apparati nervoso e psichico"), LG("pp. 63, 66-67")],
     },
     senzaVoce: ["sclerosi multipla", "SLA (sclerosi laterale amiotrofica)", "emicrania"],
-    avviso: "Sclerosi multipla: nelle province della riforma della disabilità (Roma compresa) si valuta con i criteri del DM 94/2025, non con questa tabella.",
+    avviso: "Sclerosi multipla: nelle province della riforma della disabilità (Roma compresa) la valutazione di base usa i criteri del DM 94/2025, non questa tabella.",
   },
   {
     id: "nervi",
@@ -287,6 +289,7 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparati nervoso e psichico, deficit di forza e disturbi sensitivi"), LG("p. 53")],
     },
+    senzaVoce: ["sindrome del tunnel carpale (se c'è una lesione del nervo mediano al polso, vedi quella voce)"],
   },
   {
     id: "mente",
@@ -305,7 +308,7 @@ export const AREE: Area[] = [
       fonti: [DM("apparati nervoso e psichico"), LG("p. 74")],
     },
     senzaVoce: ["disturbo bipolare", "disturbi alimentari", "disturbi di personalità", "autismo"],
-    avviso: "Autismo: nelle province della riforma della disabilità (Roma compresa) si valuta con i criteri del DM 94/2025, non con questa tabella.",
+    avviso: "Autismo: nelle province della riforma della disabilità (Roma compresa) la valutazione di base usa i criteri del DM 94/2025, non questa tabella.",
   },
   {
     id: "udito",
@@ -314,11 +317,11 @@ export const AREE: Area[] = [
     gruppi: [11, 12],
     spieg: {
       semplice: "La sordità e gli altri problemi delle orecchie, gli acufeni (fischi e ronzii), le vertigini e i disturbi dell'equilibrio.",
-      commissione: "Per la sordità conta la somma delle perdite in decibel a 500, 1000 e 2000 Hz, misurata senza apparecchio acustico. La tabella che trasforma i decibel in percentuale nella Gazzetta Ufficiale è solo un'immagine: per questo qui la sordità non si calcola. Per le sordità che cambiano nel tempo servono almeno 3 esami fatti ogni 3-4 mesi; per le vertigini la tabella raccomanda due esami a distanza di almeno 12 mesi.",
+      commissione: "Per la sordità conta la somma delle perdite in decibel a 500, 1000 e 2000 Hz, misurata senza apparecchio acustico. La tabella che trasforma i decibel in percentuale nella Gazzetta Ufficiale è solo un'immagine: per questo qui la sordità non si calcola. Per le sordità che cambiano nel tempo servono almeno 3 esami fatti ogni 3-4 mesi in almeno un anno; per le vertigini la tabella raccomanda due esami a distanza di almeno 12 mesi.",
       portare: [
-        "Esame audiometrico tonale, fatto senza apparecchio acustico",
+        "Esame audiometrico tonale, fatto senza apparecchio acustico e con l'impianto cocleare spento",
         "Esame impedenzometrico, se l'hai fatto",
-        "Sordità che cambia nel tempo: almeno 3 esami fatti ogni 3-4 mesi",
+        "Sordità che cambia nel tempo: almeno 3 esami fatti ogni 3-4 mesi, in un periodo di almeno un anno",
         "Vertigini: esami vestibolari (prove caloriche, pendolari o rotatorie) ripetuti a distanza di almeno 12 mesi",
       ],
       fonti: [DM("apparato uditivo e apparato vestibolare"), LG("p. 93")],
@@ -348,7 +351,7 @@ export const AREE: Area[] = [
     gruppi: [14, 15, 16, 17],
     spieg: {
       semplice: "La perdita dell'olfatto, le cicatrici e le mutilazioni del viso, i problemi della voce e della laringe, i denti e la mascella.",
-      commissione: "Per la voce le linee guida INPS distinguono tre livelli: lieve se la voce si capisce bene anche a distanza, media se si sente solo da vicino ma ancora al telefono, grave se è quasi assente e non si sente al telefono. Per i denti la tabella distingue i casi in cui una protesi è possibile; in generale le protesi ben tollerate ed efficaci possono abbassare la percentuale. Il danno al viso si valuta in modo definitivo solo dopo almeno 12 mesi.",
+      commissione: "Per la voce le linee guida INPS distinguono tre livelli: lieve se la voce si capisce bene anche a distanza, media se si sente solo da vicino ma ancora al telefono, grave se è quasi assente e non si sente al telefono. Per i denti la tabella distingue i casi in cui una protesi è possibile; in generale le protesi ben tollerate ed efficaci possono abbassare la percentuale. Il danno al viso si valuta in modo definitivo solo dopo almeno 12 mesi (18-24 nei bambini).",
       portare: ["Referti delle visite specialistiche e degli interventi"],
       fonti: [DM_USO("punto 4 (protesi)"), LG("pp. 105-107")],
     },
@@ -361,8 +364,8 @@ export const AREE: Area[] = [
     spieg: {
       semplice: "Gli esiti degli interventi al seno (mastectomia), all'utero e alle tube, e i problemi dei testicoli.",
       commissione: "Le percentuali per l'apparato femminile si riferiscono alle donne in età fertile e possono variare con l'età. Se l'intervento è dovuto a un tumore, conta anche il tumore: aggiungilo dalla parte 'Tumori'.",
-      portare: ["Referti degli interventi e dell'esame istologico"],
-      fonti: [LG("p. 108")],
+      portare: ["Referti degli interventi", "Se l'intervento era per un tumore, l'esame istologico", "Mastectomia: i referti sulla ricostruzione o sulla protesi, se è fatta o possibile"],
+      fonti: [LG("pp. 108 e 120")],
     },
   },
   {
@@ -372,7 +375,7 @@ export const AREE: Area[] = [
     gruppi: [21],
     spieg: {
       semplice: "I tumori di qualsiasi organo, durante le cure o dopo. La tabella del 1992 ha tre voci generali: contano la prognosi (come si prevede che vada) e quanto la malattia o le cure ti limitano.",
-      commissione: "Le linee guida INPS guardano il tipo di tumore (esame istologico), lo stadio TNM, le cure fatte e i loro effetti. Se sei in remissione completa, i criteri valgono nei primi due anni dalla fine delle cure. Gli esiti delle cure (per esempio una stomia, un'amputazione, il gonfiore di un braccio dopo l'asportazione dei linfonodi) si valutano a parte, con le loro voci.",
+      commissione: "Le linee guida INPS guardano il tipo di tumore (esame istologico), lo stadio TNM, le cure fatte e i loro effetti. Se sei in remissione completa, i criteri valgono nei primi due anni da quando l'hai raggiunta. Gli effetti gravi e non attesi delle cure (per esempio un linfedema grave del braccio) e gli interventi demolitivi (una stomia definitiva, un'amputazione) si valutano insieme al tumore, con le loro voci.",
       portare: [
         "Esame istologico",
         "Stadiazione (TNM) e relazione del centro oncologico che ti segue",
@@ -397,7 +400,7 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("patologie immunitaria e sistemica"), LG("pp. 134-135")],
     },
-    senzaVoce: ["fibromialgia", "artrite psoriasica"],
+    senzaVoce: ["fibromialgia", "artrite psoriasica", "talassemia minor (portatore sano)"],
   },
   {
     id: "nascita",
@@ -416,8 +419,8 @@ export const AREE: Area[] = [
 export const CONDIZIONI: Condizione[] = [
   // Cuore
   {
-    id: "scompenso", area: "cuore", nome: "Scompenso cardiaco (cuore che pompa poco)",
-    parole: ["scompenso", "insufficienza cardiaca", "cardiomiopatia", "miocardiopatia", "valvulopatia", "frazione di eiezione"],
+    id: "scompenso", area: "cuore", nome: "Scompenso da malattia del muscolo o delle valvole del cuore",
+    parole: ["scompenso", "insufficienza cardiaca", "cardiomiopatia", "miocardiopatia", "valvulopatia", "frazione di eiezione", "stenosi aortica", "insufficienza mitralica", "insufficienza aortica"],
     domanda: NYHA.domanda, opzioni: nyha(["6441", "6442", "6443", "6444"]),
   },
   {
@@ -437,7 +440,7 @@ export const CONDIZIONI: Condizione[] = [
   },
   {
     id: "valvole", area: "cuore", nome: "Valvola del cuore sostituita con una protesi",
-    parole: ["protesi valvolare", "valvola", "sostituzione valvolare", "aortica", "mitrale"],
+    parole: ["protesi valvolare", "valvola sostituita", "sostituzione valvolare", "protesi aortica", "protesi mitralica"],
     domanda: "Quale valvola è stata sostituita?",
     opzioni: [
       { testo: "La valvola aortica", codice: "6409" },
@@ -446,7 +449,7 @@ export const CONDIZIONI: Condizione[] = [
   },
   {
     id: "cuore-congenito", area: "cuore", nome: "Malformazione del cuore dalla nascita",
-    parole: ["cardiopatia congenita", "stenosi polmonare", "coartazione aortica", "stenosi aortica"],
+    parole: ["cardiopatia congenita", "stenosi polmonare congenita", "coartazione aortica", "stenosi aortica congenita"],
     domanda: "Cosa dice la diagnosi?",
     opzioni: [
       { testo: "Valvola polmonare ristretta, forma moderata (II classe)", codice: "6453" },
@@ -526,14 +529,14 @@ export const CONDIZIONI: Condizione[] = [
   { id: "atresia-esofago", area: "digerente", nome: "Esiti di intervento per atresia dell'esofago", parole: ["atresia esofagea"], domanda: DIG.domanda, opzioni: dig([null, "6428", "6429", null]) },
   { id: "fistola-gdc", area: "digerente", nome: "Fistola tra stomaco, intestino e colon", parole: ["fistola gastro-digiuno-colica"], domanda: DIG.domanda, opzioni: dig([null, "6433", "6434", "6435"]) },
   { id: "gastroenterostomia", area: "digerente", nome: "Gastroenterostomia (collegamento tra stomaco e intestino)", parole: ["gastroenterostomia", "neostoma"], domanda: DIG.domanda, opzioni: dig([null, "6436", "6437", null]) },
-  { id: "megacolon", area: "digerente", nome: "Megacolon con colostomia", parole: ["megacolon", "colostomia", "stomia"], domanda: DIG.domanda, opzioni: dig([null, "8203", "8204", null]) },
+  { id: "megacolon", area: "digerente", nome: "Megacolon con colostomia", parole: ["megacolon"], domanda: DIG.domanda, opzioni: dig([null, "8203", "8204", null]) },
   {
     id: "cirrosi", area: "digerente", nome: "Cirrosi del fegato",
     parole: ["cirrosi", "fegato", "epatopatia"],
     domanda: "Cosa c'è scritto nei referti?",
     opzioni: [
       { testo: "Ipertensione portale", codice: "6412" },
-      { testo: "Encefalopatia epatica a fasi (disturbi della mente dovuti al fegato)", codice: "6411" },
+      { testo: "Encefalopatia epatica a fasi (disturbi della personalità dovuti al fegato)", codice: "6411" },
       { testo: "Cirrosi senza queste complicanze", nota: NON_IN_TABELLA },
     ],
   },
@@ -559,7 +562,7 @@ export const CONDIZIONI: Condizione[] = [
   // Reni
   {
     id: "nefrosica", area: "reni", nome: "Sindrome nefrosica",
-    parole: ["sindrome nefrosica", "insufficienza renale", "nefropatia"],
+    parole: ["sindrome nefrosica"],
     domanda: "Come funzionano i reni (clearance della creatinina)?",
     opzioni: [
       { testo: "Insufficienza renale lieve (clearance tra 80 e 40 ml al minuto)", codice: "6482" },
@@ -613,14 +616,14 @@ export const CONDIZIONI: Condizione[] = [
     opzioni: [
       { testo: "Tipo 2, con pastiglie o con la dieta, glicemia ben controllata (classe I)", nota: NON_IN_TABELLA },
       { testo: "Tipo 1 con insulina e glicemia ben controllata, oppure prime complicanze viste solo con gli esami (classe II)", nota: NON_IN_TABELLA },
-      { testo: "Con insulina e glicemia controllata male, con grassi alti nel sangue o ipoglicemie frequenti nonostante la cura (classe III)", codice: "9310" },
+      { testo: "Con insulina e glicemia controllata in modo mediocre nonostante la cura giusta seguita bene, con grassi alti nel sangue o ipoglicemie frequenti (classe III)", codice: "9310" },
       { testo: "Complicanze con disturbi di medio grado: per esempio retinopatia non proliferante senza maculopatia, microalbuminuria, arteriopatia senza forti dolori (classe III)", codice: "9309" },
       { testo: "Complicanze gravi: insufficienza renale, retinopatia proliferante, maculopatia o emorragie dell'occhio, arteriopatia con forte dolore camminando o amputazione (classe IV)", codice: "9311" },
     ],
-    avviso: "Diabete di tipo 2: nelle province della riforma della disabilità (Roma compresa) si valuta con i criteri del DM 94/2025, non con questa tabella.",
+    avviso: "Diabete di tipo 2: nelle province della riforma della disabilità (Roma compresa) la valutazione di base usa i criteri del DM 94/2025, non questa tabella.",
     spieg: {
       semplice: "Il diabete si valuta in base alla cura (pastiglie o insulina), a quanto la glicemia è sotto controllo e alle complicanze a occhi, reni, nervi e arterie.",
-      commissione: "La tabella del 1992 descrive quattro classi e dà una percentuale solo alla III e alla IV. Le linee guida INPS misurano il controllo con l'emoglobina glicata: buono fino al 7% senza ipoglicemie gravi; mediocre tra il 7 e il 10% per almeno un anno; il diabete è scompensato con la glicata sopra il 10% per almeno un anno, oppure con più di 3 ricoveri l'anno per chetoacidosi o coma, oppure con più di 3 crisi ipoglicemiche gravi l'anno.",
+      commissione: "La tabella del 1992 descrive quattro classi e dà una percentuale solo alla III e alla IV. Le linee guida INPS misurano il controllo con l'emoglobina glicata: buono fino al 7% senza ipoglicemie gravi; mediocre tra il 7 e il 10% per almeno un anno; il diabete è scompensato con la glicata sopra il 10% per almeno un anno, oppure con più di 3 ricoveri l'anno per chetoacidosi o coma iperosmolare, oppure con più di 3 crisi ipoglicemiche gravi l'anno, con perdita di coscienza. Lo 'scompensato' vale solo per il diabete già curato con insulina.",
       portare: [
         "Emoglobina glicata (HbA1c) degli ultimi mesi",
         "Il diario delle glicemie (autocontrollo)",
@@ -645,7 +648,7 @@ export const CONDIZIONI: Condizione[] = [
     parole: ["ginocchio rigido", "anchilosi ginocchio", "ginocchio instabile", "ginocchio bloccato"],
     domanda: "Com'è il ginocchio?",
     opzioni: [
-      { testo: "Rigido o instabile: ha perso più della metà del movimento", codice: "7218" },
+      { testo: "Rigido (ha perso più della metà del movimento) o molto instabile (oltre il 50%)", codice: "7218" },
       { testo: "Bloccato dritto", codice: "7205" },
       { testo: "Bloccato piegato tra 35° e 40°", codice: "7204" },
       { testo: "Bloccato piegato più di 40°", codice: "7203" },
@@ -781,6 +784,7 @@ export const CONDIZIONI: Condizione[] = [
     opzioni: [
       { testo: "Una curva di più di 40°", codice: "7003" },
       { testo: "Più curve di più di 60°", codice: "7006" },
+      { testo: "Curve più piccole", nota: NON_IN_TABELLA },
     ],
   },
   {
@@ -790,7 +794,7 @@ export const CONDIZIONI: Condizione[] = [
     opzioni: [
       { testo: "La parte bassa della schiena (lombare)", codice: "7010" },
       { testo: "La parte alta della schiena (dorsale), con una gobba accentuata (cifosi)", codice: "7009" },
-      { testo: "Il collo, con la testa piegata in avanti o indietro", codice: "7002" },
+      { testo: "Il collo, bloccato o rigido del tutto, con la testa piegata in avanti o indietro", codice: "7002" },
       { testo: "Tutta la colonna", codice: "7001" },
     ],
   },
@@ -802,15 +806,15 @@ export const CONDIZIONI: Condizione[] = [
     opzioni: [
       { testo: "È debole (emiparesi), sul lato della mano che uso di più", codice: "7305" },
       { testo: "È debole (emiparesi), sul lato dell'altra mano", codice: "7306" },
-      { testo: "È paralizzata o molto debole, sul lato della mano che uso di più", codice: "7303" },
-      { testo: "È paralizzata o molto debole, sul lato dell'altra mano", codice: "7304" },
-      { testo: "È paralizzata o molto debole e non controllo urina o feci", codice: "7302" },
+      { testo: "È paralizzata, o così debole che non riesco a sollevare il braccio o la gamba, sul lato della mano che uso di più", codice: "7303" },
+      { testo: "È paralizzata, o così debole che non riesco a sollevare il braccio o la gamba, sul lato dell'altra mano", codice: "7304" },
+      { testo: "È paralizzata o così debole che non riesco a sollevarla, e non controllo urina o feci", codice: "7302" },
     ],
     spieg: {
       semplice: "Dopo un ictus o un'altra lesione del cervello, una metà del corpo può restare debole (emiparesi) o paralizzata (emiplegia).",
       commissione: "La tabella distingue la debolezza dalla paralisi o debolezza grave e, per la metà del corpo, se è quella della mano che usi di più. Per la debolezza vale la scala del 1992: lieve se si vince la gravità e si cammina senza appoggio, media se si cammina solo con un appoggio, grave se non si vince la gravità.",
-      portare: ["Risonanza o TAC del cervello", "Lettere di dimissione del ricovero e della riabilitazione"],
-      fonti: FONTI_FORZA,
+      portare: ["Risonanza o TAC del cervello", "Elettromiografia (EMG), se l'hai fatta"],
+      fonti: [...FONTI_FORZA, LG("p. 53")],
     },
   },
   {
@@ -836,7 +840,7 @@ export const CONDIZIONI: Condizione[] = [
   },
   {
     id: "parkinson", area: "cervello", nome: "Parkinson e disturbi del movimento",
-    parole: ["parkinson", "corea", "huntington", "tremore", "extrapiramidale"],
+    parole: ["parkinson", "corea", "huntington", "extrapiramidale"],
     domanda: "Quanto ti aiuta la terapia?",
     opzioni: [
       { testo: "Abbastanza: con la terapia regolare il compenso è buono o almeno parziale", codice: "7348" },
@@ -848,7 +852,7 @@ export const CONDIZIONI: Condizione[] = [
     parole: ["atassia", "cervelletto", "cerebellare", "coordinazione"],
     domanda: "Quanto ti limita?",
     opzioni: [
-      { testo: "Tremo quando prendo le cose e sono instabile, ma riesco ad afferrare e a camminare senza appoggio", codice: "2008" },
+      { testo: "Tremo quando prendo le cose e sono instabile, ma riesco ad afferrare e a camminare senza appoggio, anche con qualche difficoltà o caduta", codice: "2008" },
       { testo: "Non riesco ad afferrare le cose e non riesco a camminare (forma grave)", codice: "2009" },
     ],
   },
@@ -865,7 +869,7 @@ export const CONDIZIONI: Condizione[] = [
   // Nervi
   {
     id: "paraparesi", area: "nervi", nome: "Debolezza o paralisi delle due gambe (paraparesi, paraplegia)",
-    parole: ["paraplegia", "paraparesi", "gambe paralizzate", "lesione midollare", "sedia a rotelle"],
+    parole: ["paraplegia", "paraparesi", "gambe paralizzate", "lesione midollare"],
     domanda: FORZA.domanda,
     opzioni: [
       { testo: FORZA.lieve, codice: "7334" },
@@ -915,7 +919,7 @@ export const CONDIZIONI: Condizione[] = [
     ],
   },
   { id: "n-mediano-braccio", area: "nervi", nome: "Lesione del nervo mediano al braccio", parole: ["nervo mediano"], domanda: LATO.domanda, opzioni: lato("7311", "7312") },
-  { id: "n-mediano-polso", area: "nervi", nome: "Lesione del nervo mediano al polso", parole: ["nervo mediano", "tunnel carpale"], domanda: LATO.domanda, opzioni: lato("7313", "7314") },
+  { id: "n-mediano-polso", area: "nervi", nome: "Lesione del nervo mediano al polso", parole: ["nervo mediano"], domanda: LATO.domanda, opzioni: lato("7313", "7314") },
   { id: "n-ulnare-braccio", area: "nervi", nome: "Lesione del nervo ulnare al braccio", parole: ["nervo ulnare"], domanda: LATO.domanda, opzioni: lato("7324", "7325") },
   { id: "n-ulnare-polso", area: "nervi", nome: "Lesione del nervo ulnare al polso", parole: ["nervo ulnare"], domanda: LATO.domanda, opzioni: lato("7326", "7327") },
   { id: "n-radiale-sopra", area: "nervi", nome: "Lesione del nervo radiale sopra il ramo del tricipite", parole: ["nervo radiale", "mano cadente"], domanda: LATO.domanda, opzioni: lato("7317", "7318") },
@@ -940,17 +944,17 @@ export const CONDIZIONI: Condizione[] = [
     parole: ["depressione", "depresso", "disturbo depressivo", "sindrome depressiva"],
     domanda: "Che tipo e che gravità ci sono scritti nei referti dello specialista? Se non lo sai, scegli quella che ti sembra più vicina.",
     opzioni: [
-      { testo: "Reattiva (endoreattiva), lieve", codice: "2204" },
-      { testo: "Reattiva (endoreattiva), media", codice: "2205" },
-      { testo: "Reattiva (endoreattiva), grave", codice: "2206" },
+      { testo: "Endoreattiva (legata anche a eventi della vita), lieve", codice: "2204" },
+      { testo: "Endoreattiva (legata anche a eventi della vita), media", codice: "2205" },
+      { testo: "Endoreattiva (legata anche a eventi della vita), grave", codice: "2206" },
       { testo: "Endogena, lieve", codice: "2208" },
       { testo: "Endogena, media", codice: "2209" },
       { testo: "Endogena, grave", codice: "2210" },
     ],
   },
   {
-    id: "umore", area: "mente", nome: "Disturbi dell'umore a fasi (ciclotimici)",
-    parole: ["ciclotimia", "disturbi dell'umore", "sbalzi d'umore", "disturbo ciclotimico"],
+    id: "umore", area: "mente", nome: "Disturbi ciclotimici (dell'umore)",
+    parole: ["ciclotimia", "disturbo ciclotimico", "disturbi ciclotimici"],
     domanda: "Quanto pesano sulla tua vita?",
     opzioni: [
       { testo: "Mi permettono un'attività di lavoro e sociale, anche se limitata", codice: "2202" },
@@ -970,7 +974,7 @@ export const CONDIZIONI: Condizione[] = [
     ],
   },
   {
-    id: "isterica", area: "mente", nome: "Nevrosi isterica",
+    id: "isterica", area: "mente", nome: "Nevrosi isterica (termine della tabella del 1992)",
     parole: ["nevrosi isterica", "isteria"],
     domanda: REFERTO,
     opzioni: [
@@ -1003,7 +1007,7 @@ export const CONDIZIONI: Condizione[] = [
     domanda: "In che fase è?",
     opzioni: [
       { testo: "Iniziale", codice: "1002" },
-      { testo: "Grave", codice: "1003" },
+      { testo: "Grave: la persona dipende da altri per le necessità di ogni giorno", codice: "1003" },
     ],
   },
   {
@@ -1046,11 +1050,11 @@ export const CONDIZIONI: Condizione[] = [
     opzioni: [
       { testo: "Perdita dell'udito misurata con l'audiometria", nota: "La tabella che trasforma i decibel in percentuale è solo un'immagine nella Gazzetta Ufficiale: questa stima non la calcola. Portaci l'audiometria e la guardiamo insieme." },
       { testo: "Sordità grave delle due orecchie: oltre 275 dB sull'orecchio migliore", codice: "4004" },
-      { testo: "Sordità dalla nascita o prima di imparare a parlare (sordomutismo)", codice: "4008" },
+      { testo: "Sordità grave delle due orecchie, dalla nascita o comparsa da bambino, che ha reso difficile imparare a parlare (sordità prelinguale)", codice: "4008" },
     ],
   },
   {
-    id: "otite", area: "udito", nome: "Otite cronica con orecchio che cola",
+    id: "otite", area: "udito", nome: "Otite cronica con orecchio che cola di continuo",
     parole: ["otite", "otite cronica", "timpano perforato", "otorrea"],
     domanda: "Quante orecchie?",
     opzioni: [
@@ -1059,7 +1063,7 @@ export const CONDIZIONI: Condizione[] = [
     ],
   },
   {
-    id: "condotto", area: "udito", nome: "Condotto dell'orecchio molto ristretto",
+    id: "condotto", area: "udito", nome: "Condotto dell'orecchio molto ristretto in modo permanente",
     parole: ["stenosi condotto uditivo", "condotto uditivo"],
     domanda: "Qual è la tua situazione?",
     opzioni: [
@@ -1070,7 +1074,7 @@ export const CONDIZIONI: Condizione[] = [
     ],
   },
   {
-    id: "timpano", area: "udito", nome: "Timpano malato che impedisce l'apparecchio acustico",
+    id: "timpano", area: "udito", nome: "Timpano malato da tempo che impedisce l'apparecchio acustico, quando serve",
     parole: ["timpanopatia", "timpano"],
     domanda: "Quante orecchie?",
     opzioni: [
@@ -1079,7 +1083,7 @@ export const CONDIZIONI: Condizione[] = [
     ],
   },
   {
-    id: "padiglione", area: "udito", nome: "Orecchio esterno lesionato che impedisce l'apparecchio acustico",
+    id: "padiglione", area: "udito", nome: "Orecchio esterno lesionato che impedisce l'apparecchio acustico, quando serve",
     parole: ["padiglione auricolare"],
     domanda: "Quante orecchie?",
     opzioni: [
@@ -1200,7 +1204,7 @@ export const CONDIZIONI: Condizione[] = [
   },
   {
     id: "laringe", area: "bocca", nome: "Asportazione della laringe o di una corda vocale",
-    parole: ["laringectomia", "laringe", "tracheostomia", "cordectomia"],
+    parole: ["laringectomia", "laringe", "cordectomia"],
     domanda: "Cosa è stato asportato?",
     opzioni: [
       { testo: "Una corda vocale (cordectomia)", codice: "3102" },
@@ -1239,7 +1243,7 @@ export const CONDIZIONI: Condizione[] = [
     ],
   },
   {
-    id: "orecchio-esterno", area: "bocca", nome: "Perdita o grave deformazione dell'orecchio esterno (udito normale)",
+    id: "orecchio-esterno", area: "bocca", nome: "Perdita o gravissima deformazione dell'orecchio esterno (udito normale)",
     parole: ["padiglione auricolare", "orecchio deformato"],
     domanda: "Quante orecchie?",
     opzioni: [
@@ -1259,14 +1263,14 @@ export const CONDIZIONI: Condizione[] = [
   // Tumori
   {
     id: "tumore", area: "tumori", nome: "Tumore",
-    parole: ["tumore", "cancro", "neoplasia", "carcinoma", "chemioterapia", "radioterapia", "metastasi", "oncologico", "sarcoma", "melanoma", "leucemia"],
+    parole: ["tumore", "cancro", "neoplasia", "carcinoma", "chemioterapia", "radioterapia", "metastasi", "oncologico", "sarcoma", "melanoma", "leucemia", "linfoma"],
     domanda: "Cosa dicono i medici del tuo tumore?",
     opzioni: [
       { testo: "La prognosi è favorevole e la malattia mi limita poco", codice: "9322" },
       { testo: "La prognosi è favorevole, ma la malattia o le cure mi limitano molto", codice: "9323" },
       { testo: "La prognosi è sfavorevole o probabilmente sfavorevole, anche dopo l'operazione", codice: "9325" },
     ],
-    avviso: "Gli esiti delle cure (per esempio una stomia, l'asportazione del seno, di un polmone o di un rene) hanno voci proprie: aggiungile dalle altre parti del corpo.",
+    avviso: "Gli esiti delle cure (per esempio una stomia, l'asportazione del seno, di un polmone o di un rene) possono avere voci proprie nelle altre parti del corpo: la commissione decide se valutarle insieme al tumore.",
   },
   // Immunitario
   {
@@ -1291,10 +1295,10 @@ export const NOMI: Record<string, string> = {
   "6414": "Valvola polmonare ristretta dalla nascita, forma grave (III classe)",
   "6415": "Aorta ristretta dalla nascita, forma moderata (II classe)",
   "6416": "Aorta ristretta dalla nascita, forma serrata (III classe)",
-  "6441": "Scompenso cardiaco lieve: nessun limite nelle attività di tutti i giorni (I classe)",
-  "6442": "Scompenso cardiaco moderato: solo sforzi leggeri (II classe)",
-  "6443": "Scompenso cardiaco grave: solo attività da seduti (III classe)",
-  "6444": "Scompenso cardiaco gravissimo: disturbi anche a riposo (IV classe)",
+  "6441": "Malattia del muscolo o delle valvole del cuore con scompenso lieve: nessun limite nelle attività di tutti i giorni (I classe)",
+  "6442": "Malattia del muscolo o delle valvole del cuore con scompenso moderato: solo sforzi leggeri (II classe)",
+  "6443": "Malattia del muscolo o delle valvole del cuore con scompenso grave: solo attività da seduti (III classe)",
+  "6444": "Malattia del muscolo o delle valvole del cuore con scompenso gravissimo: disturbi anche a riposo (IV classe)",
   "6445": "Malattia delle coronarie lieve (I classe)",
   "6446": "Malattia delle coronarie moderata (II classe)",
   "6447": "Malattia delle coronarie grave (III classe)",
@@ -1321,7 +1325,7 @@ export const NOMI: Record<string, string> = {
   "6406": "Bronchiectasie dalla nascita con fibrosi cistica (mucoviscidosi)",
   "6407": "Bronchite asmatica cronica",
   "6413": "Cisti dei bronchi o dei polmoni, dalla nascita",
-  "6431": "Fibrosi polmonare diffusa idiopatica",
+  "6431": "Fibrosi polmonare diffusa idiopatica (di causa sconosciuta)",
   "6449": "Polmone poco sviluppato o assente da un lato, dalla nascita",
   "6456": "BPCO con prevalenza di bronchite cronica",
   "6457": "BPCO con prevalenza di enfisema",
@@ -1332,7 +1336,7 @@ export const NOMI: Record<string, string> = {
   // Stomaco, intestino e fegato
   "6101": "Emorroidi",
   "6408": "Calcoli della colecisti senza peggioramento dello stato generale",
-  "6411": "Cirrosi del fegato con encefalopatia epatica a fasi (disturbi della mente)",
+  "6411": "Cirrosi del fegato con encefalopatia epatica a fasi (disturbi della personalità)",
   "6412": "Cirrosi del fegato con ipertensione portale",
   "6417": "Esiti di intervento di colecisto-digiunostomia",
   "6418": "Colite ulcerosa, III classe",
@@ -1366,7 +1370,7 @@ export const NOMI: Record<string, string> = {
   "6472": "Prolasso del retto",
   "6484": "Disturbi dopo i pasti per asportazione dello stomaco, I classe",
   "6485": "Disturbi dopo i pasti per asportazione dello stomaco, II classe",
-  "8201": "Ano artificiale a sinistra (ano iliaco)",
+  "8201": "Ano artificiale sul fianco sinistro (colostomia, ano iliaco sinistro)",
   "8203": "Megacolon con colostomia, II classe",
   "8204": "Megacolon con colostomia, III classe",
   "8205": "Esofagostomia al collo con gastrostomia",
@@ -1409,14 +1413,14 @@ export const NOMI: Record<string, string> = {
   "9203": "Dialisi permanente",
   "9330": "Trapianto di rene",
   // Diabete e ormoni
-  "1004": "Ipotiroidismo grave con ritardo mentale",
+  "1004": "Ipotiroidismo grave con disabilità intellettiva (nella tabella: ritardo mentale)",
   "7102": "Acromegalia senza limitazioni importanti",
   "7104": "Nanismo ipofisario",
   "7105": "Obesità (indice di massa corporea tra 35 e 40) con artrosi",
   "9305": "Gotta con grave danno ai reni",
   "9308": "Diabete insipido renale",
   "9309": "Diabete con complicanze di medio grado (classe III)",
-  "9310": "Diabete con insulina mal controllato, con grassi alti o ipoglicemie frequenti (classe III)",
+  "9310": "Diabete con insulina controllato in modo mediocre nonostante la cura giusta seguita bene, con grassi alti o ipoglicemie frequenti (classe III)",
   "9311": "Diabete con complicanze gravi (classe IV)",
   "9313": "Ipercortisolismo (troppo cortisolo) con sintomi evidenti",
   "9314": "Iperparatiroidismo primario",
@@ -1427,7 +1431,7 @@ export const NOMI: Record<string, string> = {
   "7203": "Ginocchio bloccato piegato più di 40°",
   "7204": "Ginocchio bloccato piegato tra 35° e 40°",
   "7205": "Ginocchio bloccato dritto",
-  "7210": "Caviglia bloccata in una posizione sfavorevole",
+  "7210": "Caviglia (tibiotarsica o sottoastragalica) bloccata in una posizione sfavorevole",
   "7211": "Articolazioni del metatarso bloccate",
   "7214": "Piede bloccato o rigido oltre il 70%",
   "7217": "Anca rigida oltre il 50%",
@@ -1483,12 +1487,12 @@ export const NOMI: Record<string, string> = {
   "7432": "Perdita di una mano",
   // Schiena
   "7001": "Colonna vertebrale tutta bloccata",
-  "7002": "Collo bloccato o rigido con la testa piegata in avanti o indietro",
+  "7002": "Collo bloccato o rigido del tutto, con la testa piegata in avanti o indietro",
   "7003": "Scoliosi a una curva di più di 40°",
   "7004": "Spondilite anchilosante (spondiloartrite anchilopoietica)",
   "7005": "Schisi vertebrale (vertebra non chiusa)",
   "7006": "Scoliosi a più curve di più di 60°",
-  "7007": "Spondilolisi",
+  "7007": "Spondilolisi (interruzione nell'arco posteriore di una vertebra)",
   "7008": "Spondilolistesi (vertebra scivolata)",
   "7009": "Schiena bloccata nella parte alta, con una gobba accentuata (cifosi)",
   "7010": "Schiena bloccata nella parte bassa (lombare)",
@@ -1523,7 +1527,7 @@ export const NOMI: Record<string, string> = {
   "8007": "Microcefalia (senza altri deficit)",
   "8014": "Idrocefalo con derivazione (valvola)",
   // Nervi
-  "3004": "Lesione dei nervi cranici con gravi difficoltà a deglutire e a parlare",
+  "3004": "Lesione dei nervi cranici IX, X, XI e XII dai due lati, con gravi difficoltà a deglutire, a usare la voce e ad articolare le parole",
   "5110": "Paralisi dei muscoli che muovono l'occhio (III nervo cranico)",
   "5111": "Paralisi dei muscoli che muovono l'occhio (IV o VI nervo cranico)",
   "7103": "Mielomeningocele lombare (spina bifida)",
@@ -1542,7 +1546,7 @@ export const NOMI: Record<string, string> = {
   "7318": "Lesione del nervo radiale sopra il ramo del tricipite, braccio dell'altra mano",
   "7319": "Lesione del nervo radiale sotto il ramo del tricipite, braccio della mano che usi di più",
   "7320": "Lesione del nervo radiale sotto il ramo del tricipite, braccio dell'altra mano",
-  "7321": "Lesione del nervo sciatico",
+  "7321": "Lesione del nervo sciatico (tronco comune)",
   "7322": "Lesione del nervo sciatico-popliteo esterno",
   "7323": "Lesione del nervo sottoscapolare, braccio della mano che usi di più",
   "7324": "Lesione del nervo ulnare al braccio, braccio della mano che usi di più",
@@ -1568,7 +1572,7 @@ export const NOMI: Record<string, string> = {
   "7345": "Paralisi o debolezza grave dell'altro braccio",
   "7350": "Debolezza media di braccia e gambe (tetraparesi)",
   "7351": "Paralisi o debolezza grave di braccia e gambe (tetraplegia)",
-  "9101": "Sindrome della cauda equina completa, con disturbi di urina e feci",
+  "9101": "Sindrome della cauda equina completa, con disturbi di urina e feci e insensibilità della zona tra le gambe (anestesia a sella)",
   // Mente
   "1002": "Demenza iniziale",
   "1003": "Demenza grave",
@@ -1586,15 +1590,15 @@ export const NOMI: Record<string, string> = {
   "1206": "Nevrosi isterica grave",
   "1207": "Disturbo delirante cronico grave, con terapia continua",
   "1208": "Schizofrenia cronica con affettività e attività pratiche ridotte",
-  "1209": "Schizofrenia cronica grave",
-  "1210": "Schizofrenia cronica con disturbi del comportamento e delle relazioni",
+  "1209": "Schizofrenia cronica grave, con chiusura in sé ('autismo' nel linguaggio del 1992), deliri o vita sociale molto disorganizzata",
+  "1210": "Schizofrenia cronica con disturbi del comportamento e delle relazioni, e capacità intellettive conservate solo in parte",
   "1211": "Disturbo delirante cronico",
   "2201": "Disturbi ciclotimici con crisi continue o forma cronica grave, con terapia continua",
   "2202": "Disturbi ciclotimici che permettono un'attività di lavoro e sociale limitata",
   "2203": "Disturbi ciclotimici con ripercussioni sulla vita sociale",
-  "2204": "Depressione reattiva (endoreattiva) lieve",
-  "2205": "Depressione reattiva (endoreattiva) media",
-  "2206": "Depressione reattiva (endoreattiva) grave",
+  "2204": "Depressione endoreattiva lieve",
+  "2205": "Depressione endoreattiva media",
+  "2206": "Depressione endoreattiva grave",
   "2207": "Nevrosi ansiosa (disturbo d'ansia)",
   "2208": "Depressione endogena lieve",
   "2209": "Depressione endogena media",
@@ -1603,22 +1607,22 @@ export const NOMI: Record<string, string> = {
   "2302": "Gravi disturbi del comportamento da danno al cervello dimostrato con esami",
   "2303": "Lievi disturbi del comportamento da danno al cervello dimostrato con esami",
   // Udito ed equilibrio
-  "4001": "Acufeni (fischi o ronzii) forti, permanenti da più di tre anni",
-  "4002": "Lesione delle due orecchie esterne che impedisce l'apparecchio acustico",
-  "4003": "Lesione di un orecchio esterno che impedisce l'apparecchio acustico",
+  "4001": "Acufeni (fischi o ronzii) forti, continui o quasi continui, da più di tre anni",
+  "4002": "Lesione delle due orecchie esterne che impedisce l'apparecchio acustico, quando l'apparecchio serve",
+  "4003": "Lesione di un orecchio esterno che impedisce l'apparecchio acustico, quando l'apparecchio serve",
   "4004": "Sordità grave delle due orecchie (oltre 275 dB sull'orecchio migliore)",
   "4005": "Perdita dell'udito (punteggio dalla tabella dell'udito)",
   "4006": "Recruitment delle due orecchie accertato con esami",
-  "4007": "Soglia uditiva a forte pendenza delle due orecchie",
-  "4008": "Sordità dalla nascita o prima di imparare a parlare (sordomutismo)",
-  "4009": "Condotto dell'orecchio molto ristretto dai due lati, che impedisce l'apparecchio acustico",
-  "4010": "Condotto dell'orecchio molto ristretto da un lato, che impedisce l'apparecchio acustico",
-  "4012": "Timpano malato dai due lati, che impedisce l'apparecchio acustico",
-  "4013": "Timpano malato da un lato, che impedisce l'apparecchio acustico",
-  "4201": "Otite cronica delle due orecchie, con timpano perforato e orecchio che cola",
-  "4202": "Otite cronica di un orecchio, con timpano perforato e orecchio che cola",
-  "4203": "Condotto dell'orecchio molto ristretto dai due lati",
-  "4204": "Condotto dell'orecchio molto ristretto da un lato",
+  "4007": "Soglia uditiva a forte pendenza delle due orecchie, con più di 40 dB di differenza tra due frequenze vicine",
+  "4008": "Sordità grave delle due orecchie, dalla nascita o comparsa da bambino, che ha reso difficile imparare a parlare (sordità prelinguale)",
+  "4009": "Condotto dell'orecchio molto ristretto in modo permanente dai due lati, che impedisce l'apparecchio acustico, quando l'apparecchio serve",
+  "4010": "Condotto dell'orecchio molto ristretto in modo permanente da un lato, che impedisce l'apparecchio acustico, quando l'apparecchio serve",
+  "4012": "Timpano malato da tempo dai due lati (timpanopatia cronica), che impedisce l'apparecchio acustico, quando l'apparecchio serve",
+  "4013": "Timpano malato da tempo da un lato (timpanopatia cronica), che impedisce l'apparecchio acustico, quando l'apparecchio serve",
+  "4201": "Otite cronica delle due orecchie, con timpano perforato e orecchio che cola di continuo",
+  "4202": "Otite cronica di un orecchio, con timpano perforato e orecchio che cola di continuo",
+  "4203": "Condotto dell'orecchio molto ristretto in modo permanente dai due lati",
+  "4204": "Condotto dell'orecchio molto ristretto in modo permanente da un lato",
   "4205": "Sinusite cronica con referto radiologico significativo",
   "4101": "Sindrome vestibolare centrale",
   "4102": "Deficit dell'equilibrio dei due lati (vestibolare bilaterale)",
@@ -1657,8 +1661,8 @@ export const NOMI: Record<string, string> = {
   "5027": "Campo visivo ristretto sotto i 10° in un occhio",
   "5028": "Campo visivo ristretto sotto i 10° in tutti e due gli occhi",
   "5031": "Calo della vista (punteggio dai decimi dei due occhi)",
-  "5101": "Coloboma",
-  "5102": "Esiti di corioretinite senza calo della vista",
+  "5101": "Coloboma (una parte dell'occhio non si è chiusa prima della nascita)",
+  "5102": "Esiti di corioretinite senza calo della vista né del campo visivo",
   "5103": "Distacco di retina operato, con recupero",
   "5104": "Palpebra girata in fuori (ectropion)",
   "5105": "Palpebra girata in dentro (entropion)",
@@ -1674,8 +1678,8 @@ export const NOMI: Record<string, string> = {
   "8008": "Mutilazione grave del naso",
   "8010": "Perdita quasi totale del cuoio capelluto",
   "8011": "Perdita totale del cuoio capelluto",
-  "8012": "Perdita o grave deformazione delle due orecchie esterne, udito normale",
-  "8013": "Perdita o grave deformazione di un orecchio esterno, udito normale",
+  "8012": "Perdita o gravissima deformazione delle due orecchie esterne, udito normale",
+  "8013": "Perdita o gravissima deformazione di un orecchio esterno, udito normale",
   "3101": "Voce persa del tutto e per sempre",
   "3102": "Asportazione di una corda vocale (cordectomia)",
   "3103": "Voce alterata, lieve (disfonia cronica)",
@@ -1699,12 +1703,12 @@ export const NOMI: Record<string, string> = {
   // Seno e apparato riproduttivo
   "6601": "Assenza dei testicoli",
   "6602": "Testicolo non sceso (criptorchidia)",
-  "6603": "Asportazione dell'utero in età fertile",
+  "6603": "Asportazione totale dell'utero in età fertile",
   "6604": "Asportazione delle due tube in età fertile",
   "8006": "Asportazione del seno (mastectomia)",
   // Malattie dalla nascita
   "1008": "Sindrome di Hartnup",
-  "1009": "Sindrome di Down con ritardo mentale grave",
+  "1009": "Sindrome di Down con disabilità intellettiva grave (nella tabella: ritardo mentale grave)",
   "6430": "Fibrosi cistica con malattia polmonare cronica",
   "9304": "Sindrome di Klinefelter",
   "9324": "Sindrome di Turner",
@@ -1734,8 +1738,9 @@ export const NOMI: Record<string, string> = {
 /** Parole comuni per le voci che non stanno in una condizione. */
 export const PAROLE: Record<string, string[]> = {
   "6001": ["angina"],
+  "8201": ["colostomia", "ano artificiale", "stomia"],
   "9328": ["trapianto di cuore", "trapianto cardiaco"],
-  "6431": ["fibrosi polmonare"],
+  "6431": ["fibrosi polmonare idiopatica"],
   "9329": ["sarcoidosi"],
   "6012": ["sinusite"],
   "4205": ["sinusite"],
@@ -1748,7 +1753,7 @@ export const PAROLE: Record<string, string[]> = {
   "6463": ["calcoli renali", "nefrolitiasi", "coliche renali"],
   "6204": ["prostata", "ipertrofia prostatica"],
   "7105": ["obesità", "obeso"],
-  "9305": ["gotta"],
+  "9305": ["gotta con danno ai reni"],
   "9313": ["cushing"],
   "9316": ["addison", "insufficienza surrenalica"],
   "7004": ["spondilite anchilosante", "spondilite"],
@@ -1769,10 +1774,10 @@ export const PAROLE: Record<string, string[]> = {
   "8006": ["mastectomia", "seno asportato"],
   "6603": ["isterectomia", "utero asportato"],
   "6604": ["salpingectomia", "tube"],
-  "9303": ["artrite reumatoide", "artrite"],
+  "9303": ["artrite reumatoide"],
   "9320": ["lupus", "les"],
-  "9319": ["linfoma", "non hodgkin"],
-  "9317": ["talassemia", "cooley"],
+  "9319": ["linfoma linfoblastico", "non hodgkin"],
+  "9317": ["talassemia major", "cooley"],
   "9326": ["sclerodermia", "sclerosi sistemica"],
   "9306": ["dermatomiosite", "polimiosite"],
   "9337": ["sindrome di down", "down", "trisomia 21"],

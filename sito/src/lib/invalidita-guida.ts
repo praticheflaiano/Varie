@@ -93,6 +93,10 @@ const indice = VOCI.filter((v) => !v.speciale || v.c === "5031").map((v) => {
 
 const VUOTE = new Set(["al", "allo", "alla", "ai", "agli", "alle", "di", "da", "del", "dello", "della", "dei", "degli", "delle", "il", "lo", "la", "le", "gli", "un", "uno", "una", "con", "per", "in", "nel", "nella", "su", "sul", "sulla", "ho", "ha", "mi", "ed", "che", "non", "sono", "mio", "mia"]);
 const paroleRicerca = (q: string) => normalizza(q).split(" ").filter((p) => p.length >= 2 && !VUOTE.has(p));
+/** Parole corte (fino a 4 lettere) solo a parola intera: "doc" non deve trovare "endocrino", "les" non "lesione". */
+const contiene = (testo: string, p: string) => (p.length > 4 ? testo.includes(p) : ` ${testo} `.includes(` ${p} `));
+/** Parole che compaiono nel testo ufficiale con un altro significato: "autismo" nella voce 1209 è la chiusura in sé del linguaggio del 1992. */
+const FALSI_AMICI: Record<string, string[]> = { autismo: ["1209"], autistico: ["1209"] };
 
 /**
  * Ricerca su nome semplice, parole comuni, testo ufficiale, codice e gruppo. Prima le voci che contengono tutte le parole;
@@ -101,15 +105,19 @@ const paroleRicerca = (q: string) => normalizza(q).split(" ").filter((p) => p.le
 export function cercaGuidata(q: string, max = 25): Voce[] {
   const parole = paroleRicerca(q);
   if (!parole.length) return [];
+  const esclusi = new Set(parole.flatMap((p) => FALSI_AMICI[p] ?? []));
   const punteggi = indice
+    .filter((x) => !esclusi.has(x.v.c))
     .map((x) => {
-      const trovate = parole.filter((p) => x.tutto.includes(p)).length;
-      const semplici = parole.filter((p) => x.semplice.includes(p)).length;
+      const trovate = parole.filter((p) => contiene(x.tutto, p)).length;
+      const semplici = parole.filter((p) => contiene(x.semplice, p)).length;
       const esatte = parole.filter((p) => x.parole.some((w) => w === p || w.startsWith(p + " "))).length;
       return { v: x.v, trovate, punti: semplici + esatte / 2 };
     })
     .filter((x) => x.trovate > 0);
   const tutte = punteggi.filter((x) => x.trovate === parole.length);
+  // Se nessuna voce ha tutte le parole ma c'è una malattia "senza voce" che le ha (es. "tunnel carpale"), basta quel riquadro.
+  if (!tutte.length && senzaVoceTrovate(q).length) return [];
   const scelte = tutte.length ? tutte : punteggi;
   return scelte
     .sort((a, b) => b.trovate - a.trovate || b.punti - a.punti)
@@ -124,7 +132,7 @@ export function senzaVoceTrovate(q: string): { area: Area; testo: string }[] {
   const out: { area: Area; testo: string }[] = [];
   for (const a of AREE) for (const s of a.senzaVoce ?? []) {
     const n = normalizza(s);
-    if (parole.every((p) => n.includes(p))) out.push({ area: a, testo: s });
+    if (parole.every((p) => contiene(n, p))) out.push({ area: a, testo: s });
   }
   return out;
 }
