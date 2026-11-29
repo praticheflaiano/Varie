@@ -160,7 +160,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/esenzione-ticket-invalidita-104-lazio-codici — Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentuali e come chiederla a Roma (agg. 2026-11-27)
 - /blog/legge-104-comma-1-comma-3-differenza-benefici — Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà (agg. 2026-11-29)
 - /blog/legge-caregiver-familiare-ddl-senato-contributo — Legge sul caregiver familiare: cosa prevede il testo ora al Senato (agg. 2026-11-26)
-- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-11-26)
+- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-11-29)
 - /blog/trasporto-disabili-roma-lista-attesa-2027-domanda — Trasporto disabili Roma: domanda per la lista d'attesa 2027 entro il 15 gennaio (agg. 2026-11-23)
 
 ### isee-dsu
