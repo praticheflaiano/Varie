@@ -19,9 +19,9 @@ import { ZONE_SERVITE } from "~/consts";
 /**
  * Chat in cui la persona racconta le sue malattie e l'AI propone le voci (funzione api/trova-invalidita del repo
  * domande-disoccupazione-web, raggiunta con il rimando /api/invalidita/trova del vercel.json di produzione).
- * Spenta finché la funzione non è online e provata con le 25 descrizioni (docs/superpowers/plans/2026-11-29-calcolo-invalidita-guidato.md).
+ * Accesa il 29/11/2026 dopo la prova con 25 descrizioni (reviews/2026-11-29-prova-chat-invalidita.md). Per spegnerla: false.
  */
-const CHAT_ATTIVA = false;
+const CHAT_ATTIVA = true;
 
 const zone = ZONE_SERVITE.filter((z) => z.primary && z.name !== "Vigne Nuove").map((z) => z.name);
 const nVoci = VOCI.filter((v) => !v.speciale).length;
