@@ -68,7 +68,7 @@ const TUTTI: Calcolatore[] = [
     : []),
 
   // Casa, tasse e successioni
-  { tema: "invalidita", nome: "Percentuale di invalidità civile", url: "/calcolo-percentuale-invalidita", cta: "Stima la percentuale di invalidità", breve: "La stima con la tabella ufficiale", cosa: "Stima la percentuale di invalidità civile: cerca le malattie nella tabella ministeriale del 1992, il calcolo le combina come la commissione INPS." },
+  { tema: "invalidita", nome: "Percentuale di invalidità civile", url: "/calcolo-percentuale-invalidita", cta: "Stima la percentuale di invalidità", breve: "La stima con la tabella ufficiale", cosa: "Stima la percentuale di invalidità civile: scegli la parte del corpo e rispondi a domande facili, o cerca le malattie nella tabella ministeriale del 1992; il calcolo le combina come la commissione INPS e ti dice cosa portare alla visita." },
   { tema: "casa-tasse", nome: "Bollo auto Lazio", url: "/calcolo-bollo-auto", cta: "Calcola il bollo auto", breve: "Quanto paghi e se sei esente", cosa: "Quanto paghi di bollo auto nel Lazio con le tariffe 2026, e se sei esente." },
   { tema: "casa-tasse", nome: "Imposte di successione", url: "/calcolo-imposte-successione", cta: "Calcola le imposte di successione", breve: "Quanto paga ogni erede", cosa: "Imposta per ogni erede, ipotecaria, catastale, tasse e bollo della successione." },
 

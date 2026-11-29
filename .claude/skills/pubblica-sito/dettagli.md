@@ -11,7 +11,7 @@ Richiamato da `.claude/skills/pubblica-sito/SKILL.md`. Valori verificati il 28/1
    "files":[{"file":"build.sh","sha":"<sha1 di build.sh>","size":<byte>},
             {"file":"vercel.json","sha":"<sha1 di vercel.json>","size":<byte>}]}
   ```
-- Valori al 28/11/2026 (ricalcolali sempre con `sha1sum` e `wc -c`): build.sh `2ef953c33aa24e8a25bdb110109736bf41ba8aa7` 341 byte; vercel.json `4cd84090bbea7ba587088822a257701424c9f136` 15926 byte.
+- Valori al 29/11/2026 (ricalcolali sempre con `sha1sum` e `wc -c`): build.sh `2ef953c33aa24e8a25bdb110109736bf41ba8aa7` 341 byte; vercel.json `3dfd0a9637e68758bd005f98b435f08ae70d1e26` 16031 byte (con il rimando della chat invalidità; prima `4cd84090bbea7ba587088822a257701424c9f136` 15926 byte).
 - Sha nuovo (file cambiato): prima Vercel `upload_file` con il contenuto del file, poi il deploy. Il file nel repo deve essere quello unito in `nuova-grafica-info`.
 - Cambiare un rimando: modifica `vault/riferimenti/vercel-produzione/vercel.json` nella PR (una riga sola, JSON valido: `python3 -m json.tool vault/riferimenti/vercel-produzione/vercel.json >/dev/null`), dopo l'unione deploy con il file nuovo, poi una riga datata in `vault/riferimenti/vercel-produzione/LEGGIMI.md`.
 

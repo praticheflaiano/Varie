@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-11-29. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-229 file, 4 senza descrizione.
+234 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -81,6 +81,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/ui/DaCasa.astro` — Blocco "Fallo da casa": uguale in tutte le pagine servizio, subito prima di "Come preferisci?".
 - `sito/src/components/ui/FaqList.astro` — Domande frequenti come riquadri apribili <details> (27/11/2026): sostituisce Accordion.svelte.
 - `sito/src/components/ui/GoogleReviews.astro` — Recensioni Google trascritte, con il link per verificarle sulla scheda.
+- `sito/src/components/ui/InvaliditaSpiegazione.astro` — Spiegazione di una parte del corpo o di una condizione in /calcolo-percentuale-invalidita: in parole semplici, cosa guarda la commissione, cosa portare alla visita, fonti.
 - `sito/src/components/ui/SectionHeading.astro` — Titolo di sezione con occhiello e sottotitolo (h1/h2/h3): servizi, blog, zone, contatti, FAQ.
 - `sito/src/components/ui/ServiceBlock.astro` — Card servizio nello stile "giovane": colori a rotazione, icona viola/lime, link al funnel giusto.
 - `sito/src/components/ui/ServiceLanding.astro` — Pagina servizio nello stesso stile delle landing (ISEE, 730, NASpI...): usa le classi di /landing.css.
@@ -96,6 +97,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/dacasa.ts` — Dati del blocco "Fallo da casa" (componente ui/DaCasa.astro), 14/11/2026.
 - `sito/src/data/domande-momento.ts` — "Le domande del momento" (28/11/2026): riquadro in home e in fondo a /pagamenti-inps (componente src/components/home/DomandeMomento.astro).
 - `sito/src/data/invalidita-dm-1992.json` — (senza descrizione)
+- `sito/src/data/invalidita-guida-dati.ts` — Percorso guidato di /calcolo-percentuale-invalidita (29/11/2026, richiesta di Antonio): parti del corpo (aree), condizioni con una domanda facile sulla gravità, nome semplice di ognuna delle 428 voci del DM 5/2/1992.
 - `sito/src/data/pagamenti.ts` — Banner "Prossimi pagamenti INPS" (home e articoli) e mese principale della pagina /pagamenti-inps.
 - `sito/src/data/recensioni.ts` — Recensioni lasciate dai clienti sulla scheda Google dell'ufficio, trascritte così come sono (controllo del 10/11/2026: 5,0 su 299 recensioni).
 - `sito/src/data/ricerca-sinonimi.ts` — Parole comuni → pagine del sito.
@@ -121,6 +123,8 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/lib/adi.ts` — Calcolo dell'Assegno di inclusione (ADI): valori e regole in vigore nel 2026 (verificati il 27/11/2026).
 - `sito/src/lib/costo-colf.ts` — Costo di colf, badanti e baby sitter 2026 (lavoro domestico).
 - `sito/src/lib/invalidita-benefici.ts` — Cosa spetta in base alla percentuale di invalidità civile (adulti in età da lavoro), usato da /calcolo-percentuale-invalidita.
+- `sito/src/lib/invalidita-chat.ts` — Chat di /calcolo-percentuale-invalidita (29/11/2026): la persona racconta le sue malattie, la funzione api/trova-invalidita (repo domande-disoccupazione-web, chiave OpenRouter già lì) propone codici …
+- `sito/src/lib/invalidita-guida.ts` — Percorso guidato di /calcolo-percentuale-invalidita: aree, condizioni, nomi semplici, ricerca e "cosa portare".
 - `sito/src/lib/invalidita.ts` — Stima della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (pagina /calcolo-percentuale-invalidita).
 - `sito/src/lib/rehype-a11y.mjs` — Accessibilita degli articoli (regola del 24/11/2026): vale per tutto il markdown.
 - `sito/src/lib/rehype-faq.mjs` — Domande frequenti degli articoli come riquadri apribili (richiesta di Antonio del 26/11/2026).
@@ -209,6 +213,9 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
 ## sito/src/pages/blog/tag/
 - `sito/src/pages/blog/tag/[tag].astro` — Elenco degli articoli di un tag; noindex sotto 3 articoli, sempre fuori dalla sitemap.
+
+## sito/src/pages/data/
+- `sito/src/pages/data/invalidita-voci.json.ts` — Elenco delle voci del DM 5/2/1992 con nome semplice e parole comuni, senza percentuali (29/11/2026).
 
 ## sito/src/pages/naspi/
 - `sito/src/pages/naspi/did.astro` — DID online e NASpI (26/11/2026).
