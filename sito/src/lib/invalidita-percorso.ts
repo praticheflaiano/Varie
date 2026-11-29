@@ -20,7 +20,7 @@ export type Chiave = string;
 export interface Proposta { chiave: Chiave; nome: string; fascia: string; nota: string; pre?: string }
 export interface Opz { id: string; testo: string; fascia: string; nota?: string }
 export interface Domanda { id: string; chiave: Chiave; malattia: string; testo: string; opzioni: Opz[]; tipo: "scelta" | "visus"; avviso?: string; semplice: string; commissione: string }
-export type StatoSoglia = "raggiunta" | "forse" | "manca";
+export type StatoSoglia = "raggiunta" | "forse" | "manca" | "superata";
 export interface Gradino { n: number; titoli: string[]; testi: string[]; stato: StatoSoglia; mancano: number }
 export interface Riga { nome: string; valore: string; da: number; largo: number; spiega: string }
 export interface Risultato {
@@ -160,7 +160,7 @@ function domandeVista(): Domanda[] {
   const base = { chiave: "vista", malattia: "Calo della vista", semplice: sp.semplice, commissione: sp.commissione };
   const opz: Opz[] = VISUS_ETICHETTE.map((t, i) => ({ id: String(i), testo: t, fascia: "" }));
   return [
-    { ...base, id: "vista", tipo: "visus", testo: "Quanto vede ciascun occhio, con gli occhiali o le lenti? Risposte in vista-dx e vista-sx (posizione nell'elenco).", opzioni: opz },
+    { ...base, id: "vista", tipo: "visus", testo: "Quanto vede ogni occhio, con gli occhiali o le lenti? Scegli i decimi per l'occhio destro e per il sinistro.", opzioni: opz },
     { ...base, id: "vista-luce", tipo: "scelta", testo: "Con l'occhio che vede meglio, distingui solo la luce e l'ombra, o il movimento della mano, o niente?", opzioni: [{ id: "si", testo: "Sì, solo luce o ombra, o niente", fascia: "" }, { id: "no", testo: "No, vedo di più", fascia: "" }] },
   ];
 }
@@ -266,7 +266,7 @@ function statiDi(scelte: Chiave[], risposte: Record<string, string>): Scheda[] {
   else if (parziale) out.push(STATI["cieco-parziale"]);
   if (scelte.includes("udito")) {
     const q = risposte["udito-quando"], db = risposte["udito-db"];
-    if (q === "dopo" || ((q === "prima") && (db === "meno60" || db === "60"))) out.push(STATI["non-sordo"]);
+    if (q === "dopo" || (q === "prima" && db === "meno60")) out.push(STATI["non-sordo"]);
     else if (q === "prima" && db === "75") out.push(STATI["sordo"]);
     else out.push(STATI["udito-da-misurare"]);
   }
@@ -287,7 +287,8 @@ export function risultato(scelte: Chiave[], p: Profilo, risposte: Record<string,
   }
   scala.sort((a, b) => a.n - b.n);
   for (const g of scala) {
-    g.stato = min !== null && min >= g.n ? "raggiunta" : max !== null && max >= g.n ? "forse" : "manca";
+    const sopra = BENEFICI.filter((b) => b.da === g.n).every((b) => min !== null && min > b.a);
+    g.stato = sopra ? "superata" : min !== null && min >= g.n ? "raggiunta" : max !== null && max >= g.n ? "forse" : "manca";
     g.mancano = g.stato === "manca" ? g.n - (max ?? 0) : 0;
   }
 
