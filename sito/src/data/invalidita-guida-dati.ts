@@ -73,6 +73,44 @@ export const PORTARE_SEMPRE: Spiegazione = {
   fonti: [LG("p. 7 (cosa riporta il verbale: documento di riconoscimento, accertamenti e documentazione sanitaria)")],
 };
 
+export interface SenzaVoce {
+  /** Resta uguale nel tempo: la chiave nel percorso è "s:<id>". */
+  id: string;
+  /** Nome breve (scelte, conto, WhatsApp). */
+  nome: string;
+  /** Titolo del riquadro: nome con articolo e verbo («L'ADHD non ha»). */
+  titolo: string;
+  /** Parole che usano le persone (anche più parole di seguito); si cercano a parola intera. */
+  parole: string[];
+}
+
+/**
+ * Malattie comuni SENZA una voce propria nella tabella del DM 5/2/1992, per cui il percorso mostra il riquadro "senza voce" (30/11/2026).
+ * Verificate il 30/11/2026 cercando ogni nome e sinonimo (adhd, deficit di attenzione, iperattività, dsa, dislessia, discalculia,
+ * disgrafia, fibromialgia, long covid, fatica cronica, encefalomielite mialgica, endometriosi) in src/data/invalidita-dm-1992.json,
+ * in vault/riferimenti/dm-5-2-1992/ (Gazzetta Ufficiale) e nelle linee guida INPS (vault/riferimenti/linee-guida-inps-invalidita/testo.txt):
+ * nessuna ricorrenza come malattia. Scartata l'endometriosi: le linee guida INPS hanno una loro tabella (stadi ASRM), quindi non si può
+ * dire che "non ha una voce". Regola: una malattia entra qui solo se è verificata assente dalla tabella; controllaGuida() ferma la build
+ * se una parola coincide con quelle di una voce vera o se un id si ripete.
+ * Per i minori in pratica la domanda riguarda spesso l'indennità di frequenza (legge 289/1990, art. 1), non una percentuale.
+ */
+export const SENZA_VOCE: SenzaVoce[] = [
+  {
+    id: "adhd", nome: "ADHD", titolo: "L'ADHD non ha",
+    parole: ["adhd", "deficit di attenzione", "deficit dell'attenzione", "iperattività", "iperattivo", "add", "disturbo da deficit"],
+  },
+  {
+    id: "dsa", nome: "Disturbi specifici dell'apprendimento (DSA)", titolo: "I disturbi specifici dell'apprendimento (DSA) non hanno",
+    parole: ["dsa", "dislessia", "discalculia", "disgrafia", "disortografia", "disturbi specifici dell'apprendimento", "disturbo specifico dell'apprendimento"],
+  },
+  { id: "fibromialgia", nome: "Fibromialgia", titolo: "La fibromialgia non ha", parole: ["fibromialgia", "sindrome fibromialgica"] },
+  { id: "long-covid", nome: "Long covid", titolo: "Il long covid non ha", parole: ["long covid", "covid lungo", "sindrome post covid"] },
+  {
+    id: "fatica-cronica", nome: "Sindrome da fatica cronica", titolo: "La sindrome da fatica cronica non ha",
+    parole: ["sindrome da fatica cronica", "fatica cronica", "encefalomielite mialgica"],
+  },
+];
+
 // Domande ripetute: stessi livelli della tabella del 1992 per più condizioni.
 const NYHA = {
   domanda: "Quanto ti limita il cuore nella vita di tutti i giorni?",

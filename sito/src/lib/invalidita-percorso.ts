@@ -10,14 +10,14 @@
  * All'import controlla i dati (controllaPercorso): se qualcosa non torna, la build si ferma.
  */
 import { stima, VOCI, VISUS_TABELLA, VISUS_ETICHETTE, GRUPPI, percentuale, type Scelta } from "~/lib/invalidita";
-import { AREE, CONDIZIONI, condizioneDi, condizioniDi, vociSingoleDi, nomeSemplice, spiegazioneDi, portarePer, cercaGuidata, senzaVoceTrovate, areaDiGruppo } from "~/lib/invalidita-guida";
+import { AREE, CONDIZIONI, condizioneDi, condizioniDi, vociSingoleDi, nomeSemplice, spiegazioneDi, portarePer, cercaGuidata, senzaVoceTrovate, areaDiGruppo, SENZA_VOCE } from "~/lib/invalidita-guida";
 import { BENEFICI } from "~/lib/invalidita-benefici";
 import { CHAT_MAX_CARATTERI, type RispostaChat, type MessaggioChat } from "~/lib/invalidita-chat";
 import { STATI, ETA_MINORI, ETA_OLTRE67, DM94, INFO, controllaStati, type Scheda, type SchedaStato, type IdDm94 } from "~/data/invalidita-stati";
 
 export type Eta = "minore" | "adulto" | "oltre67";
 export interface Profilo { eta: Eta; roma: boolean }
-/** "c:<idCondizione>" | "v:<codice>" | "udito" | "vista" | "dm94:<IdDm94>" */
+/** "c:<idCondizione>" | "v:<codice>" | "s:<id di SENZA_VOCE>" | "udito" | "vista" | "dm94:<IdDm94>" */
 export type Chiave = string;
 export interface Proposta { chiave: Chiave; nome: string; fascia: string; nota: string; pre?: string }
 export interface Opz { id: string; testo: string; fascia: string; nota?: string }
@@ -40,6 +40,8 @@ export const PAROLE_UDITO = /\b(sord\w*|udito|orecch\w*|apparecchi\w* acustic\w*
 const PAROLE_DM94: Partial<Record<IdDm94, RegExp>> = { autismo: /\bautis\w*/i, sclerosi: /sclerosi multipla/i };
 const GRUPPO_DM94: Record<IdDm94, string> = { diabete2: "Apparato endocrino", autismo: "Apparato psichico", sclerosi: "Sistema nervoso centrale" };
 const MOTIVO_CECITA = "Con questa vista per la legge sei cieco civile: la cecità si valuta a parte, con le sue prestazioni (guarda la scheda qui sotto), non con la percentuale di invalidità.";
+/** Motivo delle malattie di SENZA_VOCE (ADHD, DSA…): nel conto stanno tra le voci senza percentuale. */
+export const MOTIVO_SENZA_VOCE = "senza voce nella tabella: la commissione la valuta per analogia";
 const NESSUNA_VOCE_DM94 = "Nessuna voce propria nella tabella del 1992: la commissione valuta per analogia. Il calcolo qui non può stimarla.";
 
 const voce = (codice: string) => VOCI.find((v) => v.c === codice);
@@ -47,6 +49,7 @@ const dm94Di = (id: string) => DM94.find((m) => m.id === id);
 const dm94Attivo = (p: Profilo, id: IdDm94) => p.eta === "adulto" && p.roma && !!dm94Di(id);
 const unici = <T,>(a: T[]) => [...new Set(a)];
 const pct = (lo: number, hi: number) => (lo === hi ? `${lo}%` : `da ${lo}% a ${hi}%`);
+const senzaVoceDi = (id: string) => SENZA_VOCE.find((x) => x.id === id);
 const sordita = () => CONDIZIONI.find((c) => c.id === "sordita")!;
 
 /** Nuovo elenco con la chiave in più (senza doppioni) o in meno. */
@@ -94,6 +97,11 @@ function areaDi(chiave: Chiave): string | null {
 export function propostaDi(chiave: Chiave): Proposta {
   if (chiave === "udito") return { chiave, nome: sordita().nome, fascia: "con l'audiometria", nota: "" };
   if (chiave === "vista") return { chiave, nome: "Calo della vista", fascia: "con i decimi dei due occhi", nota: "" };
+  if (chiave.startsWith("s:")) {
+    const sv = senzaVoceDi(chiave.slice(2));
+    if (!sv) throw new Error(`Chiave sconosciuta: ${chiave}`);
+    return { chiave, nome: sv.nome, fascia: "", nota: "" };
+  }
   if (chiave.startsWith("dm94:")) {
     const m = dm94Di(chiave.slice(5));
     if (!m) throw new Error(`Chiave sconosciuta: ${chiave}`);
@@ -273,6 +281,9 @@ function elementiDi(scelte: Chiave[], p: Profilo, risposte: Record<string, strin
     } else if (k.startsWith("v:")) {
       const v = voce(k.slice(2));
       if (v) out.push({ nome: nomeSemplice(v.c), codice: v.c, scelta: { voce: v } });
+    } else if (k.startsWith("s:")) {
+      const sv = senzaVoceDi(k.slice(2));
+      if (sv) senza(sv.nome, MOTIVO_SENZA_VOCE);
     } else if (k.startsWith("dm94:")) {
       const id = k.slice(5) as IdDm94;
       if (!dm94Di(id)) continue;
@@ -368,10 +379,19 @@ export function risultato(scelte: Chiave[], p: Profilo, risposte: Record<string,
 export function testoWhatsApp(scelte: Chiave[], p: Profilo, r: Risultato): string {
   const righe = ["Ciao, ho fatto la stima dell'invalidità civile sul sito praticheflaiano.it e vorrei un appuntamento.", ""];
   righe.push(`Per: ${p.eta === "minore" ? "un minore" : p.eta === "oltre67" ? "una persona sopra i 67 anni" : "un adulto"}${p.roma ? ", a Roma o provincia" : ", fuori Roma"}`);
-  righe.push("Malattie:", ...scelte.map((k) => `- ${propostaDi(k).nome}`));
+  righe.push("Malattie:", ...scelte.map((k) => `- ${propostaDi(k).nome}${k.startsWith("s:") ? " (senza voce nella tabella)" : ""}`));
   if (p.eta === "adulto") righe.push(r.min === null || r.max === null ? "Stima: nessuna percentuale calcolabile con la tabella." : `Stima: ${r.min === r.max ? `${r.min}%` : `da ${r.min}% a ${r.max}%`} (stima, decide la commissione).`);
   if (r.stati.length) righe.push("Situazioni: " + r.stati.map((s) => s.breve).join(", "));
   return righe.join("\n");
+}
+
+/** Testo WhatsApp del riquadro "senza voce" (nome della malattia, o null se la chat non l'ha riconosciuta). */
+export function testoWhatsAppSenzaVoce(nome: string | null, p: Profilo): string {
+  return [
+    "Ciao, ho provato il calcolo dell'invalidità civile sul sito praticheflaiano.it e vorrei un appuntamento.", "",
+    `Per: ${p.eta === "minore" ? "un minore" : p.eta === "oltre67" ? "una persona sopra i 67 anni" : "un adulto"}${p.roma ? ", a Roma o provincia" : ", fuori Roma"}`,
+    nome ? `Malattia senza voce nella tabella: ${nome}` : "Ho una malattia che non ha una voce nella tabella.",
+  ].join("\n");
 }
 
 /** Storia più il nuovo messaggio della persona, tagliato al massimo di caratteri della funzione. */
@@ -384,6 +404,7 @@ export function controllaPercorso(): string[] {
   for (const c of CONDIZIONI) for (const o of c.opzioni) if (o.codice && chiaveDiCodice(o.codice) !== (c.id === "sordita" ? "udito" : `c:${c.id}`)) err.push(`condizione ${c.id}: codice ${o.codice} non torna alla sua chiave`);
   for (const m of DM94) if (!GRUPPI.some((g) => g.startsWith(GRUPPO_DM94[m.id]))) err.push(`DM94 ${m.id}: gruppo inesistente`);
   for (const v of VOCI) if (v.c === "5031" && !chiaveDiCodice("5031")) err.push("voce 5031 senza chiave");
+  for (const x of SENZA_VOCE) if (propostaDi(`s:${x.id}`).nome !== x.nome) err.push(`senza voce ${x.id}: la proposta non torna`);
   return [...err, ...controllaStati()];
 }
 

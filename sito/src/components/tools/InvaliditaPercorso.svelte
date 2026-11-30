@@ -8,11 +8,11 @@
    */
   import { tick, onMount } from "svelte";
   import {
-    aggiungi, togli, propostaDi, perProfilo, proposteDaChat, proposteDaArea, proposteDaRicerca, chiaviDaRicerca, domandeDi, risultato, testoWhatsApp, messaggiPerChat,
+    aggiungi, togli, propostaDi, perProfilo, proposteDaChat, proposteDaArea, proposteDaRicerca, chiaviDaRicerca, domandeDi, risultato, testoWhatsApp, testoWhatsAppSenzaVoce, messaggiPerChat,
     type Eta, type Profilo, type Chiave, type Proposta, type Domanda, type Gradino,
   } from "~/lib/invalidita-percorso";
   import { chiediVoci, CHAT_AVVISO, CHAT_MAX_CARATTERI, CHAT_MAX_MESSAGGI, type MessaggioChat } from "~/lib/invalidita-chat";
-  import { AREE, senzaVoceTrovate } from "~/lib/invalidita-guida";
+  import { AREE, senzaVoceTrovate, senzaVoceDiTesto, type SenzaVoce } from "~/lib/invalidita-guida";
   import { CONTACT } from "~/consts";
 
   interface Props {
@@ -40,6 +40,9 @@
   const ERRORE_CHAT = "Il servizio non risponde: usa la ricerca o le parti del corpo qui sotto.";
   const NESSUNA_PROPOSTA = "Non ho voci da proporti per questo messaggio: prova a dirlo con altre parole, oppure usa la ricerca o le parti del corpo qui sotto.";
   const CERCO = "Sto cercando nella tabella…";
+  /** Testi del riquadro "senza voce" (30/11/2026): fonti DM 5/2/1992 (criterio analogico), legge 118/1971 art. 2, legge 289/1990 art. 1. */
+  const SV_ADULTI = "La commissione la valuta \"per analogia\" con malattie simili e di gravità simile (DM 5/2/1992). Per questo il calcolo non può darti una stima. Porta la diagnosi e le visite specialistiche: possiamo guardarle insieme.";
+  const SV_MINORI = "Per i minori non conta la percentuale: la commissione guarda se ci sono \"difficoltà persistenti a svolgere i compiti e le funzioni proprie dell'età\" (legge 118/1971, art. 2). Se le riconosce e il bambino o ragazzo frequenta la scuola o un centro di cura, può spettare l'indennità di frequenza (legge 289/1990, art. 1).";
   const PRENOTA = "/prenota?utm_source=calcolatore&utm_medium=sito&utm_campaign=invalidita";
   const COLORI = ["#5B3DF5", "#E07B00", "#1A7F45", "#B42318", "#0B6E99"];
   /** Stesso prezzo di "Certificato medico per invalidità e 104" in src/pages/prezzi.astro (lì non è esportato: se cambia, cambia anche qui). */
@@ -49,7 +52,8 @@
   const RIGHE_AREE: (typeof AREE)[] = [];
   for (let i = 0; i < AREE.length; i += 2) RIGHE_AREE.push(AREE.slice(i, i + 2));
 
-  interface Bolla { id: number; chi: "tu" | "ai"; testo: string; domanda?: string; proposte: Proposta[]; nota?: string }
+  /** fuori: la chat ha risposto "fuori tabella" (elenco vuoto = malattia non riconosciuta, riquadro generico). */
+  interface Bolla { id: number; chi: "tu" | "ai"; testo: string; domanda?: string; proposte: Proposta[]; nota?: string; fuori?: SenzaVoce[] }
 
   let passo = $state(1);
   let eta = $state<Eta | null>(null);
@@ -98,6 +102,7 @@
   const parole = $derived(cerca.trim().length >= 2);
   const trovate = $derived(parole ? proposteDaRicerca(cerca) : []);
   const senzaVoce = $derived(parole ? senzaVoceTrovate(cerca) : []);
+  const svt = $derived(parole ? senzaVoceDiTesto(cerca) : []);
   const ultima = $derived(domande.length === 0 || qi >= domande.length - 1);
   const avantiOk = $derived(passo === 1 ? eta !== null && roma !== null : passo === 2 ? scelte.length > 0 && !attesa : passo === 3 ? !dom || risposto(dom) : false);
   const nomiDaLink = $derived(daLink.filter((k) => scelte.includes(k)).map((k) => propostaDi(k).nome));
@@ -377,9 +382,10 @@
       const codici = r.voci.map((v) => v.codice).join(", ");
       storia = [...messaggi, { ruolo: "ai", testo: [r.risposta, codici, r.domanda ?? ""].filter(Boolean).join(" ").slice(0, CHAT_MAX_CARATTERI) }];
       inviati += 1;
-      bolle = [...bolle, { id: ++nBolle, chi: "ai", testo: r.risposta, domanda: r.domanda, proposte, nota: proposte.length ? undefined : NESSUNA_PROPOSTA }];
+      const fuori = r.fuori_tabella ? senzaVoceDiTesto(msg) : undefined;
+      bolle = [...bolle, { id: ++nBolle, chi: "ai", testo: r.risposta, domanda: r.domanda, proposte, fuori, nota: proposte.length || fuori ? undefined : NESSUNA_PROPOSTA }];
       const quante = proposte.length === 1 ? "una voce" : `${proposte.length} voci`;
-      annuncio = [r.risposta, r.domanda ?? "", proposte.length ? `Ti propongo ${quante}: tocca «Sì, ce l'ho» su quelle che hai.` : NESSUNA_PROPOSTA].filter(Boolean).join(" ");
+      annuncio = [r.risposta, r.domanda ?? "", proposte.length ? `Ti propongo ${quante}: tocca «Sì, ce l'ho» su quelle che hai.` : fuori ? "Questa malattia non ha una voce propria nella tabella: leggi il riquadro qui sotto." : NESSUNA_PROPOSTA].filter(Boolean).join(" ");
     } catch {
       if (mio !== giro) return;
       bolle = [...bolle, { id: ++nBolle, chi: "ai", testo: ERRORE_CHAT, proposte: [] }];
@@ -468,6 +474,25 @@
       {/if}
     </div>
   </fieldset>
+{/snippet}
+
+{#snippet senzaVoceBox(sv: SenzaVoce | null, id: string)}
+  {@const chiave = sv ? `s:${sv.id}` : ""}
+  {@const dentro = sv ? scelte.includes(chiave) : false}
+  <div class="ip-senza" role="group" aria-labelledby={id}>
+    <strong id={id} class="ip-senza-titolo">{sv ? `${sv.titolo} una voce propria nella tabella` : "Questa malattia non ha una voce propria nella tabella"}</strong>
+    {#if eta !== "minore"}<p>{eta === null ? "Se la persona ha 18 anni o più: " : ""}{SV_ADULTI}</p>{/if}
+    {#if eta !== "adulto" && eta !== "oltre67"}<p>{eta === null ? "Se è minorenne: " : ""}{SV_MINORI}</p>{/if}
+    {#if sv}
+      <button type="button" class="ip-si" aria-pressed={dentro} aria-describedby={id} onclick={() => alterna(propostaDi(chiave))}>
+        {#if dentro}{@render spunta()}Aggiunta (tocca per togliere){:else}Aggiungila alle tue malattie{/if}
+      </button>
+    {/if}
+    <div class="ip-contatto-bt">
+      {#if profilo.roma}<a class="ip-prenota" href={PRENOTA}>Prenota</a>{/if}
+      <a class="ip-wa" href={`${CONTACT.whatsapp.link}?text=${encodeURIComponent(testoWhatsAppSenzaVoce(sv ? sv.nome : null, profilo))}`} target="_blank" rel="noopener" aria-label={sv ? `Scrivici su WhatsApp: ${sv.nome}` : "Scrivici su WhatsApp"}>Scrivici su WhatsApp</a>
+    </div>
+  </div>
 {/snippet}
 
 {#snippet riga(prop: Proposta, chiave: string)}
@@ -563,6 +588,13 @@
             {#each b.proposte as p, i (p.chiave)}
               {@render scheda(p, `ip-p-${b.id}-${i}`)}
             {/each}
+            {#if b.fuori}
+              {#if b.fuori.length}
+                {#each b.fuori as x (x.id)}{@render senzaVoceBox(x, `ip-sv-${b.id}-${x.id}`)}{/each}
+              {:else}
+                {@render senzaVoceBox(null, `ip-sv-${b.id}`)}
+              {/if}
+            {/if}
           </div>
         {/each}
         {#if attesa}
@@ -614,11 +646,12 @@
         <div class="ip-cerca">
           <label for="ip-cerca" class="ip-forte">Cerca per nome</label>
           <input id="ip-cerca" type="search" autocomplete="off" placeholder="es. infarto, ictus, protesi d'anca, depressione" bind:value={cerca} />
-          <p class="ip-piccolo" aria-live="polite">{#if parole}{trovate.length ? (trovate.length === 1 ? "1 voce trovata" : `${trovate.length} voci trovate`) : senzaVoce.length ? "" : "Nessuna voce trovata: prova con un'altra parola o scegli la parte del corpo."}{/if}</p>
+          <p class="ip-piccolo" aria-live="polite">{#if parole}{trovate.length ? (trovate.length === 1 ? "1 voce trovata" : `${trovate.length} voci trovate`) : senzaVoce.length || svt.length ? "" : "Nessuna voce trovata: prova con un'altra parola o scegli la parte del corpo."}{/if}</p>
           {#if parole}
             {#each senzaVoce as x}
               <p class="ip-avviso">«{x.testo}» non ha una voce propria nella tabella del 1992: la commissione la valuta per analogia con le voci più simili.{x.area.avviso ? ` ${x.area.avviso}` : ""}</p>
             {/each}
+            {#each svt as x (x.id)}{@render senzaVoceBox(x, `ip-sv-c-${x.id}`)}{/each}
             {#if trovate.length}
               <ul class="ip-righe" aria-label="Voci trovate">
                 {#each trovate as p, i (p.chiave)}{@render riga(p, `ip-c-${i}`)}{/each}
@@ -1032,6 +1065,8 @@
   .ip-legenda-colore.ip-grigio { background: #c9c9da; }
   .ip-legenda-testo { display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.4; min-width: 0; }
   .ip-contatto { background: #fff; border: 2px solid #5b3df5; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; font-weight: 600; }
+  .ip-senza { width: 100%; box-sizing: border-box; background: #fff; border: 2px solid #5b3df5; border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.45; }
+  .ip-senza-titolo { font-size: 16px; line-height: 1.3; }
   .ip-contatto-bt { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
   .ip-info { background: #fff; border: 1px solid #e4e4ee; border-radius: 16px; }
   .ip-info summary { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 56px; padding: 0 16px; font-size: 16px; font-weight: 800; cursor: pointer; list-style: none; border-radius: 16px; }
