@@ -241,8 +241,14 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["tessera", "tesseramento", "iscrizione", "associarsi"], ["Tessera: 30 euro l'anno per la famiglia", "/tesseramento", "servizio"]),
 
   // Malattie senza voce nella tabella (SENZA_VOCE di invalidita-guida-dati.ts, 30/11/2026): il calcolo spiega cosa fare.
+  // ADHD (30/11/2026): prima la guida (indennità di frequenza, 104), poi il calcolo.
   ...gruppo(
-    ["adhd", "deficit di attenzione", "iperattivita", "dsa", "dislessia", "fibromialgia", "long covid"],
+    ["adhd", "adhd invalidita", "adhd 104", "adhd legge 104", "adhd indennita di frequenza", "adhd percentuale invalidita", "deficit di attenzione", "iperattivita", "indennita di frequenza", "indennita frequenza"],
+    ["ADHD e invalidità civile: indennità di frequenza e 104", "/blog/adhd-invalidita-civile-indennita-frequenza-104", "guida"],
+    ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"],
+  ),
+  ...gruppo(
+    ["dsa", "dislessia", "fibromialgia", "long covid"],
     ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"],
   ),
 
