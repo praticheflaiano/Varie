@@ -177,7 +177,14 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Invalidità civile e legge 104", "/invalidita-104", "servizio", true],
     ["Legge 104 comma 1 o comma 3: che differenza c'è", "/blog/legge-104-comma-1-comma-3-differenza-benefici", "guida"],
   ),
-  ...gruppo(["percentuale invalidita", "calcolo invalidita", "calcolo percentuale invalidita", "tabella invalidita", "tabelle invalidita", "tabella percentuali invalidita", "percentuali invalidita", "punteggio invalidita", "calcolo riduzionistico", "formula riduzionistica", "tabella ministeriale invalidita", "invalidita patologie", "percentuale invalidita malattia", "elenco patologie invalidita", "cosa portare visita invalidita"], ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"]),
+  ...gruppo(["percentuale invalidita", "calcolo invalidita", "calcolo percentuale invalidita", "tabella invalidita", "tabelle invalidita", "tabella percentuali invalidita", "percentuali invalidita", "punteggio invalidita", "calcolo riduzionistico", "formula riduzionistica", "tabella ministeriale invalidita", "invalidita patologie", "percentuale invalidita malattia", "elenco patologie invalidita", "cosa portare visita invalidita", "punti invalidita", "punti di invalidita", "quanta invalidita ho", "quanti punti invalidita", "calcolatore invalidita", "simulatore invalidita", "stima invalidita"], ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"]),
+  ...gruppo(["percentuale invalidita diabete", "punti invalidita diabete", "invalidita diabete", "diabete invalidita", "diabete tipo 2 invalidita", "diabete tipo 1 invalidita", "tabella invalidita diabete"], ["Percentuale di invalidità per il diabete", "/blog/percentuale-invalidita-diabete-tabella-punti", "guida"]),
+  ...gruppo(["percentuale invalidita infarto", "punti invalidita infarto", "invalidita infarto", "invalidita cuore", "percentuale invalidita cuore", "invalidita scompenso cardiaco", "invalidita pacemaker", "invalidita valvola cardiaca"], ["Percentuale di invalidità per infarto e cuore", "/blog/percentuale-invalidita-cuore-infarto-tabella-punti", "guida"]),
+  ...gruppo(["percentuale invalidita tumore", "punti invalidita tumore", "invalidita tumore", "invalidita cancro", "invalidita chemioterapia", "invalidita oncologica"], ["Percentuale di invalidità per il tumore", "/blog/percentuale-invalidita-tumore-tabella-punti-cosa-spetta", "guida"]),
+  ...gruppo(["percentuale invalidita depressione", "punti invalidita depressione", "invalidita depressione", "invalidita ansia", "percentuale invalidita ansia", "invalidita disturbo ansioso"], ["Percentuale di invalidità per depressione e ansia", "/blog/percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta", "guida"]),
+  ...gruppo(["protesi anca invalidita", "protesi ginocchio invalidita", "protesi invalidita", "punti invalidita protesi", "percentuale invalidita protesi", "protesi anca", "protesi ginocchio"], ["Percentuale di invalidità con protesi d'anca o di ginocchio", "/blog/protesi-anca-ginocchio-percentuale-invalidita", "guida"]),
+  ...gruppo(["ernia del disco invalidita", "ernia disco invalidita", "mal di schiena invalidita", "sciatica invalidita", "scoliosi invalidita", "percentuale invalidita schiena", "punti invalidita ernia"], ["Percentuale di invalidità per ernia del disco e schiena", "/blog/ernia-del-disco-schiena-percentuale-invalidita", "guida"]),
+  ...gruppo(["invalidita cosa spetta", "invalidita 67", "invalidita 74", "invalidita 80", "invalidita 100", "invalidita 46", "invalidita 34", "benefici invalidita civile", "cosa spetta con invalidita"], ["Invalidità 2026: cosa spetta con 34, 46, 67, 74 e 100%", "/blog/invalidita-2026-cosa-spetta-34-46-67-74-100", "guida"]),
   ...gruppo(["comma 3", "104 comma 3", "comma 1", "104 grave", "articolo 3 comma 3"], ["Legge 104 comma 1 o comma 3: che differenza c'è", "/blog/legge-104-comma-1-comma-3-differenza-benefici", "guida"]),
   ...gruppo(
     ["caregiver", "caregiver familiare", "care giver", "assisto un familiare", "assistere un familiare", "familiare disabile"],
@@ -198,7 +205,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Invalidità civile e legge 104", "/invalidita-104", "servizio"],
   ),
   ...gruppo(["ciechi civili", "cieco civile", "cieco assoluto", "cieco parziale", "ventesimista", "ventesimisti", "ipovedente", "ipovedenti", "non vedente", "non vedenti", "sordo", "sordi", "sordo civile", "sordi civili", "sordita", "pensione ai sordi", "indennita di comunicazione", "sordocieco", "sordocecita"], ["Ciechi civili e sordi civili 2026", "/blog/ciechi-sordi-civili-2026-importi-requisiti", "guida"]),
-  ...gruppo(["indennita di frequenza", "indennita mensile di frequenza", "frequenza minori", "assegno di frequenza disabili", "minori disabili scuola"], ["Indennità di frequenza per minori con disabilità", "/blog/indennita-frequenza-minori-disabilita-2026", "guida"]),
+  ...gruppo(["indennita di frequenza", "indennita frequenza", "indennita mensile di frequenza", "frequenza minori", "assegno di frequenza disabili", "minori disabili scuola"], ["Indennità di frequenza per minori con disabilità", "/blog/indennita-frequenza-minori-disabilita-2026", "guida"]),
   ...gruppo(["collocamento mirato", "legge 68", "legge 68 99", "categorie protette", "collocamento obbligatorio", "assunzioni obbligatorie", "iscrizione liste collocamento", "lavoro disabili", "quota disabili azienda", "centro per l impiego invalidi"], ["Collocamento mirato (legge 68/99)", "/blog/collocamento-mirato-legge-68-come-iscriversi-roma", "guida"]),
 
   // Successioni
@@ -240,6 +247,18 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   ...gruppo(["documenti", "cosa portare", "che documenti servono", "documenti da portare"], ["Documenti da portare per ogni pratica", "/cosa-portare", "servizio"]),
   ...gruppo(["tessera", "tesseramento", "iscrizione", "associarsi"], ["Tessera: 30 euro l'anno per la famiglia", "/tesseramento", "servizio"]),
+
+  // Malattie senza voce nella tabella (SENZA_VOCE di invalidita-guida-dati.ts, 30/11/2026): il calcolo spiega cosa fare.
+  // ADHD (30/11/2026): prima la guida (indennità di frequenza, 104), poi il calcolo.
+  ...gruppo(
+    ["adhd", "adhd invalidita", "adhd 104", "adhd legge 104", "adhd indennita di frequenza", "adhd percentuale invalidita", "deficit di attenzione", "iperattivita"],
+    ["ADHD e invalidità civile: indennità di frequenza e 104", "/blog/adhd-invalidita-civile-indennita-frequenza-104", "guida"],
+    ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"],
+  ),
+  ...gruppo(
+    ["dsa", "dislessia", "fibromialgia", "long covid"],
+    ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"],
+  ),
 
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.

@@ -4,10 +4,10 @@
  * All'import controlla che i dati siano coerenti con la tabella del DM: se no lancia un errore e la build si ferma.
  */
 import { VOCI, GRUPPI, normalizza, type Voce } from "~/lib/invalidita";
-import { AREE, CONDIZIONI, NOMI, PAROLE, PORTARE_SEMPRE, NON_IN_TABELLA, type Area, type Condizione, type Spiegazione } from "~/data/invalidita-guida-dati";
+import { AREE, CONDIZIONI, NOMI, PAROLE, PORTARE_SEMPRE, NON_IN_TABELLA, SENZA_VOCE, type Area, type Condizione, type Spiegazione, type SenzaVoce } from "~/data/invalidita-guida-dati";
 
-export { AREE, CONDIZIONI, PORTARE_SEMPRE, NON_IN_TABELLA };
-export type { Area, Condizione, Spiegazione };
+export { AREE, CONDIZIONI, PORTARE_SEMPRE, NON_IN_TABELLA, SENZA_VOCE };
+export type { Area, Condizione, Spiegazione, SenzaVoce };
 
 const perCodice = new Map(VOCI.map((v) => [v.c, v]));
 const condPerCodice = new Map<string, Condizione>();
@@ -47,6 +47,25 @@ export function controllaGuida(): string[] {
   for (const v of VOCI) if (!NOMI[v.c]) err.push(`voce ${v.c} senza nome semplice`);
   for (const c of Object.keys(NOMI)) if (!perCodice.has(c)) err.push(`nome semplice per il codice inesistente ${c}`);
   for (const c of Object.keys(PAROLE)) if (!perCodice.has(c)) err.push(`parole per il codice inesistente ${c}`);
+  // Malattie senza voce: id unici e nessuna parola in comune con una voce vera (se ha una voce, non va in SENZA_VOCE).
+  const idSenza = new Set<string>();
+  const paroleSenza = new Map<string, string>();
+  const paroleVere = VOCI.flatMap((v) => paroleDi(v.c).map((w) => ({ c: v.c, w: normalizza(w) })));
+  for (const s of SENZA_VOCE) {
+    if (!/^[a-z0-9-]+$/.test(s.id)) err.push(`senza voce ${s.id}: id non valido`);
+    if (idSenza.has(s.id)) err.push(`senza voce doppia: ${s.id}`);
+    idSenza.add(s.id);
+    if (!s.nome || !s.titolo || !s.parole.length) err.push(`senza voce ${s.id}: nome, titolo o parole mancanti`);
+    for (const parola of s.parole) {
+      const w = normalizza(parola);
+      if (!w) { err.push(`senza voce ${s.id}: parola vuota`); continue; }
+      const altro = paroleSenza.get(w);
+      if (altro) err.push(`senza voce ${s.id}: la parola "${parola}" è già in ${altro}`);
+      paroleSenza.set(w, s.id);
+      const vera = paroleVere.find((x) => ` ${x.w} `.includes(` ${w} `) || ` ${w} `.includes(` ${x.w} `));
+      if (vera) err.push(`senza voce ${s.id}: la parola "${parola}" è anche tra le parole della voce ${vera.c}`);
+    }
+  }
   return err;
 }
 
@@ -117,7 +136,7 @@ export function cercaGuidata(q: string, max = 25): Voce[] {
     .filter((x) => x.trovate > 0);
   const tutte = punteggi.filter((x) => x.trovate === parole.length);
   // Se nessuna voce ha tutte le parole ma c'è una malattia "senza voce" che le ha (es. "tunnel carpale"), basta quel riquadro.
-  if (!tutte.length && senzaVoceTrovate(q).length) return [];
+  if (!tutte.length && (senzaVoceTrovate(q).length || senzaVoceDiTesto(q).length)) return [];
   const scelte = tutte.length ? tutte : punteggi;
   return scelte
     .sort((a, b) => b.trovate - a.trovate || b.punti - a.punti)
@@ -125,13 +144,24 @@ export function cercaGuidata(q: string, max = 25): Voce[] {
     .map((x) => x.v);
 }
 
-/** Malattie comuni senza voce propria che corrispondono alla ricerca (es. "sclerosi multipla"). */
+/** Parole di SENZA_VOCE già normalizzate. */
+const indiceSenzaVoce = SENZA_VOCE.map((s) => ({ s, parole: s.parole.map(normalizza) }));
+
+/** Malattie di SENZA_VOCE (ADHD, DSA, fibromialgia…) nominate nel testo, a parola intera ("fatica cronica" non è dentro "linfatica cronica"). */
+export function senzaVoceDiTesto(testo: string): SenzaVoce[] {
+  const t = ` ${normalizza(testo)} `;
+  return indiceSenzaVoce.filter((x) => x.parole.some((p) => t.includes(` ${p} `))).map((x) => x.s);
+}
+
+/** Malattie comuni senza voce propria che corrispondono alla ricerca (es. "sclerosi multipla"); quelle di SENZA_VOCE hanno il loro riquadro. */
 export function senzaVoceTrovate(q: string): { area: Area; testo: string }[] {
   const parole = paroleRicerca(q);
   if (!parole.length) return [];
+  const gia = new Set(senzaVoceDiTesto(q).flatMap((s) => s.parole.map(normalizza)));
   const out: { area: Area; testo: string }[] = [];
   for (const a of AREE) for (const s of a.senzaVoce ?? []) {
     const n = normalizza(s);
+    if (gia.has(n)) continue;
     if (parole.every((p) => contiene(n, p))) out.push({ area: a, testo: s });
   }
   return out;

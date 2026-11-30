@@ -83,6 +83,8 @@ Qui il veicolo **deve essere adattato** alla disabilità, e l'adattamento deve r
 - Il **cambio automatico** vale come adattamento solo se prescritto dalla Commissione medica locale per la **patente speciale**.
 - Per i **minori** con handicap grave e capacità motorie ridotte l'adattamento **non serve**.
 
+> [Calcola la tua percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
+
 ## Per quali auto vale l'esenzione?
 
 Per **un solo veicolo** fino a **2.000 cc** benzina, **2.800 cc** diesel o **150 kW** elettrico, intestato al disabile o al familiare che lo ha a carico.

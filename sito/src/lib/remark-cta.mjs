@@ -3,7 +3,8 @@
 //   > **Calcola subito:** con il nostro [calcolatore del bollo auto](/calcolo-bollo-auto) scopri se sei esente.
 // Diventa: pulsante viola con il testo del link come titolo e il resto come sottotitolo.
 // Comprende gli strumenti NASpI del sito: /calcolo-naspi (già coperto da /calcolo-*), anticipo, scadenze della domanda, verifica Fondo di garanzia.
-const TOOL = /^(\/calcolo-[a-z0-9-]+|\/assegno-vedovanza|\/calcolatore[a-z0-9-]*|\/guide\/[^\s]+\.pdf|\/[^\s]+\.pdf|\/anticipo-naspi|\/naspi\/(domanda|fondo-garanzia-tfr))(#.*)?$/i;
+// Accetta anche i parametri (30/11/2026), es. /calcolo-percentuale-invalidita?malattia=diabete apre il calcolo con la malattia già scelta.
+const TOOL = /^(\/calcolo-[a-z0-9-]+|\/assegno-vedovanza|\/calcolatore[a-z0-9-]*|\/guide\/[^\s]+\.pdf|\/[^\s]+\.pdf|\/anticipo-naspi|\/naspi\/(domanda|fondo-garanzia-tfr))(\?[^#\s]*)?(#.*)?$/i;
 
 const BOOK = /^(\/prenota|https:\/\/link\.arcanis\.it\/widget\/(booking|group)\/[A-Za-z0-9]+)(#.*)?$/i;
 

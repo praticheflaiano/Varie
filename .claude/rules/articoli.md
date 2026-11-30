@@ -48,7 +48,7 @@ Modello da copiare: `content/naspi-disoccupazione/2026-11-26-dimissioni-online-s
 
 ## Pulsanti e link
 - Pulsante = citazione con UN solo link: `> [calcolatore del bollo auto](/calcolo-bollo-auto): sottotitolo`. Con due link resta una citazione normale.
-- `sito/src/lib/remark-cta.mjs` (regex `TOOL` e `BOOK`) fa pulsanti per `/calcolo-*`, `/calcolatore*`, `/assegno-vedovanza`, file `.pdf`, `/anticipo-naspi`, `/naspi/domanda`, `/naspi/fondo-garanzia-tfr`, `/prenota`, `link.arcanis.it/widget/(booking|group)/…`. Non per `/quale-isee`, `/stima-pensione`, `/calcolatori`: lì resta un link (per un pulsante aggiungi l'indirizzo alla regex).
+- `sito/src/lib/remark-cta.mjs` (regex `TOOL` e `BOOK`) fa pulsanti per `/calcolo-*`, `/calcolatore*`, `/assegno-vedovanza`, file `.pdf`, `/anticipo-naspi`, `/naspi/domanda`, `/naspi/fondo-garanzia-tfr`, `/prenota`, `link.arcanis.it/widget/(booking|group)/…`. Non per `/quale-isee`, `/stima-pensione`, `/calcolatori`: lì resta un link (per un pulsante aggiungi l'indirizzo alla regex). Dal 30/11/2026 il pulsante accetta anche i parametri: `/calcolo-percentuale-invalidita?malattia=<id>` apre il calcolo con la malattia già aggiunta (`<id>` = id di `CONDIZIONI` in `sito/src/data/invalidita-guida-dati.ts`).
 - Prenotazioni: usa `/prenota`; i link `link.arcanis.it` stanno solo in `BOOKING` di `sito/src/consts.ts`.
 - Link interni relativi: `/blog/<slug>`, `/isee`, `/naspi`… Mai `/content/…md`, mai `info.praticheflaiano.it`, mai il portale domandedisoccupazione.it per guide già trasferite (usa `/naspi`, `/calcolo-naspi`, `/siisl`).
 
