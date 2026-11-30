@@ -1,0 +1,38 @@
+# Revisione dei fatti: Percentuale di invalidità per depressione e ansia: tabella, punti e cosa spetta
+- File: content/invalidita-civile/2026-11-30-percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta.md
+- Data: 30/11/2026 (revisione indipendente, agente `revisore-fatti`, sola lettura)
+- Verdetto: PUBBLICABILE CON CORREZIONI (1 errore)
+
+## Errori (da correggere prima di pubblicare)
+| Riga | Testo attuale | Correzione | Fonte (atto, data, URL) |
+|---|---|---|---|
+| 40 | "**Sotto il 10%** \| da solo non conta: serve che concorra con altre voci" | "**Fino al 10%** \| non entra nel totale, a meno che concorra con altre voci dello stesso apparato" (il 10% è compreso: è proprio la voce 2204 della tabella, come dice già la riga 108) | DM Sanità 5/2/1992, prima parte, punto 3, che richiama l'art. 5 del D.Lgs. 509/1988: "non sono considerate le minorazioni inscritte tra lo 0 ed il 10%, purche' non concorrenti tra loro o con altre minorazioni comprese nelle fasce superiori" (GU n. 47 del 26/02/1992, S.O. n. 43) - https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1992-02-26&atto.codiceRedazionale=092A0771&elenco30giorni=false |
+
+## Attenzioni (impreciso, incompleto o anno da chiarire)
+| Riga | Problema | Proposta | Fonte |
+|---|---|---|---|
+| 79 | Autismo e DM 94/2025 senza "adulti": la percentuale del DM 94 vale per 18-67 anni (il calcolo la usa solo per gli adulti) | "Se hai l'**autismo** e sei adulto: nelle province della riforma, Roma compresa, la percentuale segue i criteri del DM 94/2025, non questa tabella." | DM Salute 10/4/2025 n. 94, allegati punto 4.1, GU n. 147 del 27/06/2025 - https://www.gazzettaufficiale.it/eli/gu/2025/06/27/147/sg/pdf (letto il 29/11/2026, `vault/riferimenti/invalidita-casi/verifica-2026-11-29.md`, riga 56) |
+| 98 | "il risultato si arrotonda all'intero più vicino" presentato come regola del DM: è una scelta del calcolo del sito | "Nel nostro calcolo il risultato si arrotonda all'intero più vicino." | DM 5/2/1992, prima parte, punto 3; commento in testa a `sito/src/lib/invalidita.ts` |
+| 126 | "A Roma e provincia ... non serve la domanda amministrativa" senza l'eccezione degli over 70 con malattia cronica e perdita progressiva di autonomia | Aggiungere: "Fa eccezione chi ha 70 anni o più con una malattia cronica e una perdita progressiva di autonomia: serve ancora la domanda all'INPS entro 90 giorni dal certificato." | Messaggio INPS n. 1750 del 27/05/2026 - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/05/Circolare_15269/Allegati/16790_Messaggio-numero-1750-del-27-05-2026.pdf |
+| 126, `sources` | 90 e 30 giorni senza l'atto in `sources` | Aggiungere "D.Lgs. 3 maggio 2024, n. 62, art. 6 - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-05-03;62~art6" | D.Lgs. 62/2024 art. 6 c. 8, GU n. 111 del 14/05/2024 - https://www.gazzettaufficiale.it/eli/gu/2024/05/14/111/sg/pdf |
+| 148 | "ma conta se concorre con altre malattie": "concorrere" nel DM vuol dire stesso apparato, ma il 15% entra nel calcolo con qualsiasi malattia (supera il 10%) | "ma si combina con le altre malattie nel calcolo" | DM 5/2/1992, prima parte, punto 3 |
+| 151 | "sono due accertamenti diversi": con la riforma la valutazione di base è un procedimento unitario | "ma sono due valutazioni diverse: la percentuale di invalidità e la condizione di disabilità con il sostegno che ti serve" | D.Lgs. 62/2024 art. 5 c. 1, GU n. 111 del 14/05/2024 (URL sopra) |
+| testo | "Roma" compare 10 volte (obbligatori solo H2 "Come ti aiuta…" e Prenota) | Togliere "Roma" almeno da riga 151 ("Con la riforma la visita…"), riga 79 (vedi sopra: "nelle province della riforma") e da una tra riga 30 e riga 126 | CLAUDE.md, regola 12; brief |
+
+## Da verificare (non sono riuscito a confermarlo)
+- Nessuno.
+
+## Fonti controllate
+- DM Sanità 5/2/1992, GU n. 47 del 26/02/1992, S.O. n. 43 (testo della GU in `vault/riferimenti/dm-5-2-1992/parte1.txt` e `sito/src/data/invalidita-dm-1992.json`) — codici, testi e percentuali 2204 (10%), 2205 (25%), 2206 (31-40%), 2207 (15%), 2208 (30%), 2209 (41-50%), 2210 (71-80%), 2201 (100%), 2202 (36%), 2203 (51-60%), 1201 (21-30%), 1202 (15%), 1203 (41-50%), 1204 (71-80%), 7221 (30%), tutti nell'"Apparato psichico" tranne 7221; nomi semplici uguali a `NOMI` di `invalidita-guida-dati.ts`; nessuna voce per bipolare, disturbi alimentari e di personalità; formula riduzionistica, valutazione complessiva, ±5 punti, voci fino al 10% (art. 5 D.Lgs. 509/1988 citato nel DM). Esempio rifatto: 1 − (0,70 × 0,70) = 0,51 → 51% (apparati diversi) OK.
+- INPS, Linee guida per l'accertamento degli stati invalidanti, pp. 73-74 (https://www.inps.it/content/dam/inps-site/pdf/istituto/struttura-organizzativa/1444KEY-linee_guida_accertamento_degli_stati_invalidanti.pdf, copia in `vault/riferimenti/linee-guida-inps-invalidita/testo.txt`) — documentazione idonea (certificazione psichiatrica storica e recente; valutazioni psicologiche, psicometriche e psicodiagnostiche; cartelle di ricoveri psichiatrici e Pronto soccorso; provvedimenti di tutela); certificazione dettagliata preferibilmente di struttura pubblica o accreditata che segue la persona; colloquio clinico e anamnestico; VGF a scopo orientativo, 0-100. Testi uguali a `invalidita-guida-dati.ts` (area `mente`). Nessuna percentuale presa dalle linee guida.
+- D.Lgs. 62/2024, art. 6 c. 8, GU n. 111 del 14/05/2024 (letta il 30/11/2026) — 90 giorni dalla ricezione del certificato, 30 per i minori.
+- INPS, notizia "Riforma della disabilità: al via la terza fase sperimentale" (https://inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.riforma-della-disabilit-al-via-la-terza-fase-sperimentale.html) e msg n. 637 del 23/02/2026 — Roma dal 1/3/2026, certificato come unico strumento.
+- INPS, schede Assegno mensile di assistenza (agg. 2/11/2026) e Pensione di inabilità (agg. 20/7/2026), lette il 30/11/2026 — 340,71 € per 13 mensilità, 18-67 anni, limiti 5.852,21 € e 20.029,55 €, nessuna attività lavorativa per l'assegno. Msg INPS n. 628 del 23/02/2026 (PDF) — limiti di reddito.
+- Soglie 34%, oltre 45%, 67% e accompagnamento: uguali a `sito/src/lib/invalidita-benefici.ts`, già confermate in `reviews/2026-11-29-fatti-calcolo-percentuale-invalidita.md` (oggi normattiva.it non risponde a WebFetch: non aggirato).
+- DM 94/2025: citato solo per l'autismo, nelle province della riforma (giusto); manca "adulti" (vedi Attenzioni).
+
+## Note
+- Link interni esistenti: `/prenota`, `/calcolo-percentuale-invalidita`, `/invalidita-104`, `/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia`, `/blog/legge-104-comma-1-comma-3-differenza-benefici`, `/blog/esenzione-ticket-invalidita-104-lazio-codici`.
+- Pulsanti: citazioni con un solo link; `?malattia=depressione` esiste tra gli id di `CONDIZIONI`, ma le sue risposte sono solo 2204-2210: la nevrosi ansiosa (2207) si trova con la ricerca ("ansia"), non è già scelta. Proposta: pulsante "Calcola la tua percentuale per la depressione" o una riga "per l'ansia cerca «ansia» nel calcolo". In questo ramo il calcolo non legge ancora il parametro (lo legge `sito/src/lib/invalidita-percorso.ts`, riga 73, del ramo `claude/calcolo-invalidita-ovunque-percorso-2026-11-30`).
+- Prezzi: nessuno. "Stima gratuita" riguarda il calcolo online, non un servizio dell'ufficio. Contatti: nessuno. Zone (Vigne Nuove, Conca d'Oro, Tufello, Bufalotta) e Municipio III uguali a `sito/src/consts.ts`; "a distanza da tutta Italia" ammesso per invalidità e 104.
+- Nessun divieto violato, linguaggio rispettoso.
