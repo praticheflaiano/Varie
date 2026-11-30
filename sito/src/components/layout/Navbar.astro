@@ -13,6 +13,9 @@ const items = NAV.map((n) => ({
 
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 const isActive = (href: string) => (href === "/" ? path === "/" : path === href || path.startsWith(href + "/"));
+// "Calcolatori" (30/11/2026): /calcolatori e le pagine /calcolo-*, tranne quelle che accendono già "Disoccupazione".
+const naspiActive = isActive("/naspi") || isActive("/calcolo-naspi") || isActive("/anticipo-naspi");
+const calcolatoriActive = !naspiActive && (isActive("/calcolatori") || path.startsWith("/calcolo-"));
 const serviziPaths = ["/servizi", "/isee", "/730", "/naspi", "/assegno-unico", "/invalidita-104", "/successioni"];
 const serviziActive = serviziPaths.some((p) => path === p || path.startsWith(p + "/"));
 ---
@@ -26,11 +29,12 @@ const serviziActive = serviziPaths.some((p) => path === p || path.startsWith(p +
       <a href="/servizi" class:list={[{ active: serviziActive }]}>Servizi</a>
       <a href="/situazioni" class:list={["nav-sit", { active: isActive("/situazioni") }]}><span class="nav-sit-long">Cosa ti è successo?</span><span class="nav-sit-short">Situazioni</span></a>
       <a href="/tesseramento" class:list={[{ active: isActive("/tesseramento") }]}>Tessera</a>
+      <a href="/calcolatori" class:list={[{ active: calcolatoriActive }]}>Calcolatori</a>
       <a href="/blog" class:list={[{ active: isActive("/blog") }]}>Blog</a>
       <a href="/faq" class:list={[{ active: isActive("/faq") }]}>FAQ</a>
       <a href="/chi-siamo" class:list={[{ active: isActive("/chi-siamo") }]}>Chi siamo</a>
       <a href="/contatti" class:list={[{ active: isActive("/contatti") }]}>Contatti</a>
-      <a href="/naspi" class:list={[{ active: isActive("/naspi") || isActive("/calcolo-naspi") || isActive("/anticipo-naspi") }]}>Disoccupazione</a>
+      <a href="/naspi" class:list={[{ active: naspiActive }]}>Disoccupazione</a>
     </nav>
 
     <div class="header-cta">
@@ -56,4 +60,10 @@ const serviziActive = serviziPaths.some((p) => path === p || path.startsWith(p +
   .nav-sit-long { display: none; }
   @media (max-width: 1279px) { .nav-main .nav-sit { display: none; } }
   @media (min-width: 1440px) { .nav-sit-long { display: inline; } .nav-sit-short { display: none; } }
+  /* Voce "Calcolatori" (30/11/2026): con 8-9 voci la barra non ci stava tra 1024 e 1439 px (scorreva di 12-55 px):
+     voci un po' più strette e senza spazio tra l'una e l'altra; da 1440 px resta come prima. */
+  @media (min-width: 1024px) and (max-width: 1439px) {
+    .site-header .nav-main { gap: 0; }
+    .site-header .nav-main a { padding-inline: 7px; font-size: 14px; }
+  }
 </style>
