@@ -55,6 +55,8 @@ Spesso però lo stesso verbale riconosce **sia la 104 sia l'invalidità civile**
 
 **Con l'invalidità civile dal 67% in su non paghi il ticket su visite ed esami: dal 67% al 99% il codice è C03, al 100% è C01 o C02.** Sotto il 67% l'elenco nazionale non prevede esenzione per invalidità civile.
 
+> [Calcola la tua percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
+
 ## Quali sono i codici di esenzione per invalidità?
 
 **I codici nazionali sono C01-C06 per gli invalidi civili, ciechi e sordi, L01-L04 per il lavoro, S01-S04 per servizio, G01-G02 per guerra.** Ecco la tabella:

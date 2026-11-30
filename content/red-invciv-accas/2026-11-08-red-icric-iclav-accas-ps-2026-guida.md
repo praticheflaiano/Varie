@@ -77,6 +77,8 @@ Serve a dichiarare se sei stato **ricoverato gratuitamente** in una struttura, p
 
 Riguarda chi prende l'**assegno mensile di invalidità** (invalidità parziale). Dichiari se hai **lavorato** e, se sì, il reddito dell'anno passato e quello previsto. Si presenta insieme al RED.
 
+> [Calcola la tua percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
+
 ### ACC.AS/PS 2026: qual è la scadenza?
 
 La dichiarazione **ACC.AS/PS 2026** va presentata entro il **1° marzo 2027**, come il RED 2026 (notizia INPS del 13 novembre 2026).

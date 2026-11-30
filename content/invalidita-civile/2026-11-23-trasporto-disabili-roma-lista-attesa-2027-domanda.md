@@ -88,6 +88,8 @@ Il servizio va a chi è più in alto in una **graduatoria unica a punti**, fino 
 | **ISEE** | fino a **10**: 10 punti con ISEE fino a 5.165 €, 1 punto oltre 45.000 € **o senza ISEE** |
 | **Altro** | fino a **20**: 10 se la domanda è per lavoro, 5 per più disabilità, 5 se non hai la patente speciale |
 
+> [Calcola la tua percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
+
 Chi ha i requisiti ma non rientra nella graduatoria va nella **lista d'attesa**, che si aggiorna **ogni anno** con le domande presentate entro il **15 gennaio**. Roma Mobilità comunica solo a chi viene ammesso quando può iniziare a usare il servizio.
 
 > **Non dimenticare l'ISEE.** Senza ISEE prendi solo 1 punto su 10. L'ISEE 2026 scade il 31 dicembre: per la domanda di gennaio conviene fare subito l'ISEE 2027. Da noi è **gratis**: [prenota l'ISEE](/isee).
