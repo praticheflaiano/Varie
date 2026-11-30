@@ -240,6 +240,12 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["documenti", "cosa portare", "che documenti servono", "documenti da portare"], ["Documenti da portare per ogni pratica", "/cosa-portare", "servizio"]),
   ...gruppo(["tessera", "tesseramento", "iscrizione", "associarsi"], ["Tessera: 30 euro l'anno per la famiglia", "/tesseramento", "servizio"]),
 
+  // Malattie senza voce nella tabella (SENZA_VOCE di invalidita-guida-dati.ts, 30/11/2026): il calcolo spiega cosa fare.
+  ...gruppo(
+    ["adhd", "deficit di attenzione", "iperattivita", "dsa", "dislessia", "fibromialgia", "long covid"],
+    ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"],
+  ),
+
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.
   ...gruppo(
