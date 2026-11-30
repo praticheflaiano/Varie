@@ -359,6 +359,7 @@ export const SITUAZIONI: Situazione[] = [
       { t: "RED e INVCIV", d: "ICRIC, ICLAV e ACC.AS/PS per chi prende prestazioni di invalidità.", href: "/red-invciv" },
     ],
     strumenti: [
+      { t: "Calcola la tua percentuale di invalidità", s: "Stima gratuita con la tabella ufficiale: racconti le malattie e vedi cosa ti spetta", href: "/calcolo-percentuale-invalidita" },
       { t: "Calcola il bollo auto", s: "Scopri se sei esente per disabilità nel Lazio", href: "/calcolo-bollo-auto" },
     ],
     guide: [
