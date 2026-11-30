@@ -12,11 +12,14 @@ sources:
   - "DM Sanità 5 febbraio 1992, nuova tabella indicativa delle percentuali d'invalidità (GU n. 47 del 26/02/1992, S.O. n. 43) - https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1992-02-26&atto.codiceRedazionale=092A0771&elenco30giorni=false"
   - "INPS, Linee guida per l'accertamento degli stati invalidanti (apparato cardiocircolatorio, pp. 9-11) - https://www.inps.it/content/dam/inps-site/pdf/istituto/struttura-organizzativa/1444KEY-linee_guida_accertamento_degli_stati_invalidanti.pdf"
   - "INPS, messaggio n. 637 del 23/02/2026 (riforma della disabilità a Roma dal 1/3/2026) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.02.messaggio-numero-637-del-23-02-2026_15175.html"
-  - "INPS, messaggio n. 628 del 23/02/2026 (importi 2026) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15173/Allegati/16580_Messaggio-numero-628-del-23-02-2026.pdf"
+  - "INPS, messaggio n. 628 del 23/02/2026 (accompagnamento 551,53 €, limite di reddito della pensione di inabilità 20.029,55 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15173/Allegati/16580_Messaggio-numero-628-del-23-02-2026.pdf"
+  - "INPS, circolare n. 153 del 19/12/2025, allegato 2 (340,71 € di assegno mensile e pensione di inabilità, limite di reddito dell'assegno 5.852,21 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16486_Circolare-numero-153-del-19-12-2025_Allegato-n-2.pdf"
+  - "Decreto-legge 21 ottobre 2021, n. 146, art. 12-ter, inserito dalla legge 17 dicembre 2021, n. 215 (GU n. 301 del 20/12/2021) - https://www.gazzettaufficiale.it/eli/gu/2021/12/20/301/sg/pdf"
+  - "INPS, messaggio n. 1750 del 27/05/2026 (domanda entro 90 giorni per chi ha 70 anni o più) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/05/Circolare_15269/Allegati/16790_Messaggio-numero-1750-del-27-05-2026.pdf"
   - "INPS, scheda Assegno mensile di assistenza (aggiornata al 2/11/2026) - https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.assegno-mensile-di-assistenza.html"
   - "INPS, scheda Pensione di inabilità agli invalidi civili (aggiornata al 20/07/2026) - https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.pensione-di-inabilit-agli-invalidi-civili.html"
   - "DM Sanità 1 febbraio 1991, art. 6 (esenzione dal ticket; GU n. 32 del 7/2/1991) - https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1991-02-07&atto.codiceRedazionale=091A0626&elenco30giorni=false"
-status: draft
+status: published
 type: guida
 image: "/og/percentuale-invalidita-cuore-infarto-tabella-punti.jpg"
 image_alt: "Percentuale di invalidità per infarto e malattie del cuore: tabella e punti"
@@ -26,7 +29,7 @@ image_alt: "Percentuale di invalidità per infarto e malattie del cuore: tabella
 
 **Ultimo aggiornamento: 30 novembre 2026**
 
-Hai avuto un infarto, hai lo scompenso, una valvola sostituita o un pacemaker, e vuoi sapere **quanti punti di invalidità** ti spettano? Per il cuore la tabella ufficiale conta soprattutto una cosa: **quanto la malattia ti limita nella vita di tutti i giorni**. Qui trovi le voci con le percentuali, cosa guarda la commissione e cosa portare alla visita. Se abiti a **Roma**, c'è anche il percorso della riforma 2026.
+Hai avuto un infarto, hai lo scompenso, una valvola sostituita o un pacemaker, e vuoi sapere **quanti punti di invalidità** ti spettano? Per il cuore la tabella ufficiale conta soprattutto una cosa: **quanto la malattia ti limita nella vita di tutti i giorni**. Qui trovi le voci con le percentuali, cosa guarda la commissione e cosa portare alla visita. Per chi vive in una provincia della riforma, c'è anche il percorso nuovo del 2026.
 
 ## In breve
 
@@ -44,7 +47,7 @@ Hai avuto un infarto, hai lo scompenso, una valvola sostituita o un pacemaker, e
 
 ## Quanti punti di invalidità dà un infarto?
 
-**Dipende dalla classe NYHA, cioè da quanto il cuore ti limita oggi, non dall'infarto in sé.** Per l'infarto e la malattia delle coronarie la tabella del 1992 ha quattro voci:
+**Dipende dalla classe NYHA, cioè da quanto il cuore ti limita oggi, non dall'infarto in sé.** Per l'infarto e la malattia delle coronarie la tabella del 1992 ha quattro voci, più l'angina pectoris stabile:
 
 | Codice | Percentuale | Nome semplice |
 |---|---|---|
@@ -64,10 +67,10 @@ Le classi sono queste: **I**, nessun limite nelle attività di tutti i giorni; *
 
 | Codice | Percentuale | Nome semplice |
 |---|---|---|
-| 6441 | da 21% a 30% | Malattia del muscolo o delle valvole con scompenso lieve (I classe) |
-| 6442 | da 41% a 50% | Scompenso moderato: solo sforzi leggeri (II classe) |
-| 6443 | da 71% a 80% | Scompenso grave: solo attività da seduti (III classe) |
-| 6444 | 100% | Scompenso gravissimo: disturbi anche a riposo (IV classe) |
+| 6441 | da 21% a 30% | Malattia del muscolo o delle valvole del cuore con scompenso lieve: nessun limite nelle attività di tutti i giorni (I classe) |
+| 6442 | da 41% a 50% | Malattia del muscolo o delle valvole del cuore con scompenso moderato: solo sforzi leggeri (II classe) |
+| 6443 | da 71% a 80% | Malattia del muscolo o delle valvole del cuore con scompenso grave: solo attività da seduti (III classe) |
+| 6444 | 100% | Malattia del muscolo o delle valvole del cuore con scompenso gravissimo: disturbi anche a riposo (IV classe) |
 
 ## E con una valvola sostituita o un pacemaker?
 
@@ -87,7 +90,7 @@ Per le malformazioni del cuore dalla nascita e per il trapianto di cuore ci sono
 
 **Guarda la classe NYHA e la conferma con gli esami.** Le linee guida dell'INPS chiedono di confermare la gravità con la frazione di eiezione all'ecocardiogramma e con le prove da sforzo. Dopo un by-pass o un'angioplastica guardano i risultati ad almeno 3-6 mesi dall'intervento.
 
-La pressione alta (ipertensione) e la fibrillazione atriale non hanno una voce propria nella tabella.
+La pressione alta (ipertensione) e la fibrillazione atriale non hanno una voce propria nella tabella; la commissione le valuta per analogia con malattie simili.
 
 ## Cosa portare alla visita se hai problemi al cuore?
 
@@ -117,14 +120,16 @@ Se le malattie riguardano lo stesso apparato (per esempio scompenso e coronarie)
 - **Dal 34%**: sei invalido civile per la legge.
 - **Oltre il 45%**: se sei disoccupato, puoi iscriverti al collocamento mirato.
 - **Dal 67%**: esenzione dal ticket (codice C03 dal 67% al 99%, C01 o C02 al 100%).
-- **Dal 74% al 99%**: assegno mensile di 340,71 € per 13 mensilità, tra 18 e 67 anni, senza attività lavorativa e con reddito 2026 fino a 5.852,21 €.
-- **100%**: pensione di inabilità di 340,71 € per 13 mensilità, con reddito 2026 fino a 20.029,55 €. L'indennità di accompagnamento (551,53 € al mese per 12 mesi nel 2026) serve in più l'impossibilità di camminare senza aiuto o di fare gli atti quotidiani senza assistenza continua.
+- **Dal 74% al 99%**: assegno mensile di 340,71 € per 13 mensilità, tra 18 e 67 anni. Puoi anche lavorare, se il tuo reddito personale 2026 resta sotto il limite di 5.852,21 € (art. 12-ter del decreto-legge 146/2021, inserito dalla legge 215/2021).
+- **100%**: tra 18 e 67 anni, pensione di inabilità di 340,71 € per 13 mensilità, con reddito 2026 fino a 20.029,55 €. Per l'indennità di accompagnamento (551,53 € al mese per 12 mesi nel 2026) serve in più l'impossibilità di camminare senza aiuto o di fare gli atti quotidiani senza assistenza continua.
+
+Da dove vengono gli importi: 340,71 € e 5.852,21 € dalla circolare INPS 153 del 19/12/2025 (allegato 2); 551,53 € e 20.029,55 € dal messaggio INPS 628 del 23/2/2026.
 
 Il calcolo del sito ti mostra i benefici per la tua percentuale.
 
 ## Come si fa la domanda a Roma?
 
-**A Roma e provincia, dal 1° marzo 2026, il certificato del medico è la domanda.** Non serve la domanda amministrativa: l'INPS fa una sola visita, la valutazione di base, per l'invalidità e per la legge 104 (messaggio INPS 637/2026). Per i minori e per chi ha più di 67 anni valgono regole diverse: nel calcolo trovi cosa cambia.
+**A Roma e provincia, dal 1° marzo 2026, il certificato del medico è la domanda.** Non serve la domanda amministrativa: l'INPS fa una sola visita, la valutazione di base, per l'invalidità e per la legge 104 (messaggio INPS 637/2026). Eccezione: se hai 70 anni o più e il medico certifica almeno una malattia cronica e una perdita progressiva di autonomia, serve ancora la domanda all'INPS entro 90 giorni (messaggio INPS 1750 del 27/5/2026). Per i minori e per chi ha più di 67 anni la percentuale si calcola con regole diverse: nel calcolo trovi cosa cambia.
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
@@ -139,7 +144,7 @@ Tutti i dettagli sono nella pagina [invalidità civile e 104](/invalidita-104).
 ## Domande frequenti
 
 ### Quanti punti di invalidità dà un infarto?
-Dipende da quanto il cuore ti limita (classe NYHA): da 11% a 20% se la limitazione è lieve, da 41% a 50% se è moderata, da 71% a 80% se è grave, 100% se hai disturbi anche a riposo.
+Dipende da quanto il cuore ti limita (classe NYHA): da 11% a 20% se il cuore non ti limita nelle attività di tutti i giorni (I classe), da 41% a 50% se riesci a fare solo sforzi leggeri (II classe), da 71% a 80% se riesci a fare solo attività da seduto (III classe), 100% se hai disturbi anche a riposo (IV classe).
 
 ### Che percentuale di invalidità dà lo scompenso cardiaco?
 Da 21% a 30% con scompenso lieve fino a 100% con scompenso gravissimo, passando per 41%-50% e 71%-80%.
@@ -151,7 +156,7 @@ Da 31% a 40% con pacemaker a frequenza fissa, da 21% a 30% con quello che regola
 Il 25% se è la valvola aortica, il 35% se è un'altra valvola, per esempio la mitrale.
 
 ### L'ipertensione dà l'invalidità?
-La pressione alta non ha una voce propria nella tabella del 1992.
+La pressione alta non ha una voce propria nella tabella del 1992; la commissione la valuta per analogia con malattie simili.
 
 ### La percentuale per il cuore e per un'altra malattia si somma?
 No. Con malattie di apparati diversi si usa il calcolo riduzionistico: 50% e 40% insieme fanno 70%, non 90%.
@@ -161,6 +166,6 @@ No. È una stima con la tabella ufficiale: la percentuale la decide la commissio
 
 ## Articoli correlati
 
-- [Invalidità civile a Roma: con la riforma basta il certificato del medico](/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia)
-- [Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà](/blog/legge-104-comma-1-comma-3-differenza-benefici)
-- [Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentuali e come chiederla](/blog/esenzione-ticket-invalidita-104-lazio-codici)
+- [Invalidità 2026: cosa spetta con 34%, 46%, 67%, 74% e 100%](/blog/invalidita-2026-cosa-spetta-34-46-67-74-100)
+- [Percentuale di invalidità per il diabete: tabella, punti e cosa spetta](/blog/percentuale-invalidita-diabete-tabella-punti)
+- [Percentuale di invalidità per tumore: tabella, punti e cosa spetta](/blog/percentuale-invalidita-tumore-tabella-punti-cosa-spetta)
