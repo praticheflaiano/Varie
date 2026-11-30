@@ -132,6 +132,8 @@ Associazioni e sindacati considerano il testo un passo avanti, ma segnalano che 
 ## Cosa conviene preparare già da ora?
 
 1. **Il verbale della persona assistita.** Serve l'**handicap grave** della legge 104 o l'**accompagnamento**. Se il verbale manca, è scaduto o non rispecchia più la situazione, conviene muoversi adesso: a Roma, con la riforma, si parte dal certificato del medico.
+
+> [Calcola la percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
 2. **L'ISEE.** Controlla il tuo valore: la soglia per il contributo è 25.000 €.
 3. **Il progetto di vita o il PAI.** Per i profili prevalente e convivente saranno la prova delle ore di assistenza. Si chiedono ai servizi sociali del territorio.
 
