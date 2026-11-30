@@ -173,7 +173,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
 
   // Invalidità e disabilità
   ...gruppo(
-    ["104", "legge 104", "l104", "handicap", "invalidita", "invalidita civile", "accompagnamento", "accompagno", "indennita di accompagnamento", "disabilita", "disabile", "verbale invalidita", "pensione di invalidita", "aggravamento", "invalidi", "invalido"],
+    ["104", "legge 104", "l104", "handicap", "invalidita", "invalidita civile", "disabilita", "disabile", "verbale invalidita", "pensione di invalidita", "aggravamento", "invalidi", "invalido"],
     ["Invalidità civile e legge 104", "/invalidita-104", "servizio", true],
     ["Legge 104 comma 1 o comma 3: che differenza c'è", "/blog/legge-104-comma-1-comma-3-differenza-benefici", "guida"],
   ),
@@ -199,6 +199,14 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["disability card", "carta europea disabilita", "carta disabilita"], ["Disability Card: chi può averla", "/disability-card", "servizio"]),
   ...gruppo(["esenzione ticket", "ticket", "codice esenzione"], ["Esenzione ticket per invalidità e 104", "/blog/esenzione-ticket-invalidita-104-lazio-codici", "guida"]),
   ...gruppo(["trasporto disabili", "trasporto disabili roma"], ["Trasporto disabili a Roma", "/blog/trasporto-disabili-roma-lista-attesa-2027-domanda", "guida"]),
+  ...gruppo(
+    ["accompagnamento", "accompagno", "indennita di accompagnamento", "indennita accompagnamento", "assegno di accompagnamento"],
+    ["Indennità di accompagnamento 2026", "/blog/indennita-accompagnamento-2026-requisiti-importo-domanda", "guida", true],
+    ["Invalidità civile e legge 104", "/invalidita-104", "servizio"],
+  ),
+  ...gruppo(["ciechi civili", "cieco civile", "cieco assoluto", "cieco parziale", "ventesimista", "ventesimisti", "ipovedente", "ipovedenti", "non vedente", "non vedenti", "sordo", "sordi", "sordo civile", "sordi civili", "sordita", "pensione ai sordi", "indennita di comunicazione", "sordocieco", "sordocecita"], ["Ciechi civili e sordi civili 2026", "/blog/ciechi-sordi-civili-2026-importi-requisiti", "guida"]),
+  ...gruppo(["indennita di frequenza", "indennita frequenza", "indennita mensile di frequenza", "frequenza minori", "assegno di frequenza disabili", "minori disabili scuola"], ["Indennità di frequenza per minori con disabilità", "/blog/indennita-frequenza-minori-disabilita-2026", "guida"]),
+  ...gruppo(["collocamento mirato", "legge 68", "legge 68 99", "categorie protette", "collocamento obbligatorio", "assunzioni obbligatorie", "iscrizione liste collocamento", "lavoro disabili", "quota disabili azienda", "centro per l impiego invalidi"], ["Collocamento mirato (legge 68/99)", "/blog/collocamento-mirato-legge-68-come-iscriversi-roma", "guida"]),
 
   // Successioni
   ...gruppo(
@@ -243,7 +251,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   // Malattie senza voce nella tabella (SENZA_VOCE di invalidita-guida-dati.ts, 30/11/2026): il calcolo spiega cosa fare.
   // ADHD (30/11/2026): prima la guida (indennità di frequenza, 104), poi il calcolo.
   ...gruppo(
-    ["adhd", "adhd invalidita", "adhd 104", "adhd legge 104", "adhd indennita di frequenza", "adhd percentuale invalidita", "deficit di attenzione", "iperattivita", "indennita di frequenza", "indennita frequenza"],
+    ["adhd", "adhd invalidita", "adhd 104", "adhd legge 104", "adhd indennita di frequenza", "adhd percentuale invalidita", "deficit di attenzione", "iperattivita"],
     ["ADHD e invalidità civile: indennità di frequenza e 104", "/blog/adhd-invalidita-civile-indennita-frequenza-104", "guida"],
     ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"],
   ),

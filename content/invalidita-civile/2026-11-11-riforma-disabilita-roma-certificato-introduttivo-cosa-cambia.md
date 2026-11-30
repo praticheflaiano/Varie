@@ -3,7 +3,7 @@ title: "Invalidità civile a Roma: con la riforma basta il certificato del medic
 seo_title: "Invalidità civile a Roma: certificato medico e riforma 2026"
 slug: "riforma-disabilita-roma-certificato-introduttivo-cosa-cambia"
 date: 2026-11-11
-last_updated: 2026-11-26
+last_updated: 2026-11-29
 category: "invalidita-civile"
 tags: ["invalidita", "legge-104", "inps", "guida", "novita"]
 meta_description: "Invalidità civile a Roma: dal 1° marzo 2026 basta il certificato medico introduttivo inviato all'INPS. Chi lo fa, quanto costa con noi, cosa fare dopo."
@@ -14,6 +14,7 @@ sources:
   - "INPS, Avviata la terza fase sperimentale della riforma della disabilità (12 marzo 2026) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.avviata-la-terza-fase-sperimentale-della-riforma-della-disabilit.html"
   - "INPS, Riforma della disabilità: al via la terza fase sperimentale (febbraio 2026) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.riforma-della-disabilit-al-via-la-terza-fase-sperimentale.html"
   - "INPS, Messaggi n. 635, n. 637 e n. 639 del 23 febbraio 2026"
+  - "INPS, Disabilità over 70: le novità dal 1° giugno (messaggio n. 1750 del 27 maggio 2026) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.05.disabilit-over-70-le-novit-dal-1-giugno.html"
   - "INPS, brochure Riforma della disabilità, quarta edizione, maggio 2026 - https://www.inps.it/content/dam/inps-site/pdf/schede-servizio/documents/Brochure_Riforma_Disabilit%C3%A0.pdf"
   - "INPS, dossier Riforma della disabilità, fase sperimentale - https://www.inps.it/it/it/inps-comunica/dossier/riforma-della-disabilita/fase-sperimentale.html"
   - "Legge 5 febbraio 1992, n. 104, art. 3, comma 3, nel testo modificato dal D.Lgs. 62/2024 - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;104~art3"
@@ -25,7 +26,7 @@ image_alt: "Riforma della disabilità a Roma: basta il certificato del medico"
 
 # Invalidità civile a Roma: con la riforma basta il certificato del medico
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 29 novembre 2026**
 
 Dal **1° marzo 2026** chi vive a **Roma** chiede l'invalidità civile e gli altri riconoscimenti legati alla disabilità con una procedura nuova: **basta il certificato medico introduttivo**. Non c'è più la domanda da presentare a parte.
 
@@ -53,6 +54,8 @@ Oggi in **60 province**, tra cui **Roma**; dal **1° gennaio 2027** è prevista 
 - dal **1° marzo 2026** in altre **40 province**, tra cui **Roma**, Milano, Torino, Bologna, Venezia e Catania.
 
 Conta dove sei **residente o domiciliato**. Nelle altre province resta la procedura di prima: certificato del medico e, entro 90 giorni, domanda all'INPS.
+
+**Se hai 70 anni o più** la regola è diversa. Dal **1° giugno 2026**, anche a Roma, se il medico scrive nel certificato che hai **almeno una malattia cronica** e **condizioni che riducono piano piano l'autonomia**, segui ancora la procedura di prima: certificato e **domanda all'INPS entro 90 giorni**. Se manca una delle due condizioni, vale la procedura nuova (messaggio INPS n. 1750 del 27 maggio 2026).
 
 ## Cosa cambia per chi chiede l'invalidità a Roma?
 
@@ -116,6 +119,9 @@ Vieni da noi e pensiamo a tutto: raccogliamo con te la documentazione, ti spiegh
 
 **A Roma serve ancora la domanda di invalidità dopo il certificato?**
 No. Dal 1° marzo 2026 l'invio del certificato medico introduttivo avvia da solo la pratica.
+
+**Ho più di 70 anni: basta il certificato anche per me?**
+Non sempre. Se il medico certifica una malattia cronica e una perdita progressiva di autonomia, dal 1° giugno 2026 serve ancora la domanda all'INPS entro 90 giorni dal certificato.
 
 **Chi può fare il certificato?**
 Un medico certificatore abilitato sulla piattaforma dell'INPS.

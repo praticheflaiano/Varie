@@ -108,7 +108,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (90, status published o ready)
+## Articoli online (94, status published o ready)
 
 ### 730-redditi
 - /blog/dichiarazione-redditi-defunto-730-eredi-2026 — Dichiarazione dei redditi del defunto: 730 o Redditi, termini e rimborsi per gli eredi (agg. 2026-11-26)
@@ -156,10 +156,14 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 ### invalidita-civile
 - /blog/adhd-invalidita-civile-indennita-frequenza-104 — ADHD e invalidità civile: indennità di frequenza, legge 104 e cosa portare (agg. 2026-11-30)
 - /blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola — Bando INPS assegni di frequenza e contributi formativi 2026: per chi è e come si chiede (agg. 2026-11-28)
+- /blog/ciechi-sordi-civili-2026-importi-requisiti — Ciechi civili e sordi civili 2026: chi è, cosa spetta, importi e come si chiede a Roma (agg. 2026-11-29)
+- /blog/collocamento-mirato-legge-68-come-iscriversi-roma — Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Roma e quali quote devono rispettare le aziende (agg. 2026-11-29)
 - /blog/contrassegno-disabili-cude-novita-10-anni-riforma — Contrassegno disabili CUDE: 10 anni, gratis e ZTL. Cosa cambia davvero (e cosa non è ancora legge) (agg. 2026-11-26)
 - /blog/ernia-del-disco-schiena-percentuale-invalidita — Percentuale di invalidità per ernia del disco e mal di schiena: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/esenzione-bollo-auto-disabili-lazio-requisiti-domanda — Esenzione bollo auto per disabili nel Lazio: chi ne ha diritto e come fare domanda (agg. 2026-11-26)
 - /blog/esenzione-ticket-invalidita-104-lazio-codici — Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentuali e come chiederla a Roma (agg. 2026-11-27)
+- /blog/indennita-accompagnamento-2026-requisiti-importo-domanda — Indennità di accompagnamento 2026: chi ne ha diritto, importo, requisiti e come si chiede a Roma (agg. 2026-11-29)
+- /blog/indennita-frequenza-minori-disabilita-2026 — Indennità mensile di frequenza 2026 per minori con disabilità: requisiti, 340,71 € al mese e domanda a Roma (agg. 2026-11-29)
 - /blog/invalidita-2026-cosa-spetta-34-46-67-74-100 — Invalidità civile 2026: cosa spetta con il 34, 46, 67, 74 e 100% (agg. 2026-11-30)
 - /blog/legge-104-comma-1-comma-3-differenza-benefici — Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà (agg. 2026-11-29)
 - /blog/legge-caregiver-familiare-ddl-senato-contributo — Legge sul caregiver familiare: cosa prevede il testo ora al Senato (agg. 2026-11-26)
@@ -168,7 +172,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/percentuale-invalidita-diabete-tabella-punti — Percentuale di invalidità per il diabete: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-tumore-tabella-punti-cosa-spetta — Percentuale di invalidità per il tumore: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/protesi-anca-ginocchio-percentuale-invalidita — Percentuale di invalidità con protesi all'anca o al ginocchio: tabella, punti e cosa spetta (agg. 2026-11-30)
-- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-11-26)
+- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-11-29)
 - /blog/trasporto-disabili-roma-lista-attesa-2027-domanda — Trasporto disabili Roma: domanda per la lista d'attesa 2027 entro il 15 gennaio (agg. 2026-11-23)
 
 ### isee-dsu
