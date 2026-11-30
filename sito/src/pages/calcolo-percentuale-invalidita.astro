@@ -135,6 +135,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
 
   <h2>Tabella delle percentuali di invalidità per apparato</h2>
   <p>Tutte le voci della tabella del DM 5 febbraio 1992, ordinate per apparato e dalla percentuale più alta. Il testo è quello della Gazzetta Ufficiale, scritto in minuscolo; dove la stessa Gazzetta riporta due valori diversi li trovi tutti e due.</p>
+  <p class="cta-tool-wrap"><a class="cta-tool" href="/guide/tabella-percentuali-invalidita-civile-dm-1992.pdf" download target="_blank" rel="noopener"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Scarica la tabella in PDF</span><span class="cta-tool-s">Tutte le voci del DM 1992 con il nome semplice, da stampare o portare alla visita</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
   {perGruppo.map((g) => (
     <details class="iv-tab">
       <summary>{g.nome} ({g.voci.length} voci)</summary>
