@@ -6,9 +6,9 @@
    * qui solo interfaccia. Il testo della chat si mostra come testo, mai come HTML. Niente salvataggi (né server né browser).
    * Progetto: docs/superpowers/specs/2026-11-29-calcolo-invalidita-percorso-design.md.
    */
-  import { tick } from "svelte";
+  import { tick, onMount } from "svelte";
   import {
-    aggiungi, togli, propostaDi, perProfilo, proposteDaChat, proposteDaArea, proposteDaRicerca, domandeDi, risultato, testoWhatsApp, messaggiPerChat,
+    aggiungi, togli, propostaDi, perProfilo, proposteDaChat, proposteDaArea, proposteDaRicerca, chiaviDaRicerca, domandeDi, risultato, testoWhatsApp, messaggiPerChat,
     type Eta, type Profilo, type Chiave, type Proposta, type Domanda, type Gradino,
   } from "~/lib/invalidita-percorso";
   import { chiediVoci, CHAT_AVVISO, CHAT_MAX_CARATTERI, CHAT_MAX_MESSAGGI, type MessaggioChat } from "~/lib/invalidita-chat";
@@ -42,6 +42,8 @@
   const CERCO = "Sto cercando nella tabella…";
   const PRENOTA = "/prenota?utm_source=calcolatore&utm_medium=sito&utm_campaign=invalidita";
   const COLORI = ["#5B3DF5", "#E07B00", "#1A7F45", "#B42318", "#0B6E99"];
+  /** Stesso prezzo di "Certificato medico per invalidità e 104" in src/pages/prezzi.astro (lì non è esportato: se cambia, cambia anche qui). */
+  const PREZZO_CERTIFICATO = "130 €";
   const AVVISO_MS = 2600;
   const PER_AREA = new Map(AREE.map((a) => [a.id, proposteDaArea(a.id)]));
   const RIGHE_AREE: (typeof AREE)[] = [];
@@ -53,6 +55,8 @@
   let eta = $state<Eta | null>(null);
   let roma = $state<boolean | null>(null);
   let scelte = $state<Chiave[]>([]);
+  /** Malattie aggiunte dal link diretto (?malattia=, ?voce=): al passo 1 se ne legge il nome. */
+  let daLink = $state<Chiave[]>([]);
   let risposte = $state<Record<string, string>>({});
   /** Risposte scelte dalla chat (chiave → codice), per la nota "l'ha scelta la chat". */
   let daChat = $state<Record<string, string>>({});
@@ -96,6 +100,7 @@
   const senzaVoce = $derived(parole ? senzaVoceTrovate(cerca) : []);
   const ultima = $derived(domande.length === 0 || qi >= domande.length - 1);
   const avantiOk = $derived(passo === 1 ? eta !== null && roma !== null : passo === 2 ? scelte.length > 0 && !attesa : passo === 3 ? !dom || risposto(dom) : false);
+  const nomiDaLink = $derived(daLink.filter((k) => scelte.includes(k)).map((k) => propostaDi(k).nome));
   const waHref = $derived(ris ? `${CONTACT.whatsapp.link}?text=${encodeURIComponent(testoWhatsApp(scelte, profilo, ris))}` : CONTACT.whatsapp.link);
 
   // Risultato: barra, scala e conto
@@ -131,6 +136,23 @@
     if (g.stato === "superata") return "Superata: al tuo livello spetta di più";
     return g.mancano === 1 ? "Ti manca 1 punto" : `Ti mancano ${g.mancano} punti`;
   }
+
+  onMount(() => {
+    const k = chiaviDaRicerca(location.search);
+    if (!k.length) return;
+    daLink = k;
+    scelte = k.reduce(aggiungi, scelte);
+  });
+
+  /** Misura senza cookie: pagina virtuale in Vercel Web Analytics (come /_contatto/ di Analytics.astro), una volta per caricamento, nessun dato personale. */
+  let misurato = false;
+  $effect(() => {
+    if (passo !== 4 || misurato) return;
+    misurato = true;
+    try {
+      (window as unknown as { va?: (...a: unknown[]) => void }).va?.("pageview", { route: "/_evento/calcolo-invalidita/risultato", path: "/_evento/calcolo-invalidita/risultato" });
+    } catch {}
+  });
 
   // Avviso in basso ("Aggiunta"/"Tolta") e zona role="status"
   function avvisa(t: string) {
@@ -277,6 +299,7 @@
     eta = null;
     roma = null;
     scelte = [];
+    daLink = [];
     risposte = {};
     daChat = {};
     q = 0;
@@ -488,6 +511,7 @@
       <div class="ip-intro">
         <h2 class="ip-h2" tabindex="-1" data-titolo>Stima la percentuale di invalidità</h2>
         <p>4 passi, circa 3 minuti, senza registrarti. Prima due domande su chi deve essere valutato.</p>
+        {#if nomiDaLink.length}<p class="ip-piccolo">Hai già aggiunto: {nomiDaLink.join(", ")}</p>{/if}
       </div>
       <fieldset class="ip-box">
         <legend class="ip-legend">Quanti anni ha la persona da valutare?</legend>
@@ -673,6 +697,21 @@
             {#if ris.min !== null && ris.max !== null}Con la tabella del 1992 le malattie peserebbero {pct(ris.min, ris.max)}: serve solo a capire quanto contano.{/if}
           {/if}
         </p>
+      </div>
+
+      <div class="ip-contatto">
+        {#if profilo.roma}
+          <p>Il certificato medico introduttivo lo prepara e lo invia all'INPS il nostro medico in sede: <strong>{PREZZO_CERTIFICATO}</strong>.</p>
+          <div class="ip-contatto-bt">
+            <a class="ip-prenota" href={PRENOTA}>Prenota</a>
+            <a class="ip-wa" href={waHref} target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+          </div>
+        {:else}
+          <p>Ti seguiamo anche a distanza, da tutta Italia: prepariamo con te documenti e domanda.</p>
+          <div class="ip-contatto-bt">
+            <a class="ip-wa" href={waHref} target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+          </div>
+        {/if}
       </div>
 
       {#if adulto && ris.min !== null}
@@ -992,6 +1031,8 @@
   .ip-legenda-colore { flex: none; margin-top: 3px; width: 14px; height: 14px; border-radius: 4px; }
   .ip-legenda-colore.ip-grigio { background: #c9c9da; }
   .ip-legenda-testo { display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.4; min-width: 0; }
+  .ip-contatto { background: #fff; border: 2px solid #5b3df5; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; font-weight: 600; }
+  .ip-contatto-bt { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
   .ip-info { background: #fff; border: 1px solid #e4e4ee; border-radius: 16px; }
   .ip-info summary { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 56px; padding: 0 16px; font-size: 16px; font-weight: 800; cursor: pointer; list-style: none; border-radius: 16px; }
   .ip-info-dentro { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #3d3d55; }

@@ -62,6 +62,19 @@ function chiaveDiCodice(codice: string): Chiave | null {
   return v && !v.speciale ? `v:${codice}` : null;
 }
 
+/**
+ * Link diretto a una malattia: `?malattia=<id di una condizione di CONDIZIONI>` e `?voce=<codice della tabella DM 1992>`
+ * (più valori separati da virgola, anche ripetendo il parametro). Chiavi come con "Sì, ce l'ho", senza doppioni; valori non validi ignorati; al massimo 12.
+ */
+export function chiaviDaRicerca(ricerca: string): Chiave[] {
+  const p = new URLSearchParams(ricerca);
+  const valori = (n: string) => p.getAll(n).flatMap((x) => x.split(",")).map((x) => x.trim()).filter((x) => x && x.length <= 40);
+  let out: Chiave[] = [];
+  for (const id of valori("malattia")) if (CONDIZIONI.some((c) => c.id === id)) out = aggiungi(out, id === "sordita" ? "udito" : `c:${id}`);
+  for (const codice of valori("voce")) { const k = chiaveDiCodice(codice); if (k) out = aggiungi(out, k); }
+  return out.slice(0, 12);
+}
+
 function intervallo(chiave: Chiave): [number, number] | null {
   if (chiave.startsWith("c:")) {
     const vs = (CONDIZIONI.find((c) => c.id === chiave.slice(2))?.opzioni ?? []).flatMap((o) => (o.codice ? [voce(o.codice)!] : []));
