@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-11-29. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-11-30. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-236 file, 4 senza descrizione.
+237 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -310,6 +310,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/scripts/generate-team-hero.py` — Genera l'illustrazione editoriale del team CAF Centro Pratiche Flaiano per la sezione hero della home (4 persone in ufficio).
 - `sito/scripts/inventario.mjs` — Inventario del sito: tutte le pagine (sito/src/pages), i calcolatori (src/data/calcolatori.ts) e gli articoli online del blog (content/<categoria>/*.md con status published o ready) con titolo e data di aggiornamento.
 - `sito/scripts/mappa-codice.mjs` — Mappa del codice: una riga "percorso — scopo" per ogni file di sito/src, sito/api, sito/scripts e scripts/, raggruppata per cartella.
+- `sito/scripts/pdf-tabella-invalidita.py` — Genera public/guide/tabella-percentuali-invalidita-civile-dm-1992.pdf dalle voci del DM 1992; si rilancia dalla radice del repo: python3 sito/scripts/pdf-tabella-invalidita.py
 - `sito/scripts/sync-content.mjs` — Mirror dei contenuti markdown da ../content -> .content-mirror
 - `sito/scripts/tabella-invalidita.py` — Tabella delle percentuali di invalidità civile (DM Sanità 5 febbraio 1992, GU n. 47 del 26/02/1992, S.O. n. 43) → sito/src/data/invalidita-dm-1992.json, usato da /calcolo-percentuale-invalidita.
 

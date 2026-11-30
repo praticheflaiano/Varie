@@ -67,8 +67,10 @@ const TUTTI: Calcolatore[] = [
     ? [{ tema: "pensioni" as const, nome: "Stima e calcolo della pensione", url: "/stima-pensione", cta: "Chiedi la stima della pensione", nota: "Servizio a pagamento", breve: "Date di uscita e importi stimati", cosa: "Dal tuo estratto conto INPS un prospetto in PDF con date di uscita, importi stimati e alternative." }]
     : []),
 
+  // Invalidità
+  { tema: "invalidita", nome: "Percentuale di invalidità civile", url: "/calcolo-percentuale-invalidita", cta: "Stima la percentuale di invalidità", breve: "La stima con la tabella ufficiale e cosa ti spetta", cosa: "Stima la percentuale di invalidità civile in 4 passi: racconti le malattie con parole tue o le scegli per parte del corpo, rispondi a poche domande e il calcolo le combina con la tabella ministeriale del 1992 come la commissione INPS. Alla fine vedi cosa ti spetta e cosa portare alla visita." },
+
   // Casa, tasse e successioni
-  { tema: "invalidita", nome: "Percentuale di invalidità civile", url: "/calcolo-percentuale-invalidita", cta: "Stima la percentuale di invalidità", breve: "La stima con la tabella ufficiale", cosa: "Stima la percentuale di invalidità civile: scegli la parte del corpo e rispondi a domande facili, o cerca le malattie nella tabella ministeriale del 1992; il calcolo le combina come la commissione INPS e ti dice cosa portare alla visita." },
   { tema: "casa-tasse", nome: "Bollo auto Lazio", url: "/calcolo-bollo-auto", cta: "Calcola il bollo auto", breve: "Quanto paghi e se sei esente", cosa: "Quanto paghi di bollo auto nel Lazio con le tariffe 2026, e se sei esente." },
   { tema: "casa-tasse", nome: "Imposte di successione", url: "/calcolo-imposte-successione", cta: "Calcola le imposte di successione", breve: "Quanto paga ogni erede", cosa: "Imposta per ogni erede, ipotecaria, catastale, tasse e bollo della successione." },
 
@@ -88,8 +90,8 @@ export const CALCOLATORI: Calcolatore[] = TUTTI;
 /** I temi con i loro calcolatori, nell'ordine della pagina /calcolatori. Temi vuoti esclusi. */
 export const GRUPPI_CALCOLATORI = TEMI.map((t) => ({ ...t, strumenti: CALCOLATORI.filter((c) => c.tema === t.id) })).filter((g) => g.strumenti.length > 0);
 
-/** I quattro calcolatori della home ("Calcola quanto ti spetta"), nell'ordine delle card. */
-export const CALCOLATORI_HOME: Calcolatore[] = ["/calcolo-naspi", "/calcolo-assegno-unico", "/calcolo-assegno-inclusione", "/calcolo-maternita-congedi"].map((u) => {
+/** I cinque calcolatori della home ("Calcola quanto ti spetta"), nell'ordine delle card. */
+export const CALCOLATORI_HOME: Calcolatore[] = ["/calcolo-naspi", "/calcolo-assegno-unico", "/calcolo-assegno-inclusione", "/calcolo-maternita-congedi", "/calcolo-percentuale-invalidita"].map((u) => {
   const c = CALCOLATORI.find((x) => x.url === u);
   if (!c) throw new Error(`CALCOLATORI_HOME: ${u} non è in CALCOLATORI`);
   return c;

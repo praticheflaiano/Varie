@@ -139,6 +139,8 @@ Il **bollo auto** nel Lazio segue le stesse quattro categorie e va chiesto alla 
 
 Si possono avere tutte e due o una sola: un'invalidità al 100% non vuol dire comma 3, e il comma 3 da solo non dà soldi. Anche la **104 da sola non dà l'esenzione dal ticket**: te lo spieghiamo nella guida all'[esenzione ticket per invalidità e 104 nel Lazio](/blog/esenzione-ticket-invalidita-104-lazio-codici).
 
+> [Calcola la tua percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
+
 ## Come si chiede la 104 a Roma nel 2026?
 
 **A Roma dal 1° marzo 2026 la 104 si chiede con il certificato medico introduttivo: lo invia all'INPS il medico certificatore e la pratica parte da sola.** Non serve più la domanda a parte.

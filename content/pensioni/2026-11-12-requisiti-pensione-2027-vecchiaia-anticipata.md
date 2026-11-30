@@ -80,6 +80,8 @@ Sono precoci i lavoratori con almeno **12 mesi di contributi prima dei 19 anni**
 - **caregiver** che assistono da almeno sei mesi un familiare convivente con handicap grave (Legge 104, art. 3 comma 3);
 - **invalidi civili** dal 74% in su.
 
+> [Calcola la tua percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
+
 Per i precoci addetti a **lavori gravosi** o a **lavori usuranti** (attività particolarmente faticose e pesanti) l'aumento non scatta: il requisito resta a **41 anni** di contributi per tutto il 2027 e il 2028 (Circolare INPS 28/2026, par. 3.2). Anche qui la pensione parte dopo tre mesi.
 
 ## Pensione anticipata contributiva

@@ -89,6 +89,8 @@ Anche questo testo **non è ancora legge**: deve avere i pareri delle commission
 - Se nel verbale hai la **104 grave (art. 3, comma 3)**, chiedi anche la **Carta europea della disabilità**: leggi la pagina sulla [Disability Card](/disability-card).
 - Con certi verbali spetta anche l'**esenzione dal bollo auto**: vedi la [guida all'esenzione bollo nel Lazio](/blog/esenzione-bollo-auto-disabili-lazio-requisiti-domanda).
 
+> [Calcola la tua percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
+
 ## Perché rivolgerti al Centro Pratiche Flaiano
 
 Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, Roma (Municipio III). Leggiamo il tuo verbale, ti diciamo a quali agevolazioni hai diritto e prepariamo con te la domanda di CUDE, Disability Card ed esenzione bollo. Quando la riforma sarà definitiva, aggiorneremo questa pagina.

@@ -136,7 +136,7 @@ const homeFaq = [
   <!-- LE DOMANDE DEL MOMENTO (28/11/2026): risposte in una riga dagli articoli più cercati. Aggiornare ogni mese in ~/data/domande-momento.ts -->
   <DomandeMomento />
 
-  <!-- CALCOLA QUANTO TI SPETTA (27/11/2026): i 4 calcolatori più usati. Dati in ~/data/calcolatori.ts (CALCOLATORI_HOME) -->
+  <!-- CALCOLA QUANTO TI SPETTA (27/11/2026): i 5 calcolatori più usati. Dati in ~/data/calcolatori.ts (CALCOLATORI_HOME) -->
   <section class="wrap" style="padding-bottom:40px" aria-labelledby="home-calcola">
     <div class="flex items-baseline justify-between flex-wrap gap-2 mb-4">
       <h2 id="home-calcola" style="font-size:clamp(1.7rem,3vw,2.3rem)">Calcola quanto ti spetta</h2>
@@ -157,7 +157,11 @@ const homeFaq = [
       ))}
     </ul>
     <style>
-      .home-calc { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+      /* 5 schede (30/11/2026): 5 colonne da 1100 px; sotto, griglia a 6 parti (3 + 2 schede larghe); su telefono 2 colonne e l'ultima scheda a tutta riga. */
+      .home-calc { grid-template-columns: repeat(6, 1fr); }
+      .home-calc > li { grid-column: span 2; }
+      .home-calc > li:nth-child(n+4) { grid-column: span 3; }
+      @media (min-width: 1100px) { .home-calc { grid-template-columns: repeat(5, 1fr); } .home-calc > li, .home-calc > li:nth-child(n+4) { grid-column: auto; } }
       .home-calc-card { width: 100%; display: flex; flex-direction: column; gap: 6px; padding: 22px; border-radius: 22px; background: #5B3DF5; color: #fff; text-decoration: none; box-shadow: 0 5px 0 #14142B; transition: transform .15s, box-shadow .15s; }
       .home-calc-card:hover, .home-calc-card:focus-visible { color: #fff; transform: translateY(2px); box-shadow: 0 3px 0 #14142B; }
       .home-calc-ico { width: 44px; height: 44px; border-radius: 999px; background: #D4FF4F; display: grid; place-items: center; margin-bottom: 4px; }
@@ -166,6 +170,8 @@ const homeFaq = [
       .home-calc-go { margin-top: auto; padding-top: 6px; font-size: 15px; font-weight: 800; color: #D4FF4F; }
       @media (max-width: 639px) {
         .home-calc { grid-template-columns: 1fr 1fr; }
+        .home-calc > li, .home-calc > li:nth-child(n+4) { grid-column: auto; }
+        .home-calc > li:last-child { grid-column: 1 / -1; }
         .home-calc-card { padding: 16px; }
         .home-calc-ico { width: 36px; height: 36px; }
         .home-calc-ico svg { width: 20px; height: 20px; }

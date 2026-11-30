@@ -5,7 +5,7 @@
  *
  * Fonti:
  * - INPS, scheda "Assegno mensile di assistenza" (aggiornata al 2/11/2026): invalidità dal 74% al 99%, 18-67 anni,
- *   nessuna attività lavorativa, reddito personale 2026 fino a 5.852,21 €, 340,71 € al mese.
+ *   reddito personale 2026 fino a 5.852,21 €, 340,71 € al mese; il lavoro è ammesso se il reddito resta sotto il limite.
  * - INPS, scheda "Pensione di inabilità agli invalidi civili" (aggiornata al 20/07/2026): 100%, 18-67 anni,
  *   reddito personale 2026 fino a 20.029,55 €, 340,71 € per 13 mensilità.
  * - INPS, scheda "Benefici in favore dei lavoratori sordomuti e invalidi" (aggiornata al 31/07/2025), L. 388/2000 art. 80 c. 3:
@@ -20,11 +20,13 @@
  * - INPS, scheda Indennità di accompagnamento agli invalidi civili (aggiornata al 20/07/2026), L. 11 febbraio 1980, n. 18:
  *   100% e impossibilità di camminare senza l'aiuto permanente di un accompagnatore o di compiere gli atti quotidiani senza
  *   assistenza continua; spetta indipendentemente dal reddito e dall'età.
- * - Assegno mensile: "mancato svolgimento di attività lavorativa" nel senso dell'art. 12-ter del D.L. 146/2021 (scheda INPS).
+ * - Assegno mensile: per l'art. 12-ter del D.L. 146/2021 (inserito dalla L. 215/2021, GU n. 301 del 20/12/2021) il requisito
+ *   dell'inattività "deve intendersi soddisfatto" se l'invalido lavora con un reddito inferiore al limite dell'assegno
+ *   (revisione dei fatti del 30/11/2026 sulla guida delle soglie, testo dell'articolo letto sulla GU).
  * Revisione dei fatti del 29/11/2026: reviews/2026-11-29-fatti-calcolo-percentuale-invalidita.md.
  */
 
-export const BENEFICI_AGGIORNATO = "29 novembre 2026";
+export const BENEFICI_AGGIORNATO = "30 novembre 2026";
 
 export interface Beneficio {
   /** Percentuale minima (compresa). */
@@ -40,7 +42,7 @@ export const BENEFICI: Beneficio[] = [
   { da: 46, a: 100, titolo: "Collocamento mirato", testo: "Oltre il 45%, se sei disoccupato, puoi iscriverti alle liste del collocamento mirato (legge 68/1999), per un lavoro nelle quote riservate." },
   { da: 51, a: 100, titolo: "Congedo per cure", testo: "Oltre il 50%, se sei lavoratore dipendente, hai fino a 30 giorni l'anno (anche frazionati) di congedo per cure legate all'invalidità, con la richiesta del medico del Servizio sanitario." },
   { da: 67, a: 100, titolo: "Esenzione dal ticket", testo: "Dal 67% non paghi il ticket su visite ed esami: codice C03 dal 67% al 99%, C01 o C02 al 100%." },
-  { da: 74, a: 99, titolo: "Assegno mensile di assistenza", testo: "Dal 74% al 99%, tra 18 e 67 anni, senza attività lavorativa (come la definisce l'art. 12-ter del decreto-legge 146/2021) e con reddito 2026 fino a 5.852,21 €: 340,71 € al mese per 13 mensilità (importo 2026)." },
+  { da: 74, a: 99, titolo: "Assegno mensile di assistenza", testo: "Dal 74% al 99%, tra 18 e 67 anni, con reddito personale 2026 fino a 5.852,21 €: 340,71 € al mese per 13 mensilità (importo 2026). Puoi anche lavorare, se il reddito resta sotto quel limite (art. 12-ter del decreto-legge 146/2021)." },
   { da: 75, a: 100, titolo: "Due mesi di contributi in più ogni anno", testo: "Oltre il 74%, se lavori, puoi chiedere due mesi di contributi figurativi per ogni anno di lavoro, fino a un massimo di cinque anni in più. Servono per arrivare prima alla pensione; sull'importo contano solo nella parte calcolata con il sistema retributivo." },
   { da: 100, a: 100, titolo: "Pensione di inabilità", testo: "Al 100%, tra 18 e 67 anni, con reddito 2026 fino a 20.029,55 €: 340,71 € al mese per 13 mensilità (importo 2026)." },
   { da: 100, a: 100, titolo: "Indennità di accompagnamento (se ne hai i requisiti)", testo: "Serve il 100% e in più non riuscire a camminare senza l'aiuto permanente di un accompagnatore o a fare gli atti quotidiani senza assistenza continua. Non dipende dal reddito né dall'età." },
