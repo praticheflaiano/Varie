@@ -71,7 +71,7 @@ Quindi per l'ernia in sé non esiste un numero fisso da cercare. Conta quanto l'
 
 Le voci fino al 10% (7007 e 7005) contano nella valutazione complessiva solo se ci sono altre minorazioni dello stesso apparato (decreto, punto 3, che cita l'art. 5 del D.Lgs. 509/1988).
 
-> [Calcola la tua percentuale per schiena e colonna](/calcolo-percentuale-invalidita?malattia=schiena-bloccata): stima gratuita con la tabella ufficiale
+> [Calcola la tua percentuale per schiena e colonna](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale; scegli "Schiena e collo" tra le parti del corpo
 
 ## Cosa guarda la commissione per la schiena?
 
