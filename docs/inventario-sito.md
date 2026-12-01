@@ -167,7 +167,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/indennita-frequenza-minori-disabilita-2026 — Indennità mensile di frequenza 2026 per minori con disabilità: requisiti, 340,71 € al mese e domanda a Roma (agg. 2026-11-29)
 - /blog/invalidita-2026-cosa-spetta-34-46-67-74-100 — Invalidità civile 2026: cosa spetta con il 34, 46, 67, 74 e 100% (agg. 2026-11-30)
 - /blog/legge-104-comma-1-comma-3-differenza-benefici — Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà (agg. 2026-11-29)
-- /blog/legge-caregiver-familiare-ddl-senato-contributo — Legge sul caregiver familiare: cosa prevede il testo ora al Senato (agg. 2026-11-26)
+- /blog/legge-caregiver-familiare-ddl-senato-contributo — Legge sul caregiver familiare: cosa prevede il testo ora al Senato (agg. 2026-12-01)
 - /blog/percentuale-invalidita-cuore-infarto-tabella-punti — Percentuale di invalidità per infarto e malattie del cuore: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta — Percentuale di invalidità per depressione e ansia: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-diabete-tabella-punti — Percentuale di invalidità per il diabete: tabella, punti e cosa spetta (agg. 2026-11-30)
