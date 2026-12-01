@@ -3,10 +3,10 @@ title: "Legge sul caregiver familiare: cosa prevede il testo ora al Senato"
 seo_title: "Legge caregiver 2027: cosa prevede il ddl al Senato"
 slug: "legge-caregiver-familiare-ddl-senato-contributo"
 date: 2026-11-13
-last_updated: 2026-11-26
+last_updated: 2026-12-01
 category: "invalidita-civile"
 tags: ["caregiver", "legge-104", "inps", "novita", "invalidita"]
-meta_description: "Legge caregiver: al 26/11/2026 non è ancora approvata, è in commissione al Senato. Requisiti 2027, contributo fino a 1.200 € a trimestre, aiuti a Roma."
+meta_description: "Legge caregiver: al 1/12/2026 non è ancora approvata, è in commissione al Senato. Requisiti 2027, contributo fino a 1.200 € a trimestre, aiuti a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Camera dei deputati, Disegno di legge A.C. 2789 \"Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari\", presentato il 6 febbraio 2026"
@@ -23,7 +23,7 @@ image_alt: "Legge sul caregiver familiare: cosa prevede il testo al Senato"
 
 # Legge sul caregiver familiare: cosa prevede il testo ora al Senato
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 1 dicembre 2026**
 
 **Fonte:** disegno di legge A.C. 2789, approvato dalla Camera il 14 ottobre 2026, ora all'esame della 10ª Commissione del Senato
 **In vigore dal:** in corso di definizione. **Non è ancora legge.**
@@ -36,7 +36,7 @@ Finché la legge non è approvata e pubblicata in Gazzetta Ufficiale **non c'è 
 
 | | |
 |---|---|
-| **È già legge?** | **no**: approvata dalla Camera il 14/10/2026, al 26/11/2026 è in commissione al Senato |
+| **È già legge?** | **no**: approvata dalla Camera il 14/10/2026, al 1/12/2026 è in commissione al Senato |
 | **Chi riconosce il caregiver** | l'INPS, con una piattaforma online da attivare entro il 2 gennaio 2027 |
 | **Profili** | 4, in base alla convivenza e alle ore di assistenza a settimana |
 | **Contributo** | fino a 1.200 € a trimestre, solo al caregiver "prevalente" con ISEE fino a 25.000 € |
@@ -49,7 +49,7 @@ Finché la legge non è approvata e pubblicata in Gazzetta Ufficiale **non c'è 
 
 ## La legge sul caregiver è stata approvata?
 
-**No.** Al **26 novembre 2026** il testo è stato approvato solo dalla **Camera** ed è all'esame della **10ª Commissione (Affari sociali) del Senato**.
+**No.** Al **1° dicembre 2026** il testo è stato approvato solo dalla **Camera** ed è all'esame della **10ª Commissione (Affari sociali) del Senato**.
 
 A che punto è l'iter al Senato:
 
@@ -57,6 +57,8 @@ A che punto è l'iter al Senato:
 - il termine per presentare gli **emendamenti** è scaduto il **12 novembre 2026**;
 - il 24 novembre era in calendario il parere della commissione Giustizia, una delle commissioni che devono esprimersi;
 - **non c'è ancora una data** per il voto finale.
+
+Al Senato il disegno di legge ha il numero **A.S. 2163** (alla Camera era A.C. 2789). Sui social gira anche il numero "2063": è sbagliato.
 
 Se il Senato approva il testo **senza modifiche**, diventa legge e va pubblicato in Gazzetta Ufficiale. Se lo **cambia**, deve tornare alla Camera. In entrambi i casi, poi, servono i decreti attuativi e le istruzioni dell'INPS prima di poter fare domanda.
 
@@ -121,6 +123,8 @@ Il contributo **non è tassato** e **non conta nell'ISEE**. Se i caregiver sono 
 
 Inoltre, dal 2027 i genitori di **figli minori con disabilità** potranno usare il **congedo parentale fino ai 18 anni** del figlio. I colleghi potranno **cedere ferie e riposi** al caregiver, secondo i contratti collettivi. Chi viene discriminato per il legame con la persona assistita potrà rivolgersi al giudice.
 
+**Competenze e informazioni:** le competenze maturate assistendo il familiare potranno essere riconosciute per trovare o ritrovare lavoro e come crediti formativi a scuola e all'università. Il caregiver avrà anche diritto a ricevere dai servizi sociali e sanitari le informazioni sulla persona che assiste.
+
 **Per chi studia:** le università potranno **esonerare dalle tasse** gli studenti caregiver con almeno 30 ore di assistenza a settimana e riconoscere crediti formativi.
 
 **Per la salute del caregiver:** nel progetto di vita o nel PAI potranno essere previsti sostituzione entro 24 ore in caso di emergenza, sostegno psicologico, visite a domicilio e tempi di attesa più brevi. Sono però misure **nei limiti delle risorse disponibili**.
@@ -152,7 +156,7 @@ Siamo **Patronato ENASC** e **CAF UNSIC** a **Roma Nord**, nel Centro Acquisti F
 ## Domande frequenti
 
 **La legge sul caregiver familiare è già in vigore?**
-No. Al 26 novembre 2026 è stata approvata dalla Camera ed è all'esame della 10ª Commissione del Senato. Entrerà in vigore solo dopo l'approvazione definitiva e la pubblicazione in Gazzetta Ufficiale.
+No. Al 1° dicembre 2026 è stata approvata dalla Camera ed è all'esame della 10ª Commissione del Senato. Entrerà in vigore solo dopo l'approvazione definitiva e la pubblicazione in Gazzetta Ufficiale.
 
 **Quando sarà approvata la legge sul caregiver?**
 Non c'è ancora una data. Il termine per gli emendamenti al Senato è scaduto il 12 novembre 2026: se il Senato non cambia il testo, il voto finale chiude l'iter; se lo cambia, il testo torna alla Camera.
