@@ -260,6 +260,11 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"],
   ),
 
+  ...gruppo(
+    ["aumenti contratto", "rinnovo contratto", "arretrati contratto", "detassazione aumenti", "imposta sostitutiva 5", "tassa 5 per cento aumenti", "aumento busta paga 2026"],
+    ["Aumenti del contratto 2026 tassati al 5%, arretrati compresi", "/blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati", "guida"],
+  ),
+
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.
   ...gruppo(
