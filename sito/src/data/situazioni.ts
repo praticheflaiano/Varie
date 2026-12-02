@@ -126,9 +126,9 @@ export const SITUAZIONI: Situazione[] = [
   {
     slug: "nascita-figlio",
     nome: "È nato un figlio",
-    breve: "Assegno Unico, bonus nuovi nati, bonus nido, maternità e congedi: le domande da fare.",
+    breve: "Assegno Unico, bonus nuovi nati, bonus nido, maternità INPS o del Comune e congedi: le domande da fare.",
     title: "È nato un figlio: bonus e domande da fare a Roma",
-    description: "Nascita di un figlio: Assegno Unico, bonus nuovi nati entro 120 giorni, bonus nido, maternità e congedi. ISEE gratis. Patronato a Roma Vigne Nuove.",
+    description: "Nascita di un figlio: Assegno Unico, bonus nuovi nati, bonus nido, maternità INPS o del Comune e congedi. ISEE gratis. Patronato a Roma Vigne Nuove.",
     h1: "È nato un figlio: cosa fare e cosa ti spetta",
     intro: "Congratulazioni! Con un bambino in arrivo o appena nato ci sono alcune domande da non dimenticare, e qualcuna ha una scadenza. Qui le trovi in ordine, con i calcolatori per maternità e congedi.",
     passiTitolo: "Cosa fare, passo per passo",
@@ -163,6 +163,7 @@ export const SITUAZIONI: Situazione[] = [
       { t: "Assegno Unico", d: "Domanda, rinnovo e variazioni, con l'ISEE giusto.", href: "/assegno-unico" },
       { t: "ISEE", d: "Gratis. Anche l'ISEE per i minorenni.", href: "/isee" },
       { t: "Bonus nido, nuovi nati e maternità", d: "Le domande INPS per la famiglia, dal patronato.", href: "/bonus-famiglia" },
+      { t: "Assegno di maternità del Comune", d: "Per chi non ha la maternità INPS: a Roma si chiede a Roma Capitale entro 6 mesi dalla nascita.", href: "/blog/assegno-maternita-comune-2026-roma" },
       { t: "Dimissioni online", d: "Se ti dimetti nel periodo protetto di maternità.", href: "/dimissioni-online" },
     ],
     strumenti: [
