@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-01. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-02. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -206,12 +206,12 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/malattia-durante-naspi-sospensione-60-giorni — Malattia durante la NASpI: quando si sospende, la regola dei 60 giorni e quando riprende (agg. 2026-11-28)
 - /blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa — NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF (agg. 2026-11-28)
 - /blog/naspi-malattia-fine-rapporto-lavoro — In malattia l'ultimo giorno di lavoro: continuare la malattia o chiedere la NASpI? Il certificato di capacità lavorativa (agg. 2026-11-28)
-- /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma non imponibile NASpI 2026 (somma aggiuntiva): quando arriva, quanto è e arretrati (agg. 2026-11-28)
+- /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma non imponibile NASpI 2026 (somma aggiuntiva): quando arriva, quanto è e arretrati (agg. 2026-12-02)
 
 ### pensioni
 - /blog/ape-sociale-2026-ultima-scadenza-30-novembre — APE sociale 2026: ultima scadenza il 30 novembre per la domanda (agg. 2026-11-26)
 - /blog/assegno-sociale-2026-importo-requisiti-domanda — Assegno sociale 2026: importo, requisiti, limiti di reddito anche per i coniugi e come fare domanda (agg. 2026-11-27)
-- /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma il 28 e 29 novembre (agg. 2026-11-25)
+- /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma il 5 e 6 dicembre (agg. 2026-12-02)
 - /blog/casa-albergo-monteporzio-inps-bando-2026-domanda — Casa Albergo INPS Monteporzio: bando 2026 per pensionati ex dipendenti pubblici, domanda entro il 20 dicembre (agg. 2026-11-19)
 - /blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo — Cedolino pensione dicembre 2026: pagamento il 1° dicembre, tredicesima, 154,94 € e trattenute (agg. 2026-11-28)
 - /blog/falsa-app-inps-mobile-sms-truffa-come-difendersi — Falsa app INPS Mobile via SMS: la truffa segnalata dall'INPS e come difendersi (agg. 2026-11-27)
