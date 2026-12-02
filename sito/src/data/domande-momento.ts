@@ -45,7 +45,7 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
     domanda: "Somma non imponibile NASpI: quando arriva?",
     risposta:
-      "L'INPS la paga in automatico **da novembre 2026**, con gli arretrati dal 1° gennaio: il 7,1%, 5,3% o 4,8% di quanto hai ricevuto.",
+      "L'INPS la paga in automatico **dopo il 9 dicembre 2026** (termine per chi vuole rinunciare), con gli arretrati dal 1° gennaio: il 7,1%, 5,3% o 4,8% di quanto hai ricevuto.",
     href: "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026",
   },
   {
