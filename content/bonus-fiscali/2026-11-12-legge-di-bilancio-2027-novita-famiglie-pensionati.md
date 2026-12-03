@@ -80,7 +80,7 @@ Per le partite IVA nel **regime forfettario** la soglia dei ricavi sale a **100.
 
 **Congedo parentale (art. 59).** Oggi, per i lavoratori dipendenti, il congedo parentale è pagato al 30% della retribuzione. Fino ai 6 anni del bambino, però, **tre mesi** sono pagati all'**80%**, in alternativa tra i genitori (Circolare INPS 95/2025). Il testo porta i mesi all'80% a **quattro**, che diventano **cinque per il secondo figlio** e **sei dal terzo figlio**. Vale per chi termina la maternità o la paternità **dopo il 31 dicembre 2026**.
 
-**Fondo "Valore nuovi nati" (art. 58).** Per i nati dal 1° gennaio 2027 l'INPS aprirebbe una posizione di risparmio intestata al bambino, con **100 euro l'anno** versati dallo Stato fino ai 18 anni. Genitori e parenti stretti potrebbero aggiungere somme, con una detrazione del 19% fino a 1.000 euro l'anno. A 18 anni, su richiesta del ragazzo, le somme passerebbero a un fondo pensione.
+**Fondo "Valore nuovi nati" (art. 58).** Per i nati dal 1° gennaio 2027 l'INPS aprirebbe una posizione di risparmio intestata al bambino, con **100 euro l'anno** versati dallo Stato fino ai 18 anni. Genitori e parenti stretti potrebbero aggiungere somme, con una detrazione del 19% fino a 1.000 euro l'anno. A 18 anni, su richiesta del ragazzo, le somme passerebbero a un fondo pensione. Tutti i dettagli nella guida al [Fondo "Valore nuovi nati" 2027](/blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps).
 
 **Voucher per autonomi (art. 60).** Le mamme e i papà lavoratori autonomi iscritti all'INPS (anche alla Gestione separata) potrebbero chiedere, alla fine della maternità o paternità, al posto del congedo parentale, fino a **500 euro al mese per tre mesi** per baby-sitter o asilo, nei limiti dei fondi disponibili.
 

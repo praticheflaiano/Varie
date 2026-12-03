@@ -137,6 +137,11 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Bonus nuovi nati: 1.000 euro per ogni figlio", "/blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni", "guida"],
     ["Bonus nido, nuovi nati e maternità: la domanda", "/bonus-famiglia", "servizio", true],
   ),
+  // 3/12/2026: Fondo "Valore nuovi nati" (legge di bilancio 2027, art. 58)
+  ...gruppo(
+    ["valore nuovi nati", "fondo nuovi nati", "salvadanaio inps", "salvadanaio neonati", "salvadanaio", "100 euro neonati", "100 euro all'anno bambini", "conto neonati inps"],
+    ["Fondo Valore nuovi nati 2027: il salvadanaio INPS", "/blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps", "guida"],
+  ),
   ...gruppo(["bonus mamme", "bonus mamma", "bonus mamme lavoratrici"], ["Nuovo bonus mamme", "/blog/nuovo-bonus-mamme-2026-domanda-inps-31-dicembre", "guida"]),
   ...gruppo(["assegno di maternita del comune", "assegno maternita comune", "maternita comune"], ["Assegno di maternità dei Comuni", "/blog/assegno-maternita-comune-2026-roma", "guida"]),
   ...gruppo(
