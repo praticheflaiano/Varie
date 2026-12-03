@@ -117,6 +117,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/guida-730-2026-documenti-scadenze — Dichiarazione dei Redditi 730/2026: Guida Completa con Documenti e Scadenze (agg. 2026-11-28)
 - /blog/precompilata-2026-30-aprile-14-maggio — 730 Precompilato 2026: 30 aprile e 14 maggio (agg. 2026-04-28)
 - /blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari — Scadenze 30 novembre 2026: acconto IRPEF, TARI Roma, rottamazione e APE sociale (agg. 2026-11-26)
+- /blog/scadenze-dicembre-2026-roma-imu-bonus-isee — Scadenze dicembre 2026 a Roma: IMU, Carta Dedicata a te, bonus nido, bonus mamme, ISEE e spese da pagare entro il 31 (agg. 2026-12-01)
 
 ### assegno-unico
 - /blog/assegno-maternita-comune-2026-roma — Assegno di maternità dei Comuni 2026: chi può averlo, soglia ISEE, importo e come fare domanda a Roma (agg. 2026-11-27)
@@ -224,6 +225,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/pensione-reversibilita-quanto-spetta-domanda — Pensione di reversibilità: quanto spetta, a chi e come fare domanda (agg. 2026-11-28)
 - /blog/requisiti-pensione-2027-vecchiaia-anticipata — Requisiti pensione 2027: vecchiaia a 67 anni e 1 mese, anticipata e precoci (agg. 2026-11-26)
 - /blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce — Rivalutazione pensioni 2027: aumento del 3,2% da gennaio e nuove fasce in manovra (agg. 2026-11-26)
+- /blog/tredicesima-dicembre-2026-chi-la-prende-naspi-adi-invalidi — Tredicesima dicembre 2026: chi la prende e chi no tra pensione, invalidi civili, NASpI, ADI e Assegno Unico (agg. 2026-12-01)
 
 ### red-invciv-accas
 - /blog/red-2026-scadenza-28-febbraio-2027-messaggio-inps-3568 — Modello RED 2026: scadenza 1° marzo 2027, chi deve farlo e quando si fa il RED 2027 (agg. 2026-11-26)

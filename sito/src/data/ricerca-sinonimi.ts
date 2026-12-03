@@ -97,6 +97,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   ...gruppo(["contratto affitto", "contratto di affitto", "affitto", "locazione", "registrazione contratto", "cedolare secca", "canone concordato", "asseverazione", "asseverazione canone concordato", "attestazione canone concordato"], ["Contratti d'affitto: la registrazione", "/contratti-affitto", "servizio", true]),
   ...gruppo(["canone rai", "rai", "canone tv", "esenzione canone"], ["Esenzione canone RAI", "/blog/canone-rai-2027-esenzione-over-75-non-detenzione", "guida"]),
+  ...gruppo(["scadenze dicembre", "scadenze dicembre 2026", "scadenze di dicembre", "cosa scade a dicembre"], ["Scadenze dicembre 2026 a Roma: IMU, bonus e ISEE", "/blog/scadenze-dicembre-2026-roma-imu-bonus-isee", "guida"]),
   ...gruppo(["scadenze", "scadenza", "scadenziario", "calendario fiscale"], ["Scadenze fiscali e INPS", "/scadenze", "servizio"]),
 
   // ISEE
@@ -164,6 +165,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["assegno sociale", "pensione sociale"], ["Assegno sociale: importo e requisiti", "/blog/assegno-sociale-2026-importo-requisiti-domanda", "guida"]),
   ...gruppo(["cedolino", "cedolino pensione", "cedolino inps", "cedolini", "obis m"], ["Cedolino della pensione: come leggerlo", "/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo", "guida"]),
   ...gruppo(["lavori condominio pagati da un condomino", "condominio detrazione 50", "lavori parti comuni detrazione", "spese condominiali pagate da me", "principio di diritto 4 2026"], ["Lavori in condominio pagati da un solo condòmino: detrazione al 50%", "/blog/lavori-condominio-pagati-da-un-condomino-detrazione-50-principio-4-2026", "guida"]),
+  ...gruppo(["tredicesima naspi", "naspi tredicesima", "tredicesima invalidi", "tredicesima invalidita", "tredicesima accompagnamento", "tredicesima assegno di inclusione", "tredicesima adi", "tredicesima assegno unico", "tredicesima assegno sociale", "chi prende la tredicesima"], ["Tredicesima dicembre 2026: chi la prende e chi no", "/blog/tredicesima-dicembre-2026-chi-la-prende-naspi-adi-invalidi", "guida"]),
   ...gruppo(["quattordicesima dicembre", "quattordicesima a dicembre"], ["Cedolino pensione dicembre 2026: tredicesima, quattordicesima e 154,94 €", "/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo", "guida"]),
   ...gruppo(["154 euro", "importo aggiuntivo", "bonus 154", "tredicesima", "tredicesima pensione"], ["Bonus 154,94 euro sulla pensione di dicembre", "/blog/importo-aggiuntivo-154-euro-pensione-dicembre-2026", "guida"]),
   ...gruppo(["aumento pensioni", "rivalutazione", "rivalutazione pensioni", "perequazione"], ["Rivalutazione pensioni 2027", "/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce", "guida"]),
