@@ -139,6 +139,8 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/carta-dedicata-a-te-2026-2027-scadenza-16-dicembre — Carta Dedicata a te 2026-2027: 500 euro, primo acquisto entro il 16 dicembre (agg. 2026-11-26)
 - /blog/ebit-lazio-welfare-2026-rimborsi-libri-tasse-universitarie-trasporti — EBIT Lazio 2026: rimborsi per libri, tasse universitarie, trasporti e sport (agg. 2026-11-26)
 - /blog/legge-di-bilancio-2027-novita-famiglie-pensionati — Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati (agg. 2026-11-26)
+- /blog/treni-bus-gratis-giovani-lazio-natale-2026-carta-bella-x-noi — Treni e bus gratis per i giovani nel Lazio a Natale 2026: dall'8 dicembre al 6 gennaio con la Carta Bella X Noi (agg. 2026-12-03)
+- /blog/voucher-sport-lazio-2026-scorrimento-graduatoria-come-controllare — Voucher Sport Lazio 2026: scorrimento della graduatoria a oltre 77mila posizioni. Come controllare i 500 € (agg. 2026-12-03)
 
 ### detrazioni-deduzioni
 - /blog/bonus-ristrutturazione-convivente-2026-detrazione — Bonus ristrutturazione 2026 per il convivente: quanto spetta e a quali condizioni (agg. 2026-11-26)
