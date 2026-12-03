@@ -106,6 +106,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Quale ISEE ti serve: il test", "/quale-isee", "calcolatore"],
   ),
   ...gruppo(["isee corrente", "isee aggiornato", "isee dopo licenziamento"], ["ISEE corrente: quando conviene", "/blog/isee-corrente-quando-conviene-roma", "guida"], ["ISEE gratis: lo facciamo noi", "/isee", "servizio", true]),
+  ...gruppo(["giacenza poste", "giacenza media poste", "certificazione isee poste", "bancoposta isee", "libretto postale isee", "postepay isee"], ["Giacenza media Poste per l'ISEE: come richiederla", "/blog/giacenza-media-poste-italiane-isee-2027-come-richiederla", "guida"]),
   ...gruppo(["giacenza media", "saldo e giacenza", "giacenza"], ["Giacenza media ISEE: come si calcola", "/blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla", "guida"]),
 
   // Famiglia

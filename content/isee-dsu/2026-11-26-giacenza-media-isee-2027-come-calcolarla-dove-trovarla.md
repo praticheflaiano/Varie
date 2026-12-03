@@ -3,7 +3,7 @@ title: "Giacenza media ISEE 2027: cos'è, come si calcola e dove trovarla"
 slug: "giacenza-media-isee-2027-come-calcolarla-dove-trovarla"
 seo_title: "Giacenza media ISEE 2027: come si calcola e dove trovarla"
 date: 2026-11-26
-last_updated: 2026-11-26
+last_updated: 2026-12-03
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "guida"]
 meta_description: "Per l'ISEE 2027 serve la giacenza media 2025: numeri creditori diviso 365. Dove trovarla (banca, Poste, precompilata) ed esempi. ISEE gratis a Roma."
@@ -24,7 +24,7 @@ image_alt: "Giacenza media per l'ISEE 2027: come calcolarla e dove trovarla"
 
 # Giacenza media ISEE 2027: cos'è, come si calcola e dove trovarla
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 3 dicembre 2026**
 
 Per fare l'**ISEE 2027** ti chiederanno, per ogni conto, due numeri: il **saldo al 31 dicembre 2025** e la **giacenza media 2025**. Il saldo è facile da trovare. La giacenza media no: è il dato che manca più spesso quando le famiglie arrivano in ufficio.
 
@@ -87,7 +87,7 @@ Se ricevi estratti trimestrali, sommi i numeri creditori dei 4 trimestri. Gli im
 
 Hai **tre strade**, dalla più semplice:
 
-1. **Chiedila alla banca o alle Poste.** In genere banche e Poste rilasciano una dichiarazione con **saldo al 31/12 e giacenza media** per l'ISEE. Molte la mettono anche nell'home banking o nell'app, tra i documenti o le comunicazioni. Chiedi espressamente quella **del 2025**.
+1. **Chiedila alla banca o alle Poste.** In genere banche e Poste rilasciano una dichiarazione con **saldo al 31/12 e giacenza media** per l'ISEE. Molte la mettono anche nell'home banking o nell'app, tra i documenti o le comunicazioni. Chiedi espressamente quella **del 2025**. Per le Poste i passi sono nella guida [giacenza media Poste per l'ISEE 2027](/blog/giacenza-media-poste-italiane-isee-2027-come-richiederla).
 2. **Calcolala dagli estratti conto** del 2025, con i numeri creditori (vedi sopra).
 3. **Guarda la DSU precompilata.** Se fai l'ISEE precompilato sul sito dell'INPS, saldi e giacenze dei rapporti finanziari in Italia arrivano già inseriti (sono i dati comunicati dalle banche e trasmessi dall'Agenzia delle Entrate). Vanno però **controllati**: se un dato è sbagliato o manca un conto, sei tu a doverlo correggere o aggiungere. I conti **all'estero** non sono precompilati: vanno aggiunti a mano.
 
@@ -173,11 +173,12 @@ Sì. Va indicato con la data di chiusura e con la giacenza media dei mesi in cui
 Il valore più alto dei due. Puoi usare il saldo più basso solo se nel 2025 hai comprato casa, fatto investimenti o trasferito soldi a un familiare del nucleo per un importo maggiore della differenza.
 
 ### Quanto costa fare l'ISEE al CAF?
-Da noi a Vigne Nuove l'ISEE è **gratis**, anche in videochiamata. Porta saldi e giacenze dei conti: vedi la pagina [ISEE gratis a Roma](/isee).
+Da noi a Vigne Nuove l'ISEE è **gratis**. Porta saldi e giacenze dei conti: vedi la pagina [ISEE gratis a Roma](/isee).
 
 ## Articoli correlati
 
 - [ISEE 2027: quando farlo, a che anno si riferisce e documenti](/blog/isee-2027-documenti-quando-rinnovare-roma)
 - [Assegno Unico 2027: rinnovo dell'ISEE e scadenze](/blog/assegno-unico-2027-rinnovo-isee-scadenze)
+- [Giacenza media Poste Italiane per l'ISEE 2027: come richiederla](/blog/giacenza-media-poste-italiane-isee-2027-come-richiederla)
 - [Tipi di ISEE: differenze e quale serve](/blog/tipi-di-isee-differenze-quale-serve)
 - [ISEE corrente: quando conviene a Roma](/blog/isee-corrente-quando-conviene-roma)
