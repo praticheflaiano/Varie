@@ -87,7 +87,7 @@ Il disegno di **legge di bilancio 2027** (A.C. 3174) è stato presentato alla Ca
 
 **Congedo parentale (art. 59).** I mesi pagati all'80% salirebbero da tre a **quattro**, che diventano **cinque per il secondo figlio** e **sei dal terzo**. Varrebbe per chi finisce la maternità o la paternità **dopo il 31 dicembre 2026**.
 
-**Fondo "Valore nuovi nati" (art. 58).** Per i bambini nati **dal 1° gennaio 2027** l'INPS aprirebbe una posizione di risparmio intestata al bambino, con **100 euro l'anno** versati dallo Stato fino ai 18 anni. Genitori e parenti potrebbero aggiungere somme, con una detrazione del 19% fino a 1.000 euro l'anno. Sono soldi che il bambino trova a 18 anni, non un aiuto da spendere subito.
+**Fondo "Valore nuovi nati" (art. 58).** Per i bambini nati **dal 1° gennaio 2027** l'INPS aprirebbe una posizione di risparmio intestata al bambino, con **100 euro l'anno** versati dallo Stato fino ai 18 anni. Genitori e parenti potrebbero aggiungere somme, con una detrazione del 19% fino a 1.000 euro l'anno. Sono soldi che il bambino trova a 18 anni, non un aiuto da spendere subito. Tutti i dettagli nella guida al [Fondo "Valore nuovi nati" 2027](/blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps).
 
 **Voucher per genitori autonomi (art. 60).** Mamme e papà lavoratori autonomi iscritti all'INPS, anche alla Gestione separata, potrebbero chiedere alla fine della maternità o paternità, al posto del congedo parentale, fino a **500 euro al mese per tre mesi** per baby-sitter o asilo, nei limiti dei fondi.
 
