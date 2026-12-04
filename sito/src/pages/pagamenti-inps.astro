@@ -13,7 +13,7 @@ import { PAG_MESE } from "~/data/pagamenti";
 import DomandeMomento from "~/components/home/DomandeMomento.astro";
 
 const MESE = PAG_MESE; // il mese si cambia in ~/data/pagamenti.ts (vale anche per il banner)
-const AGGIORNATO = "26 novembre 2026";
+const AGGIORNATO = "4 dicembre 2026";
 const SEO_TITLE = "Pagamenti INPS dicembre 2026: tutte le date";
 const SEO_DESC = "Pagamenti INPS dicembre 2026: pensione e tredicesima il 1° dicembre, Assegno Unico il 16-17, ADI e bonus mamme. Date ufficiali e aiuto a Roma.";
 
@@ -33,6 +33,7 @@ const SRC = {
   pereq: { label: "INPS, comunicato dell'11 novembre 2026 sulla perequazione", href: "https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/11/11/Comunicato_52671/Allegati/62003_cs-perequazioni-pensioni.pdf" },
   stato: { label: "INPS, Stato di un pagamento", href: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.stato-di-un-pagamento.html" },
   fascicolo: { label: "INPS, Fascicolo previdenziale del cittadino", href: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.fascicolo-previdenziale-del-cittadino-50865.fascicolo-previdenziale-del-cittadino.html" },
+  dic: { label: "INPS, notizia del 3 dicembre 2026: date e scadenze per ADI, AUU e Carta Dedicata a te a dicembre 2026", href: INPS + "2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html" },
   mobile: { label: "INPS Mobile", href: "https://www.inps.it/it/it/dettaglio-app-mobile.app-mobile.inps-mobile.html" },
 };
 
@@ -42,11 +43,11 @@ const CEDOLINO = { label: "Fai controllare il cedolino", href: "/prenota" };
 
 const ROWS: Row[] = [
   { date: "Martedì 1° dicembre", what: "Pensioni INPS: pagamento di dicembre", who: "Tutti i pensionati INPS", note: "L'INPS paga il primo giorno bancabile del mese (solo a gennaio il secondo). La tredicesima arriva di norma con la pensione di dicembre: il dettaglio lo spiega l'INPS nella notizia sul cedolino di dicembre, non ancora uscita al 26 novembre. A chi ha pensione e redditi bassi l'INPS paga d'ufficio a dicembre anche l'importo aggiuntivo di 154,94 €.", src: [SRC.pensNov, SRC.pensCs, SRC.impAgg], cta: CEDOLINO },
-  { date: "Martedì 15 dicembre", what: "Assegno di Inclusione (ADI): primi pagamenti ed eventuali arretrati", who: "Chi ha appena avuto l'ADI accolto", src: [SRC.adiMsg, SRC.adiNews], cta: ISEE27 },
-  { date: "Mercoledì 16 e giovedì 17 dicembre", what: "Assegno Unico: rata ordinaria di dicembre (con eventuali conguagli)", who: "Famiglie che già ricevono l'Assegno Unico e non hanno avuto variazioni", note: "L'INPS indica due giorni: la data esatta sul conto dipende da banca o Poste.", src: [SRC.auuMsg, SRC.auuNews], cta: ISEE27 },
-  { date: "Mercoledì 16 dicembre", what: "Carta Dedicata a te: ultimo giorno per il primo utilizzo", who: "Chi ha ricevuto la carta nel 2026 (500 €)", note: "Non è un pagamento: se non usi la carta entro questa data, perdi la quota 2026.", src: [SRC.carta] },
-  { date: "Mercoledì 23 dicembre", what: "ADI: ricariche mensili sulla carta di inclusione", who: "Chi già riceve l'ADI e ha ancora i requisiti", src: [SRC.adiMsg, SRC.adiNews], cta: ISEE27 },
-  { date: "Ultima settimana di dicembre", what: "Assegno Unico: prima rata per le domande presentate a novembre", who: "Chi ha fatto domanda a novembre 2026", note: "Regola INPS: la prima rata arriva di norma nell'ultima settimana del mese dopo la domanda. Non è indicato un giorno preciso.", src: [SRC.auuMsg] },
+  { date: "Martedì 15 dicembre", what: "Assegno di Inclusione (ADI): primi pagamenti ed eventuali arretrati", who: "Chi ha appena avuto l'ADI accolto", src: [SRC.dic, SRC.adiMsg, SRC.adiNews], cta: ISEE27 },
+  { date: "Mercoledì 16 e giovedì 17 dicembre", what: "Assegno Unico: rata ordinaria di dicembre", who: "Famiglie che già ricevono l'Assegno Unico e non hanno avuto variazioni", note: "L'INPS indica due giorni: la data esatta sul conto dipende da banca o Poste.", src: [SRC.dic, SRC.auuMsg, SRC.auuNews], cta: ISEE27 },
+  { date: "Mercoledì 16 dicembre", what: "Carta Dedicata a te: ultimo giorno per il primo utilizzo", who: "Chi ha ricevuto la carta nel 2026 (500 €)", note: "Non è un pagamento: se non usi la carta entro questa data, perdi la quota 2026. Si usa solo per alimentari di prima necessità (no alcolici) nei negozi aderenti; se non l'hai ritirata, vai all'ufficio postale con la lettera del Comune, documento e codice fiscale.", src: [SRC.dic, SRC.carta] },
+  { date: "Mercoledì 23 dicembre", what: "ADI: ricariche mensili sulla carta di inclusione", who: "Chi già riceve l'ADI e ha ancora i requisiti", note: "La ricarica è anticipata al 23 per arrivare prima delle feste (INPS, notizia del 3 dicembre 2026).", src: [SRC.dic, SRC.adiMsg, SRC.adiNews], cta: ISEE27 },
+  { date: "Ultima settimana di dicembre", what: "Assegno Unico: nuove domande, variazioni e conguagli", who: "Chi ha fatto domanda a novembre 2026, chi ha cambiato nucleo familiare o ISEE, chi ha un conguaglio a credito o a debito", note: "Regola INPS: la prima rata arriva di norma nell'ultima settimana del mese dopo la domanda. Non è indicato un giorno preciso.", src: [SRC.dic, SRC.auuMsg] },
   { date: "Dicembre 2026 (giorno non indicato)", what: "Nuovo bonus mamme 2026: pagamento in un'unica soluzione", who: "Lavoratrici con due figli (il più piccolo sotto i 10 anni) o con tre o più figli (il più piccolo sotto i 18) che hanno fatto domanda", note: "Pagamento a dicembre solo se la domanda è già stata lavorata; altrimenti da gennaio 2027. Domanda entro il 31 dicembre 2026 (31 gennaio 2027 se i requisiti maturano a dicembre, messaggio INPS 3343/2026). L'INPS non ha indicato il giorno.", src: [SRC.mamme, SRC.mammeCs] },
   { date: "Ogni mese (giorno non fissato)", what: "Supporto per la Formazione e il Lavoro (SFL): 500 € al mese con bonifico", who: "Chi partecipa ai corsi o alle attività del percorso", note: "L'INPS non indica un giorno fisso: il pagamento dipende dalla partecipazione effettiva.", src: [SRC.sfl] },
 ];
@@ -217,7 +218,7 @@ const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPa
       <h2 class="c55">Fonti ufficiali</h2>
       <p class="c4"><b>Aggiornato il {AGGIORNATO}.</b> Le date sono quelle pubblicate dall'INPS. Possono cambiare: se l'INPS le modifica, aggiorniamo questa pagina. Le testate giornalistiche le usiamo solo come riscontro.</p>
       <ul class="c4" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
-        {[SRC.pensNov, SRC.pensCs, SRC.impAgg, SRC.pereq, SRC.auuNews, SRC.auuMsg, SRC.adiNews, SRC.adiMsg, SRC.sfl, SRC.mamme, SRC.mammeCs, SRC.carta, SRC.stato, SRC.fascicolo].map((s) => <li><a href={s.href} target="_blank" rel="noopener">{s.label}</a></li>)}
+        {[SRC.pensNov, SRC.pensCs, SRC.impAgg, SRC.pereq, SRC.auuNews, SRC.auuMsg, SRC.adiNews, SRC.adiMsg, SRC.sfl, SRC.mamme, SRC.mammeCs, SRC.carta, SRC.dic, SRC.stato, SRC.fascicolo].map((s) => <li><a href={s.href} target="_blank" rel="noopener">{s.label}</a></li>)}
       </ul>
       <p class="c4">Hai un dubbio sul tuo caso? <a href={BOOKING.arcanisGroup} style="font-weight:700">Prenota un appuntamento</a> o <a href={CONTACT.whatsapp.link} target="_blank" rel="noopener" style="font-weight:700">scrivici su WhatsApp</a>. Centro Pratiche Flaiano, CAF UNSIC e Patronato ENASC, Via Filoteo Alberini 25 int. 10, Roma Vigne Nuove.</p>
     </section>
