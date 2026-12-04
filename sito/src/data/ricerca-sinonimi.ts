@@ -63,6 +63,10 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   ...gruppo(["calcolo assegno di inclusione", "calcolo adi", "calcolatore adi", "simulatore adi", "quanto spetta adi", "importo adi", "importo assegno di inclusione"], ["Calcolo Assegno di inclusione: quanto spetta", "/calcolo-assegno-inclusione", "calcolatore"]),
   ...gruppo(
+    ["buoni servizio", "buono servizio", "non autosufficienza", "non autosufficiente", "buoni non autosufficienza", "familylazio", "family lazio", "bonus badante lazio", "contributo badante regione", "700 euro badante", "buoni servizio regione lazio"],
+    ["Buoni servizio non autosufficienza Lazio 2027", "/blog/buoni-servizio-non-autosufficienza-lazio-2027-domanda", "guida"],
+  ),
+  ...gruppo(
     ["carta acquisti", "carta 80 euro", "80 euro", "social card", "socialcard", "carta sociale", "carta acquisto", "carta 40 euro"],
     ["Carta Acquisti: 80 euro ogni due mesi", "/blog/carta-acquisti-2026-80-euro-differenza-carta-dedicata-a-te", "guida"],
   ),

@@ -3,7 +3,7 @@ title: "Carta Dedicata a te 2026-2027: 500 euro, primo acquisto entro il 16 dice
 seo_title: "Carta Dedicata a te 2026: 500 €, primo acquisto entro 16/12"
 slug: "carta-dedicata-a-te-2026-2027-scadenza-16-dicembre"
 date: 2026-11-09
-last_updated: 2026-11-26
+last_updated: 2026-12-04
 category: "bonus-fiscali"
 tags: ["bonus", "famiglie", "isee", "inps", "scadenza"]
 meta_description: "Carta Dedicata a te 2026-2027: 500 euro per la spesa con ISEE fino a 15.000 €. Primo acquisto entro il 16 dicembre o perdi la quota. Chi la riceve a Roma."
@@ -12,6 +12,7 @@ sources:
   - "Decreto interministeriale 24 giugno 2026 (Gazzetta Ufficiale n. 178 del 3 agosto 2026) - criteri, beneficiari e modalità della Carta Dedicata a te 2026-2027"
   - "INPS, Messaggio n. 2906 del 22 settembre 2026 - modalità operative per il 2026-2027"
   - "INPS, notizia del 24 settembre 2026: Carta Dedicata a te, modalità operative per il 2026-2027 - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.09.carta-dedicata-a-te-modalit-operative-per-il-2026-2027.html"
+  - "INPS, notizia del 3 dicembre 2026: date e scadenze per ADI, AUU e Carta Dedicata a te a dicembre 2026 (16 dicembre termine per il primo acquisto; ritiro alla posta con comunicazione del Comune, documento e codice fiscale) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html"
   - "ANSA, 23 settembre 2026: in arrivo 1.177.597 carte Dedicata a te"
   - "Poste Italiane, pagina Carta Dedicata a te (consultata il 20 novembre 2026) - https://www.poste.it/carta-dedicata-a-te"
   - "Legge 30 dicembre 2025, n. 199 (legge di bilancio 2026)"
@@ -24,7 +25,7 @@ image_alt: "Carta Dedicata a te 2026-2027: primo acquisto entro il 16 dicembre"
 
 # Carta Dedicata a te 2026-2027: 500 euro, primo acquisto entro il 16 dicembre
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 4 dicembre 2026**
 
 La **Carta Dedicata a te** è tornata: è una carta prepagata di Poste Italiane con **500 euro per la spesa alimentare**, per le famiglie con **ISEE fino a 15.000 euro**. Vale per **due anni**: 500 euro nel 2026 e altri 500 euro nel 2027.
 
@@ -63,7 +64,7 @@ Le carte sono limitate: per il 2026-2027 ne sono state assegnate **1.177.597** i
 Non devi fare domanda. Il **Comune di residenza** (a Roma, Roma Capitale) ha preparato le liste con i dati dell'INPS entro il 13 ottobre 2026 e le ha inviate a Poste Italiane. È il Comune che **avvisa i beneficiari** e pubblica le liste, nel rispetto della privacy.
 
 - Se avevi già la carta negli anni passati e sei di nuovo in lista, **la ricarica arriva sulla stessa carta**.
-- Se è la prima volta, la ritiri all'**ufficio postale** indicato nella comunicazione del Comune.
+- Se è la prima volta, la ritiri all'**ufficio postale** indicato nella comunicazione del Comune: porta la **comunicazione del Comune**, un **documento d'identità** e il **codice fiscale** (INPS, notizia del 3 dicembre 2026).
 
 ## Carta Dedicata a te: quando fare il primo acquisto?
 
@@ -75,7 +76,7 @@ Il primo acquisto con la Carta Dedicata a te 2026 va fatto **entro il 16 dicembr
 | **Entro il 16 dicembre 2026** | Devi fare **il primo acquisto**, anche piccolo |
 | **Da aprile 2027** | Arriva la ricarica del 2027 |
 
-> **Attenzione:** se non usi la carta entro il **16 dicembre 2026** perdi i 500 euro del 2026. Resti però nella lista per la quota del 2027.
+> **Attenzione:** se non usi la carta entro **mercoledì 16 dicembre 2026** perdi i 500 euro del 2026 (lo ha ricordato l'INPS il 3 dicembre 2026). Resti però nella lista per la quota del 2027.
 
 ## Cosa si può comprare con la Carta Dedicata a te 2026? Anche i farmaci?
 

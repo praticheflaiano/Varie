@@ -3,12 +3,13 @@ title: "Assumere una colf o una badante nel 2026: passi, documenti, contratto e 
 seo_title: "Assumere colf o badante 2026: passi, documenti e INPS"
 slug: "assumere-colf-badante-roma-2026-come-fare"
 date: 2026-11-26
-last_updated: 2026-11-26
+last_updated: 2026-12-04
 category: "lavoro-domestico"
 tags: ["colf", "badanti", "assunzione", "lavoro-domestico", "inps", "contratto", "famiglie"]
 meta_description: "Come assumere una colf, una badante o una baby sitter nel 2026: livello, contratto scritto, prova, comunicazione INPS entro il giorno prima. Aiuto a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
+  - "INPS, notizia del 3 dicembre 2026: Libretto famiglia e prestazioni occasionali, indicazioni operative (ricariche di dicembre con pagoPA) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html"
   - "INPS, scheda Formalizzare l'assunzione di un lavoratore domestico (aggiornata l'8 luglio 2025) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.formalizzare-l-assunzione-di-un-lavoratore-domestico.html"
   - "CCNL sulla disciplina del rapporto di lavoro domestico del 28 ottobre 2025 (in vigore dal 1° novembre 2025), artt. 6, 7, 9, 12, 14 - https://associazionedomina.it/ccnl-lavoro-domestico/"
   - "Ministero del Lavoro, accordo sui minimi retributivi del lavoro domestico 2026 (11 febbraio 2026) e tabella - https://www.lavoro.gov.it/notizie/pagine/lavoro-domestico-accordo-sui-minimi-retributivi-2026"
@@ -22,7 +23,7 @@ image_alt: "Assumere una colf o una badante nel 2026: passi e documenti"
 
 # Assumere una colf o una badante nel 2026: passi, documenti, contratto e INPS
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 4 dicembre 2026**
 
 Hai trovato la persona giusta per la casa o per un genitore anziano e vuoi metterla in regola. Ecco i passi, nell'ordine giusto: scegliere il livello, scrivere il contratto e comunicare l'assunzione all'INPS **prima** che inizi il lavoro.
 
@@ -123,6 +124,8 @@ La prova va scritta nel contratto ed è pagata. Durante la prova ciascuno può c
 ## E per pochi lavori occasionali?
 
 Per piccoli lavori domestici, assistenza occasionale a bambini o anziani e ripetizioni, una persona fisica può usare il **Libretto Famiglia** dell'INPS invece dell'assunzione. Ci sono limiti: 10 € a ora di lavoro, non più di 2.500 € l'anno con lo stesso lavoratore, 5.000 € l'anno per ogni lavoratore e 10.000 € l'anno per ogni famiglia. Per un aiuto stabile in casa serve l'assunzione.
+
+**A dicembre ricarica il Libretto Famiglia con pagoPA, non con l'F24.** L'INPS avverte che i versamenti fatti con F24 a dicembre 2026 potrebbero arrivare in ritardo sul portafoglio elettronico: senza soldi sul portafoglio non puoi comunicare le prestazioni di dicembre e dei primi giorni di gennaio 2027 (INPS, notizia del 3 dicembre 2026).
 
 ## Perché rivolgersi al Centro Pratiche Flaiano
 
