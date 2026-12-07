@@ -2,6 +2,8 @@
 /**
  * Calcolatore del costo di colf, badanti e baby sitter 2026 (25/11/2026).
  * Dati e regole in src/lib/costo-colf.ts (con le fonti). Gli esempi della pagina sono calcolati con la stessa funzione.
+ * 07/12/2026: sezioni festività e ferie (domande di Search Console "festività badanti conviventi 2026",
+ *   "ferie badante convivente 54 ore 2026"): CCNL 28/10/2025 artt. 16 e 17, legge 151/2025 (4 ottobre festivo dal 2026).
  */
 import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
 import { calcola, eur, LIVELLI, MENSILE_CONVIVENTI, MENSILE_CONVIVENTI_30, ORARIA, VITTO_ALLOGGIO_GIORNO, IND_BABYSITTER, IND_PIU_ASSISTITI, INDENNITA_FUNZIONE, AGGIORNATO, DEDUZIONE_MAX } from "~/lib/costo-colf";
@@ -20,6 +22,10 @@ const faqs = [
   { q: "Quanto costano i contributi INPS di una colf o badante?", a: "Dipende dalla paga oraria effettiva e dalle ore: nel 2026 da 1,70 a 2,34 € l'ora fino a 24 ore a settimana, 1,24 € l'ora sopra le 24 ore (contratti a tempo indeterminato). Una parte, da 0,31 a 0,59 € l'ora, è a carico della lavoratrice e si trattiene dallo stipendio." },
   { q: "Vitto e alloggio fanno parte dello stipendio?", a: `Per chi vive in casa vitto e alloggio si danno in natura e non si pagano in denaro, ma il loro valore convenzionale (${eur(VITTO_ALLOGGIO_GIORNO)} al giorno nel 2026) conta per tredicesima, TFR e contributi. Se non li dai, li paghi come indennità.` },
   { q: "Cosa si può scaricare nel 730?", a: `I contributi INPS a carico tuo si deducono dal reddito fino a ${eur(DEDUZIONE_MAX)} l'anno. Per la badante di una persona non autosufficiente c'è anche la detrazione del 19% su massimo 2.100 € di spesa, se il tuo reddito è sotto i 40.000 €.` },
+  { q: "Quali sono le festività di colf e badanti nel 2026?", a: "Sono 13: 1° e 6 gennaio, lunedì di Pasqua (6 aprile), 25 aprile, 1° maggio, 2 giugno, 15 agosto, 4 ottobre, 1° novembre, 8, 25 e 26 dicembre e il Santo Patrono (a Roma il 29 giugno). Si pagano anche se la lavoratrice non lavora; per chi lavora a ore, 1/6 dell'orario settimanale." },
+  { q: "Se la badante convivente lavora a Natale quanto prende?", a: "Oltre alla paga normale del giorno, le ore lavorate nel festivo si pagano con la maggiorazione del 60%. Vale per tutte le festività del contratto." },
+  { q: "Festività che cade di domenica: cosa spetta alla badante?", a: "Un giorno di riposo in un'altra data oppure 1/26 dello stipendio mensile in più. Nel 2026 cadono di domenica il 4 ottobre e il 1° novembre." },
+  { q: "Quanti giorni di ferie ha una badante convivente a 54 ore?", a: "26 giorni lavorativi l'anno, come tutte le lavoratrici domestiche, qualunque sia l'orario. Si contano su una settimana di sei giorni, dal lunedì al sabato, e sono pagati con lo stipendio normale." },
   { q: "I valori cambiano nel 2027?", a: "Sì. Il contratto nazionale prevede un aumento dal 1° gennaio 2027 più l'adeguamento ISTAT, e l'INPS aggiorna i contributi ogni anno. Le nuove tabelle escono di solito tra gennaio e febbraio: aggiorneremo il calcolatore appena pubblicate." },
 ];
 const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo costo colf e badante 2026", url: "https://praticheflaiano.it/calcolo-costo-colf-badante", applicationCategory: "FinanceApplication", operatingSystem: "Web", isAccessibleForFree: true, inLanguage: "it", offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" } });
@@ -31,22 +37,23 @@ const num = (n: number) => n.toFixed(2).replace(".", ",");
 ---
 
 <ToolGuideLayout
-  title="Calcolo costo colf e badante 2026: stipendio e contributi"
-  description="Quanto costa una colf, una badante o una baby sitter nel 2026: stipendio minimo, tredicesima, contributi INPS e TFR. Calcolatore gratuito del CAF di Roma."
+  title="Calcolo costo colf e badante 2026: contributi e festività"
+  description="Quanto costa una colf o una badante nel 2026: stipendio minimo, contributi INPS, TFR, festività e ferie. Calcolatore gratuito del CAF di Roma."
   path="/calcolo-costo-colf-badante"
   h1="Quanto costa una colf o una badante nel 2026: il calcolatore"
   kicker="Calcolatore gratuito · valori 2026"
   crumbs={[{ name: "Colf e badanti", href: "/colf-badanti" }, { name: "Calcolo costo", href: "/calcolo-costo-colf-badante" }]}
   category="lavoro-domestico"
   prenota={{ t: "Prenota: assunzione e buste paga le facciamo noi", s: "Servizio colf e badanti a Roma Vigne Nuove o in videochiamata" }}
-  updated="2026-11-25"
+  updated="2026-12-07"
   published="2026-11-25"
   image="/og/calcolo-costo-colf-badante.jpg"
   imageAlt="Calcolo del costo di colf e badanti 2026"
   related={["assumere-colf-badante-roma-2026-come-fare", "badante-convivente-2026-orari-riposi-ferie-vitto-alloggio", "colf-badanti-roma-contributi-inps-2026-scadenze"]}
   sources={[
     { t: "Ministero del Lavoro, accordo sui minimi retributivi 2026 del lavoro domestico e tabella", url: "https://www.lavoro.gov.it/notizie/pagine/lavoro-domestico-accordo-sui-minimi-retributivi-2026" },
-    { t: "CCNL lavoro domestico del 28 ottobre 2025 (artt. 9, 14, 34, 36, 37, 39, 41, 54)", url: "https://associazionedomina.it/ccnl-lavoro-domestico/" },
+    { t: "CCNL lavoro domestico del 28 ottobre 2025 (artt. 9, 14, 16 festività, 17 ferie, 34, 36, 37, 39, 41, 54)", url: "https://associazionedomina.it/ccnl-lavoro-domestico/" },
+    { t: "Legge 8 ottobre 2025, n. 151: il 4 ottobre è festa nazionale dal 2026 (GU n. 236 del 10/10/2025)", url: "https://www.normattiva.it/eli/id/2025/10/10/25G00153/ORIGINAL" },
     { t: "INPS, circolare n. 9 del 3 febbraio 2026 (contributi 2026)", url: "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.02.circolare-numero-9-del-03-02-2026_15154.html" },
     { t: "INPS, contributi e agevolazioni fiscali per chi assume un lavoratore domestico", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.49828.contributi-e-agevolazioni-fiscali-per-chi-assume-un-lavoratore-domestico.html" },
   ]}
@@ -61,6 +68,7 @@ const num = (n: number) => n.toFixed(2).replace(".", ",");
       <li>Colf a ore, 10 ore a settimana: circa <strong>{eur(esempi[2].r.costoMese)} al mese</strong>.</li>
       <li>Nel costo: stipendio, tredicesima, contributi INPS e Cassa Colf, TFR.</li>
       <li>I contributi a tuo carico si deducono nel 730 fino a <strong>{eur(DEDUZIONE_MAX)}</strong> l'anno.</li>
+      <li>Festività 2026: <strong>13 giorni</strong> pagati anche senza lavorare; se si lavora, ore pagate in più del <strong>60%</strong>. Ferie: <strong>26 giorni lavorativi</strong> l'anno.</li>
     </ul>
   </blockquote>
 
@@ -158,6 +166,46 @@ const num = (n: number) => n.toFixed(2).replace(".", ",");
       </tbody>
     </table></div>
     <p style="font-size:15px;color:#3F3F5A">Importi con la quota CUAF, per i contratti a tempo indeterminato. Per quelli a termine c'è un contributo in più (1,82, 2,05, 2,50 e 1,32 € l'ora), salvo sostituzione di una lavoratrice assente. Le scadenze sono ogni tre mesi: leggi la <a href="/blog/colf-badanti-roma-contributi-inps-2026-scadenze" style={A}>guida ai contributi e alle scadenze 2026</a>.</p>
+
+    <h2>Festività di badanti e colf nel 2026: quali sono e come si pagano?</h2>
+    <p>Nel 2026 le festività sono <b>13</b> e si pagano <b>anche se la lavoratrice non lavora</b>; se lavora, le ore si pagano in più con il <b>60%</b> (contratto nazionale, art. 16).</p>
+    <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Tabella: Festività 2026 di colf e badanti"><table style="width:100%;border-collapse:collapse;font-size:16px;display:table">
+      <thead><tr><th style={TH}>Festività</th><th style={TH}>Giorno nel 2026</th></tr></thead>
+      <tbody>
+        <tr><td style={TD}>Capodanno, 1° gennaio</td><td style={TD}>giovedì</td></tr>
+        <tr><td style={TD}>Epifania, 6 gennaio</td><td style={TD}>martedì</td></tr>
+        <tr><td style={TD}>Lunedì di Pasqua, 6 aprile</td><td style={TD}>lunedì</td></tr>
+        <tr><td style={TD}>Liberazione, 25 aprile</td><td style={TD}>sabato</td></tr>
+        <tr><td style={TD}>Festa del lavoro, 1° maggio</td><td style={TD}>venerdì</td></tr>
+        <tr><td style={TD}>Festa della Repubblica, 2 giugno</td><td style={TD}>martedì</td></tr>
+        <tr><td style={TD}>Santo Patrono: a Roma Santi Pietro e Paolo, 29 giugno</td><td style={TD}>lunedì</td></tr>
+        <tr><td style={TD}>Ferragosto, 15 agosto</td><td style={TD}>sabato</td></tr>
+        <tr><td style={TD}>San Francesco, 4 ottobre (festivo dal 2026)</td><td style={TD}><b>domenica</b></td></tr>
+        <tr><td style={TD}>Ognissanti, 1° novembre</td><td style={TD}><b>domenica</b></td></tr>
+        <tr><td style={TD}>Immacolata, 8 dicembre</td><td style={TD}>martedì</td></tr>
+        <tr><td style={TD}>Natale, 25 dicembre</td><td style={TD}>venerdì</td></tr>
+        <tr><td style={TD}>Santo Stefano, 26 dicembre</td><td style={TD}>sabato</td></tr>
+      </tbody>
+    </table></div>
+    <p style="font-size:15px;color:#3F3F5A">Il 4 ottobre è tornato festivo dal 2026 con la legge 151/2025 ed è già nell'elenco del contratto. Il Santo Patrono cambia da Comune a Comune: a Roma è il 29 giugno.</p>
+
+    <h3>Festività della badante convivente: e se cade di domenica?</h3>
+    <p>Ha diritto a <b>un giorno di riposo</b> in un'altra data oppure a <b>1/26 dello stipendio mensile</b> in più: nel 2026 succede il <b>4 ottobre</b> e il <b>1° novembre</b>.</p>
+    <p>Negli altri festivi la badante convivente riposa e prende lo stipendio normale. Se lavora, per esempio a Natale, oltre alla paga del giorno le ore lavorate si pagano con il 60% in più.</p>
+
+    <h3>Festività della colf a ore: come si pagano?</h3>
+    <p>Per ogni festività si paga <b>1/6 dell'orario settimanale</b>, anche se quel giorno la colf non doveva lavorare.</p>
+    <p>Esempio: colf di livello B con 12 ore a settimana e paga minima 2026 di {eur(ORARIA.B)} l'ora. 12 ÷ 6 = 2 ore, quindi <b>{eur(2 * ORARIA.B)}</b> per ogni festività, anche quella che cade in un giorno libero.</p>
+
+    <h2>Ferie della badante convivente a 54 ore: quante sono nel 2026?</h2>
+    <p><b>26 giorni lavorativi</b> l'anno, qualunque sia l'orario: si contano su una settimana di sei giorni, dal lunedì al sabato, e sono pagati con lo stipendio normale (contratto nazionale, art. 17).</p>
+    <ul style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px">
+      <li><b>Quando</b>: di norma tra giugno e settembre, salvo accordi diversi, in non più di <b>due periodi</b>. Almeno due settimane nell'anno, le altre entro i 18 mesi successivi.</li>
+      <li><b>Vitto e alloggio</b>: se in ferie la badante non vive in casa, le spetta anche il loro valore in denaro ({eur(VITTO_ALLOGGIO_GIORNO)} al giorno nel 2026).</li>
+      <li><b>Non si pagano al posto di farle</b>: quattro settimane di ferie sono un diritto a cui non si può rinunciare.</li>
+      <li>Chi è pagata <b>a ore</b> prende, per ogni giorno di ferie, 1/6 delle ore settimanali.</li>
+    </ul>
+    <p>Orari, riposi e straordinari nella guida alla <a href="/blog/badante-convivente-2026-orari-riposi-ferie-vitto-alloggio" style={A}>badante convivente 2026</a>; malattia, tredicesima e TFR in quella su <a href="/blog/ferie-tredicesima-malattia-tfr-colf-badanti-2026" style={A}>ferie, tredicesima, malattia e TFR</a>.</p>
 
 
     <h2>Vuoi un preventivo per gestire tutto?</h2>

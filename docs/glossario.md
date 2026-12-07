@@ -8,6 +8,7 @@ Una parola nuova si aggiunge qui nello stesso commit in cui si comincia a usarla
 - **AltriCalcolatori**: riquadro in fondo a ogni calcolatore, costruito dai dati di `sito/src/data/calcolatori.ts`.
 - **ArticleLayout / ToolGuideLayout / NaspiGuideLayout**: layout in `sito/src/layouts/` di articoli del blog, pagine calcolatore impaginate come articoli, guide `/naspi/*`. Aggiungono da soli Avvertenze, "Vuoi che ce ne occupiamo noi?", correlati e `PageAside`.
 - **Avvertenze (Disclaimer)**: riquadro `sito/src/components/blog/Disclaimer.astro` con il testo `DISCLAIMER` di `sito/src/consts.ts`; lo mette il layout, negli articoli nuovi non si scrive.
+- **Clarity**: Microsoft Clarity, progetto "Portale praticheflaiano.it" (ID `zpdr6tzywk`, dal 7/12/2026): mappe dei clic, scorrimento e registrazioni, SOLO dopo "Accetta" nel banner; calcolatori (`astro-island`, `.ps-tool`) e moduli mascherati, mai `/riservata`. Tag `tipo_pagina`, `categoria`, `arrivo`; eventi di contatto, `ricerca`, `uso_calcolatore` (codice in `sito/src/components/layout/Analytics.astro`).
 - **CAF UNSIC / Patronato ENASC**: le due sigle sotto cui lavora l'ufficio (pratiche fiscali / pratiche previdenziali e di lavoro).
 - **`.cl`**: classe di `sito/src/styles/calcolatori-larghi.css` per i sei calcolatori con impaginazione propria su schermi larghi.
 - **conoscenza (livelli)**: livello 1 `CLAUDE.md` (sempre caricato); livello 2 regole `.claude/rules/*.md` (si caricano da sole con `paths:`); livello 3 skill `.claude/skills/<nome>/SKILL.md` (su richiesta); indici generati (`docs/inventario-sito.md`, `docs/mappa-codice.md`).
@@ -36,6 +37,7 @@ Una parola nuova si aggiunge qui nello stesso commit in cui si comincia a usarla
 - **`.nz`**: contenitore obbligatorio degli strumenti React NASpI (colori in fondo a `sito/src/styles/global.css`).
 - **Pagefind**: motore della ricerca interna `/cerca`; l'indice nasce dopo la build (`pagefind --site dist`).
 - **PageAside**: colonna laterale fissa da 1200 px (indice, Prenota, Calcolatori) in articoli, calcolatori e guide NASpI; ha `data-pagefind-ignore`.
+- **pagine virtuali (`/_contatto/`, `/_lettura/`, `/_clic/`, `/_evento/`)**: conteggi senza cookie in Vercel Web Analytics, letti con `aggregate_pageviews` e filtro `startswith(requestPath, '/_…/')`; nei totali delle pagine viste vanno tolte. `/_lettura/s<0-100>-t<fascia><pagina>` (scorrimento e tempo) e `/_clic/<tipo><pagina>` sono a campione (1 pagina su 4: moltiplicare per 4), dal 7/12/2026.
 - **`pdf-btn`**: classe di `sito/public/landing.css` per i pulsanti grandi dentro i frammenti HTML.
 - **`.pl` / `.pl-main` / `.pl-head`**: classi delle pagine elenco su schermi larghi (oggi `/faq`, `/prezzi`, `/stima-pensione`), sezione "SCHERMI LARGHI" di `global.css`.
 - **praticheflaiano-sito**: altro progetto Vercel: anteprime delle PR e funzioni server (stima pensione, report persona) su `praticheflaiano-sito.vercel.app`. Non è la produzione.

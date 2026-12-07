@@ -3,10 +3,10 @@ title: "ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servo
 slug: "isee-2027-documenti-quando-rinnovare-roma"
 seo_title: "ISEE 2027: a che anno si riferisce, quando farlo e documenti"
 date: 2026-11-08
-last_updated: 2026-11-28
+last_updated: 2026-12-07
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "assegno-unico", "guida"]
-meta_description: "ISEE 2027: redditi 2025, saldi e giacenza media 2025. Si fa dal 1° gennaio 2027, entro febbraio per l'Assegno Unico pieno. ISEE gratis a Roma."
+meta_description: "ISEE 2027 si riferisce al 2025: redditi 2025 e patrimonio al 31/12/2025. Si fa dal 1° gennaio 2027, entro febbraio per l'Assegno Unico. Gratis a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "DPCM 5 dicembre 2013, n. 159 (regolamento ISEE), come modificato dal DPCM 14 gennaio 2025, n. 13 (in vigore dal 5 marzo 2025) - INPS, notizia del 2 aprile 2025 (validità della DSU fino al 31 dicembre dell'anno di presentazione; esclusione di titoli di Stato e risparmio postale fino a 50.000 euro): https://www.inps.it/content/inps-site/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.04.isee-e-dsu-nuove-regole-dal-3-aprile-2025.html"
@@ -16,7 +16,9 @@ sources:
   - "INPS, Messaggio n. 102 del 12 gennaio 2026 e notizia del 13 gennaio 2026 (prestazioni interessate, franchigia casa 91.500 / 120.000 euro, +2.500 euro per figlio dal secondo): https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.01.nuovi-criteri-isee-per-l-inclusione-sociale-aggiornamento-procedure.html"
   - "Decreto Ministero del lavoro n. 3 del 2 marzo 2026 (nuovo modello DSU) e INPS, Messaggio n. 799 del 6 marzo 2026: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15192/Allegati/16613_Messaggio-numero-799-del-06-03-2026.pdf"
   - "INPS, Circolare n. 7 del 30 gennaio 2026 (Assegno unico: domanda valida anche negli anni successivi; senza ISEE importo minimo da marzo; DSU entro il 30 giugno con arretrati; regola 2026, istruzioni 2027 in corso di definizione): https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15152/Allegati/16548_Circolare-numero-7-del-30-01-2026.pdf"
-  - "Disegno di legge di bilancio 2027, A.C. 3174, presentato alla Camera il 30 ottobre 2026 e in esame in Parlamento al 26 novembre 2026 - https://www.camera.it/leg19/126?idDocumento=3174"
+  - "Disegno di legge di bilancio 2027, A.C. 3174, presentato alla Camera il 30 ottobre 2026 - https://www.camera.it/leg19/126?idDocumento=3174"
+  - "Camera dei deputati, dossier del 2 dicembre 2026 sull'A.C. 3174-bis (legge di bilancio 2027 in corso di esame in Commissione) - https://temi.camera.it/leg19/dossier/OCD18-23992/legge-bilancio-2027-emendamento-del-governo-85-0100.html"
+  - "INPS, Circolare n. 29 del 27 marzo 2026 (bonus asilo nido: 1.500 euro con ISEE oltre 40.000 euro o senza ISEE) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf"
   - "Legge 30 dicembre 2023, n. 213, art. 1, commi 183-185 (esclusione titoli di Stato e risparmio postale fino a 50.000 euro), attuata dal DPCM n. 13/2025; INPS, Circolare n. 73 del 3 aprile 2025 e Messaggio n. 1895 del 16 giugno 2025"
 status: published
 type: guida
@@ -26,27 +28,24 @@ image_alt: "ISEE 2027 a Roma: documenti e scadenze"
 
 # ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma
 
-**Ultimo aggiornamento: 28 novembre 2026**
+**Ultimo aggiornamento: 7 dicembre 2026**
 
-L'**ISEE 2026 scade il 31 dicembre 2026**. Dal 1° gennaio 2027 serve una nuova DSU (Dichiarazione Sostitutiva Unica, il modulo da cui l'INPS calcola l'ISEE) per continuare a ricevere Assegno Unico, bonus nido, Assegno di inclusione, sconti sulle tariffe e le altre prestazioni legate al reddito.
+L'**ISEE 2026 scade il 31 dicembre 2026**: dal 1° gennaio 2027 serve una nuova DSU (Dichiarazione Sostitutiva Unica, il modulo da cui l'INPS calcola l'ISEE) per Assegno Unico, bonus nido, Assegno di inclusione e sconti sulle tariffe. Qui trovi a che anno si riferisce, quando farlo e i documenti per le famiglie di **Roma**.
 
-In questa guida trovi **quando fare l'ISEE 2027**, **a che anno si riferiscono redditi e patrimoni**, i **documenti** da preparare e cosa cambia per le famiglie di **Roma**.
+**ISEE 2027: a che anno si riferisce?** Al **2025**: redditi del 2025 e patrimonio al 31 dicembre 2025. Si presenta **dal 1° gennaio 2027** e vale fino al 31 dicembre 2027 ([INPS, Portale unico ISEE](https://www.inps.it/content/inps-site/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.Portale-unico-ISEE.html)).
 
-**ISEE 2027: a che anno si riferisce e quando farlo?** Si riferisce al **2025**: redditi 2025 e patrimonio al 31 dicembre 2025. Si fa **dal 1° gennaio 2027**, perché l'ISEE 2026 scade il 31 dicembre 2026 (INPS, Portale unico ISEE).
+## In breve
 
-## In breve: ISEE 2027 in 5 risposte
+| | |
+|---|---|
+| **A che anno si riferisce** | Al **2025**: redditi 2025, saldi e **giacenza media 2025**, case e mutuo al 31/12/2025 |
+| **Quando si fa** | **Dal 1° gennaio 2027**. Non c'è rinnovo automatico |
+| **Fino a quando vale** | Fino al **31 dicembre 2027**, in qualunque mese lo fai |
+| **Entro quando per l'Assegno Unico** | Meglio **entro febbraio**: con la regola del 2026, da marzo senza ISEE valido l'importo scende al minimo ([guida all'Assegno unico 2027](/blog/assegno-unico-2027-rinnovo-isee-scadenze)) |
+| **Documenti** | Documenti del nucleo, **730 e CU 2026**, saldi e giacenze 2025, dati di case, mutuo e affitto |
+| **Quanto costa da noi** | **Gratis**, in ufficio a Vigne Nuove ([pagina ISEE](/isee)) |
 
-> **Quando si fa l'ISEE 2027?** L'ISEE 2026 vale fino al 31 dicembre 2026. La nuova DSU si presenta **dal 1° gennaio 2027**. Non c'è rinnovo automatico.
->
-> **A che anno si riferiscono i redditi?** Al **secondo anno precedente**: per l'ISEE 2027 sono i **redditi 2025**.
->
-> **Giacenza media e saldi di quale anno?** Del **2025**: servono la **giacenza media 2025** e il **saldo al 31 dicembre 2025** di ogni conto, libretto e carta con IBAN. Anche case e mutuo si guardano al 31 dicembre 2025.
->
-> **Entro quando rinnovarlo per l'Assegno Unico?** Gennaio e febbraio sono pagati con l'ISEE precedente. Da marzo, senza ISEE valido, l'importo è il minimo. Con la regola applicata nel 2026 (circolare INPS n. 7/2026), se presenti la DSU **entro il 30 giugno** l'INPS ricalcola da marzo e paga gli arretrati. Le istruzioni INPS per il 2027 sono **in corso di definizione**. Per non restare al minimo nemmeno per qualche mese, conviene presentarla **entro febbraio**. Dettagli nella [guida all'Assegno unico 2027](/blog/assegno-unico-2027-rinnovo-isee-scadenze).
->
-> **Quali documenti servono?** Documenti d'identità e codici fiscali del nucleo, **730 o Redditi 2026 e CU 2026** (redditi 2025), **saldi e giacenza media 2025** di conti e carte con IBAN, valori di titoli e polizze al 31/12/2025, dati degli immobili e del mutuo, contratto di affitto. Elenco completo più sotto, o su [cosa portare](/cosa-portare).
-
-> [Prenota l'ISEE 2027 gratis](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G): scegli adesso il giorno, a gennaio gli uffici si riempiono.
+> [Prenota l'ISEE 2027 gratis](/prenota): in ufficio a Roma Vigne Nuove, scegli tu il giorno.
 
 ## A che anno si riferisce l'ISEE 2027?
 
@@ -74,9 +73,9 @@ La giacenza media è la media dei soldi presenti sul conto durante l'anno: la in
 
 Una sola eccezione da ricordare: **titoli di Stato, buoni e libretti postali** sono esclusi dal calcolo fino a **50.000 euro** per famiglia (vedi sotto). Fino a quel limite si possono non indicare o indicare ridotti; nella DSU precompilata la riduzione è automatica. Come si calcola la giacenza e dove trovarla: [giacenza media ISEE 2027](/blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla).
 
-## Quando si può fare l'ISEE 2027?
+## Quando si fa l'ISEE 2027?
 
-L'ISEE 2027 si può fare **dal 1° gennaio 2027**. Una DSU presentata a dicembre 2026 è ancora un ISEE 2026 e scade il 31 dicembre 2026.
+L'ISEE 2027 si fa **dal 1° gennaio 2027**: una DSU presentata a dicembre 2026 è ancora un ISEE 2026 e scade il 31 dicembre 2026.
 
 La DSU vale **fino al 31 dicembre dell'anno in cui la presenti** (INPS, Portale unico ISEE). Non conta quando l'hai fatta: anche un ISEE presentato a novembre 2026 scade a fine anno.
 
@@ -101,13 +100,24 @@ Non c'è una scadenza unica: l'ISEE 2027 si può fare **in qualsiasi momento del
 - **Assegno di inclusione:** chiede un ISEE valido per tutta la durata, quindi va rinnovato **a inizio gennaio** ([guida ADI 2027](/blog/assegno-di-inclusione-2027-isee-rinnovo));
 - **bonus nido:** l'INPS guarda l'ISEE valido l'ultimo giorno del mese prima di quello rimborsato, quindi conviene rinnovarlo **a gennaio**.
 
+## Quando non conviene fare l'ISEE?
+
+L'ISEE **non è obbligatorio**: serve solo se chiedi un aiuto legato al reddito. Con un ISEE alto, per alcuni aiuti prendi **lo stesso importo minimo** che spetta senza ISEE.
+
+Due esempi con le regole del 2026:
+
+- **Assegno Unico:** con un ISEE oltre **46.582,71 €** spetta l'importo minimo, lo stesso che prendi senza ISEE (circolare INPS n. 7/2026). La soglia 2027 la pubblicherà l'INPS;
+- **bonus nido:** con un ISEE oltre **40.000 €** spettano **1.500 €** l'anno, come senza ISEE (circolare INPS n. 29/2026).
+
+Prima di rinunciare, però, controlla **tutti** gli aiuti che chiedi: università, mensa, bonus bollette, ADI e molte agevolazioni guardano l'ISEE, ognuna con la sua soglia. E con un ISEE basso conviene sempre farlo subito. Se non sai cosa ti spetta, il test [quale ISEE ti serve](/quale-isee) ti aiuta a capirlo.
+
 ## Cosa cambia nell'ISEE 2027?
 
-Al 26 novembre 2026 **non ci sono nuove regole ufficiali** per l'ISEE 2027: restano quelle in vigore nel 2026, compreso il calcolo più favorevole per le famiglie con figli e la franchigia più alta per la casa a **Roma**.
+Al 7 dicembre 2026 **non ci sono nuove regole ufficiali** per l'ISEE 2027: restano quelle in vigore nel 2026, compreso il calcolo più favorevole per le famiglie con figli e la franchigia più alta per la casa a **Roma**.
 
 La **Legge di bilancio 2026** (legge 199/2025, art. 1, commi 208-209) ha introdotto un nuovo valore dell'ISEE, ma **solo per alcune prestazioni dell'INPS**: Assegno di inclusione (ADI), Supporto per la formazione e il lavoro (SFL), Assegno unico e universale, bonus asilo nido e supporto domiciliare, bonus nuovi nati (messaggio INPS n. 102/2026). Il nuovo modello di DSU è stato approvato con il decreto n. 3 del 2 marzo 2026.
 
-Le fonti ufficiali che abbiamo consultato non indicano una scadenza di queste regole. Il disegno di **legge di bilancio 2027** (A.C. 3174) è ancora all'esame del Parlamento: se cambierà qualcosa sull'ISEE aggiorneremo questa guida. Anche un eventuale **nuovo modello di DSU** per il 2027 non è stato pubblicato: oggi si usa quello approvato con il decreto n. 3 del 2 marzo 2026.
+Le fonti ufficiali che abbiamo consultato non indicano una scadenza di queste regole. Il disegno di **legge di bilancio 2027** (A.C. 3174-bis) è ancora in esame nella commissione Bilancio della Camera (dossier della Camera del 2 dicembre 2026): se cambierà qualcosa sull'ISEE aggiorneremo questa guida. Anche un eventuale **nuovo modello di DSU** per il 2027 non è stato pubblicato: oggi si usa quello approvato con il decreto n. 3 del 2 marzo 2026.
 
 ### Prima casa: per chi vive a Roma la franchigia è più alta
 
@@ -123,7 +133,7 @@ Dal 2025 i **titoli di Stato, i buoni fruttiferi postali e i libretti di risparm
 
 ## Quali documenti servono per l'ISEE 2027?
 
-Per l'ISEE 2027 servono i documenti di **tutta la famiglia**, i **redditi 2025** e i **saldi e le giacenze medie 2025** di conti e carte, più i dati di casa, mutuo e affitto.
+Per l'ISEE 2027 servono i documenti di **tutta la famiglia**, i **redditi 2025** e i **saldi e le giacenze medie 2025** di conti e carte, più i dati di casa, mutuo e affitto. Per il **rinnovo** valgono gli stessi documenti, aggiornati al 2025.
 
 - [ ] Documento d'identità e codice fiscale di tutti i componenti del nucleo
 - [ ] **730 o modello Redditi 2026** e **CU 2026** (redditi 2025)
@@ -146,19 +156,13 @@ L'ISEE 2027 si può fare **da solo** sul sito dell'INPS con la **DSU precompilat
 
 Nella precompilata molti dati di redditi e conti li inserisce l'INPS, ma vanno controllati: un dato sbagliato o mancante crea omissioni e difformità che bloccano l'importo giusto di Assegno Unico e bonus.
 
-Per il cittadino la **prima presentazione dell'ISEE dell'anno al CAF è gratuita**: il servizio lo paga l'INPS tramite la convenzione con i CAF. Al Centro Pratiche Flaiano l'ISEE è **gratis**, anche in videochiamata.
+Per il cittadino la **prima presentazione dell'ISEE dell'anno al CAF è gratuita**: il servizio lo paga l'INPS tramite la convenzione con i CAF. Al Centro Pratiche Flaiano l'ISEE è **gratis**.
 
-## Perché farlo al Centro Pratiche Flaiano
+## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
 Siamo un **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquisti Flaiano di **Vigne Nuove** (Municipio III). Seguiamo le famiglie di Tufello, Conca d'Oro, Bufalotta, Porta di Roma e di tutta Roma.
 
-Recuperiamo noi redditi e CU, controlliamo che la franchigia per la casa e le maggiorazioni per i figli siano applicate, e ti consegniamo l'attestazione pronta.
-
-## Rinnova l'ISEE senza pensieri: inviamo noi la DSU all'INPS
-
-- **Pagina ISEE:** [tutto su come lavoriamo](/isee)
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
+Rinnovi l'ISEE senza pensieri: recuperiamo noi redditi e CU, controlliamo che la franchigia per la casa e le maggiorazioni per i figli siano applicate, inviamo noi la DSU all'INPS e ti consegniamo l'attestazione pronta. Come lavoriamo e cosa portare: [ISEE gratis a Roma](/isee).
 
 ## Domande frequenti
 
@@ -177,8 +181,14 @@ No. Servono i redditi del 2025 e il patrimonio al 31 dicembre 2025. I redditi 20
 ### Ho perso il lavoro nel 2026: quale ISEE faccio nel 2027?
 Prima l'ISEE 2027 ordinario, con i redditi 2025. Se poi il reddito della famiglia è sceso di oltre il 25% o hai perso il lavoro, puoi chiedere l'**ISEE corrente** con i redditi recenti: vedi [ISEE corrente: quando conviene](/blog/isee-corrente-quando-conviene-roma).
 
+### ISEE corrente: quando si può fare?
+Quando il reddito della famiglia è cambiato molto o c'è un evento come la **perdita del lavoro**. Per aggiornare il patrimonio, invece, si può fare **dal 1° aprile** di ogni anno (INPS, Portale unico ISEE). Con i soli redditi aggiornati vale sei mesi.
+
+### Per il rinnovo dell'ISEE 2027 servono di nuovo tutti i documenti?
+Sì: ogni anno la DSU si rifà da capo, con i redditi e i saldi dell'anno nuovo (per il 2027 quelli del 2025). Molti dati, come 730 e CU, li recuperiamo noi online.
+
 ### Quanto costa l'ISEE al CAF?
-La prima presentazione dell'anno al CAF è gratuita. Da noi l'ISEE è gratis, anche in videochiamata: vedi la pagina [ISEE gratis a Roma](/isee).
+La prima presentazione dell'anno al CAF è gratuita. Da noi l'ISEE è gratis: vedi la pagina [ISEE gratis a Roma](/isee).
 
 ## Articoli correlati
 

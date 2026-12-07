@@ -1,12 +1,12 @@
 ---
 title: "Fondo Valore nuovi nati 2027: il \"salvadanaio\" INPS da 100 euro l'anno per i bambini, cosa sappiamo"
-seo_title: "Valore nuovi nati 2027: salvadanaio INPS da 100 euro"
+seo_title: "Salvadanaio nuovi nati 2027: 100 euro l'anno, cosa sappiamo"
 slug: "fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps"
 date: 2026-12-03
 last_updated: 2026-12-03
 category: "assegno-unico"
 tags: ["legge-di-bilancio-2027", "famiglie", "nuovi-nati", "inps", "bonus"]
-meta_description: "Fondo Valore nuovi nati 2027: 100 euro l'anno dallo Stato per i nati dal 2027, versamenti dei nonni con detrazione del 19%. È ancora una proposta. CAF a Roma."
+meta_description: "Salvadanaio nuovi nati 2027: 100 euro l'anno dallo Stato per i nati dal 2027, fino ai 18 anni, e detrazione del 19%. È ancora una proposta. CAF a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Disegno di legge di bilancio 2027, A.C. 3174-bis, art. 58 (Fondo \"Valore nuovi nati\") - https://www.camera.it/leg19/126?idDocumento=3174-bis"
@@ -25,7 +25,7 @@ image_alt: "Fondo Valore nuovi nati 2027: il salvadanaio INPS da 100 euro l'anno
 
 Sui social gira la notizia del "**salvadanaio INPS per i neonati**": 100 euro l'anno per ogni bambino, fino ai 18 anni. La misura esiste, si chiama **Fondo "Valore nuovi nati"** ed è nell'**articolo 58** del disegno di legge di bilancio 2027. Ma **non è ancora legge**: il Parlamento la sta ancora esaminando e può cambiare. Qui trovi cosa dice il testo, cosa manca e cosa puoi fare oggi a Roma.
 
-**Il salvadanaio INPS per i neonati c'è già?** No. Al 3 dicembre 2026 è una **proposta** della legge di bilancio 2027, ancora all'esame della Camera. Oggi non c'è nessuna domanda da fare.
+**Salvadanaio nuovi nati: i 100 euro l'anno ci sono già?** No. Al 3 dicembre 2026 è una **proposta** (art. 58 della legge di bilancio 2027), ancora all'esame della Camera. Riguarderebbe i nati **dal 1° gennaio 2027**. Oggi non c'è nessuna domanda da fare.
 
 ## In breve
 
@@ -127,6 +127,9 @@ No. Sono due misure diverse: il bonus nuovi nati è già in vigore e si chiede e
 
 ### Quando potrò usare i soldi?
 A 18 anni, chiedendo di trasferirli a una pensione integrativa. Prima, solo nei casi di riscatto che deciderà il decreto.
+
+### Quanti soldi ci saranno nel salvadanaio a 18 anni?
+Con i soli versamenti dello Stato circa 1.800 euro (100 euro l'anno per 18 anni), più gli eventuali rendimenti e quello che versa la famiglia. Sono cifre del testo proposto, non ancora legge.
 
 ## Articoli correlati
 

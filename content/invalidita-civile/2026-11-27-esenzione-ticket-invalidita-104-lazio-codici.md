@@ -3,7 +3,7 @@ title: "Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentu
 seo_title: "Esenzione ticket invalidità e 104: codici e domanda nel Lazio"
 slug: "esenzione-ticket-invalidita-104-lazio-codici"
 date: 2026-11-27
-last_updated: 2026-11-27
+last_updated: 2026-12-07
 category: "invalidita-civile"
 tags: ["invalidita", "legge-104", "ticket-sanitario", "esenzioni", "asl-roma-1", "guida"]
 meta_description: "Esenzione ticket per invalidità: dal 67% non paghi visite ed esami (codice C03). La 104 da sola non basta. Codici e come chiederla alla ASL a Roma."
@@ -16,6 +16,10 @@ sources:
   - "ASL Roma 1, Carta dei servizi Casa della Comunità Montesacro - https://www.aslroma1.it/uploads/files/30_23_impaginato_cdc_MONTESACRO_rev18mar.pdf"
   - "ASL Roma 1, Informativa esenzione ticket per reddito - https://www.aslroma1.it/uploads/files/19_33_informativa_esenzione_ticket_2016.pdf"
   - "D.P.C.M. 12 gennaio 2017 (nuovi LEA: esenzioni per malattie croniche e rare)"
+  - "Legge 30 marzo 1971, n. 118, art. 2 (invalido civile dal 34%) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1971-03-30;118~art2"
+  - "Legge 12 marzo 1999, n. 68, art. 1 (collocamento mirato oltre il 45%) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68"
+  - "INPS, Circolare n. 153 del 19/12/2025, Allegato 2 (assegno mensile e pensione di inabilità 2026: 340,71 euro al mese; limite di reddito dell'assegno 5.852,21 euro) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16486_Circolare-numero-153-del-19-12-2025_Allegato-n-2.pdf"
+  - "INPS, Messaggio n. 628 del 23/02/2026 (rettifica importi 2026: accompagnamento 551,53 euro; limite di reddito della pensione di inabilità 20.029,55 euro) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15173/Allegati/16580_Messaggio-numero-628-del-23-02-2026.pdf"
   - "AIFA, Rapporto OsMed 2024 - Regione Lazio (ticket fisso e compartecipazione sui farmaci) - https://www.aifa.gov.it/documents/20142/3610201/Lazio_Osmed_2024.pdf"
 status: published
 type: guida
@@ -25,9 +29,11 @@ image_alt: "Esenzione ticket per invalidità e legge 104 nel Lazio"
 
 # Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentuali e come chiederla a Roma
 
-**Ultimo aggiornamento: 27 novembre 2026**
+**Ultimo aggiornamento: 7 dicembre 2026**
 
 Hai il verbale di invalidità o la legge 104 e paghi ancora il ticket per visite ed esami? Forse hai diritto all'esenzione, ma **non arriva da sola**: va chiesta alla ASL. In questa guida trovi i codici, le percentuali che contano, l'errore più comune sulla 104 e dove andare a **Roma**.
+
+**Con quale invalidità non si paga il ticket?** Dal **67%** di invalidità civile (codice C03; al 100% C01 o C02); la legge 104 da sola non dà l'esenzione (decreto del Ministro della Sanità 1° febbraio 1991).
 
 ## In breve
 
@@ -54,8 +60,6 @@ Spesso però lo stesso verbale riconosce **sia la 104 sia l'invalidità civile**
 ## Con quale percentuale di invalidità non si paga il ticket?
 
 **Con l'invalidità civile dal 67% in su non paghi il ticket su visite ed esami: dal 67% al 99% il codice è C03, al 100% è C01 o C02.** Sotto il 67% l'elenco nazionale non prevede esenzione per invalidità civile.
-
-> [Calcola la tua percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
 
 ## Quali sono i codici di esenzione per invalidità?
 
@@ -96,6 +100,30 @@ Se il verbale è **rivedibile**, controlla la data di revisione: dopo la nuova v
 - **per reddito** (vedi sotto).
 
 L'esenzione per patologia si chiede alla ASL con il **certificato di uno specialista** di una struttura pubblica o accreditata.
+
+## Tabella invalidità civile 2026: cosa spetta per percentuale?
+
+**Il ticket è solo uno dei benefici: dal 34% sei invalido civile, dal 67% non paghi il ticket, dal 74% c'è l'assegno, al 100% la pensione di inabilità.**
+
+| Percentuale | Cosa spetta (2026) |
+|---|---|
+| dal **34%** | sei invalido civile per la legge, senza un assegno |
+| oltre il **45%** | collocamento mirato (legge 68/1999), se sei disoccupato |
+| dal **67%** | **esenzione ticket** su visite ed esami (C03) |
+| dal **74% al 99%** | **assegno mensile** di 340,71 € per 13 mensilità, con reddito fino a 5.852,21 € e tra 18 e 67 anni |
+| **100%** | **pensione di inabilità** di 340,71 € per 13 mensilità, con reddito fino a 20.029,55 €, ed esenzione C01 |
+
+Gli importi sono quelli della circolare INPS 153/2025 e del messaggio INPS 628/2026. Tutti i requisiti, gradino per gradino, nella guida [invalidità civile 2026: cosa spetta con il 34, 46, 67, 74 e 100%](/blog/invalidita-2026-cosa-spetta-34-46-67-74-100).
+
+> [Calcola la tua percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
+
+### Invalidità civile al 100%: cosa spetta nel 2026?
+
+**Al 100% hai l'esenzione ticket C01 e puoi avere la pensione di inabilità: 340,71 € al mese per 13 mensilità, con reddito personale fino a 20.029,55 € l'anno.**
+
+- Se non riesci a camminare senza un accompagnatore o a fare gli atti quotidiani senza assistenza continua, c'è anche l'**indennità di accompagnamento**: **551,53 € al mese** nel 2026, senza limiti di reddito. Con l'accompagnamento il codice ticket è **C02**.
+- La pensione di inabilità spetta tra **18 e 67 anni**; a 67 anni diventa assegno sociale sostitutivo.
+- Requisiti e domanda nella guida all'[indennità di accompagnamento 2026](/blog/indennita-accompagnamento-2026-requisiti-importo-domanda).
 
 ## Esenzione per reddito o per invalidità: che differenza c'è?
 
@@ -165,6 +193,12 @@ No. Va chiesta alla ASL di residenza con il verbale. Solo per alcune esenzioni p
 
 ### Come si richiede l'esenzione ticket nel Lazio?
 Alla ASL di residenza: per invalidità con il verbale, per patologia con il certificato dello specialista, per reddito con l'autocertificazione se non risulti negli elenchi. Nel Municipio III si scrive allo sportello del Distretto 3 della ASL Roma 1.
+
+### Con l'invalidità al 100% cosa non si paga?
+Non paghi il ticket su visite ed esami specialistici (codice C01, o C02 con l'accompagnamento). Per i farmaci nel Lazio valgono le regole regionali su quota fissa e differenza di prezzo con il generico.
+
+### L'esenzione ticket per invalidità scade?
+Vale finché vale il verbale. Se il verbale è rivedibile, dopo la visita di revisione può servire aggiornare l'esenzione alla ASL.
 
 ### Quanto costa farsi aiutare da voi?
 Il costo te lo diciamo prima di iniziare: chiedi il preventivo su WhatsApp al 371 623 0690.

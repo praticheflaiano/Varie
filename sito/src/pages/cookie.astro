@@ -3,7 +3,7 @@
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import Breadcrumb from "~/components/layout/Breadcrumb.astro";
 
-const updatedAt = "15 novembre 2026";
+const updatedAt = "7 dicembre 2026";
 ---
 
 <BaseLayout
@@ -20,7 +20,7 @@ const updatedAt = "15 novembre 2026";
 
   <article class="container-narrow prose-article py-12">
     <p>
-      Questo sito utilizza <strong>cookie tecnici di prima parte</strong>, necessari al funzionamento delle pagine, e, <strong>solo se accetti</strong>, <strong>cookie statistici di Google Analytics</strong>. Non utilizziamo cookie di profilazione o di tracciamento pubblicitario.
+      Questo sito utilizza <strong>cookie tecnici di prima parte</strong>, necessari al funzionamento delle pagine, e, <strong>solo se accetti</strong>, <strong>cookie statistici di Google Analytics e Microsoft Clarity</strong>. Non utilizziamo cookie di profilazione o di tracciamento pubblicitario.
     </p>
     <h2>Cookie statistici (Google Analytics 4)</h2>
     <p>
@@ -28,9 +28,17 @@ const updatedAt = "15 novembre 2026";
       Se clicchi "Rifiuta" o non scegli, questi cookie non vengono installati: Google riceve solo segnali anonimi senza cookie (Consent Mode), che non ti identificano.
       Puoi cambiare la tua scelta quando vuoi: <a href="/cookie" data-preferenze-cookie>apri le preferenze cookie</a>.
     </p>
+    <h2>Mappe dei clic e registrazioni anonime (Microsoft Clarity)</h2>
+    <p>
+      Sempre e solo se clicchi "Accetta", usiamo Microsoft Clarity (Microsoft Corporation) per vedere in forma anonima come vengono usate le pagine: dove si clicca, fin dove si scorre, dove ci si ferma. Ci serve a rendere le pagine più chiare.
+      Clarity non registra quello che scrivi nei campi: i moduli, i calcolatori e i loro risultati vengono mascherati prima di essere inviati, e l'area riservata non viene mai registrata.
+      Clarity usa i cookie <code>_clck</code>, <code>_clsk</code>, <code>CLID</code>, <code>ANONCHK</code>, <code>MR</code>, <code>MUID</code> e <code>SM</code> (<a href="https://learn.microsoft.com/it-it/clarity/setup-and-installation/cookie-list" target="_blank" rel="noopener">elenco di Microsoft</a>). I segnali pubblicitari sono disattivati.
+      Se clicchi "Rifiuta" o non scegli, Clarity non viene caricato. Puoi cambiare la tua scelta quando vuoi: <a href="/cookie" data-preferenze-cookie>apri le preferenze cookie</a>.
+    </p>
     <h2>Statistiche senza cookie (Vercel Web Analytics)</h2>
     <p>
       Per contare le visite in forma aggregata usiamo anche Vercel Web Analytics, che non installa cookie e non raccoglie dati che ti identificano.
+      Con lo stesso strumento, e sempre senza cookie, contiamo in forma aggregata e su una parte delle visite fin dove vengono lette le pagine, per quanto tempo (a fasce) e quali tipi di pulsanti vengono usati (calcolatori, domande frequenti, articoli collegati). Non registriamo cosa scrivi, non creiamo profili e non colleghiamo questi conteggi a te.
     </p>
 
     <h2>Cookie tecnici utilizzati</h2>
@@ -45,6 +53,7 @@ const updatedAt = "15 novembre 2026";
     </p>
     <ul>
       <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+      <li><a href="https://privacy.microsoft.com/it-it/privacystatement" target="_blank" rel="noopener">Informativa sulla privacy di Microsoft</a></li>
       <li><a href="https://link.arcanis.it" target="_blank" rel="noopener">Arcanis Booking</a></li>
     </ul>
 

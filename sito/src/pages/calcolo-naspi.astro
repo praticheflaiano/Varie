@@ -30,21 +30,23 @@ const faqs = [
   { q: "Quante settimane servono per avere la NASpI?", a: "Almeno 13 settimane di contributi negli ultimi 4 anni. Dal 2025, se nei 12 mesi prima ti eri dimesso da un altro lavoro a tempo indeterminato, servono anche 13 settimane di contributi da quelle dimissioni." },
   { q: "Entro quando va fatta la domanda?", a: "Entro 68 giorni dalla fine del lavoro. La NASpI parte dall'ottavo giorno dopo la fine del lavoro, se fai la domanda entro quel giorno; altrimenti dal giorno dopo la domanda." },
   { q: "Con le dimissioni spetta la NASpI?", a: "No, salvo le dimissioni per giusta causa (per esempio stipendi non pagati) o durante il periodo tutelato di maternità o paternità. Con la risoluzione consensuale spetta solo in casi precisi, come l'accordo firmato all'Ispettorato del lavoro." },
-  { q: "Il risultato del calcolatore è quello ufficiale?", a: "No, è una stima. L'importo esatto lo calcola l'INPS e lo scrive nella lettera di accoglimento della domanda." },
+  { q: "Quanto prendo di NASpI con 1.200 € al mese?", a: `Con una retribuzione media di 1.200 € lordi al mese la NASpI 2026 è di ${eur(ESEMPI[0].n)} € lordi al mese nei primi 5 mesi, cioè il 75%. Conta la retribuzione lorda su cui hai versato i contributi, non lo stipendio netto in busta paga.` },
+  { q: "Il risultato del calcolatore è netto o lordo? È quello ufficiale?", a: "È una stima lorda. Sulla NASpI l'INPS trattiene l'IRPEF, quindi ricevi meno: quanto dipende dal tuo reddito e dalle detrazioni. L'importo esatto lo calcola l'INPS e lo scrive nella lettera di accoglimento della domanda." },
+  { q: "Quando escono gli importi NASpI 2027?", a: "L'INPS li pubblica con una circolare a inizio anno: quelli del 2026 sono nella circolare n. 4 del 28 gennaio 2026. Finché non escono, il calcolatore usa i valori 2026; lo aggiorneremo appena saranno pubblicati." },
 ];
 const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo NASpI 2026", url: "https://praticheflaiano.it/calcolo-naspi", applicationCategory: "FinanceApplication", operatingSystem: "Web", inLanguage: "it-IT", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" }, description: `Stima dell'importo e della durata della NASpI con i valori INPS 2026 (riferimento ${eur(SOGLIA)} €, massimo ${eur(MAX)} € al mese).` });
 ---
 
 <ToolGuideLayout
-  title="Calcolo NASpI 2026: importo e durata"
-  description={`Calcola quanto prendi di NASpI e per quanti mesi con i valori INPS 2026: massimo ${eur(MAX)} € al mese, -3% dal sesto mese. Gratis, dal patronato di Roma.`}
+  title={`Calcolo NASpI 2026: quanto prendi (max ${eur(MAX)} €) e durata`}
+  description={`Calcolo NASpI 2026 online: con 1.800 € di retribuzione media prendi ${eur(ESEMPI[1].n)} € lordi al mese, al massimo ${eur(MAX)} €. Stima gratis, patronato a Roma.`}
   path="/calcolo-naspi"
   h1="Calcolo NASpI 2026: quanto prendi e per quanto tempo"
   kicker="Calcolatore gratuito · disoccupazione"
   crumbs={[{ name: "NASpI", href: "/naspi" }, { name: "Calcolo NASpI", href: "/calcolo-naspi" }]}
   category="naspi-disoccupazione"
   prenota={{ t: "Prenota: la domanda NASpI la facciamo noi", s: "Patronato ENASC a Roma Vigne Nuove o in videochiamata da tutta Italia" }}
-  updated="2026-11-26"
+  updated="2026-12-07"
   published="2026-11-25"
   image="/og/calcolo-naspi.jpg"
   imageAlt="Calcolo NASpI 2026: importo e durata"
@@ -74,7 +76,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
 
   <div slot="tool" class="nz"><NaspiCalculator client:load /></div>
 
-  <p><strong>Ultimo aggiornamento: 26 novembre 2026.</strong> Valori 2026 della circolare INPS n. 4 del 28 gennaio 2026. Gli importi 2027 escono di solito a fine gennaio: aggiorneremo il calcolatore appena pubblicati.</p>
+  <p><strong>Ultimo aggiornamento: 7 dicembre 2026.</strong> Valori 2026 della circolare INPS n. 4 del 28 gennaio 2026. Gli importi 2027 escono di solito a fine gennaio: aggiorneremo il calcolatore appena pubblicati.</p>
 
   <h2>Come si calcola la NASpI nel 2026?</h2>
   <p>La NASpI è il <strong>75% della retribuzione media mensile</strong>, con un'aggiunta del 25% sulla parte che supera {eur(SOGLIA)} €. La retribuzione media è la retribuzione su cui hai versato i contributi negli ultimi 4 anni, divisa per le settimane di contributi e moltiplicata per 4,33.</p>

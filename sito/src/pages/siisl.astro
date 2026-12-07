@@ -1,7 +1,9 @@
 ---
 /**
  * SIISL per chi prende NASpI o DIS-COLL. Fonti: messaggio INPS n. 4011 del 28/11/2024;
- * indicazioni operative Ministero del Lavoro (dicembre 2024); art. 25 d.l. 60/2024; art. 21 d.lgs. 150/2015.
+ * indicazioni operative Ministero del Lavoro (dicembre 2024; ricontrollate il 07/12/2026: iscrizione d'ufficio alla data di
+ * accoglimento della domanda, 15 giorni dall'iscrizione, riepilogo prima della scadenza, poi invito al CpI:
+ * https://lavoro.gov.it/stampa-e-media/prime-indicazioni-operative-percettori-indennita-disoccupazione); art. 25 d.l. 60/2024; art. 21 d.lgs. 150/2015.
  * Prezzo 25 € per i non tesserati e 20 € per i tesserati, confermato da Antonio il 10/11/2026: comprende la redazione del curriculum online.
  * Con SPID/CIE del cittadino: calendario CAF (mattina e pomeriggio). Senza SPID: lo fa il patronato, sempre a pagamento
  * (non è una prestazione rimborsata dall'INPS), calendario Patronato (solo mattina).
@@ -21,7 +23,7 @@ const props = {
   eyebrow: "SIISL · NASpI e DIS-COLL · anche a distanza",
   title: "Prendi la NASpI?",
   highlight: "Hai 15 giorni per il SIISL.",
-  lead: "L'INPS ti iscrive in automatico alla piattaforma SIISL del Ministero del Lavoro. Poi tocca a te: entro 15 giorni dall'inizio della NASpI devi entrare, compilare il curriculum e firmare il Patto di attivazione digitale. Puoi farlo da solo, gratis. Se preferisci, lo compiliamo noi: in ufficio a Roma Vigne Nuove o a distanza, da tutta Italia.",
+  lead: "L'INPS ti iscrive in automatico alla piattaforma SIISL del Ministero del Lavoro. Poi tocca a te: entro 15 giorni dall'iscrizione, che ti arriva con un SMS, devi entrare, compilare il curriculum e firmare il Patto di attivazione digitale. Puoi farlo da solo, gratis. Se preferisci, lo compiliamo noi: in ufficio a Roma Vigne Nuove o a distanza, da tutta Italia.",
   heroCta: { label: "Scrivici su WhatsApp", href: WA },
   bookingHref: "#prenota-siisl",
   chat: {
@@ -59,9 +61,10 @@ const props = {
     cta: { label: "Scopri la tessera", href: "/tesseramento" },
   },
   faqs: [
-    { q: "Come si fa il Patto di attivazione digitale sul SIISL?", a: "Entri su siisl.lavoro.gov.it con SPID o CIE e confermi email e cellulare con il codice. Poi compili il curriculum, dichiari la disponibilità al lavoro (DID), scegli se mandare il curriculum alle agenzie per il lavoro e firmi il Patto di attivazione digitale. Dopo, il Centro per l'impiego completa con te il Patto di servizio." },
+    { q: "SIISL e NASpI: come si fa il Patto di attivazione digitale?", a: "Entri su siisl.lavoro.gov.it con SPID o CIE e confermi email e cellulare con il codice. Poi compili il curriculum, dichiari la disponibilità al lavoro (DID), scegli se mandare il curriculum alle agenzie per il lavoro e firmi il Patto di attivazione digitale. Dopo, il Centro per l'impiego completa con te il Patto di servizio." },
+    { q: "Mi è arrivato il messaggio «sei stato iscritto d'ufficio alla piattaforma SIISL... entro 15 giorni»: cosa devo fare?", a: "È l'avviso che l'INPS ti ha iscritto in automatico al SIISL perché prendi la NASpI o la DIS-COLL. Non devi iscriverti di nuovo: entra su siisl.lavoro.gov.it con SPID o CIE, compila il curriculum e firma il Patto di attivazione digitale. Hai 15 giorni dall'iscrizione d'ufficio, cioè dalla data scritta nel messaggio: l'INPS ti iscrive quando accoglie la domanda. Meglio farlo subito." },
     { q: "Devo iscrivermi io al SIISL?", a: "No. Dal 24 novembre 2024 l'INPS iscrive d'ufficio chi chiede NASpI o DIS-COLL (messaggio INPS n. 4011 del 28 novembre 2024). A te resta da entrare e completare i passaggi." },
-    { q: "Entro quando devo farlo?", a: "Entro 15 giorni dall'inizio della prestazione: accesso al SIISL, curriculum e firma del Patto di attivazione digitale. Prima della scadenza la piattaforma manda un promemoria, ma l'obbligo vale anche se non lo ricevi." },
+    { q: "Entro quando devo farlo?", a: "Entro 15 giorni dall'iscrizione d'ufficio al SIISL, che l'INPS fa quando accoglie la domanda e ti comunica con un SMS: accesso, curriculum e firma del Patto di attivazione digitale. Quando i 15 giorni stanno per finire ricevi un riepilogo di cosa fare; se non lo fai, vieni invitato al Centro per l'impiego." },
     { q: "Cosa succede se non lo faccio?", a: "Ricevi un invito a contattare il Centro per l'impiego per il Patto di servizio personalizzato. Se non ti presenti senza un motivo giustificato, si applicano le sanzioni dell'art. 21, comma 7, lettera a) del d.lgs. 150/2015: riduzione dell'indennità e, se le assenze si ripetono, decadenza." },
     { q: "Posso farlo da solo?", a: "Sì, ed è gratis. Si entra con SPID o CIE su siisl.lavoro.gov.it. Può aiutarti anche il Centro per l'impiego." },
     { q: "Quanto costa farlo con voi?", a: "25 €, oppure 20 € per chi ha la tessera, compresa la redazione del curriculum online, in ufficio o a distanza. È un servizio facoltativo e separato dalla domanda NASpI, che è gratuita." },
@@ -69,9 +72,11 @@ const props = {
     { q: "Non ho SPID né CIE: posso farlo lo stesso?", a: "Sì. Possiamo presentarlo noi come patronato. Il servizio resta a pagamento, perché non rientra tra le prestazioni rimborsate dall'INPS, e l'appuntamento va preso sul calendario del patronato, che riceve solo la mattina." },
     { q: "Ho già un curriculum: mi serve?", a: "Sì, portalo. Lo usiamo come base per compilare quello online sul SIISL." },
     { q: "Il SIISL serve anche per ADI e SFL?", a: "Sì, ma con regole e passaggi diversi. Li trovi nella pagina dedicata ad ADI e SFL." },
+    { q: "Dopo la NASpI cosa posso richiedere?", a: "Se la NASpI finisce e sei ancora senza lavoro, in base all'ISEE e a chi c'è in famiglia puoi valutare l'Assegno di inclusione o il Supporto per la formazione e il lavoro, che passano anche loro dal SIISL. Li spieghiamo nella guida «Finita la NASpI cosa spetta» del nostro blog, linkata qui sotto." },
   ],
   related: [
     { label: "Domanda NASpI", href: "/naspi" },
+    { label: "Finita la NASpI cosa spetta", href: "/blog/finita-naspi-cosa-spetta-adi-sfl" },
     { label: "ADI e SFL", href: "/adi-sfl" },
     { label: "Dimissioni online", href: "/dimissioni-online" },
     { label: "Contatti e orari", href: "/info" },

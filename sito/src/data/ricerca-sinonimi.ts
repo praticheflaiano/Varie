@@ -140,7 +140,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   // 3/12/2026: Fondo "Valore nuovi nati" (legge di bilancio 2027, art. 58)
   ...gruppo(
-    ["valore nuovi nati", "fondo nuovi nati", "salvadanaio inps", "salvadanaio neonati", "salvadanaio", "100 euro neonati", "100 euro all'anno bambini", "conto neonati inps"],
+    ["valore nuovi nati", "fondo nuovi nati", "salvadanaio inps", "salvadanaio neonati", "salvadanaio", "100 euro neonati", "100 euro all'anno bambini", "conto neonati inps", "salvadanaio nuovi nati", "100 euro nuovi nati"],
     ["Fondo Valore nuovi nati 2027: il salvadanaio INPS", "/blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps", "guida"],
   ),
   ...gruppo(["bonus mamme", "bonus mamma", "bonus mamme lavoratrici"], ["Nuovo bonus mamme", "/blog/nuovo-bonus-mamme-2026-domanda-inps-31-dicembre", "guida"]),
@@ -270,6 +270,15 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["aumenti contratto", "rinnovo contratto", "arretrati contratto", "detassazione aumenti", "imposta sostitutiva 5", "tassa 5 per cento aumenti", "aumento busta paga 2026"],
     ["Aumenti del contratto 2026 tassati al 5%, arretrati compresi", "/blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati", "guida"],
   ),
+
+  // 7/12/2026: domande di Search Console (piano numeri del 7/12)
+  ...gruppo(["assegno unico gennaio", "assegno unico gennaio 2027", "pagamento assegno unico gennaio", "isee scaduto assegno unico"], ["Assegno unico gennaio 2027: quando arriva e quanto prendi", "/blog/assegno-unico-gennaio-2027-pagamento-importo-isee", "guida"]),
+  ...gruppo(["pensione gennaio", "pensione gennaio 2027", "pagamento pensione gennaio", "cedolino gennaio", "cedolino pensione gennaio 2027"], ["Pensione gennaio 2027: data di pagamento, aumento e cedolino", "/blog/pensione-gennaio-2027-data-pagamento-cedolino", "guida"]),
+  ...gruppo(["somma aggiuntiva", "somma aggiuntiva naspi", "somma non imponibile", "bonus naspi", "somma aggiuntiva cassa integrazione"], ["Somma aggiuntiva NASpI 2026: quando arriva e quanto è", "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026", "guida"]),
+  ...gruppo(["c2 storico", "c2 storico online", "portale lazio lavoro", "sil regione lazio", "certificato stato di disoccupazione"], ["C2 storico online nel Lazio: come richiederlo", "/blog/c2-storico-lazio-come-richiederlo-online", "guida"]),
+  ...gruppo(["isee quando non conviene", "isee 2027 documenti", "documenti isee 2027", "a che anno si riferisce isee", "quando fare isee 2027"], ["ISEE 2027: a che anno si riferisce, quando farlo e documenti", "/blog/isee-2027-documenti-quando-rinnovare-roma", "guida"]),
+  ...gruppo(["scadenza tari", "tari 2027", "esenzione tari", "bonus tari", "rate tari roma"], ["TARI Roma: scadenze, esenzione e bonus sociale", "/blog/tari-roma-esenzione-bonus-sociale-riduzioni", "guida"]),
+  ...gruppo(["festivita badanti", "festivita colf", "festivi badante", "ferie badante"], ["Badante convivente 2026: orari, riposi, festività", "/blog/badante-convivente-2026-orari-riposi-ferie-vitto-alloggio", "guida"]),
 
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.

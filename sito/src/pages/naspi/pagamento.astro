@@ -25,49 +25,57 @@
  *   con il servizio "Detrazioni fiscali - Domanda e gestione".
  * - Scheda INPS ANF dipendenti privati (agg. 9/7/2026): dal 1/3/2022 ANF abrogato per i nuclei con figli e orfanili.
  * Somma non imponibile 2026, pagata dopo il 9/12/2026 (avviso INPS sulla rinuncia): vedi l'articolo collegato (messaggio INPS 3649/2026).
+ * 7/12/2026 (domande di Search Console, gruppo "pagamenti"): title con "Pagamento NASpI", passo-passo MyINPS/Fascicolo
+ * (pagina INPS "Che cos'è MyINPS": Accedi, SPID/CIE/CNS, Bacheca, Centro notifiche; scheda Fascicolo: Pensione e Previdenza >
+ * Fascicolo, sezione Prestazioni), sezione "dicembre 2026" (nessuna data NASpI ufficiale; avviso INPS in home ricontrollato:
+ * somma aggiuntiva pagata dopo il 9/12, giorno non indicato), link a /pagamenti-inps e all'articolo Assegno Unico di dicembre.
  */
 import NaspiGuideLayout from "~/layouts/NaspiGuideLayout.astro";
 
 const faq = [
     {
-        q: 'Che giorno arriva la NASpI ogni mese?',
-        a: 'Non c\'è un giorno fisso: l\'INPS paga la NASpI una volta al mese ma non pubblica un calendario con le date, come fa per pensioni e Assegno Unico. La data del tuo pagamento la vedi in MyINPS ("ultimi pagamenti") o nell\'app INPS Mobile.',
+        q: 'Quando paga la NASpI questo mese?',
+        a: 'Non c\'è un giorno fisso: l\'INPS paga la NASpI una volta al mese ma non pubblica un calendario con le date, come fa per pensioni e Assegno Unico. Anche per dicembre 2026 non c\'è una data ufficiale: il giorno del tuo pagamento lo vedi su MyINPS, in "Stato di un pagamento", appena l\'INPS lo ha disposto.',
     },
     {
-        q: 'Quando arriva il primo pagamento della NASpI?',
-        a: 'Dopo che l\'INPS ha accolto la domanda: non c\'è un numero di giorni fissato. Il primo pagamento di solito comprende tutti i giorni maturati dalla data di inizio della NASpI.',
+        q: 'Ogni quanto arriva la NASpI?',
+        a: 'Una volta al mese, per tutta la durata della NASpI. Ogni pagamento riguarda giorni già trascorsi; il primo può essere più alto perché comprende tutti i giorni maturati dall\'inizio.',
     },
     {
-        q: 'Dove vedo i pagamenti della NASpI?',
-        a: 'Con SPID, CIE o CNS nel servizio "NASpI: consultazione domande" (pulsante con il simbolo dell\'euro), nel Fascicolo previdenziale del cittadino, in MyINPS alla voce "ultimi pagamenti" o nell\'app INPS Mobile.',
+        q: 'Cosa vuol dire "Accolta in pagamento"?',
+        a: 'È lo stato della domanda NASpI accolta dall\'INPS: da quel momento i pagamenti possono partire. Lo vedi nel servizio "NASpI: consultazione domande", dove compare anche il pulsante con il simbolo dell\'euro per il dettaglio del pagamento.',
+    },
+    {
+        q: 'Il prossimo pagamento della NASpI si vede prima che arrivi?',
+        a: 'Nei servizi INPS che abbiamo verificato non c\'è un calendario dei pagamenti NASpI futuri. Il pagamento compare in "Stato di un pagamento" (MyINPS, ultimi pagamenti) quando l\'INPS lo ha disposto; lo storico è nel Fascicolo previdenziale, sezione Prestazioni.',
+    },
+    {
+        q: 'La somma aggiuntiva NASpI 2026 arriva con la NASpI di dicembre?',
+        a: 'No, è un pagamento separato. L\'INPS la paga dopo il 9 dicembre 2026, con gli arretrati dal 1° gennaio 2026, ma al 7 dicembre non ha indicato il giorno.',
     },
     {
         q: 'Posso ricevere la NASpI sul conto di un familiare?',
         a: 'No. Il conto, il libretto o la carta con IBAN devono essere intestati o cointestati a te: l\'INPS non può pagare su un IBAN di un\'altra persona.',
     },
     {
-        q: 'Per la NASpI serve ancora il modulo SR163?',
-        a: 'No. Dal 10 aprile 2020 il modulo SR163 non si compila più: l\'INPS controlla da sé con banche e Poste che il conto sia tuo (circolare INPS 48/2020). Per cambiare IBAN si usa il servizio NASpI-Com.',
-    },
-    {
-        q: 'Da quando la NASpI si riduce del 3%?',
-        a: 'Dal primo giorno del 6° mese di NASpI l\'importo scende del 3% ogni mese. Se avevi già 55 anni quando hai fatto domanda, la riduzione parte dall\'8° mese.',
-    },
-    {
         q: 'Sulla NASpI si pagano le tasse?',
         a: 'Sì. La NASpI è reddito imponibile: l\'INPS trattiene l\'IRPEF ogni mese e applica le detrazioni da lavoro. Le detrazioni per i familiari a carico invece vanno chieste all\'INPS.',
+    },
+    {
+        q: 'Quanto costa la domanda NASpI al patronato?',
+        a: 'Da noi la domanda NASpI è gratis: la presenta il Patronato ENASC, a Roma Vigne Nuove o a distanza. I prezzi delle altre pratiche sono nella pagina Prezzi.',
     },
 ];
 ---
 
 <NaspiGuideLayout
-    title="Quando arriva la NASpI: pagamento mensile e come controllarlo"
-    description="La NASpI si paga ogni mese, ma l'INPS non fissa un giorno. Come controllare il pagamento, IBAN, tasse e riduzione del 3%. Patronato a Roma."
+    title="Pagamento NASpI: quando arriva e come controllarlo su MyINPS"
+    description="Pagamento NASpI: arriva una volta al mese, ma l'INPS non fissa un giorno. Come vederlo su MyINPS e nel Fascicolo, IBAN e tasse. Patronato a Roma."
     path="/naspi/pagamento"
     h1="Quando arriva la NASpI e come controllare il pagamento"
     kicker="Pagamento mensile, controlli e trattenute"
     crumb="Quando arriva la NASpI"
-    updated="2026-11-26"
+    updated="2026-12-07"
     published="2026-11-26"
     image="/og/naspi-pagamento.jpg"
     imageAlt="Quando arriva la NASpI e come controllare il pagamento"
@@ -82,34 +90,52 @@ const faq = [
         { t: 'Scheda INPS "Stato di un pagamento" (ultimo aggiornamento 13 novembre 2026)', url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.stato-di-un-pagamento.html" },
         { t: 'Scheda INPS "Fascicolo previdenziale del cittadino"', url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.fascicolo-previdenziale-del-cittadino-50865.fascicolo-previdenziale-del-cittadino.html" },
         { t: "INPS, app INPS Mobile", url: "https://www.inps.it/it/it/dettaglio-app-mobile.app-mobile.inps-mobile.html" },
+        { t: "INPS, \"Che cos'è MyINPS\" (accesso con SPID, CIE o CNS; Bacheca e Centro notifiche)", url: "https://inps.it/it/it/assistenza/che-cos-e-myinps.html" },
+        { t: 'INPS, avviso "Prestazioni non pensionistiche, somma aggiuntiva e servizio di rinuncia" (rinuncia prorogata al 9 dicembre 2026, poi il pagamento; letto il 7 dicembre 2026)', url: "https://www.inps.it/it/it.html" },
         { t: 'Scheda INPS "Dichiarazione per il diritto alle detrazioni d\'imposta per reddito e per carichi di famiglia"', url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.dichiarazione-per-il-diritto-alle-detrazioni-d-imposta-per-reddito-e-per-carichi-di-famiglia.html" },
         { t: 'Scheda INPS "Assegno per il nucleo familiare - ANF (dipendenti privati)"', url: "https://www.inps.it/it/it/dettaglio-scheda.schede-servizio-strumento.schede-servizi.assegno-per-il-nucleo-familiare---anf-(dipendenti-privati).html" },
     ]}
     faq={faq}
 >
-    <blockquote slot="intro">
+    <Fragment slot="intro">
+    <p><strong>Quando viene pagata la NASpI?</strong> <strong>Una volta al mese, ma non in un giorno fisso</strong>: l'INPS non pubblica un calendario NASpI. Il giorno del tuo pagamento lo vedi su MyINPS, in "Stato di un pagamento" (scheda INPS aggiornata il 13 novembre 2026).</p>
+    <blockquote>
         <p><strong>In breve</strong></p>
         <ul>
             <li>La NASpI si paga <strong>una volta al mese</strong>, su un conto, un libretto o una carta con IBAN <strong>intestati o cointestati a te</strong>.</li>
-            <li>L'INPS <strong>non pubblica un calendario</strong> con i giorni di pagamento della NASpI: il giorno può cambiare da un mese all'altro.</li>
-            <li>Il pagamento si controlla online con SPID, CIE o CNS: <strong>"NASpI: consultazione domande"</strong>, <strong>Fascicolo previdenziale</strong>, MyINPS o app <strong>INPS Mobile</strong>.</li>
+            <li>L'INPS <strong>non pubblica un calendario</strong> con i giorni di pagamento della NASpI: anche per <strong>dicembre 2026</strong> non c'è una data ufficiale.</li>
+            <li>Il pagamento si vede su <strong>MyINPS</strong> con SPID, CIE o CNS: <strong>"Stato di un pagamento"</strong> (ultimi due mesi), <strong>"NASpI: consultazione domande"</strong> e <strong>Fascicolo previdenziale</strong>, sezione Prestazioni.</li>
+            <li>La <strong>somma aggiuntiva NASpI 2026</strong> è un pagamento a parte: l'INPS la paga <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati da gennaio.</li>
             <li>Dal <strong>6° mese</strong> l'importo scende del <strong>3% ogni mese</strong> (dall'<strong>8° mese</strong> se avevi 55 anni quando hai fatto domanda).</li>
-            <li>La NASpI è <strong>tassata</strong>: l'INPS trattiene l'IRPEF; le detrazioni per i familiari a carico vanno chieste.</li>
         </ul>
     </blockquote>
+    </Fragment>
 
     <h2>Quando arriva la NASpI ogni mese?</h2>
     <p>La NASpI arriva <strong>una volta al mese</strong>, ma <strong>non in un giorno fisso</strong>: l'INPS non pubblica un calendario dei pagamenti NASpI, come fa invece per le pensioni o per l'Assegno Unico.</p>
     <p>Ogni pagamento riguarda giorni di NASpI già trascorsi. Il giorno preciso può cambiare da un mese all'altro e dipende anche dai tempi della tua banca o di Poste.</p>
-    <p>Su internet girano tabelle con le "date NASpI" di ogni mese: sono <strong>stime</strong>, non date ufficiali. La data giusta per te è quella che trovi nei servizi online dell'INPS, spiegati più sotto. Le date ufficiali degli altri pagamenti INPS le raccogliamo nella pagina <a href="/pagamenti-inps">pagamenti INPS del mese</a>.</p>
+    <p>Su internet girano tabelle con le "date NASpI" di ogni mese: sono <strong>stime</strong>, non date ufficiali. La data giusta per te è quella che trovi nei servizi online dell'INPS, spiegati più sotto. Le date ufficiali degli altri pagamenti INPS (pensioni, Assegno Unico il 16 e 17 dicembre, ADI) le raccogliamo nella pagina <a href="/pagamenti-inps">pagamenti INPS di dicembre 2026</a>; per l'Assegno Unico c'è anche la guida <a href="/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento">Assegno Unico di dicembre 2026</a>.</p>
+
+    <h2>Quando pagano la NASpI a dicembre 2026?</h2>
+    <p><strong>L'INPS non ha pubblicato un giorno di pagamento della NASpI di dicembre 2026</strong>: le date che leggi online sono stime. Il tuo pagamento lo vedi su MyINPS appena l'INPS lo dispone.</p>
+    <p>A dicembre 2026 può arrivarti anche un altro pagamento, separato dalla NASpI: la <strong>somma aggiuntiva</strong> (o somma non imponibile) per chi ha un reddito fino a 20.000 euro. L'INPS la paga dopo il 9 dicembre 2026, termine per chi vuole rinunciare, con gli arretrati dal 1° gennaio; il giorno non è stato indicato. Tutto nell'articolo <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma aggiuntiva NASpI 2026: quando arriva e quanto è</a>.</p>
 
     <h2>Quando arriva il primo pagamento della NASpI?</h2>
     <p>Il primo pagamento arriva <strong>dopo che l'INPS ha accolto la domanda</strong>: non c'è un numero di giorni fissato. Di solito comprende tutti i giorni maturati dalla data di inizio della NASpI, quindi può essere più alto delle rate successive.</p>
     <p>La NASpI parte dall'8° giorno dopo la fine del lavoro, oppure dal giorno dopo la domanda se l'hai presentata più tardi: lo spieghiamo nella guida alla <a href="/naspi/domanda">domanda NASpI</a>.</p>
     <p>Quando la domanda è decisa, l'INPS ti manda una <strong>lettera</strong> (accolta, respinta o richiesta di documenti) e un <strong>SMS</strong> che ti invita a leggerla in MyINPS. La lettera resta sempre nella <strong>Cassetta postale online</strong> dell'INPS.</p>
 
-    <h2>Come controllare il pagamento della NASpI?</h2>
-    <p>Il pagamento si controlla <strong>online con SPID, CIE o CNS</strong>, in quattro punti diversi del sito o dell'app INPS.</p>
+    <h2>Come vedere il pagamento NASpI su MyINPS e nel Fascicolo previdenziale?</h2>
+    <p><strong>Entra in MyINPS con SPID, CIE o CNS e apri "Stato di un pagamento"</strong>: vedi i pagamenti degli ultimi due mesi. Lo storico è nel Fascicolo previdenziale, sezione Prestazioni.</p>
+    <p>Passo per passo, sui servizi descritti dalle schede INPS:</p>
+    <ol>
+        <li>Vai su inps.it e premi <strong>"Accedi"</strong> in alto a destra: entri in <strong>MyINPS</strong> con <strong>SPID, CIE o CNS</strong>.</li>
+        <li>Guarda la <strong>Bacheca</strong> e il <strong>Centro notifiche</strong>: lì l'INPS mette avvisi e scadenze.</li>
+        <li>Apri <strong>"Stato di un pagamento"</strong> (MyINPS, ultimi pagamenti): c'è il dettaglio di ogni pagamento disposto dall'INPS, ma solo degli <strong>ultimi due mesi</strong>.</li>
+        <li>Per lo stato della domanda apri <strong>"NASpI: consultazione domande"</strong>: se è <strong>"Accolta in pagamento"</strong>, il pulsante con il simbolo dell'euro mostra il dettaglio del pagamento.</li>
+        <li>Per tutto lo storico apri il <strong>Fascicolo previdenziale del cittadino</strong> (sul sito INPS: Pensione e Previdenza &gt; Fascicolo previdenziale del cittadino &gt; "Utilizza il servizio"), sezione <strong>Prestazioni</strong>: pagamenti ricevuti e domande presentate.</li>
+    </ol>
+    <p>Qui sotto i quattro servizi, uno per uno.</p>
 
     <h3>Il servizio "NASpI: consultazione domande"</h3>
     <p>Lo trovi nella scheda NASpI del sito INPS (pulsante "Utilizza il servizio") o in MyINPS. C'è l'elenco delle tue domande con lo <strong>stato</strong>: in lavorazione, <strong>Accolta in pagamento</strong> o Respinta.</p>
@@ -169,8 +195,8 @@ const faq = [
     <p>Per i <strong>figli</strong> c'è l'<strong>Assegno Unico</strong>, che si chiede a parte e arriva con un pagamento separato dalla NASpI. Dal 1° marzo 2022 l'assegno al nucleo familiare (ANF) per le famiglie con figli non esiste più.</p>
     <p>L'ANF resta solo per alcune famiglie <strong>senza figli</strong> e con redditi entro certi limiti: si chiede all'INPS con una domanda apposita, anche tramite patronato. Per i figli, leggi la nostra pagina sull'<a href="/assegno-unico">Assegno Unico</a>.</p>
 
-    <h2>Come ti aiutiamo</h2>
-    <p>Al Centro Pratiche Flaiano, patronato ENASC a <strong>Roma Vigne Nuove</strong> (Municipio III, vicino a Tufello, Conca d'Oro, Bufalotta e Porta di Roma), anche a distanza:</p>
+    <h2>Come ti aiuta il Centro Pratiche Flaiano a Roma</h2>
+    <p>Al Centro Pratiche Flaiano, patronato ENASC a <strong>Roma Vigne Nuove</strong> (Municipio III, vicino a Tufello, Conca d'Oro, Bufalotta e Porta di Roma), anche a distanza da tutta Italia:</p>
     <ul>
         <li>controlliamo con te lo stato della domanda e i pagamenti NASpI già fatti;</li>
         <li>se il pagamento è fermo, cerchiamo il motivo e ti diciamo cosa fare;</li>

@@ -31,10 +31,10 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
     href: "/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento",
   },
   {
-    domanda: "Cedolino pensione di dicembre 2026: quando si paga e cosa c'è?",
+    domanda: "Pensione di gennaio 2027: quando si paga?",
     risposta:
-      "La pensione si paga **martedì 1° dicembre 2026** con la tredicesima; niente addizionali e bonus di 154,94 € a chi ha redditi bassi.",
-    href: "/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo",
+      "Il **secondo giorno bancabile** di gennaio. L'INPS non ha ancora comunicato la data: secondo il nostro calcolo, non ufficiale, **lunedì 4 gennaio** alle Poste e **martedì 5 gennaio** in banca.",
+    href: "/blog/pensione-gennaio-2027-data-pagamento-cedolino",
   },
   {
     domanda: "ISEE 2027: a che anno si riferisce e quando farlo?",
@@ -43,7 +43,7 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
     href: "/blog/isee-2027-documenti-quando-rinnovare-roma",
   },
   {
-    domanda: "Somma non imponibile NASpI: quando arriva?",
+    domanda: "Somma aggiuntiva NASpI 2026: quando arriva?",
     risposta:
       "L'INPS la paga in automatico **dopo il 9 dicembre 2026** (termine per chi vuole rinunciare), con gli arretrati dal 1° gennaio: il 7,1%, 5,3% o 4,8% di quanto hai ricevuto.",
     href: "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026",

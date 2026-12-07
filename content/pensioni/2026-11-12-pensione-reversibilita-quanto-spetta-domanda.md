@@ -3,7 +3,7 @@ title: "Pensione di reversibilità: quanto spetta, a chi e come fare domanda"
 seo_title: "Pensione di reversibilità: quanto spetta, a chi e documenti"
 slug: "pensione-reversibilita-quanto-spetta-domanda"
 date: 2026-11-12
-last_updated: 2026-11-28
+last_updated: 2026-12-07
 category: "pensioni"
 tags: ["pensione-reversibilita", "pensione-indiretta", "superstiti", "inps", "patronato", "successione", "pensioni", "roma"]
 meta_description: "Pensione di reversibilità: 60% al coniuge, tagli con reddito oltre 23.862 €, quando si perde, documenti (serve lo stato di famiglia?). Patronato a Roma."
@@ -30,11 +30,13 @@ image_alt: "Pensione di reversibilità: quanto spetta al coniuge e ai figli e co
 
 # Pensione di reversibilità: quanto spetta, a chi e come fare domanda
 
-**Ultimo aggiornamento: 28 novembre 2026**
+**Ultimo aggiornamento: 7 dicembre 2026**
 
 Quando muore una persona di famiglia, oltre al dolore arrivano le pratiche. Una delle più importanti è la **pensione di reversibilità**: una parte della pensione del defunto passa ai familiari rimasti, cioè i **superstiti**. Al coniuge spetta di regola il **60%**.
 
-Qui trovi, in parole semplici, chi ne ha diritto, quanto spetta, quando viene ridotta per il reddito, quando si perde, quali documenti servono (anche lo stato di famiglia) e come si fa la domanda all'INPS.
+Qui trovi, in parole semplici, chi ne ha diritto, quanto spetta, quando viene ridotta per il reddito, quando si perde, quali documenti servono (anche lo stato di famiglia) e come si fa la domanda all'INPS. Con esempi di calcolo sui valori 2026.
+
+**Quanto spetta di pensione di reversibilità?** Al coniuge solo il **60%** della pensione del defunto, l'80% o il 100% con figli; si riduce se il reddito supera **23.862,15 €** nel 2026 (legge 335/1995, Tabella F).
 
 ## In breve
 
@@ -150,7 +152,7 @@ Se il superstite ha un **reddito annuo oltre 23.862,15 euro** (valore 2026), la 
 | Oltre 4 e fino a 5 volte | **40%** | da 31.816,20 a 39.770,25 € |
 | Oltre 5 volte | **50%** | oltre 39.770,25 € |
 
-Le soglie in euro sono quelle della Tabella F pubblicata dall'INPS nell'[Allegato 2 della Circolare 153/2025](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16486_Circolare-numero-153-del-19-12-2025_Allegato-n-2.pdf) (valori 2026 provvisori). Nel 2027 le soglie cambieranno con il nuovo trattamento minimo: per l'aumento di gennaio leggi la [rivalutazione delle pensioni 2027](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce).
+Le soglie in euro sono quelle della Tabella F pubblicata dall'INPS nell'[Allegato 2 della Circolare 153/2025](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16486_Circolare-numero-153-del-19-12-2025_Allegato-n-2.pdf) (valori 2026 provvisori). Nel 2027 le soglie cambieranno con il nuovo trattamento minimo: al 7 dicembre 2026 l'INPS non ha ancora pubblicato la circolare di rinnovo per il 2027, aggiorneremo la pagina appena esce. Per l'aumento di gennaio leggi la [rivalutazione delle pensioni 2027](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce).
 
 Tre regole a tuo favore:
 
@@ -159,6 +161,21 @@ Tre regole a tuo favore:
 - **niente salti all'indietro**: con il taglio non puoi prendere meno di chi ha un reddito pari al limite della fascia precedente.
 
 **Esempio:** la signora Rossi lavora e guadagna **28.000 euro** all'anno. È nella fascia del 25%. La sua reversibilità scende da 900 a **675 euro lordi** al mese.
+
+### Esempi di calcolo con i valori 2026
+
+Il marito prendeva **1.500 euro lordi** al mese; la moglie resta sola, senza figli con diritto. La quota piena è il 60%: **900 euro lordi** al mese (11.700 euro l'anno su 13 mensilità).
+
+| Reddito annuo della moglie | Fascia | Reversibilità al mese |
+|---|---|---|
+| 20.000 € | fino a 23.862,15 €: nessun taglio | **900 €** |
+| 28.000 € | taglio del 25% | **675 €** |
+| 35.000 € | taglio del 40% | **540 €** |
+| 45.000 € | taglio del 50% | **450 €** |
+
+Importi lordi, prima delle tasse. Nei quattro casi la regola "niente salti all'indietro" non cambia il risultato.
+
+**Quando entra in gioco la regola dei salti.** Se la moglie guadagna **32.000 euro**, appena sopra la soglia di 31.816,20 €, con il taglio del 40% avrebbe 7.020 euro l'anno di reversibilità: in tutto 39.020 euro. Chi guadagna esattamente 31.816,20 € ha il taglio del 25% (8.775 euro): in tutto 40.591,20 euro. Per la Tabella F lei non può avere meno di così, quindi la reversibilità sale a **8.591,20 euro l'anno**, circa 661 euro lordi al mese.
 
 **Altro esempio:** la signora Bianchi resta con **due figli minorenni**. A lei e ai figli spetta il **100%** della pensione del marito, senza tagli per reddito, finché i figli hanno diritto.
 
@@ -233,7 +250,7 @@ Non sai cosa ti serve? Scrivici su WhatsApp e ti mandiamo la lista giusta per il
 3. **Non comunicare i redditi.** Redditi sbagliati o mancanti possono portare a ricalcoli e richieste di restituzione.
 4. **Risposarsi senza chiedere la doppia annualità.** L'assegno una tantum non arriva in automatico.
 
-## La domanda di reversibilità a Roma, con il nostro patronato
+## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
 Nel nostro ufficio di **Vigne Nuove, a Roma** (Municipio III Montesacro), siamo **Patronato ENASC** e **CAF UNSIC**. Seguiamo famiglie di Tufello, Conca d'Oro, Bufalotta, Porta di Roma e di tutta Roma Nord.
 
@@ -251,31 +268,34 @@ Vuoi sapere prima quanto ti spetterà? Con il servizio **[Stima e Calcolo della 
 
 ## Domande frequenti
 
-**Quanto è la pensione di reversibilità?**
+### Quanto è la pensione di reversibilità?
 Al coniuge solo spetta il 60% della pensione del defunto; con un figlio l'80%, con due o più figli il 100%. Se il coniuge ha redditi oltre 23.862,15 euro l'anno (soglia 2026) l'importo si riduce del 25%, 40% o 50%.
 
-**Serve lo stato di famiglia per la pensione di reversibilità?**
+### Serve lo stato di famiglia per la pensione di reversibilità?
 No. La composizione della famiglia si dichiara nella domanda con un'autocertificazione: l'INPS non può chiedere né accettare certificati (circolare INPS n. 47/2012).
 
-**Quanto costa la domanda di reversibilità al patronato?**
+### Quanto costa la domanda di reversibilità al patronato?
 Niente: la domanda di pensione con il nostro patronato è gratuita, anche per la reversibilità. A Roma ci trovi a Vigne Nuove, oppure in videochiamata.
 
-**Il coniuge separato ha diritto alla reversibilità?**
+### Il coniuge separato ha diritto alla reversibilità?
 Sì: la scheda INPS indica anche il coniuge separato tra chi ha diritto alla pensione ai superstiti.
 
-**La pensione di reversibilità spetta anche al convivente?**
+### La pensione di reversibilità spetta anche al convivente?
 No, se non c'è un'unione civile. La legge prevede il coniuge e la persona unita civilmente.
 
-**Se ho figli minorenni la pensione viene tagliata per il mio reddito?**
+### Se ho figli minorenni la pensione viene tagliata per il mio reddito?
 No. Con figli minorenni, studenti o inabili nel nucleo, i limiti di reddito non si applicano.
 
-**L'ex coniuge divorziato ha diritto alla pensione di reversibilità?**
+### L'ex coniuge divorziato ha diritto alla pensione di reversibilità?
 Sì, se ricevevi l'assegno di divorzio, non ti sei risposata e lui aveva iniziato a versare contributi prima della sentenza di divorzio.
 
-**La reversibilità si può chiedere anche dopo anni?**
+### La reversibilità si può chiedere anche dopo anni?
 La scheda INPS non indica una scadenza per la domanda. Conviene però presentarla subito: chiedila con noi e controlliamo anche gli eventuali arretrati.
 
-**Il figlio studente che lavora perde la reversibilità?**
+### Quanto spetta di reversibilità alla moglie che ha già una pensione?
+Il 60% della pensione del marito, se è sola. La sua pensione conta come reddito: se in tutto supera 23.862,15 euro l'anno (soglia 2026), la reversibilità si riduce del 25%, 40% o 50%.
+
+### Il figlio studente che lavora perde la reversibilità?
 Sì, se nel 2026 guadagna più di 10.340,27 euro l'anno (trattamento minimo più 30%, valore provvisorio INPS).
 
 ## Articoli correlati

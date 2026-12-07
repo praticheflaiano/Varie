@@ -1,5 +1,5 @@
 ---
-// Statistiche: Google Analytics 4 con Consent Mode v2 (parte solo dopo "Accetta")
+// Statistiche: Google Analytics 4 con Consent Mode v2 e Microsoft Clarity (partono solo dopo "Accetta")
 // + Vercel Web Analytics (senza cookie). Banner di consenso con Accetta/Rifiuta.
 const GA_ID = "G-R9QW21KB4Y";
 ---
@@ -28,8 +28,8 @@ const GA_ID = "G-R9QW21KB4Y";
 
 <div id="pf-cookie" class="pf-cookie" role="dialog" aria-live="polite" aria-label="Consenso ai cookie statistici" hidden>
   <p>
-    Usiamo cookie statistici di Google Analytics per capire quali pagine servono di più.
-    Li attiviamo solo se accetti. <a href="/cookie">Cookie policy</a>
+    <strong>Ci aiuti a migliorare il sito?</strong> Con il tuo ok usiamo cookie statistici (Google Analytics e Microsoft Clarity)
+    per capire quali pagine sono poco chiare. Niente pubblicità, e puoi cambiare idea quando vuoi. <a href="/cookie">Cookie policy</a>
   </p>
   <div class="pf-cookie-btn">
     <button type="button" data-consenso="no">Rifiuta</button>
@@ -51,12 +51,58 @@ const GA_ID = "G-R9QW21KB4Y";
     var box = document.getElementById("pf-cookie");
     var scelta = null;
     try { scelta = localStorage.getItem("pf-consenso"); } catch (e) {}
+    // Microsoft Clarity (mappe dei clic, scorrimento, registrazioni con testo inserito mascherato):
+    // parte SOLO dopo "Accetta". Progetto Clarity "Portale praticheflaiano.it", ID zpdr6tzywk.
+    // Calcolatori (astro-island), strumenti e moduli mascherati per intero; mai nell'area riservata.
+    var CLARITY_ID = "zpdr6tzywk";
+    function avviaClarity() {
+      if (window.__pfClarity || location.pathname.indexOf("/riservata") === 0) return;
+      window.__pfClarity = true;
+      try {
+        document.querySelectorAll("astro-island, .ps-tool, form").forEach(function (el) {
+          el.setAttribute("data-clarity-mask", "true");
+        });
+      } catch (e) {}
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", CLARITY_ID);
+      window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+      // Etichette per filtrare registrazioni e mappe in Clarity (Filtri > Tag personalizzati)
+      var p = location.pathname;
+      var tipo = p === "/" ? "home" : p.indexOf("/blog/categoria/") === 0 ? "categoria" : p.indexOf("/blog/") === 0 ? "articolo"
+        : /^\/(calcolo|calcolatori|assegno-vedovanza|stima-pensione|quale-isee)/.test(p) ? "calcolatore"
+        : p.indexOf("/naspi") === 0 || p === "/anticipo-naspi" ? "naspi"
+        : /^\/(prenota|richiesta|contatti|grazie)/.test(p) ? "contatto"
+        : p.indexOf("/zone") === 0 ? "zona" : p.indexOf("/situazioni") === 0 ? "situazioni" : "servizio";
+      try {
+        window.clarity("set", "tipo_pagina", tipo);
+        var cat = document.querySelector('nav[aria-label*="riciole"] a[href^="/blog/categoria/"], nav[aria-label*="readcrumb"] a[href^="/blog/categoria/"]');
+        if (cat) window.clarity("set", "categoria", cat.getAttribute("href").replace("/blog/categoria/", ""));
+        var ref = document.referrer ? new URL(document.referrer).hostname : "";
+        window.clarity("set", "arrivo", !ref ? "diretto" : /google\./.test(ref) ? "google" : /bing\./.test(ref) ? "bing"
+          : /facebook|instagram|fb\./.test(ref) ? "social" : ref.indexOf(location.hostname) > -1 ? "interno" : "altro");
+      } catch (e) {}
+      // Primo uso di un calcolatore o strumento (non si invia nulla di quello che si scrive)
+      var usato = false;
+      document.addEventListener("change", function (e) {
+        if (usato || !e.target.closest || !e.target.closest("astro-island, .ps-tool")) return;
+        usato = true;
+        try { window.clarity("event", "uso_calcolatore"); window.clarity("upgrade", "uso_calcolatore"); } catch (err) {}
+      }, true);
+    }
     function mostra() { box.hidden = false; }
     function salva(v) {
       try { localStorage.setItem("pf-consenso", v); } catch (e) {}
       window.gtag("consent", "update", { analytics_storage: v === "si" ? "granted" : "denied" });
+      if (v === "si") avviaClarity();
+      else if (window.clarity) {
+        try { window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" }); window.clarity("consent", false); } catch (e) {}
+      }
       box.hidden = true;
     }
+    if (scelta === "si") avviaClarity();
     if (scelta !== "si" && scelta !== "no") mostra();
     box.addEventListener("click", function (e) {
       var b = e.target.closest("[data-consenso]");
@@ -72,6 +118,9 @@ const GA_ID = "G-R9QW21KB4Y";
     function ev(nome, extra) {
       try { window.gtag("event", nome, extra || {}); } catch (e) {}
       try { window.va("event", { name: nome, data: extra || {} }); } catch (e) {}
+      // Clarity (solo se attivo, cioè dopo "Accetta"): evento per imbuti ed eventi intelligenti,
+      // e "upgrade" perché le visite con un contatto siano sempre registrate per intero
+      try { if (window.__pfClarity) { window.clarity("event", nome); window.clarity("upgrade", nome); } } catch (e) {}
     }
     // Contatti contati anche senza cookie (piano del 29/11/2026): pagina virtuale in Vercel Web Analytics,
     // /_contatto/<tipo><pagina di partenza>. Si legge con aggregate_pageviews (requestPath che inizia con /_contatto/).
@@ -90,6 +139,59 @@ const GA_ID = "G-R9QW21KB4Y";
       else if (h.indexOf("/prenota") === 0 || h.indexOf("arcanis") > -1) { ev("click_prenota", pag); contatto("prenota"); }
       else if (h.indexOf("maps.google") > -1 || h.indexOf("goo.gl/maps") > -1 || h.indexOf("google.com/maps") > -1) ev("click_mappa", pag);
     });
+    // Misura anonima di lettura e clic, per TUTTI i visitatori e senza cookie (piano del 7/12/2026).
+    // Niente identificativi né registrazioni: solo conteggi aggregati in Vercel Web Analytics,
+    // con lo stesso trattamento delle visite. Pagine virtuali (filtrare "/_" nei totali delle pagine viste):
+    //   /_lettura/s<0|25|50|75|100>-t<0-15|15-60|60-180|180+><pagina>  (route /_lettura/s<..>) = fin dove si è scorso e per quanto
+    //   /_clic/<tipo><pagina>  (route /_clic/<tipo>) = calcolatore, articolo, faq, indice, pdf, esterno
+    // CAMPIONE: solo 1 pagina su 4 manda i dati (limite mensile di eventi del piano Vercel): nei report moltiplicare per 4.
+    (function () {
+      var CAMPIONE = 0.25;
+      var pag = location.pathname;
+      if (pag.indexOf("/_") === 0 || pag.indexOf("/riservata") === 0 || Math.random() >= CAMPIONE) return;
+      var inizio = Date.now(), maxScroll = 0, inviato = false, clicFatti = {};
+      function misura() {
+        var h = document.documentElement;
+        var tot = h.scrollHeight - window.innerHeight;
+        var p = tot > 0 ? window.scrollY / tot : 1;
+        if (p > maxScroll) maxScroll = p;
+      }
+      function virtuale(route, path) {
+        try { window.va("pageview", { route: route, path: path }); } catch (e) {}
+      }
+      function invia() {
+        if (inviato) return;
+        inviato = true;
+        misura();
+        var s = maxScroll >= 0.95 ? 100 : maxScroll >= 0.75 ? 75 : maxScroll >= 0.5 ? 50 : maxScroll >= 0.25 ? 25 : 0;
+        var sec = (Date.now() - inizio) / 1000;
+        var t = sec < 15 ? "t0-15" : sec < 60 ? "t15-60" : sec < 180 ? "t60-180" : "t180+";
+        virtuale("/_lettura/s" + s, "/_lettura/s" + s + "-" + t + pag);
+      }
+      window.addEventListener("scroll", misura, { passive: true });
+      setTimeout(misura, 1000);
+      document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") invia(); });
+      window.addEventListener("pagehide", invia);
+      document.addEventListener("click", function (e) {
+        var tipo = "";
+        if (e.target.closest("summary")) tipo = "faq";
+        else {
+          var a = e.target.closest("a[href]");
+          if (!a) return;
+          var h = a.getAttribute("href") || "";
+          if (/^(tel:|mailto:)|whatsapp|wa\.me|\/prenota|arcanis|maps/.test(h)) return; // contatti: già contati sopra
+          if (h.charAt(0) === "#") tipo = "indice";
+          else if (/\.pdf($|\?)/.test(h)) tipo = "pdf";
+          else if (/^\/(calcolo|calcolatori|assegno-vedovanza|stima-pensione|quale-isee)/.test(h)) tipo = "calcolatore";
+          else if (h.indexOf("/blog/") === 0) tipo = "articolo";
+          else if (h.charAt(0) === "/") tipo = "pagina";
+          else if (/^https?:/.test(h) && h.indexOf(location.hostname) === -1) tipo = "esterno";
+        }
+        if (!tipo || clicFatti[tipo]) return;
+        clicFatti[tipo] = true;
+        virtuale("/_clic/" + tipo, "/_clic/" + tipo + pag);
+      });
+    })();
     document.addEventListener("submit", function (e) {
       ev("invio_modulo", { pagina: location.pathname, modulo: (e.target && e.target.id) || "" });
     });
