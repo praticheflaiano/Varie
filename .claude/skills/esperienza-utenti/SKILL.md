@@ -1,6 +1,6 @@
 ---
 name: esperienza-utenti
-description: Usa quando devi capire come le persone usano praticheflaiano.it (scorrimento, tempo, clic, contatti, Clarity) e migliorare le pagine di conseguenza - controllo settimanale del lunedì, approfondimento mensile con le registrazioni di Clarity, registro degli esperimenti, PR "miglioramenti della settimana".
+description: Usa quando devi capire come le persone usano praticheflaiano.it (scorrimento, tempo, clic, contatti, Clarity) e migliorare le pagine di conseguenza - controllo settimanale del lunedì, approfondimento mensile con le registrazioni di Clarity (il 2 del mese), registro degli esperimenti, PR "miglioramenti della settimana".
 ---
 
 # Esperienza degli utenti: misurare, migliorare, rimisurare
@@ -45,7 +45,7 @@ Ogni modifica rispetta le regole di sempre (`CLAUDE.md`): zero invenzioni, prezz
 - **Ritorni immediati**: la pagina non risponde a quello che prometteva il titolo su Google.
 - **Telefono peggio del computer**: tabelle larghe, blocchi lunghi prima della risposta, pulsanti piccoli.
 
-## Approfondimento mensile (primo lunedì del mese, serve il computer di Antonio acceso)
+## Approfondimento mensile (il 2 di ogni mese, serve il computer di Antonio acceso)
 Nel browser integrato, progetto Clarity `zpdr6tzywk`, ultimi 30 giorni:
 1. **Mappe** (clic e scorrimento, su telefono) delle 10 pagine più visitate: dove si fermano, cosa cliccano che non è un link.
 2. **Registrazioni**: 10-15, filtrate per click di rabbia, ritorno immediato, uso del calcolatore e contatto (tag `tipo_pagina`, `arrivo`, eventi `click_prenota`, `click_whatsapp`, `uso_calcolatore`). Annota per ognuna in una riga cosa è successo (mai dati personali: il testo dei campi è mascherato, non trascrivere nulla che identifichi la persona).
