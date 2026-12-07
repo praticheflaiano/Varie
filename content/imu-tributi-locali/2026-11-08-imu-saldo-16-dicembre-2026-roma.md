@@ -55,18 +55,11 @@ Il saldo IMU 2026 scade **mercoledì 16 dicembre 2026**. È un giorno feriale, q
 
 Le date dell'IMU sono sempre due: l'**acconto** entro il 16 giugno e il **saldo** entro il 16 dicembre. Puoi anche pagare tutto in un'unica soluzione entro il 16 giugno. Quando il 16 cade di sabato o in un giorno festivo, il termine passa al primo giorno lavorativo successivo (D.L. 70/2011, art. 7, comma 2, lettera l): nel 2026 non succede.
 
-### La scadenza in sintesi
+## Chi deve pagare il saldo IMU 2026?
 
-| | |
-|---|---|
-| **Cosa** | Seconda rata (saldo) dell'IMU 2026, con conguaglio rispetto all'acconto di giugno |
-| **Chi** | Proprietari e titolari di diritti reali su immobili diversi dall'abitazione principale non di lusso |
-| **Quando** | Entro mercoledì 16 dicembre 2026 |
-| **Come** | Modello F24 (banca, posta, home banking, F24 web dell'Agenzia delle Entrate) |
+**Paga chi possiede immobili diversi dalla casa in cui vive: seconde case, case affittate o in comodato, negozi, uffici, terreni e aree edificabili.** Paga anche chi vive in una casa di lusso.
 
-## Chi deve pagare il saldo IMU
-
-Pagano l'IMU (legge 160/2019, commi 740-743):
+Nel dettaglio, pagano l'IMU (legge 160/2019, commi 740-743):
 
 - chi possiede una **seconda casa**, anche se vuota;
 - chi ha una casa **affittata** o data **in comodato** a un familiare;

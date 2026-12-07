@@ -1,12 +1,12 @@
 ---
 title: "Fondo Valore nuovi nati 2027: il \"salvadanaio\" INPS da 100 euro l'anno per i bambini, cosa sappiamo"
-seo_title: "Valore nuovi nati 2027: salvadanaio INPS da 100 euro"
+seo_title: "Salvadanaio nuovi nati 2027: 100 euro l'anno, cosa sappiamo"
 slug: "fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps"
 date: 2026-12-03
 last_updated: 2026-12-03
 category: "assegno-unico"
 tags: ["legge-di-bilancio-2027", "famiglie", "nuovi-nati", "inps", "bonus"]
-meta_description: "Fondo Valore nuovi nati 2027: 100 euro l'anno dallo Stato per i nati dal 2027, versamenti dei nonni con detrazione del 19%. È ancora una proposta. CAF a Roma."
+meta_description: "Salvadanaio nuovi nati 2027: 100 euro l'anno dallo Stato per i nati dal 2027, fino ai 18 anni, e detrazione del 19%. È ancora una proposta. CAF a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Disegno di legge di bilancio 2027, A.C. 3174-bis, art. 58 (Fondo \"Valore nuovi nati\") - https://www.camera.it/leg19/126?idDocumento=3174-bis"
