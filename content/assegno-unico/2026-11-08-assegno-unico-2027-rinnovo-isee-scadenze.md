@@ -122,7 +122,7 @@ Facciamo **ISEE e domanda nello stesso appuntamento**, controlliamo che le nuove
 ## Non prendere il minimo: rinnova l'ISEE con noi
 
 - **Pagina Assegno unico:** [prezzi e come funziona](/assegno-unico)
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
+- **Prenota:** [in ufficio a Vigne Nuove](/prenota) (la domanda di Assegno Unico anche online)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 > **Consiglio:** prenota a dicembre per un appuntamento nelle prime settimane di gennaio. A febbraio i CAF di Roma sono pieni.

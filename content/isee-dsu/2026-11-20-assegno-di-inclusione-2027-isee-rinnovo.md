@@ -107,7 +107,7 @@ Non confondere l'ADI con il vecchio **Reddito di inclusione (REI)** né con il *
 
 Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, Roma (Municipio III). Facciamo l'**ISEE gratis**, la domanda e il rinnovo dell'ADI e ti seguiamo sulla piattaforma SIISL per il Patto di attivazione digitale. Leggi anche la pagina [ADI e SFL](/adi-sfl).
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
+- **Prenota:** [in ufficio a Vigne Nuove](/prenota) (se per un motivo particolare non puoi venire, scrivici)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti

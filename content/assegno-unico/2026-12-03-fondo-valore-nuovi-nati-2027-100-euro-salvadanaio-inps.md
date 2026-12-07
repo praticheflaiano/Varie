@@ -39,7 +39,7 @@ Sui social gira la notizia del "**salvadanaio INPS per i neonati**": 100 euro l'
 | **A 18 anni** | su richiesta del ragazzo, i soldi passano a una **pensione integrativa** |
 | **A che punto è** | proposta nella legge di bilancio 2027: **non è ancora legge** |
 
-> [Prenota: aiuti per i figli e ISEE](/prenota): a Roma Vigne Nuove o in videochiamata.
+> [Prenota: aiuti per i figli e ISEE](/prenota): nel nostro ufficio a Roma Vigne Nuove.
 
 ## Cos'è il Fondo "Valore nuovi nati"?
 

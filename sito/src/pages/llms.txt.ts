@@ -22,7 +22,7 @@ export async function GET(_context: APIContext) {
   lines.push("");
   lines.push(`## Servizi principali e prezzi`);
   lines.push("");
-  lines.push(`- [ISEE](${baseUrl}/isee): calcolo ISEE e invio DSU, gratuito. Redditi e CU li recupera il CAF. Anche in videochiamata o online.`);
+  lines.push(`- [ISEE](${baseUrl}/isee): calcolo ISEE e invio DSU, gratuito. Redditi e CU li recupera il CAF. Si fa in ufficio a Roma Vigne Nuove; per casi particolari si può chiedere un'alternativa.`);
   lines.push(`- [Calcolo imposte di successione](${baseUrl}/calcolo-imposte-successione): calcolatore gratuito di imposta di successione per erede, ipotecaria, catastale, tasse e bollo, secondo la guida dell'Agenzia delle Entrate dal 2025.`);
   lines.push(`- [Calcolo bollo auto Lazio](${baseUrl}/calcolo-bollo-auto): calcolatore gratuito del bollo auto con le tariffe della Regione Lazio 2026 e verifica delle esenzioni (auto fino a 80 kW nel 2027, disabilità, elettriche, veicoli ultratrentennali).`);
   lines.push(`- [Calcolo costo colf e badante 2026](${baseUrl}/calcolo-costo-colf-badante): calcolatore gratuito di stipendio, contributi INPS, tredicesima e TFR di colf, badanti e baby sitter con i minimi del contratto nazionale 2026 e i contributi della circolare INPS 9/2026.`);

@@ -149,7 +149,7 @@ Siamo un **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquist
 Controlliamo saldi e giacenze conto per conto, applichiamo l'esclusione dei titoli di Stato e del risparmio postale e inviamo noi la DSU all'INPS.
 
 - **Pagina ISEE:** [ISEE gratis a Roma](/isee)
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
+- **Prenota:** [in ufficio a Vigne Nuove](/prenota) (se per un motivo particolare non puoi venire, scrivici)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti

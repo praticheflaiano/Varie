@@ -479,7 +479,7 @@ export const SITUAZIONI: Situazione[] = [
       },
     ],
     pratiche: [
-      { t: "ISEE", d: "Gratis, in ufficio o in videochiamata.", href: "/isee" },
+      { t: "ISEE", d: "Gratis, in ufficio a Vigne Nuove.", href: "/isee" },
       { t: "ADI e SFL", d: "Requisiti, domanda INPS e iscrizione SIISL.", href: "/adi-sfl" },
       { t: "IMU e TARI", d: "Esenzione e riduzioni TARI a Roma.", href: "/imu-tari" },
       { t: "Luce e gas", d: "Controllo della bolletta e bonus sociale.", href: "/luce-gas" },
