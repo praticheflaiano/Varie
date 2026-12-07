@@ -37,7 +37,7 @@ Modello da copiare: `content/naspi-disoccupazione/2026-11-26-dimissioni-online-s
 1. `# Titolo`, riga **Ultimo aggiornamento**, introduzione di 2-3 frasi in "tu" con Roma.
 2. Facoltativo negli articoli più cercati: paragrafo "**Domanda?** risposta in una riga" prima di "In breve".
 3. `## In breve`: tabella a 2 colonne (`| | |`), 4-7 righe di risposte dirette. Mai `### In breve` né `> **In breve**`.
-4. Subito sotto: un pulsante Prenota, es. `> [Prenota: …](/prenota): a Roma Vigne Nuove o in videochiamata.`
+4. Subito sotto: un pulsante Prenota, es. `> [Prenota: …](/prenota): nel nostro ufficio a Roma Vigne Nuove.` ("o a distanza" solo per i servizi dell'elenco in `.claude/rules/seo-locale-prezzi.md`; mai "videochiamata" per ISEE e RED). È l'unico Prenota nel testo: se ce n'è uno più in basso, spostalo qui (controllo del 7/12/2026: mancava in maternità, congedo parentale e bando assegni di frequenza).
 5. Sezioni h2 scritte come domande; la prima frase sotto ognuna risponde da sola (≤30 parole, dato chiave in grassetto).
 6. Nel testo solo i pulsanti degli strumenti pertinenti (calcolatori, PDF): nessun altro Prenota. Riquadro CTA, "Vuoi che ce ne occupiamo noi?" e Avvertenze li aggiunge il layout.
 7. `## Come ti aiuta il Centro Pratiche Flaiano a Roma`: cosa facciamo, zona, link alla pagina servizio. Per i servizi che si fanno anche a distanza (elenco in `.claude/rules/seo-locale-prezzi.md`) scrivilo: "a Roma Vigne Nuove o a distanza da tutta Italia".

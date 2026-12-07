@@ -4,6 +4,7 @@
 // formula di /prezzi ("600 € tutto compreso"). Fonti dell'esonero: D.Lgs. 346/1990 art. 28 c. 7 (come nell'articolo
 // /blog/successione-solo-conto-corrente-esonero-banca).
 import AltriCalcolatori from "~/components/tools/AltriCalcolatori.astro";
+import ProssimoPasso from "~/components/tools/ProssimoPasso.astro";
 import PageAside from "~/components/layout/PageAside.astro";
 import "~/styles/calcolatori-larghi.css";
 import BaseLayout from "~/layouts/BaseLayout.astro";
@@ -38,6 +39,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
       <p style="margin:0;font-size:18px;line-height:1.5;color:#34344A;max-width:780px">Questo calcolatore stima solo le imposte dello Stato: la pratica nel nostro ufficio è a parte, 600 € tutto compreso. Inserisci case, conti, debiti ed eredi: ti mostriamo l'imposta di successione di ogni erede, le imposte ipotecaria e catastale, tasse e bollo, e quando si pagano. Il calcolo segue la guida dell'Agenzia delle Entrate per le successioni aperte dal 2025.</p>
       </div>
       <div class="ps-tool cl-wrap-tool"><SuccessioniCalc /></div>
+      <ProssimoPasso calcolo="il calcolo delle imposte di successione" t="Prenota: la successione la facciamo noi" s="600 € tutto compreso, imposte e bolli a parte. A Roma Vigne Nuove o a distanza" />
     </div>
   </section>
 

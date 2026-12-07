@@ -42,7 +42,7 @@ export default function remarkCta() {
             const i = full.indexOf(title);
             let sub = (i >= 0 ? full.slice(i + title.length) : "").replace(/^[\s,.;:–-]+/, "").trim();
             const isPdf = /\.pdf(#.*)?$/i.test(l.url);
-            if (!sub) sub = isBook ? "In ufficio a Vigne Nuove o in videochiamata" : isPdf ? "Scarica il PDF" : "Gratis, ci vuole un minuto";
+            if (!sub) sub = isBook ? "Nel nostro ufficio a Roma Vigne Nuove" : isPdf ? "Scarica il PDF" : "Gratis, ci vuole un minuto";
             sub = sub.charAt(0).toUpperCase() + sub.slice(1);
             const label = title.charAt(0).toUpperCase() + title.slice(1);
             const attrs = isPdf ? ' download target="_blank" rel="noopener"' : "";
