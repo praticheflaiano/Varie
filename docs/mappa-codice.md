@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-07. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-238 file, 4 senza descrizione.
+239 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -72,6 +72,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/src/components/tools/
 - `sito/src/components/tools/AltriCalcolatori.astro` — Riquadro "Altri calcolatori gratuiti" (27/11/2026) da mettere in fondo alle pagine, dopo il testo.
 - `sito/src/components/tools/InvaliditaPercorso.svelte` — Calcolo della percentuale di invalidità a 4 passi (Per chi è, Malattie con la chat, Gravità, Risultato) nello slot "tool" di /calcolo-percentuale-invalidita, montato con client:load.
+- `sito/src/components/tools/ProssimoPasso.astro` — "Passo successivo" sotto un calcolatore (7/12/2026, piano conversioni approvato da Antonio): dopo il risultato chi ha fatto il calcolo trova subito Prenota e un WhatsApp con il messaggio già scritto …
 
 ## sito/src/components/ui/
 - `sito/src/components/ui/Accordion.svelte` — Vecchie FAQ apribili in Svelte, sostituite da FaqList.astro (27/11/2026): nessun import, non usare.

@@ -111,5 +111,28 @@ const ogAuto = ogSlug && fs.existsSync(`public/og/p-${ogSlug}.jpg`) ? `/og/p-${o
     {!hideWhatsAppFab && <WhatsAppFab />}
     {!hideWhatsAppFab && <MobileActionBar {...(mobileBar ?? {})} />}
     <Analytics />
+    <!-- WhatsApp con il messaggio già scritto (7/12/2026, piano conversioni approvato da Antonio): i link WhatsApp senza
+         testo o con quello generico ("…vorrei informazioni su...") ricevono il titolo della pagina, così si sa da dove scrive.
+         Solo il titolo (h1), nessun dato della persona; in home resta il testo generico. -->
+    <script is:inline>
+      (function () {
+        if (location.pathname === "/") return;
+        var h = document.querySelector("main h1");
+        var t = h ? h.textContent.replace(/\s+/g, " ").trim() : "";
+        if (!t) return;
+        if (t.length > 90) t = t.slice(0, 87).replace(/\s+\S*$/, "") + "…";
+        var msg = "Ciao, vi scrivo dalla pagina “" + t + "” del vostro sito: vorrei informazioni.";
+        document.querySelectorAll('a[href*="wa.me/"]').forEach(function (a) {
+          if (a.hasAttribute("data-wa-pronto")) return;
+          try {
+            var u = new URL(a.href);
+            var cur = u.searchParams.get("text") || "";
+            if (cur && !/^(Salve|Ciao), vorrei informazioni su\.\.\.$/.test(cur)) return;
+            u.searchParams.set("text", msg);
+            a.href = u.toString();
+          } catch (e) {}
+        });
+      })();
+    </script>
   </body>
 </html>

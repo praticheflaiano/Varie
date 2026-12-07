@@ -35,3 +35,4 @@ Si carica quando lavori su: pagine e componenti `.astro`, `.svelte`, `.tsx`, fog
 - `ToolGuideLayout` non avvolge lo slot `tool` in `.nz`, `NaspiGuideLayout` sì.
 - Copertina social automatica di una pagina: `public/og/p-<percorso>.jpg`, cercata da `BaseLayout` con un percorso relativo (build sempre da `sito/`).
 - Barra fissa personalizzata su telefono: prop `mobileBar` di `BaseLayout`.
+- WhatsApp con il messaggio già scritto (7/12/2026): uno script in fondo a `BaseLayout.astro` dà ai link `wa.me` senza testo, o con il testo generico "…vorrei informazioni su...", il messaggio con l'h1 della pagina (in home no). Un link con un testo suo resta com'è; `data-wa-pronto` lo esclude sempre.

@@ -35,6 +35,8 @@ Il 24 novembre 2026 l'INPS ha pubblicato il bando **"Assegni di frequenza e cont
 - **Domanda**: dalle **12:00 del 30 novembre** alle **12:00 del 30 dicembre 2026**, online sul sito INPS.
 - **Serve**: l'**ISEE 2026**. Senza ISEE si finisce in fondo alla graduatoria.
 
+> [Prenota l'ISEE gratis](/prenota): prepariamo l'ISEE e ti aiutiamo con la domanda, nel nostro ufficio a Roma Vigne Nuove.
+
 ## Per chi è il bando INPS assegni di frequenza 2026?
 
 Il bando è pagato dal **Fondo Assistenza Magistrale** (la vecchia ENAM). Ne fanno parte i **dipendenti e i pensionati della scuola**: insegnanti e personale ATA.
@@ -94,8 +96,6 @@ Online sul sito INPS, dalle **12:00 del 30 novembre** alle **12:00 del 30 dicemb
 5. Invia entro le **12:00 del 30 dicembre 2026**.
 
 I dati, compreso l'ISEE, si possono correggere **fino al 5 gennaio 2027**.
-
-> [Prenota l'ISEE gratis](/prenota): prepariamo l'ISEE e ti aiutiamo con la domanda.
 
 ## Come funziona la graduatoria?
 

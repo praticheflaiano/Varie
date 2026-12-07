@@ -18,6 +18,7 @@ import Disclaimer from "~/components/blog/Disclaimer.astro";
 import RelatedArticles from "~/components/blog/RelatedArticles.astro";
 import ShareBar from "~/components/ui/ShareBar.astro";
 import AltriCalcolatori from "~/components/tools/AltriCalcolatori.astro";
+import ProssimoPasso from "~/components/tools/ProssimoPasso.astro";
 import { getArticlesByCategory } from "~/utils/articles";
 import { readingTime } from "~/utils/reading-time";
 import { formatDateIt } from "~/utils/date";
@@ -42,8 +43,10 @@ interface Props {
   sources: Fonte[];
   faq?: { q: string; a: string }[];
   related?: string[];    // slug di articoli del blog da mostrare tra i correlati (in quest'ordine)
+  calcolo?: string | false; // nome del calcolo per il riquadro "passo successivo" sotto lo strumento (ProssimoPasso); false = niente riquadro
 }
-const { title, description, path, h1, kicker, crumbs, category, prenota = { t: "Prenota: la pratica la facciamo noi", s: "CAF UNSIC e Patronato ENASC a Roma Vigne Nuove o in videochiamata" }, updated, published, image, imageAlt, sources, faq = [], related = [] } = Astro.props;
+const { title, description, path, h1, kicker, crumbs, category, prenota = { t: "Prenota: la pratica la facciamo noi", s: "CAF UNSIC e Patronato ENASC a Roma Vigne Nuove" }, updated, published, image, imageAlt, sources, faq = [], related = [], calcolo } = Astro.props;
+const nomeCalcolo = calcolo === false ? null : calcolo ?? `il calcolo "${h1.split(":")[0]}"`;
 const url = new URL(path, SITE.url).toString();
 const imageUrl = new URL(image, SITE.url).toString();
 const d = (iso: string) => { const [y, m, g] = iso.split("-").map(Number); return new Date(y, m - 1, g); };
@@ -103,7 +106,7 @@ const article = JSON.stringify({
     </div>
     </div>
 
-    {Astro.slots.has("tool") && <div class="ps-tool mt-8"><slot name="tool" /></div>}
+    {Astro.slots.has("tool") && <div class="ps-tool mt-8"><slot name="tool" />{nomeCalcolo && <ProssimoPasso calcolo={nomeCalcolo} t={prenota.t} s={prenota.s} />}</div>}
 
     <div class="ps-main">
     <div class="prose-article mt-8">
