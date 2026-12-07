@@ -13,9 +13,9 @@ import { PAG_MESE } from "~/data/pagamenti";
 import DomandeMomento from "~/components/home/DomandeMomento.astro";
 
 const MESE = PAG_MESE; // il mese si cambia in ~/data/pagamenti.ts (vale anche per il banner)
-const AGGIORNATO = "26 novembre 2026";
-const SEO_TITLE = "Pagamenti INPS dicembre 2026: tutte le date";
-const SEO_DESC = "Pagamenti INPS dicembre 2026: pensione e tredicesima il 1° dicembre, Assegno Unico il 16-17, ADI e bonus mamme. Date ufficiali e aiuto a Roma.";
+const AGGIORNATO = "7 dicembre 2026";
+const SEO_TITLE = "Pagamenti INPS in arrivo a dicembre 2026: tutte le date";
+const SEO_DESC = "Pagamenti INPS in arrivo a dicembre 2026: pensioni il 1°, ADI il 15 e 23, Assegno Unico il 16 e 17. Come vederli su MyINPS. Aiuto a Roma.";
 
 const INPS = "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.";
 const SRC = {
@@ -34,6 +34,13 @@ const SRC = {
   stato: { label: "INPS, Stato di un pagamento", href: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.stato-di-un-pagamento.html" },
   fascicolo: { label: "INPS, Fascicolo previdenziale del cittadino", href: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.fascicolo-previdenziale-del-cittadino-50865.fascicolo-previdenziale-del-cittadino.html" },
   mobile: { label: "INPS Mobile", href: "https://www.inps.it/it/it/dettaglio-app-mobile.app-mobile.inps-mobile.html" },
+  pensDic: { label: "INPS, Pensioni: a dicembre quattordicesima e importo aggiuntivo (notizia del 30 novembre 2026, messaggio n. 3923 del 27 novembre 2026)", href: INPS + "2026.11.pensioni-a-dicembre-quattordicesima-e-importo-aggiuntivo.html" },
+  sommaNews: { label: "INPS, Somma non imponibile sulle prestazioni non pensionistiche (notizia del 10 novembre 2026)", href: INPS + "2026.11.somma-non-imponibile-sulle-prestazioni-non-pensionistiche-indicazioni.html" },
+  sommaMsg: { label: "INPS, messaggio n. 3649 del 10 novembre 2026", href: "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3649-del-10-11-2026_16410.html" },
+  sommaAvviso: { label: "INPS, avviso in home page: rinuncia alla somma aggiuntiva prorogata al 9 dicembre 2026 (letto il 7 dicembre 2026)", href: "https://www.inps.it/it/it.html" },
+  naspi: { label: "INPS, scheda NASpI", href: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50593.naspi-indennit-mensile-di-disoccupazione.html" },
+  myinps: { label: "INPS, Che cos'è MyINPS", href: "https://inps.it/it/it/assistenza/che-cos-e-myinps.html" },
+  auuManuale: { label: "INPS, manuale del servizio Assegno unico (scheda Pagamenti)", href: "https://servizi2.inps.it/servizi/AssegnoUnicoFigli/Content/Manuale/ManualeUtente.pdf" },
 };
 
 interface Row { date: string; what: string; who: string; note?: string; src: { label: string; href: string }[]; cta?: { label: string; href: string } }
@@ -41,12 +48,14 @@ const ISEE27 = { label: "Prenota l'ISEE 2027 gratis", href: "https://link.arcani
 const CEDOLINO = { label: "Fai controllare il cedolino", href: "/prenota" };
 
 const ROWS: Row[] = [
-  { date: "Martedì 1° dicembre", what: "Pensioni INPS: pagamento di dicembre", who: "Tutti i pensionati INPS", note: "L'INPS paga il primo giorno bancabile del mese (solo a gennaio il secondo). La tredicesima arriva di norma con la pensione di dicembre: il dettaglio lo spiega l'INPS nella notizia sul cedolino di dicembre, non ancora uscita al 26 novembre. A chi ha pensione e redditi bassi l'INPS paga d'ufficio a dicembre anche l'importo aggiuntivo di 154,94 €.", src: [SRC.pensNov, SRC.pensCs, SRC.impAgg], cta: CEDOLINO },
+  { date: "Martedì 1° dicembre", what: "Pensioni INPS: pagamento di dicembre", who: "Tutti i pensionati INPS", note: "L'INPS paga il primo giorno bancabile del mese (solo a gennaio il secondo). La tredicesima arriva di norma con la pensione di dicembre. Con la rata di dicembre l'INPS paga d'ufficio anche la quattordicesima a chi l'ha maturata nel secondo semestre 2026 (per esempio chi compie 64 anni o è diventato pensionato nel 2026, con gli altri requisiti) e l'importo aggiuntivo di 154,94 € a chi ha pensione e redditi bassi. Le somme sono nel cedolino di dicembre.", src: [SRC.pensDic, SRC.pensNov, SRC.impAgg], cta: CEDOLINO },
+  { date: "Dopo il 9 dicembre (giorno non indicato)", what: "Somma aggiuntiva (somma non imponibile) su NASpI, disoccupazione agricola e cassa integrazione, con gli arretrati dal 1° gennaio 2026", who: "Chi nel 2026 ha avuto queste prestazioni dall'INPS con reddito complessivo fino a 20.000 €", note: "Pagamento separato dalla mensilità. Il 9 dicembre è l'ultimo giorno per rinunciare; dopo, l'INPS paga la somma. Al 7 dicembre l'INPS non ha indicato il giorno.", src: [SRC.sommaAvviso, SRC.sommaMsg, SRC.sommaNews], cta: { label: "Somma aggiuntiva: quando arriva", href: "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026" } },
   { date: "Martedì 15 dicembre", what: "Assegno di Inclusione (ADI): primi pagamenti ed eventuali arretrati", who: "Chi ha appena avuto l'ADI accolto", src: [SRC.adiMsg, SRC.adiNews], cta: ISEE27 },
-  { date: "Mercoledì 16 e giovedì 17 dicembre", what: "Assegno Unico: rata ordinaria di dicembre (con eventuali conguagli)", who: "Famiglie che già ricevono l'Assegno Unico e non hanno avuto variazioni", note: "L'INPS indica due giorni: la data esatta sul conto dipende da banca o Poste.", src: [SRC.auuMsg, SRC.auuNews], cta: ISEE27 },
+  { date: "Mercoledì 16 e giovedì 17 dicembre", what: "Assegno Unico: rata ordinaria di dicembre", who: "Famiglie che già ricevono l'Assegno Unico e non hanno avuto variazioni", note: "L'INPS indica due giorni: la data esatta sul conto dipende da banca o Poste.", src: [SRC.auuMsg, SRC.auuNews], cta: { label: "Assegno Unico di dicembre: la guida", href: "/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento" } },
   { date: "Mercoledì 16 dicembre", what: "Carta Dedicata a te: ultimo giorno per il primo utilizzo", who: "Chi ha ricevuto la carta nel 2026 (500 €)", note: "Non è un pagamento: se non usi la carta entro questa data, perdi la quota 2026.", src: [SRC.carta] },
   { date: "Mercoledì 23 dicembre", what: "ADI: ricariche mensili sulla carta di inclusione", who: "Chi già riceve l'ADI e ha ancora i requisiti", src: [SRC.adiMsg, SRC.adiNews], cta: ISEE27 },
-  { date: "Ultima settimana di dicembre", what: "Assegno Unico: prima rata per le domande presentate a novembre", who: "Chi ha fatto domanda a novembre 2026", note: "Regola INPS: la prima rata arriva di norma nell'ultima settimana del mese dopo la domanda. Non è indicato un giorno preciso.", src: [SRC.auuMsg] },
+  { date: "Ultima settimana di dicembre", what: "Assegno Unico: prima rata per le domande presentate a novembre e rate con conguaglio", who: "Chi ha fatto domanda a novembre 2026 o ha avuto una variazione (per esempio un figlio nato o un nuovo ISEE)", note: "Regola INPS: la prima rata arriva di norma nell'ultima settimana del mese dopo la domanda; nella stessa data arrivano le rate con conguaglio, a credito o a debito. Non è indicato un giorno preciso.", src: [SRC.auuMsg] },
+  { date: "Ogni mese (giorno non fissato)", what: "NASpI: pagamento mensile", who: "Chi ha la domanda NASpI \"Accolta in pagamento\"", note: "L'INPS paga la NASpI una volta al mese ma non pubblica un calendario: anche per dicembre 2026 non c'è una data ufficiale. Il tuo pagamento lo vedi su MyINPS in \"Stato di un pagamento\".", src: [SRC.naspi, SRC.stato], cta: { label: "Quando arriva la NASpI", href: "/naspi/pagamento" } },
   { date: "Dicembre 2026 (giorno non indicato)", what: "Nuovo bonus mamme 2026: pagamento in un'unica soluzione", who: "Lavoratrici con due figli (il più piccolo sotto i 10 anni) o con tre o più figli (il più piccolo sotto i 18) che hanno fatto domanda", note: "Pagamento a dicembre solo se la domanda è già stata lavorata; altrimenti da gennaio 2027. Domanda entro il 31 dicembre 2026 (31 gennaio 2027 se i requisiti maturano a dicembre, messaggio INPS 3343/2026). L'INPS non ha indicato il giorno.", src: [SRC.mamme, SRC.mammeCs] },
   { date: "Ogni mese (giorno non fissato)", what: "Supporto per la Formazione e il Lavoro (SFL): 500 € al mese con bonifico", who: "Chi partecipa ai corsi o alle attività del percorso", note: "L'INPS non indica un giorno fisso: il pagamento dipende dalla partecipazione effettiva.", src: [SRC.sfl] },
 ];
@@ -62,7 +71,7 @@ const NOV_ROWS: Row[] = [
 const NEXT_ROWS = [
   "Pensioni: a gennaio l'INPS paga il secondo giorno bancabile del mese, non il primo. Nel 2027 il 1° gennaio è festivo e il 2 è sabato: il giorno esatto non è ancora stato comunicato dall'INPS. Lo aggiungiamo qui appena esce.",
   "Pensioni: l'INPS ha annunciato che la rivalutazione (perequazione) sarà applicata già dalla rata di gennaio 2027 (comunicato dell'11 novembre 2026). Il decreto MEF del 13 novembre 2026 (Gazzetta Ufficiale n. 274 del 24 novembre 2026) fissa l'aumento provvisorio al 3,2%.",
-  "Assegno Unico e ADI: i calendari ufficiali arrivano fino a dicembre 2026. Al 24 novembre l'INPS non ha ancora pubblicato quelli del 2027: non scriviamo date che non esistono.",
+  "Assegno Unico e ADI: i calendari ufficiali arrivano fino a dicembre 2026. Al 7 dicembre l'INPS non ha ancora pubblicato quelli del 2027: non scriviamo date che non esistono. Per confronto, il calendario 2026 dell'Assegno Unico era uscito il 24 dicembre 2025 (messaggio n. 3931).",
   "ISEE: quello del 2026 scade il 31 dicembre. Per l'Assegno di Inclusione serve un ISEE valido; per l'Assegno Unico, senza ISEE aggiornato l'importo scende al minimo. Se vuoi arrivare pronto, prenota ora.",
 ];
 
@@ -78,15 +87,17 @@ const MESE_PRINCIPALE = "2026-12";
 
 const FAQS = [
   { q: "Quando arriva la pensione di dicembre 2026?", a: "L'INPS paga le pensioni il primo giorno bancabile del mese, con l'eccezione di gennaio. A dicembre 2026 è martedì 1° dicembre. Se riscuoti allo sportello, controlla l'orario dell'ufficio postale." },
-  { q: "Quando arriva la tredicesima?", a: "Di norma con la pensione di dicembre, quindi martedì 1° dicembre 2026. L'INPS spiega il dettaglio nella notizia sul cedolino di dicembre: aggiorniamo questa pagina appena esce." },
-  { q: "Quando arriva il prossimo pagamento INPS?", a: "Per le pensioni il prossimo pagamento è martedì 1° dicembre 2026, con la tredicesima. Poi a dicembre: ADI il 15 (primi pagamenti) e il 23 (ricariche), Assegno Unico il 16 e 17. A gennaio le pensioni si pagano il secondo giorno bancabile: la data esatta del 2027 l'INPS non l'ha ancora comunicata." },
-  { q: "Quando si vede il cedolino della pensione di dicembre 2026?", a: "Nel servizio INPS \"Cedolino della pensione\" (MyINPS o app INPS Mobile), con SPID, CIE o CNS. L'INPS non indica un giorno fisso; la notizia sul cedolino di dicembre lo scorso anno è uscita il 26 novembre." },
+  { q: "Quando arriva la tredicesima?", a: "Di norma con la pensione di dicembre, quindi martedì 1° dicembre 2026. Con la stessa rata l'INPS ha pagato d'ufficio anche la quattordicesima maturata nel secondo semestre 2026 e l'importo aggiuntivo di 154,94 € a chi ne ha diritto (notizia INPS del 30 novembre 2026): le voci sono nel cedolino di dicembre." },
+  { q: "Quali sono i prossimi pagamenti INPS in arrivo?", a: "Dopo le pensioni del 1° dicembre 2026: somma aggiuntiva su NASpI e cassa integrazione dopo il 9 dicembre (giorno non indicato), ADI il 15 (primi pagamenti) e il 23 (ricariche), Assegno Unico il 16 e 17, prime rate e conguagli dell'Assegno Unico nell'ultima settimana di dicembre. A gennaio le pensioni si pagano il secondo giorno bancabile: la data esatta del 2027 l'INPS non l'ha ancora comunicata." },
+  { q: "Dove vedo i pagamenti INPS in arrivo con lo SPID?", a: "Su MyINPS, con SPID, CIE o CNS: il servizio \"Stato di un pagamento\" mostra i pagamenti disposti dall'INPS negli ultimi due mesi, il Fascicolo previdenziale del cittadino (sezione Prestazioni) i pagamenti ricevuti. Per l'Assegno Unico c'è la scheda \"Pagamenti\" della domanda." },
+  { q: "Come vedo i pagamenti 2026 nel Fascicolo previdenziale del cittadino?", a: "Sul sito INPS vai in Pensione e Previdenza, apri Fascicolo previdenziale del cittadino e premi \"Utilizza il servizio\", poi entra con SPID, CIE o CNS. Nella sezione Prestazioni trovi i pagamenti ricevuti e le domande presentate; nel Fascicolo ci sono anche CU e certificato di pensione." },
+  { q: "Quando si vede il cedolino della pensione di dicembre 2026?", a: "Nel servizio INPS \"Cedolino della pensione\" (MyINPS o app INPS Mobile), con SPID, CIE o CNS. L'INPS non indica un giorno fisso; il 30 novembre 2026 ha avvisato che quattordicesima e importo aggiuntivo sono dettagliati nel cedolino di dicembre, con notifiche via email, app IO e MyINPS a chi ha i contatti aggiornati." },
   { q: "Chi riceve i 154,94 euro con la pensione di dicembre?", a: "È l'importo aggiuntivo previsto dall'art. 70 della legge 388/2000: l'INPS lo paga d'ufficio a dicembre a chi ha una pensione bassa e redditi entro i limiti di legge. Per il 2026 i limiti sono 11.931,08 euro per chi è solo e 23.862,15 euro con il coniuge (scheda INPS sull'importo aggiuntivo)." },
   { q: "Quando arriva l'Assegno Unico di dicembre 2026?", a: "Secondo il calendario INPS, la rata ordinaria di dicembre è pagata il 16 e il 17 dicembre. Il giorno preciso sul conto dipende da banca o Poste." },
   { q: "Ho fatto domanda di Assegno Unico a novembre: quando arriva la prima rata?", a: "Di norma nell'ultima settimana del mese dopo la domanda, quindi nell'ultima settimana di dicembre. L'INPS non indica un giorno preciso." },
   { q: "Quando arriva la ricarica dell'ADI a dicembre?", a: "I primi pagamenti con eventuali arretrati sono il 15 dicembre. Le ricariche mensili sulla carta, per chi riceve già l'ADI, sono il 23 dicembre (messaggio INPS n. 214/2026)." },
   { q: "Il bonus mamme 2026 quando viene pagato?", a: "In un'unica soluzione. Arriva a dicembre 2026 se la domanda è già stata lavorata dall'INPS, altrimenti da gennaio 2027. La domanda va presentata entro il 31 dicembre 2026 (31 gennaio 2027 se i requisiti maturano a dicembre), come indica il messaggio INPS 3343 del 20 ottobre 2026. L'INPS non ha indicato il giorno del pagamento." },
-  { q: "Come so quando arriva la mia NASpI?", a: "Non abbiamo trovato un calendario unico INPS per tutti. Guarda il pagamento nel tuo Fascicolo previdenziale o nel servizio \"Stato di un pagamento\": se non lo vedi, scrivici e controlliamo la tua domanda." },
+  { q: "Come so quando arriva la mia NASpI?", a: "L'INPS paga la NASpI una volta al mese ma non pubblica un calendario con le date. Guarda il pagamento nel servizio \"Stato di un pagamento\" su MyINPS o nel Fascicolo previdenziale: se non lo vedi, scrivici e controlliamo la tua domanda. La somma aggiuntiva NASpI 2026 è un pagamento a parte, dopo il 9 dicembre." },
 ];
 
 const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
@@ -122,7 +133,7 @@ const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPa
         <Breadcrumb items={[{ name: "Pagamenti INPS", href: "/pagamenti-inps" }]} />
         <span class="c26">Calendario INPS · aggiornato ogni mese</span>
         <h1 class="c34">Pagamenti INPS di {MESE}: <span class="c57">tutte le date, mese per mese</span></h1>
-        <p class="c63">Pensioni, Assegno Unico, Assegno di Inclusione, bonus mamme. Per ogni pagamento trovi la data, chi riguarda e il documento INPS da cui arriva. Aggiornato il {AGGIORNATO}.</p>
+        <p class="c63">Pensioni, Assegno Unico, Assegno di Inclusione, NASpI e somma aggiuntiva, bonus mamme. Per ogni pagamento trovi la data, chi riguarda e il documento INPS da cui arriva. Aggiornato il {AGGIORNATO}.</p>
         <div class="c60">
           <a href="/prenota" class="c18">Prenota un appuntamento</a>
           <a href={CONTACT.whatsapp.link} target="_blank" rel="noopener" class="c20">Scrivici su WhatsApp</a>
@@ -167,25 +178,28 @@ const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPa
           )}
         </div>
       ))}
-      <p class="c4">Più dettagli: <a href="/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo" style="font-weight:700">come leggere il cedolino della pensione</a> · <a href="/pensioni" style="font-weight:700">pensioni</a> · <a href="/assegno-unico" style="font-weight:700">Assegno Unico</a> · <a href="/adi-sfl" style="font-weight:700">ADI e SFL</a> · <a href="/naspi" style="font-weight:700">NASpI</a> · <a href="/isee" style="font-weight:700">ISEE gratuito in ufficio</a></p>
+      <p class="c4">Più dettagli: <a href="/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento" style="font-weight:700">Assegno Unico di dicembre 2026</a> · <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026" style="font-weight:700">somma aggiuntiva NASpI 2026</a> · <a href="/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo" style="font-weight:700">come leggere il cedolino della pensione</a> ·<a href="/pensioni" style="font-weight:700">pensioni</a> · <a href="/assegno-unico" style="font-weight:700">Assegno Unico</a> · <a href="/adi-sfl" style="font-weight:700">ADI e SFL</a> · <a href="/naspi" style="font-weight:700">NASpI</a> · <a href="/isee" style="font-weight:700">ISEE gratuito in ufficio</a></p>
     </section>
 
     <section class="c46" style="padding-top:0">
       <div style="background:#F1EEFF;border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:14px">
-        <h2 class="c55">NASpI: come si sa la data</h2>
-        <p class="c4">Non abbiamo trovato un calendario INPS uguale per tutti. La data dipende dalla tua domanda. La vedi nel <a href={SRC.fascicolo.href} target="_blank" rel="noopener" style="font-weight:700">Fascicolo previdenziale</a> o nel servizio <a href={SRC.stato.href} target="_blank" rel="noopener" style="font-weight:700">Stato di un pagamento</a>. Se hai fatto la domanda con noi, scrivici su WhatsApp e controlliamo. Se devi ancora farla: <a href="/naspi" style="font-weight:700">domanda NASpI</a>.</p>
+        <h2 class="c55">Quando arriva la NASpI a dicembre 2026?</h2>
+        <p class="c4"><b>L'INPS non pubblica un calendario della NASpI: non c'è una data ufficiale nemmeno per dicembre 2026.</b> La NASpI si paga una volta al mese e il giorno dipende dalla tua domanda. Lo vedi nel servizio <a href={SRC.stato.href} target="_blank" rel="noopener" style="font-weight:700">Stato di un pagamento</a> o nel <a href={SRC.fascicolo.href} target="_blank" rel="noopener" style="font-weight:700">Fascicolo previdenziale</a>. Tutti i passaggi nella guida <a href="/naspi/pagamento" style="font-weight:700">quando arriva la NASpI e come controllarla</a>.</p>
+        <p class="c4">A parte arriva la <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026" style="font-weight:700">somma aggiuntiva NASpI 2026</a>: l'INPS la paga dopo il 9 dicembre, con gli arretrati da gennaio. Se hai fatto la domanda con noi, scrivici su WhatsApp e controlliamo. Se devi ancora farla: <a href="/naspi" style="font-weight:700">domanda NASpI</a>.</p>
       </div>
     </section>
 
     <section class="c32" style="padding-top:8px">
       <div class="c23" style="flex:1 1 420px">
-        <h2 class="c43" style="font-size:32px">Come controllare il tuo pagamento</h2>
-        <ul class="c27">
-          <li>Entra nel <a href={SRC.fascicolo.href} target="_blank" rel="noopener" style="font-weight:700">Fascicolo previdenziale del cittadino</a> sul sito INPS, con le tue credenziali, e apri la sezione "prestazioni": vedi i pagamenti ricevuti.</li>
-          <li>Per un pagamento preciso usa <a href={SRC.stato.href} target="_blank" rel="noopener" style="font-weight:700">Stato di un pagamento</a>. Si vedono i pagamenti degli ultimi due mesi.</li>
-          <li>Per la pensione guarda il <a href={SRC.pensNov.href} target="_blank" rel="noopener" style="font-weight:700">cedolino</a>: importo lordo, trattenute e netto.</li>
-          <li>Dal telefono puoi usare l'app <a href={SRC.mobile.href} target="_blank" rel="noopener" style="font-weight:700">INPS Mobile</a>.</li>
-        </ul>
+        <h2 class="c43" style="font-size:32px">Come vedere i pagamenti INPS su MyINPS e nel Fascicolo previdenziale</h2>
+        <p class="c4"><b>Entra in MyINPS con SPID, CIE o CNS e apri "Stato di un pagamento"</b>: vedi i pagamenti degli ultimi due mesi. Passo per passo:</p>
+        <ol class="c27" style="padding-left:20px;list-style:decimal">
+          <li>Su inps.it premi "Accedi" in alto a destra ed entra in <a href={SRC.myinps.href} target="_blank" rel="noopener" style="font-weight:700">MyINPS</a> con SPID, CIE o CNS. In Bacheca e nel Centro notifiche trovi avvisi e scadenze.</li>
+          <li>Apri <a href={SRC.stato.href} target="_blank" rel="noopener" style="font-weight:700">Stato di un pagamento</a> (ultimi pagamenti): c'è il dettaglio dei pagamenti disposti dall'INPS, anche della pensione, ma solo degli ultimi due mesi.</li>
+          <li>Per lo storico apri il <a href={SRC.fascicolo.href} target="_blank" rel="noopener" style="font-weight:700">Fascicolo previdenziale del cittadino</a> (Pensione e Previdenza, poi "Utilizza il servizio") e la sezione Prestazioni: pagamenti ricevuti e domande presentate.</li>
+          <li>Assegno Unico: nel servizio dell'Assegno Unico scegli "Consulta e modifica una domanda che hai già presentato", poi "Dettaglio" e la scheda "Pagamenti" (<a href={SRC.auuManuale.href} target="_blank" rel="noopener" style="font-weight:700">manuale INPS</a>).</li>
+          <li>Pensione: guarda il cedolino nel servizio "Cedolino della pensione": importo lordo, trattenute e netto. Dal telefono puoi usare l'app <a href={SRC.mobile.href} target="_blank" rel="noopener" style="font-weight:700">INPS Mobile</a>.</li>
+        </ol>
         <p class="c83">Non hai SPID o non sai da dove partire? Ti guidiamo in ufficio o in videochiamata.</p>
       </div>
       <div class="c45" style="flex:1 1 320px">
@@ -217,7 +231,7 @@ const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPa
       <h2 class="c55">Fonti ufficiali</h2>
       <p class="c4"><b>Aggiornato il {AGGIORNATO}.</b> Le date sono quelle pubblicate dall'INPS. Possono cambiare: se l'INPS le modifica, aggiorniamo questa pagina. Le testate giornalistiche le usiamo solo come riscontro.</p>
       <ul class="c4" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
-        {[SRC.pensNov, SRC.pensCs, SRC.impAgg, SRC.pereq, SRC.auuNews, SRC.auuMsg, SRC.adiNews, SRC.adiMsg, SRC.sfl, SRC.mamme, SRC.mammeCs, SRC.carta, SRC.stato, SRC.fascicolo].map((s) => <li><a href={s.href} target="_blank" rel="noopener">{s.label}</a></li>)}
+        {[SRC.pensDic, SRC.pensNov, SRC.pensCs, SRC.impAgg, SRC.pereq, SRC.sommaAvviso, SRC.sommaMsg, SRC.sommaNews, SRC.naspi, SRC.auuNews, SRC.auuMsg, SRC.auuManuale, SRC.adiNews, SRC.adiMsg, SRC.sfl, SRC.mamme, SRC.mammeCs, SRC.carta, SRC.myinps, SRC.stato, SRC.fascicolo].map((s) => <li><a href={s.href} target="_blank" rel="noopener">{s.label}</a></li>)}
       </ul>
       <p class="c4">Hai un dubbio sul tuo caso? <a href={BOOKING.arcanisGroup} style="font-weight:700">Prenota un appuntamento</a> o <a href={CONTACT.whatsapp.link} target="_blank" rel="noopener" style="font-weight:700">scrivici su WhatsApp</a>. Centro Pratiche Flaiano, CAF UNSIC e Patronato ENASC, Via Filoteo Alberini 25 int. 10, Roma Vigne Nuove.</p>
     </section>

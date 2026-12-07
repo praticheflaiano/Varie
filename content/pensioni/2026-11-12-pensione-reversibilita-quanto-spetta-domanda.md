@@ -295,9 +295,6 @@ La scheda INPS non indica una scadenza per la domanda. Conviene però presentarl
 ### Quanto spetta di reversibilità alla moglie che ha già una pensione?
 Il 60% della pensione del marito, se è sola. La sua pensione conta come reddito: se in tutto supera 23.862,15 euro l'anno (soglia 2026), la reversibilità si riduce del 25%, 40% o 50%.
 
-### Le soglie di reddito cambiano nel 2027?
-Sì, perché sono multipli del trattamento minimo, che cambia ogni anno. L'INPS le pubblica con la circolare di rinnovo delle pensioni: per il 2027 non è ancora uscita.
-
 ### Il figlio studente che lavora perde la reversibilità?
 Sì, se nel 2026 guadagna più di 10.340,27 euro l'anno (trattamento minimo più 30%, valore provvisorio INPS).
 

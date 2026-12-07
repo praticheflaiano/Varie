@@ -69,7 +69,7 @@ Esempio: se tuo figlio è nato il **9 novembre 2026**, hai tempo fino all'inizio
 
 ## Bonus nuovi nati 2027: ci sarà e quando fare domanda?
 
-Per i bambini nati nel 2027 **le istruzioni INPS non sono ancora uscite**: la data di apertura della domanda non è ancora ufficiale.
+Per i bambini nati nel 2027 **le istruzioni INPS non sono ancora uscite**: importo, soglia ISEE e data di apertura della domanda non sono ancora ufficiali.
 
 Quello che sappiamo:
 

@@ -19,7 +19,9 @@ const faqs = [
   { q: "Quali maggiorazioni ci sono?", a: "+50% per i figli sotto 1 anno; +50% per i figli da 1 a 3 anni nelle famiglie con almeno 3 figli e ISEE fino a 46.582,71 €; 150 € al mese in più con almeno 4 figli; maggiorazioni per figli con disabilità, per i figli dal terzo in poi, per madre sotto i 21 anni e quando entrambi i genitori lavorano (fino a 34,90 € per figlio)." },
   { q: "Senza ISEE quanto prendo?", a: "Solo l'importo minimo: 58,30 € per figlio minorenne e 29,10 € per figlio da 18 a 20 anni. L'ISEE 2026 scade il 31 dicembre: per non scendere al minimo da marzo 2027 serve la nuova DSU." },
   { q: "Il calcolatore è preciso?", a: "È una stima con la tabella ufficiale INPS. L'INPS calcola l'importo con l'ISEE 'neutralizzato' (togliendo l'Assegno Unico già preso) e con i dati della domanda: l'importo esatto è quello dell'INPS." },
-  { q: "Gli importi cambiano nel 2027?", a: "Sì: ogni anno l'INPS rivaluta importi e soglie con l'inflazione. Le tabelle 2027 escono di solito a fine gennaio; aggiorneremo il calcolatore appena pubblicate." },
+  { q: "Assegno Unico 2027: quando fare domanda?", a: "Se hai già una domanda attiva non va rifatta: secondo la circolare INPS n. 7/2026 le domande valgono anche per gli anni successivi. Va rinnovato solo l'ISEE, dal 1° gennaio 2027: con la regola applicata nel 2026, gennaio e febbraio si pagano con l'ISEE precedente e da marzo senza ISEE valido spetta il minimo. Per un figlio nuovo la domanda si può fare già dal settimo mese di gravidanza." },
+  { q: "Assegno Unico 2027: cosa cambia?", a: "Ogni anno l'INPS rivaluta importi e soglie ISEE con l'inflazione: le tabelle 2027 le pubblica a inizio anno (quelle 2026 con la circolare del 30 gennaio 2026) e aggiorneremo il calcolatore appena escono. Al 7 dicembre 2026 non ci sono altre novità ufficiali: la legge di bilancio 2027 è ancora in esame in Parlamento." },
+  { q: "Quanto costa la domanda di Assegno Unico al CAF?", a: "Da noi a Roma Vigne Nuove la domanda costa 15 € in ufficio (10 € con la tessera) e 19 € online (15 € con la tessera). L'ISEE che serve per l'importo giusto lo facciamo gratis." },
 ];
 const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
 const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo Assegno Unico 2026", url: "https://praticheflaiano.it/calcolo-assegno-unico", applicationCategory: "FinanceApplication", operatingSystem: "Web", isAccessibleForFree: true, inLanguage: "it", offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" } });
@@ -28,7 +30,7 @@ const TD = "padding:10px;border-top:1px solid #E4E0FF";
 const TH = "text-align:left;padding:10px;background:#14142B;color:#fff";
 ---
 
-<BaseLayout title="Calcolo Assegno Unico 2026: quanto spetta per figlio" description="Calcola l'Assegno Unico con la tabella ufficiale INPS 2026: da 58,30 a 203,80 € per figlio, maggiorazioni per figli piccoli, disabilità e genitori che lavorano.">
+<BaseLayout title="Calcolo Assegno Unico 2026: quanto ti spetta per figlio" description="Calcola l'Assegno Unico con la tabella INPS 2026: da 58,30 a 203,80 € al mese per figlio, con le maggiorazioni. Nel 2027 rinnova solo l'ISEE. CAF a Roma.">
   <script slot="head" type="application/ld+json" set:html={appLd} />
   <script slot="head" type="application/ld+json" set:html={faqLd} />
 
@@ -39,7 +41,7 @@ const TH = "text-align:left;padding:10px;background:#14142B;color:#fff";
       <div class="ps-head cl-head">
       <span style="align-self:flex-start;background:#D4FF4F;color:#14142B;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px">Calcolatore gratuito · tabella INPS 2026</span>
       <h1 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(34px,7vw,56px);line-height:1.02;letter-spacing:-1px;color:#14142B">Assegno Unico: quanto ti spetta?</h1>
-      <p style="margin:0;font-size:18px;line-height:1.5;color:#34344A;max-width:780px">Inserisci il tuo <b>ISEE</b> e i tuoi <b>figli</b>: il calcolatore usa la <b>tabella ufficiale INPS 2026</b> (circolare n. 7 del 30 gennaio 2026) con tutte le maggiorazioni.</p>
+      <p style="margin:0;font-size:18px;line-height:1.5;color:#34344A;max-width:780px">Inserisci il tuo <b>ISEE</b> e i tuoi <b>figli</b>: il calcolatore usa la <b>tabella ufficiale INPS 2026</b> (circolare n. 7 del 30 gennaio 2026) con tutte le maggiorazioni. In breve: da <b>58,30 a 203,80 € al mese</b> per ogni figlio minorenne, in base all'ISEE. Nel 2027 la domanda già fatta resta valida: rinnovi solo l'ISEE.</p>
       </div>
 
       <form id="au" class="ps-tool" onsubmit="return false" novalidate style="background:#fff;border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 6px 0 #14142B;max-width:780px">
@@ -65,7 +67,7 @@ const TH = "text-align:left;padding:10px;background:#14142B;color:#fff";
   </section>
 
   <section class="ps-main" style="max-width:860px;margin:0 auto;padding:48px 16px 64px;display:flex;flex-direction:column;gap:14px;font-size:17px;line-height:1.6;color:#2A2A40">
-    <p style="margin:0;font-size:14px;color:#5B5B72"><b>Ultimo aggiornamento: 23 novembre 2026.</b> Valori 2026 della circolare INPS n. 7 del 30 gennaio 2026, Allegato 1. Le tabelle 2027 usciranno a inizio anno: aggiorneremo il calcolatore.</p>
+    <p style="margin:0;font-size:14px;color:#5B5B72"><b>Ultimo aggiornamento: 7 dicembre 2026.</b> Valori 2026 della circolare INPS n. 7 del 30 gennaio 2026, Allegato 1. Le tabelle 2027 usciranno a inizio anno: aggiorneremo il calcolatore.</p>
 
     <h2 style={H2.replace("24px 0 0","0")}>Quanto spetta nel 2026</h2>
     <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:16px">
@@ -90,7 +92,7 @@ const TH = "text-align:left;padding:10px;background:#14142B;color:#fff";
 
     <h2 style={H2}>L'ISEE 2026 scade il 31 dicembre</h2>
     <p style="margin:0">Senza un ISEE valido, da marzo 2027 l'Assegno Unico scende al <b>minimo</b>. La nuova DSU si fa dal 1° gennaio 2027: da noi l'ISEE è <b>gratis</b>.</p>
-    <a href={BOOK_2027} class="cta-tool" style="margin-top:6px"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M9 15l2 2 4-4"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Prenota l'ISEE 2027 gratis</span><span class="cta-tool-s">In ufficio a Vigne Nuove o in videochiamata</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href={BOOK_2027} class="cta-tool" style="margin-top:6px"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M9 15l2 2 4-4"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Prenota l'ISEE 2027 gratis</span><span class="cta-tool-s">In ufficio a Roma Vigne Nuove</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 
     <h2 style={H2}>Domande frequenti</h2>
     {faqs.map((f) => (

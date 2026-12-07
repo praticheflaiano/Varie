@@ -40,8 +40,8 @@ L'**ISEE 2026 scade il 31 dicembre 2026**: dal 1° gennaio 2027 serve una nuova 
 |---|---|
 | **A che anno si riferisce** | Al **2025**: redditi 2025, saldi e **giacenza media 2025**, case e mutuo al 31/12/2025 |
 | **Quando si fa** | **Dal 1° gennaio 2027**. Non c'è rinnovo automatico |
-| **Quanto vale** | Fino al **31 dicembre 2027**, in qualunque mese lo fai |
-| **Entro quando per l'Assegno Unico** | Meglio **entro febbraio**: da marzo, senza ISEE valido, l'importo scende al minimo ([guida all'Assegno unico 2027](/blog/assegno-unico-2027-rinnovo-isee-scadenze)) |
+| **Fino a quando vale** | Fino al **31 dicembre 2027**, in qualunque mese lo fai |
+| **Entro quando per l'Assegno Unico** | Meglio **entro febbraio**: con la regola del 2026, da marzo senza ISEE valido l'importo scende al minimo ([guida all'Assegno unico 2027](/blog/assegno-unico-2027-rinnovo-isee-scadenze)) |
 | **Documenti** | Documenti del nucleo, **730 e CU 2026**, saldi e giacenze 2025, dati di case, mutuo e affitto |
 | **Quanto costa da noi** | **Gratis**, in ufficio a Vigne Nuove ([pagina ISEE](/isee)) |
 

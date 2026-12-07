@@ -3,7 +3,7 @@ title: "Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24"
 seo_title: "Scadenza IMU dicembre 2026: saldo mercoledì 16, Roma"
 slug: "imu-saldo-16-dicembre-2026-roma"
 date: 2026-11-08
-last_updated: 2026-11-28
+last_updated: 2026-12-07
 category: "imu-tributi-locali"
 tags: ["imu", "scadenza", "f24", "proprietari", "tributi-locali"]
 meta_description: "Scadenza IMU dicembre 2026: saldo entro mercoledì 16 dicembre. A Roma si usano le aliquote 2025 (nessun prospetto 2026). Calcolo e F24 H501 al CAF."
@@ -12,7 +12,7 @@ sources:
   - "Legge 27 dicembre 2019, n. 160, art. 1, commi 738-783 (disciplina IMU: soggetti, base imponibile, riduzioni, scadenze)"
   - "MEF - Dipartimento delle Finanze, Prospetto aliquote IMU Comune di Roma (ID 384), delibera n. 182 del 19/12/2024 - https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f230807636ca&nome=384_DIMUNIC-07rm25h501d.pdf"
   - "MEF - Dipartimento delle Finanze, portale del federalismo fiscale, ricerca dei prospetti aliquote IMU dei Comuni (verifica del prospetto 2026 di Roma) - https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/sceltaregione.htm"
-  - "MEF - Dipartimento delle Finanze, IMU Roma (H501) anno 2026: \"Non ci sono prospetti delle aliquote relativi all'anno selezionato\" (consultato il 26/11/2026) - https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/risultato.htm?anno=2026&cc=H501"
+  - "MEF - Dipartimento delle Finanze, IMU Roma (H501) anno 2026: \"Non ci sono prospetti delle aliquote relativi all'anno selezionato\" (consultato il 26/11/2026 e di nuovo il 07/12/2026) - https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/risultato.htm?anno=2026&cc=H501"
   - "MEF - Dipartimento delle Finanze, IMU Roma (H501) anno 2025: delibera n. 182 del 19/12/2024, pubblicata il 24/01/2025 - https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/risultato.htm?anno=2025&cc=H501"
   - "Legge 27 dicembre 2019, n. 160, art. 1, comma 767 (efficacia delle delibere pubblicate entro il 28 ottobre; in mancanza si applicano le aliquote dell'anno precedente)"
   - "Agenzia delle Entrate - Codici tributo IMU per F24 (3912, 3914, 3916, 3918, 3925, 3930) - https://www1.agenziaentrate.gov.it/servizi/codici/ricerca/Ricorrenti.php"
@@ -74,9 +74,9 @@ Se hai **ereditato** un immobile nel 2026, paghi dalla data del decesso, ciascun
 
 ## Quali aliquote IMU si usano a Roma per il saldo 2026?
 
-A Roma il saldo 2026 si calcola con le **aliquote del prospetto 2025** (delibera n. 182 del 19 dicembre 2024), perché un prospetto 2026 di Roma **non risulta pubblicato**.
+**A Roma il saldo 2026 si calcola con le aliquote del prospetto 2025 (delibera n. 182 del 19 dicembre 2024): seconde case 1,14%.** Un prospetto 2026 di Roma **non risulta pubblicato**.
 
-Il saldo usa le aliquote del 2026 solo se il Comune le ha pubblicate sul sito del Dipartimento delle Finanze **entro il 28 ottobre**; altrimenti valgono quelle dell'anno prima (legge 160/2019, art. 1, comma 767). Il 26 novembre 2026 la scheda di Roma sul [portale del Dipartimento delle Finanze](https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/risultato.htm?anno=2026&cc=H501) dice: "Non ci sono prospetti delle aliquote relativi all'anno selezionato". Le aliquote del prospetto 2025 sono:
+Il saldo usa le aliquote del 2026 solo se il Comune le ha pubblicate sul sito del Dipartimento delle Finanze **entro il 28 ottobre**; altrimenti valgono quelle dell'anno prima (legge 160/2019, art. 1, comma 767). Il 7 dicembre 2026 la scheda di Roma sul [portale del Dipartimento delle Finanze](https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/risultato.htm?anno=2026&cc=H501) dice: "Non ci sono prospetti delle aliquote relativi all'anno selezionato". Le aliquote del prospetto 2025 sono:
 
 | Tipo di immobile | Aliquota Roma |
 |---|---|
@@ -98,7 +98,9 @@ Queste riduzioni sono nazionali e si applicano anche a Roma:
 - **Casa in comodato a figli o genitori**: la base imponibile si riduce del **50%** se il contratto è registrato e rispetti i requisiti di legge: devi risiedere e vivere nello stesso Comune e, oltre alla casa data in comodato, puoi possedere al massimo un'altra abitazione, sempre nello stesso Comune, usata come tua abitazione principale (comma 747, lettera c).
 - **Immobili inagibili o inabitabili** e **di interesse storico-artistico**: base imponibile ridotta del 50% (comma 747).
 
-## Come si calcola il saldo
+## Come si calcola il saldo IMU 2026?
+
+**Calcoli l'IMU di tutto il 2026 e togli quanto hai già pagato con l'acconto di giugno: la differenza è il saldo.** Se nulla è cambiato, a Roma il saldo è uguale all'acconto.
 
 A giugno l'acconto si paga con le aliquote dell'anno prima. A dicembre si calcola l'imposta di tutto il 2026 con le aliquote valide per il 2026 (a Roma, come visto sopra, quelle del prospetto 2025) e si versa **la differenza** rispetto a quanto già pagato.
 
@@ -122,7 +124,9 @@ L'esempio usa l'aliquota del prospetto 2025, la stessa dell'acconto: per questo 
 
 > **Attenzione:** se a giugno non hai versato l'acconto, a dicembre devi pagare l'imposta di tutto l'anno e regolarizzare il ritardo con il ravvedimento operoso.
 
-## Come si compila l'F24
+## Come si compila l'F24 del saldo IMU a Roma?
+
+**Sezione "IMU e altri tributi locali", codice ente H501, anno 2026, casella "Saldo" e il codice tributo del tuo immobile (3918 per le seconde case).**
 
 Usa la sezione **"IMU e altri tributi locali"** del modello F24:
 
@@ -144,11 +148,15 @@ I codici tributo principali:
 
 Con più proprietari, **ognuno paga per la propria quota** con il suo F24.
 
-## Cosa succede se paghi in ritardo
+## Cosa succede se paghi l'IMU dopo il 16 dicembre?
+
+**Paghi l'IMU con il ravvedimento operoso: aggiungi una sanzione ridotta e gli interessi legali, più bassi quanto prima ti metti in regola.**
 
 Dopo il 16 dicembre puoi regolarizzare con il **ravvedimento operoso**: paghi l'imposta, una **sanzione ridotta** e gli **interessi legali**. Prima ti metti in regola, più bassa è la sanzione. Dal 1° settembre 2024 le sanzioni seguono le regole del D.Lgs. 87/2024. Se invece non fai nulla, il Comune può inviarti un avviso di accertamento con sanzione piena.
 
-## Documenti da portare al CAF
+## Quali documenti servono per il saldo IMU al CAF?
+
+**Ti bastano documento, codice fiscale e, se li hai, visure e F24 dell'acconto: quello che manca lo recuperiamo noi.**
 
 - [ ] Documento d'identità e codice fiscale
 - [ ] Visura catastale degli immobili (se non ce l'hai la recuperiamo noi)
@@ -156,20 +164,18 @@ Dopo il 16 dicembre puoi regolarizzare con il **ravvedimento operoso**: paghi l'
 - [ ] Contratto di affitto registrato o di comodato, se c'è
 - [ ] Atti di compravendita o dichiarazione di successione, se il possesso è cambiato nel 2026
 
-## Perché farlo al Centro Pratiche Flaiano
+## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
-Siamo un **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquisti Flaiano di **Vigne Nuove** (Municipio III). Da noi vengono proprietari da Tufello, Conca d'Oro, Bufalotta, Porta di Roma e da tutta Roma.
+Siamo un **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquisti Flaiano di **Vigne Nuove** (Municipio III). Da noi vengono proprietari da Tufello, Conca d'Oro, Bufalotta, Porta di Roma e da tutta Roma; il calcolo IMU lo facciamo anche **a distanza, da tutta Italia**.
 
-Controlliamo le visure, applichiamo le aliquote giuste di Roma, verifichiamo se hai diritto a riduzioni e ti consegniamo l'**F24 pronto da pagare**. Se la scadenza è già passata, calcoliamo noi il ravvedimento.
-
-## Non perdere la scadenza: prepariamo noi l'F24
+Controlliamo le visure, applichiamo le aliquote giuste di Roma, verifichiamo se hai diritto a riduzioni e ti consegniamo l'**F24 pronto da pagare**. Se la scadenza è già passata, calcoliamo noi il ravvedimento. Tutti i servizi sono nella pagina [IMU e TARI a Roma](/imu-tari).
 
 - **Prenota online:** [scegli giorno e ora](/prenota)
 - **Telefono:** 06 9784 5429
 - **WhatsApp:** 371 623 0690
 - **Sede:** Via Filoteo Alberini 25, int. 10, 00139 Roma
 
-> **Consiglio:** prenota almeno una settimana prima del 16 dicembre, così abbiamo il tempo di recuperare visure e documenti mancanti.
+> **Consiglio:** se ti mancano visure o l'F24 dell'acconto, dillo quando prenoti: li recuperiamo noi.
 
 ## Domande frequenti
 
@@ -177,7 +183,7 @@ Controlliamo le visure, applichiamo le aliquote giuste di Roma, verifichiamo se 
 Il saldo IMU 2026 scade **mercoledì 16 dicembre 2026**. È un giorno feriale, quindi non slitta.
 
 ### Quali aliquote IMU 2026 valgono a Roma?
-Per il saldo 2026 valgono le aliquote del prospetto 2025 di Roma Capitale (seconde case 1,14%), perché al 26 novembre 2026 non risulta pubblicato un prospetto 2026. È la regola del comma 767 della legge 160/2019.
+Per il saldo 2026 valgono le aliquote del prospetto 2025 di Roma Capitale (seconde case 1,14%), perché al 7 dicembre 2026 non risulta pubblicato un prospetto 2026. È la regola del comma 767 della legge 160/2019.
 
 ### Posso pagare l'IMU in ritardo di qualche giorno?
 Sì, con il ravvedimento operoso: aggiungi una sanzione ridotta e gli interessi legali. Prima paghi, meno spendi. Il calcolo lo facciamo noi.
@@ -193,6 +199,9 @@ Sì, paga il proprietario. Ci sono riduzioni di legge: 75% dell'imposta per l'af
 
 ### Posso pagare l'IMU con l'F24 dall'home banking?
 Sì. Se non hai partita IVA puoi pagare in banca, alla posta, con l'home banking o con il servizio F24 web dell'Agenzia delle Entrate.
+
+### Quanto costa il calcolo dell'IMU al CAF?
+Da noi il costo dipende dal caso: ti diciamo il prezzo prima, con un preventivo su WhatsApp, senza impegno. Trovi il servizio nella pagina [IMU e TARI a Roma](/imu-tari).
 
 ## Articoli correlati
 
