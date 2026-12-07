@@ -69,6 +69,28 @@ const GA_ID = "G-R9QW21KB4Y";
         y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
       })(window, document, "clarity", "script", CLARITY_ID);
       window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+      // Etichette per filtrare registrazioni e mappe in Clarity (Filtri > Tag personalizzati)
+      var p = location.pathname;
+      var tipo = p === "/" ? "home" : p.indexOf("/blog/categoria/") === 0 ? "categoria" : p.indexOf("/blog/") === 0 ? "articolo"
+        : /^\/(calcolo|calcolatori|assegno-vedovanza|stima-pensione|quale-isee)/.test(p) ? "calcolatore"
+        : p.indexOf("/naspi") === 0 || p === "/anticipo-naspi" ? "naspi"
+        : /^\/(prenota|richiesta|contatti|grazie)/.test(p) ? "contatto"
+        : p.indexOf("/zone") === 0 ? "zona" : p.indexOf("/situazioni") === 0 ? "situazioni" : "servizio";
+      try {
+        window.clarity("set", "tipo_pagina", tipo);
+        var cat = document.querySelector('nav[aria-label*="riciole"] a[href^="/blog/categoria/"], nav[aria-label*="readcrumb"] a[href^="/blog/categoria/"]');
+        if (cat) window.clarity("set", "categoria", cat.getAttribute("href").replace("/blog/categoria/", ""));
+        var ref = document.referrer ? new URL(document.referrer).hostname : "";
+        window.clarity("set", "arrivo", !ref ? "diretto" : /google\./.test(ref) ? "google" : /bing\./.test(ref) ? "bing"
+          : /facebook|instagram|fb\./.test(ref) ? "social" : ref.indexOf(location.hostname) > -1 ? "interno" : "altro");
+      } catch (e) {}
+      // Primo uso di un calcolatore o strumento (non si invia nulla di quello che si scrive)
+      var usato = false;
+      document.addEventListener("change", function (e) {
+        if (usato || !e.target.closest || !e.target.closest("astro-island, .ps-tool")) return;
+        usato = true;
+        try { window.clarity("event", "uso_calcolatore"); window.clarity("upgrade", "uso_calcolatore"); } catch (err) {}
+      }, true);
     }
     function mostra() { box.hidden = false; }
     function salva(v) {
@@ -96,6 +118,9 @@ const GA_ID = "G-R9QW21KB4Y";
     function ev(nome, extra) {
       try { window.gtag("event", nome, extra || {}); } catch (e) {}
       try { window.va("event", { name: nome, data: extra || {} }); } catch (e) {}
+      // Clarity (solo se attivo, cioè dopo "Accetta"): evento per imbuti ed eventi intelligenti,
+      // e "upgrade" perché le visite con un contatto siano sempre registrate per intero
+      try { if (window.__pfClarity) { window.clarity("event", nome); window.clarity("upgrade", nome); } } catch (e) {}
     }
     // Contatti contati anche senza cookie (piano del 29/11/2026): pagina virtuale in Vercel Web Analytics,
     // /_contatto/<tipo><pagina di partenza>. Si legge con aggregate_pageviews (requestPath che inizia con /_contatto/).

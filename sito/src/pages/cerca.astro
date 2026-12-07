@@ -128,6 +128,9 @@ const WA = "https://wa.me/393716230690?text=";
             if (nessuno) w.gtag("event", "search_no_results", { search_term: q });
           }
           if (w.va) w.va("event", { name: "ricerca", data: { q, risultati: n } });
+          // Clarity (solo dopo "Accetta"): evento, senza il testo cercato
+          const c = (window as unknown as { clarity?: (...a: unknown[]) => void; __pfClarity?: boolean });
+          if (c.__pfClarity && c.clarity) c.clarity("event", nessuno ? "ricerca_senza_risultati" : "ricerca");
         } catch { /* le statistiche non devono mai bloccare la ricerca */ }
       };
       stat = setTimeout(() => inAttesa && inAttesa(), 1500);
