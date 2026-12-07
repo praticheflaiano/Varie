@@ -1,12 +1,12 @@
 ---
 title: "Bonus nido 2026: domanda entro il 31 dicembre, importi fino a 3.600 € e ricevute"
-seo_title: "Bonus nido 2026 INPS: importi, quando pagano e domanda"
+seo_title: "Bonus nido 2026: domanda entro il 31 dicembre, quando pagano"
 slug: "bonus-asilo-nido-2026-3600-euro-domanda-inps"
 date: 2026-04-29
-last_updated: 2026-11-28
+last_updated: 2026-12-07
 category: "bonus-fiscali"
 tags: ["bonus", "guida", "famiglie", "inps", "asilo-nido", "isee"]
-meta_description: "Bonus nido 2026 INPS: fino a 3.600 € l'anno, pagato dopo il controllo di ogni ricevuta. Domanda entro il 31 dicembre 2026. Ti aiutiamo a Roma."
+meta_description: "Bonus nido 2026: domanda INPS entro il 31 dicembre 2026. Fino a 3.600 € l'anno, pagati dopo il controllo di ogni ricevuta. Ti aiutiamo a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "INPS, Circolare n. 29 del 27 marzo 2026 (bonus asilo nido dal 2026: domanda valida fino ai 3 anni, ISEE per prestazioni familiari, importi, documenti di spesa) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf"
@@ -30,22 +30,24 @@ image_alt: "Bonus nido 2026: domanda INPS entro il 31 dicembre e importi fino a 
 
 # Bonus nido 2026: domanda entro il 31 dicembre, importi e ricevute
 
-**Ultimo aggiornamento: 28 novembre 2026**
+**Ultimo aggiornamento: 7 dicembre 2026**
 
-**Bonus nido 2026: entro quando la domanda e quando pagano?** La domanda si fa entro il **31 dicembre 2026**. L'INPS rimborsa fino a **3.600 € l'anno** e paga ogni mese **dopo aver controllato la ricevuta**, senza una data fissa ([circolare INPS n. 29 del 27 marzo 2026](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf)).
+**Bonus nido 2026: entro quando la domanda?** Entro il **31 dicembre 2026** (circolare INPS n. 29/2026, par. 5). Chi l'ha già fatta non la rifà. L'INPS rimborsa fino a **3.600 € l'anno** e paga ogni mese **dopo aver controllato la ricevuta**, senza una data fissa ([circolare INPS n. 29 del 27 marzo 2026](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf)).
 
 ## In breve
 
-- **Entro quando si fa la domanda:** per il 2026 entro il **31 dicembre 2026**, sul sito INPS o tramite patronato.
-- **Quando pagano:** non c'è una data fissa: l'INPS paga **ogni mese dopo aver controllato la ricevuta** caricata. I pagamenti si vedono nel servizio INPS e nell'app INPS Mobile.
-- **Quanto vale:** fino a **3.600 € l'anno** per i nati dal 1° gennaio 2024 con ISEE fino a 40.000 €; fino a **3.000 €** per i nati prima. Senza ISEE: **1.500 €**.
-- **A chi spetta:** al genitore che paga la retta di un nido pubblico o privato autorizzato, per un figlio sotto i 3 anni.
-- **Ricevute:** le fatture e le prove di pagamento dei mesi 2026 vanno caricate **entro il 30 aprile 2027**, altrimenti si perde il rimborso.
-- **Nel 2027:** chi ha già la domanda accolta **non la rifà**: entra nella domanda e sceglie i mesi del 2027.
+| | |
+|---|---|
+| **Entro quando la domanda** | Per il 2026 entro il **31 dicembre 2026**, sul sito INPS o tramite patronato |
+| **Quando pagano** | Nessuna data fissa: l'INPS paga **ogni mese dopo aver controllato la ricevuta**. I pagamenti si vedono nel servizio INPS e nell'app INPS Mobile |
+| **Quanto vale** | Fino a **3.600 € l'anno** per i nati dal 1° gennaio 2024 con ISEE fino a 40.000 €; fino a **3.000 €** per i nati prima. Senza ISEE: **1.500 €** |
+| **A chi spetta** | Al genitore che paga la retta di un nido pubblico o privato autorizzato, per un figlio sotto i 3 anni |
+| **Ricevute** | Fatture e prove di pagamento dei mesi 2026 **entro il 30 aprile 2027**, altrimenti il rimborso si perde |
+| **Nel 2027** | Chi ha già la domanda accolta **non la rifà**: entra nella domanda e sceglie i mesi del 2027 |
 
-> [Prenota la domanda del bonus nido](/prenota): ISEE gratis e domanda INPS entro il 31 dicembre, a Vigne Nuove o in videochiamata.
+> [Prenota la domanda del bonus nido](/prenota): ISEE gratis e domanda INPS entro il 31 dicembre, a Roma Vigne Nuove.
 
-Il **bonus nido** dell'INPS rimborsa la retta dell'asilo nido per i bambini sotto i 3 anni. Dal 2026 la domanda vale fino ai 3 anni del bambino e l'INPS usa un nuovo tipo di ISEE (sempre senza l'Assegno unico). Ecco cosa fare entro fine anno, con le regole della [Circolare INPS n. 29 del 27 marzo 2026](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf).
+Il **bonus nido** dell'INPS rimborsa la retta dell'asilo nido per i bambini sotto i 3 anni, anche per le famiglie di **Roma** che pagano un nido comunale o privato autorizzato. Dal 2026 la domanda vale fino ai 3 anni del bambino e l'INPS usa un nuovo tipo di ISEE (sempre senza l'Assegno unico). Ecco cosa fare entro fine anno, con le regole della [Circolare INPS n. 29 del 27 marzo 2026](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf).
 
 > [calcolatore di maternità e congedi](/calcolo-maternita-congedi): le date della maternità e del congedo parentale e quanto prendi.
 
@@ -129,7 +131,7 @@ La **scadenza** per i mesi del 2026 è il **30 aprile 2027**. Dopo quella data i
 
 Se ha pagato un'altra persona (per esempio un nonno), serve una sua dichiarazione con il documento d'identità.
 
-## Quando pagano il bonus nido 2026?
+## Bonus nido: quando pagano?
 
 Il bonus nido **non ha una data di pagamento fissa**: l'INPS paga ogni mese **dopo aver controllato la ricevuta** caricata, sull'IBAN indicato nella domanda.
 
@@ -157,9 +159,9 @@ Chi invece iscrive il bambino al nido per la prima volta nel 2027 dovrà fare un
 - **Con l'Assegno unico sì**: sono due aiuti diversi. Anzi, l'Assegno unico **non pesa** sull'ISEE del bonus nido.
 - **Con la detrazione del 19% per il nido no**: la circolare INPS dice che il bonus non si cumula con la detrazione delle rette. L'INPS comunica all'Agenzia delle Entrate quanto ti ha pagato. Quando facciamo il [730](/730) controlliamo noi cosa resta detraibile.
 
-## Ti aiutiamo noi a Vigne Nuove
+## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
-Siamo **CAF UNSIC** e **Patronato ENASC** in Via Filoteo Alberini 25 int. 10, a **Vigne Nuove** (Municipio III). Seguiamo famiglie di Tufello, Conca d'Oro, Bufalotta e Porta di Roma.
+Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, Roma (Municipio III). Seguiamo famiglie di Tufello, Conca d'Oro, Bufalotta e Porta di Roma.
 
 - facciamo l'**ISEE** giusto per il bonus, gratis;
 - presentiamo la **domanda** all'INPS entro il 31 dicembre;
@@ -167,13 +169,19 @@ Siamo **CAF UNSIC** e **Patronato ENASC** in Via Filoteo Alberini 25 int. 10, a 
 
 Porta documento e codice fiscale tuoi e del bambino, IBAN, dati del nido e le ricevute già pagate. Tutti gli aiuti per i figli sono nella pagina [bonus famiglia](/bonus-famiglia).
 
-[Prenota un appuntamento](/prenota) · Telefono **06 9784 5429** · WhatsApp **371 623 0690**
-
 ## Domande frequenti
 
 ### Entro quando si fa la domanda del bonus nido 2026?
 
 Entro il **31 dicembre 2026**, sul sito INPS o tramite patronato. Chi l'ha già fatta nel 2026 non deve rifarla: la domanda vale fino ai 3 anni del bambino.
+
+### Bonus asilo nido 2026: posso fare domanda a dicembre?
+
+Sì, fino al **31 dicembre 2026**. Allega la ricevuta di almeno il primo mese che chiedi: le risorse si assegnano in ordine di caricamento.
+
+### Nel 2027 devo rifare la domanda del bonus nido?
+
+No, se hai già la domanda accolta: vale fino ad agosto dell'anno in cui il bambino compie 3 anni. Quando l'INPS apre il servizio 2027 scegli i nuovi mesi. La data di apertura non è ancora stata comunicata.
 
 ### Quanto spetta di bonus nido senza ISEE?
 
@@ -191,13 +199,9 @@ No, rimborsa la retta fino all'importo mensile che ti spetta e mai più di quant
 
 Sì, se il nido privato ha la **regolare autorizzazione** per i bambini da 0 a 3 anni, secondo le regole della Regione. Nella domanda vanno indicati gli estremi dell'autorizzazione.
 
-### Si può avere il bonus nido e la detrazione nel 730?
-
-No, il bonus nido non si cumula con la detrazione del 19% per le rette del nido. L'INPS comunica all'Agenzia delle Entrate le somme pagate.
-
 ### Quanto costa la domanda del bonus nido al patronato?
 
-L'ISEE da noi è gratuito. Per la domanda del bonus nido ti diciamo il costo prima di iniziare: chiedi su WhatsApp al **371 623 0690** o [prenota un appuntamento](/prenota).
+L'ISEE da noi è gratuito. Per la domanda del bonus nido ti diciamo il costo prima di iniziare: chiedi un preventivo su WhatsApp. Tutti i servizi per le famiglie sono nella pagina [bonus nido, nuovi nati e maternità](/bonus-famiglia).
 
 ---
 

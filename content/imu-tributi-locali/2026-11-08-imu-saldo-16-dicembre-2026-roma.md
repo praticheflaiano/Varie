@@ -27,25 +27,25 @@ image_alt: "Saldo IMU 16 dicembre 2026 a Roma"
 
 # Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24
 
-**Ultimo aggiornamento: 28 novembre 2026**
+**Ultimo aggiornamento: 7 dicembre 2026**
+
+La **scadenza IMU di dicembre 2026** riguarda il **saldo**. Lo versano i proprietari di seconde case, case affittate o in comodato, negozi, uffici, box non pertinenziali, terreni e aree edificabili. Se a Roma hai solo la casa in cui vivi (e non è di lusso), **non devi pagare nulla**.
 
 **Quando scade l'IMU a dicembre 2026?** Il **saldo IMU 2026** si paga entro **mercoledì 16 dicembre 2026**, senza slittamenti. A Roma valgono le aliquote 2025, perché non c'è un prospetto 2026: seconde case **1,14%** (legge 160/2019, art. 1, commi 762 e 767).
 
-> **In breve**
->
-> - **Scadenza:** il saldo IMU 2026 va pagato entro **mercoledì 16 dicembre 2026**.
-> - **Chi paga:** chi possiede seconde case, case affittate o in comodato, negozi, uffici, terreni, aree edificabili e case di lusso (A/1, A/8, A/9). **Chi non paga:** chi ha solo l'abitazione principale non di lusso, con le sue pertinenze.
-> - **Aliquote a Roma:** al 26 novembre 2026 il Dipartimento delle Finanze **non ha un prospetto IMU 2026 di Roma**, quindi per legge valgono le **aliquote 2025** (seconde case **1,14%**).
-> - **Come si calcola:** imposta annua 2026 meno l'acconto di giugno. Se a giugno hai pagato il 50% con le stesse aliquote e nulla è cambiato, il saldo è uguale all'acconto.
-> - **F24:** sezione "IMU e altri tributi locali", **codice ente H501** (Roma), anno 2026, casella "Saldo". Codici tributo: 3912, 3914, 3916, 3918, 3925, 3930 (tabella sotto).
-> - **In ritardo?** Puoi usare il [ravvedimento operoso](#cosa-succede-se-paghi-in-ritardo): paghi imposta, sanzione ridotta e interessi.
+## In breve
+
+| | |
+|---|---|
+| **Scadenza** | saldo IMU 2026 entro **mercoledì 16 dicembre 2026** (il 17 è già ritardo) |
+| **Chi paga** | seconde case, case affittate o in comodato, negozi, uffici, terreni, aree edificabili, case di lusso (A/1, A/8, A/9) |
+| **Chi non paga** | chi ha solo l'**abitazione principale non di lusso**, con le sue pertinenze |
+| **Aliquote a Roma** | al 7 dicembre 2026 **non c'è un prospetto IMU 2026 di Roma**: valgono le **aliquote 2025** (seconde case **1,14%**) |
+| **Quanto pagare** | imposta del 2026 **meno l'acconto** di giugno; se nulla è cambiato, il saldo è uguale all'acconto |
+| **F24** | sezione "IMU e altri tributi locali", **codice ente H501**, anno 2026, casella "Saldo" |
+| **In ritardo** | **ravvedimento operoso**: imposta, sanzione ridotta e interessi (vedi sotto) |
 
 > [Prenota il calcolo IMU](/prenota): calcoliamo il saldo con le aliquote di Roma e prepariamo l'F24.
-
-**SCADENZA: mercoledì 16 dicembre 2026 - saldo IMU 2026**
-*(Fonte: Legge 160/2019, art. 1, comma 762)*
-
-La **scadenza IMU di dicembre 2026** riguarda il **saldo**, che si paga entro **mercoledì 16 dicembre 2026**. Lo versano i proprietari di seconde case, case affittate o in comodato, negozi, uffici, box non pertinenziali, terreni e aree edificabili. Se a Roma hai solo la casa in cui vivi (e non è di lusso), **non devi pagare nulla**.
 
 Qui sotto trovi chi paga, le aliquote di Roma Capitale, come si calcola il conguaglio e come si compila l'F24.
 

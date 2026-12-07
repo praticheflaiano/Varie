@@ -3,7 +3,7 @@ title: "Dimissioni per giusta causa: quando sono ammesse, come darle, preavviso 
 seo_title: "Dimissioni per giusta causa: quando, come darle e NASpI"
 slug: "dimissioni-giusta-causa-naspi"
 date: 2026-11-27
-last_updated: 2026-11-27
+last_updated: 2026-12-07
 category: "naspi-disoccupazione"
 tags: ["dimissioni", "giusta-causa", "naspi", "lavoro", "patronato", "guida"]
 meta_description: "Dimissioni per giusta causa: stipendi non pagati, mobbing, molestie. Come darle online, senza preavviso, e la NASpI. Patronato a Roma, NASpI gratis."
@@ -18,6 +18,7 @@ sources:
   - "Ispettorato Nazionale del Lavoro, fac-simile del modulo dimissioni (tipo comunicazione 'Giusta Causa', campo 'Note Giusta Causa') - https://ispettorato.gov.it/files/2023/02/Modulo_Dimissioni_Volontarie.pdf"
   - "INPS, schede Assegno di inclusione e Supporto per la formazione e il lavoro (esclusione per 12 mesi dopo dimissioni volontarie, salvo giusta causa) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.supporto-per-la-formazione-e-il-lavoro-sfl-.html"
   - "INPS, Circolare n. 98 del 5 giugno 2025 (13 settimane dopo dimissioni volontarie nei 12 mesi precedenti) e Circolare n. 154 del 22 dicembre 2025 (dimissioni per fatti concludenti)"
+  - "Ministero del Lavoro, Prime indicazioni operative per i percettori di NASpI e DIS-COLL (iscrizione d'ufficio al SIISL all'accoglimento della domanda, 15 giorni per curriculum e Patto di attivazione digitale) - https://lavoro.gov.it/stampa-e-media/prime-indicazioni-operative-percettori-indennita-disoccupazione"
 status: published
 type: guida
 image: "/og/dimissioni-giusta-causa-naspi.jpg"
@@ -26,7 +27,7 @@ image_alt: "Dimissioni per giusta causa: casi ammessi, preavviso e NASpI"
 
 # Dimissioni per giusta causa: quando sono ammesse, come darle, preavviso e NASpI
 
-**Ultimo aggiornamento: 27 novembre 2026**
+**Ultimo aggiornamento: 7 dicembre 2026**
 
 L'azienda non ti paga lo stipendio, ti umilia, ti ha cambiato mansioni o sede senza motivo? Puoi andartene **subito, senza preavviso**, e in molti casi prendere la **NASpI**. Ma la giusta causa va **provata**: in questa guida ti spieghiamo quando è ammessa, come si dà e cosa chiede l'INPS, con l'aiuto del nostro patronato a Roma.
 
@@ -156,6 +157,9 @@ Da noi senza SPID 20 € con la tessera e 25 € senza; in ufficio con il tuo SP
 
 ### Le dimissioni per giusta causa si possono revocare?
 Sì, come tutte le dimissioni online: entro 7 giorni dall'invio, con la stessa procedura.
+
+### Dopo la NASpI per giusta causa devo fare il SIISL?
+Sì. Quando l'INPS accoglie la domanda NASpI ti iscrive d'ufficio al SIISL e te lo dice con un SMS: da lì hai 15 giorni per curriculum e Patto di attivazione digitale. Tutti i passaggi nella pagina [SIISL](/siisl).
 
 ## Articoli correlati
 
