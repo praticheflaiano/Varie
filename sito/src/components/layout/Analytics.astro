@@ -28,8 +28,8 @@ const GA_ID = "G-R9QW21KB4Y";
 
 <div id="pf-cookie" class="pf-cookie" role="dialog" aria-live="polite" aria-label="Consenso ai cookie statistici" hidden>
   <p>
-    Usiamo cookie statistici (Google Analytics e Microsoft Clarity) per capire quali pagine servono di più e come migliorarle.
-    Li attiviamo solo se accetti. <a href="/cookie">Cookie policy</a>
+    <strong>Ci aiuti a migliorare il sito?</strong> Con il tuo ok usiamo cookie statistici (Google Analytics e Microsoft Clarity)
+    per capire quali pagine sono poco chiare. Niente pubblicità, e puoi cambiare idea quando vuoi. <a href="/cookie">Cookie policy</a>
   </p>
   <div class="pf-cookie-btn">
     <button type="button" data-consenso="no">Rifiuta</button>
@@ -114,6 +114,59 @@ const GA_ID = "G-R9QW21KB4Y";
       else if (h.indexOf("/prenota") === 0 || h.indexOf("arcanis") > -1) { ev("click_prenota", pag); contatto("prenota"); }
       else if (h.indexOf("maps.google") > -1 || h.indexOf("goo.gl/maps") > -1 || h.indexOf("google.com/maps") > -1) ev("click_mappa", pag);
     });
+    // Misura anonima di lettura e clic, per TUTTI i visitatori e senza cookie (piano del 7/12/2026).
+    // Niente identificativi né registrazioni: solo conteggi aggregati in Vercel Web Analytics,
+    // con lo stesso trattamento delle visite. Pagine virtuali (filtrare "/_" nei totali delle pagine viste):
+    //   /_lettura/s<0|25|50|75|100>-t<0-15|15-60|60-180|180+><pagina>  (route /_lettura/s<..>) = fin dove si è scorso e per quanto
+    //   /_clic/<tipo><pagina>  (route /_clic/<tipo>) = calcolatore, articolo, faq, indice, pdf, esterno
+    // CAMPIONE: solo 1 pagina su 4 manda i dati (limite mensile di eventi del piano Vercel): nei report moltiplicare per 4.
+    (function () {
+      var CAMPIONE = 0.25;
+      var pag = location.pathname;
+      if (pag.indexOf("/_") === 0 || pag.indexOf("/riservata") === 0 || Math.random() >= CAMPIONE) return;
+      var inizio = Date.now(), maxScroll = 0, inviato = false, clicFatti = {};
+      function misura() {
+        var h = document.documentElement;
+        var tot = h.scrollHeight - window.innerHeight;
+        var p = tot > 0 ? window.scrollY / tot : 1;
+        if (p > maxScroll) maxScroll = p;
+      }
+      function virtuale(route, path) {
+        try { window.va("pageview", { route: route, path: path }); } catch (e) {}
+      }
+      function invia() {
+        if (inviato) return;
+        inviato = true;
+        misura();
+        var s = maxScroll >= 0.95 ? 100 : maxScroll >= 0.75 ? 75 : maxScroll >= 0.5 ? 50 : maxScroll >= 0.25 ? 25 : 0;
+        var sec = (Date.now() - inizio) / 1000;
+        var t = sec < 15 ? "t0-15" : sec < 60 ? "t15-60" : sec < 180 ? "t60-180" : "t180+";
+        virtuale("/_lettura/s" + s, "/_lettura/s" + s + "-" + t + pag);
+      }
+      window.addEventListener("scroll", misura, { passive: true });
+      setTimeout(misura, 1000);
+      document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") invia(); });
+      window.addEventListener("pagehide", invia);
+      document.addEventListener("click", function (e) {
+        var tipo = "";
+        if (e.target.closest("summary")) tipo = "faq";
+        else {
+          var a = e.target.closest("a[href]");
+          if (!a) return;
+          var h = a.getAttribute("href") || "";
+          if (/^(tel:|mailto:)|whatsapp|wa\.me|\/prenota|arcanis|maps/.test(h)) return; // contatti: già contati sopra
+          if (h.charAt(0) === "#") tipo = "indice";
+          else if (/\.pdf($|\?)/.test(h)) tipo = "pdf";
+          else if (/^\/(calcolo|calcolatori|assegno-vedovanza|stima-pensione|quale-isee)/.test(h)) tipo = "calcolatore";
+          else if (h.indexOf("/blog/") === 0) tipo = "articolo";
+          else if (h.charAt(0) === "/") tipo = "pagina";
+          else if (/^https?:/.test(h) && h.indexOf(location.hostname) === -1) tipo = "esterno";
+        }
+        if (!tipo || clicFatti[tipo]) return;
+        clicFatti[tipo] = true;
+        virtuale("/_clic/" + tipo, "/_clic/" + tipo + pag);
+      });
+    })();
     document.addEventListener("submit", function (e) {
       ev("invio_modulo", { pagina: location.pathname, modulo: (e.target && e.target.id) || "" });
     });
