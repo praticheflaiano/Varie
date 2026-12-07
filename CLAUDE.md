@@ -50,6 +50,7 @@ Le regole di `.claude/rules/` si caricano da sole quando apri un file che corris
 | Pubblicare: PR, deploy, IndexNow, Search Console | skill `pubblica-sito` |
 | Lavoro diviso tra più agenti, brief da incollare | skill `squadra-agenti` (cartella `modelli/`) |
 | Search Console, "Le domande del momento", piano dei contenuti | skill `domande-persone` |
+| Come usano il sito le persone (Clarity, lettura, clic, contatti) e miglioramenti settimanali | skill `esperienza-utenti` |
 | Post Facebook, Instagram, scheda Google | skill `post-social` |
 | Aggiornare la conoscenza (dove scrivere cosa) | skill `aggiorna-conoscenza` |
 | Cosa c'è già: pagine, calcolatori, articoli | `docs/inventario-sito.md` |
