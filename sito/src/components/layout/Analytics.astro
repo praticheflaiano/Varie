@@ -1,5 +1,5 @@
 ---
-// Statistiche: Google Analytics 4 con Consent Mode v2 (parte solo dopo "Accetta")
+// Statistiche: Google Analytics 4 con Consent Mode v2 e Microsoft Clarity (partono solo dopo "Accetta")
 // + Vercel Web Analytics (senza cookie). Banner di consenso con Accetta/Rifiuta.
 const GA_ID = "G-R9QW21KB4Y";
 ---
@@ -28,7 +28,7 @@ const GA_ID = "G-R9QW21KB4Y";
 
 <div id="pf-cookie" class="pf-cookie" role="dialog" aria-live="polite" aria-label="Consenso ai cookie statistici" hidden>
   <p>
-    Usiamo cookie statistici di Google Analytics per capire quali pagine servono di più.
+    Usiamo cookie statistici (Google Analytics e Microsoft Clarity) per capire quali pagine servono di più e come migliorarle.
     Li attiviamo solo se accetti. <a href="/cookie">Cookie policy</a>
   </p>
   <div class="pf-cookie-btn">
@@ -51,12 +51,36 @@ const GA_ID = "G-R9QW21KB4Y";
     var box = document.getElementById("pf-cookie");
     var scelta = null;
     try { scelta = localStorage.getItem("pf-consenso"); } catch (e) {}
+    // Microsoft Clarity (mappe dei clic, scorrimento, registrazioni con testo inserito mascherato):
+    // parte SOLO dopo "Accetta". Progetto Clarity "Portale praticheflaiano.it", ID zpdr6tzywk.
+    // Calcolatori (astro-island), strumenti e moduli mascherati per intero; mai nell'area riservata.
+    var CLARITY_ID = "zpdr6tzywk";
+    function avviaClarity() {
+      if (window.__pfClarity || location.pathname.indexOf("/riservata") === 0) return;
+      window.__pfClarity = true;
+      try {
+        document.querySelectorAll("astro-island, .ps-tool, form").forEach(function (el) {
+          el.setAttribute("data-clarity-mask", "true");
+        });
+      } catch (e) {}
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", CLARITY_ID);
+      window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+    }
     function mostra() { box.hidden = false; }
     function salva(v) {
       try { localStorage.setItem("pf-consenso", v); } catch (e) {}
       window.gtag("consent", "update", { analytics_storage: v === "si" ? "granted" : "denied" });
+      if (v === "si") avviaClarity();
+      else if (window.clarity) {
+        try { window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" }); window.clarity("consent", false); } catch (e) {}
+      }
       box.hidden = true;
     }
+    if (scelta === "si") avviaClarity();
     if (scelta !== "si" && scelta !== "no") mostra();
     box.addEventListener("click", function (e) {
       var b = e.target.closest("[data-consenso]");
