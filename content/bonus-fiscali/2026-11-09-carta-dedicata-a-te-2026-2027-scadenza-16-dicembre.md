@@ -113,7 +113,7 @@ Controlliamo che il tuo **ISEE** sia corretto e aggiornato, ti diciamo a quali a
 
 ## Non perdere gli aiuti: controlliamo il tuo ISEE
 
-- **ISEE gratis:** [prenota in ufficio o in videochiamata](/prenota)
+- **ISEE gratis:** [prenota in ufficio](/prenota)
 - **Richiesta online:** [scrivici](/richiesta)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 

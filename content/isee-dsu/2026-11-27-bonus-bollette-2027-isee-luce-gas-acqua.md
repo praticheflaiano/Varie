@@ -40,7 +40,7 @@ Hai un ISEE basso e paghi le bollette di luce, gas o acqua? Il **bonus sociale**
 | **Condizione chiave** | la bolletta deve essere **intestata a un componente del nucleo ISEE** |
 | **Da noi** | facciamo l'**ISEE 2027 gratis** e controlliamo le tue bollette |
 
-> [Prenota: facciamo l'ISEE 2027 per il bonus bollette](/prenota): gratis, a Roma Vigne Nuove o in videochiamata.
+> [Prenota: facciamo l'ISEE 2027 per il bonus bollette](/prenota): gratis, nel nostro ufficio a Roma Vigne Nuove.
 
 ## Come funziona il bonus bollette?
 
@@ -161,7 +161,7 @@ Sì. Il bonus dura 12 mesi e ogni anno serve una nuova DSU. Per il 2027 conviene
 Sì, c'è il bonus sociale rifiuti: 25% di sconto sulla TARI, l'anno dopo la DSU. A Roma con ISEE molto basso conviene guardare anche l'esenzione.
 
 ### Quanto costa l'ISEE per il bonus bollette da voi?
-Niente: l'ISEE da noi è gratis, in ufficio a Vigne Nuove o in videochiamata.
+Niente: l'ISEE da noi è gratis, in ufficio a Vigne Nuove.
 
 ## Articoli correlati
 

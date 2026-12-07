@@ -42,7 +42,7 @@ La NASpI sta per finire e non hai ancora un lavoro? La NASpI non si proroga, ma 
 | **Pensione** | i mesi di NASpI hanno i **contributi figurativi** |
 | **Da noi** | **ISEE gratis** e verifica di cosa ti spetta; ADI e SFL con preventivo su WhatsApp |
 
-> [Prenota: controlliamo quali aiuti ti spettano](/prenota): a Roma Vigne Nuove o in videochiamata, con l'ISEE gratis.
+> [Prenota: controlliamo quali aiuti ti spettano](/prenota): a Roma Vigne Nuove, con l'ISEE gratis in ufficio.
 
 ## Dopo la NASpI cosa posso richiedere?
 

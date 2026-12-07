@@ -21,8 +21,18 @@ const GA_ID = "G-R9QW21KB4Y";
   s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
   document.head.appendChild(s);
 </script>
-<script is:inline>
+<script is:inline define:vars={{ GA_ID }}>
+  // Dispositivi dell'ufficio esclusi dalle statistiche (7/12/2026): aprire una volta su ogni dispositivo
+  // https://praticheflaiano.it/?ufficio=1 (per tornare a contarlo: ?ufficio=0). Vale per Vercel, Google Analytics e Clarity.
+  try {
+    var u = new URLSearchParams(location.search).get("ufficio");
+    if (u === "1") localStorage.setItem("pf-ufficio", "1");
+    if (u === "0") localStorage.removeItem("pf-ufficio");
+    window.__pfUfficio = localStorage.getItem("pf-ufficio") === "1";
+  } catch (e) { window.__pfUfficio = false; }
+  if (window.__pfUfficio) window["ga-disable-" + GA_ID] = true;
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.va("beforeSend", function (event) { return window.__pfUfficio ? null : event; });
 </script>
 <script is:inline defer src="/_vercel/insights/script.js"></script>
 
@@ -56,7 +66,7 @@ const GA_ID = "G-R9QW21KB4Y";
     // Calcolatori (astro-island), strumenti e moduli mascherati per intero; mai nell'area riservata.
     var CLARITY_ID = "zpdr6tzywk";
     function avviaClarity() {
-      if (window.__pfClarity || location.pathname.indexOf("/riservata") === 0) return;
+      if (window.__pfClarity || window.__pfUfficio || location.pathname.indexOf("/riservata") === 0) return;
       window.__pfClarity = true;
       try {
         document.querySelectorAll("astro-island, .ps-tool, form").forEach(function (el) {

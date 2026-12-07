@@ -27,7 +27,7 @@ Si carica quando lavori su: pagine zona, pagine servizio, `/prezzi`, `/tesserame
 
 ## Servizi a distanza (decisione di Antonio, 29/11/2026)
 - Anche a distanza, da tutta Italia: NASpI e anticipo NASpI, successioni, contratti di colf e badanti, dichiarazione dei redditi (730 e Redditi), IMU, TARI e avvisi AMA, pensioni, invalidità civile e 104, contratti d'affitto (registrazione, cedolare secca), Assegno Unico (online), dimissioni online, SIISL (aggiunti da Antonio il 29/11/2026). Asseverazione dei contratti a canone concordato: solo per case a Roma (Antonio, 29/11/2026), anche a distanza ma mai "da tutta Italia".
-- Solo in ufficio: ISEE (non conviene farlo a distanza), RED. Per servizi non in elenco chiedere ad Antonio prima di scrivere "a distanza".
+- Solo in ufficio: ISEE (non conviene farlo a distanza; confermato da Antonio il 7/12/2026: mai "videochiamata", per casi particolari in cui la persona non può venire si scrive "scrivici e vediamo insieme come fare"), RED. Per servizi non in elenco chiedere ad Antonio prima di scrivere "a distanza".
 - Dove si vede: riquadro in fondo ad articoli e guide (`sito/src/components/blog/WhyFlaiano.astro`, per categoria; per gli articoli NASpI con "dimissioni" nello slug il riquadro delle dimissioni online; mai per colf e badanti, che non usano le dimissioni online), `INLINE_CTA` di `sito/scripts/sync-content.mjs`, occhiello delle pagine servizio, `area="italia"` di `JsonLdService`.
 
 ## SEO locale (dal 27/11/2026)

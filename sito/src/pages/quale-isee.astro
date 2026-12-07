@@ -341,7 +341,7 @@ const ld = {
       if (docs.length) h += '<h3 class="qi-h3">Cosa preparare</h3><ul class="qi-list qi-check">' + docs.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>';
       if (a.scopo !== 'noisee') h += '<p class="qi-help">Ogni ISEE scade il 31 dicembre dell’anno in cui presenti la DSU. Al Centro Pratiche Flaiano tutti i tipi di ISEE sono <b>gratis</b>.</p>';
       else if (r.cta) h += '<p class="qi-help">' + esc(r.cta) + '</p>';
-      h += '<div class="qi-cta"><a class="qi-btn qi-btn-main" href="/prenota">Prenota in ufficio o in videochiamata</a>'
+      h += '<div class="qi-cta"><a class="qi-btn qi-btn-main" href="/prenota">Prenota in ufficio</a>'
         + '<a class="qi-btn qi-btn-wa" href="' + WA + encodeURIComponent(msg) + '" target="_blank" rel="noopener">Scrivici su WhatsApp</a></div>';
       h += '<div class="qi-row"><button type="button" class="qi-back" data-back="1">← Cambia l’ultima risposta</button><button type="button" class="qi-back" data-reset="1">Ricomincia</button></div>';
       app.innerHTML = h;

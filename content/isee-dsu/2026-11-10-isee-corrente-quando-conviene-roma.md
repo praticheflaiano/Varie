@@ -37,7 +37,7 @@ Per questo esiste l'**ISEE corrente**: un aggiornamento dell'ISEE con i redditi 
 | **Redditi considerati** | ultimi **12 mesi** (in alcuni casi gli ultimi **2 mesi** moltiplicati per 6) |
 | **Quanto dura** | **6 mesi** se cambi i redditi; fino al **31 dicembre** se cambi il patrimonio |
 
-> [Prenota l'ISEE corrente gratis](/prenota): facciamo prima i conti e ti diciamo se conviene, a Vigne Nuove o in videochiamata.
+> [Prenota l'ISEE corrente gratis](/prenota): facciamo prima i conti e ti diciamo se conviene, nel nostro ufficio a Vigne Nuove.
 
 ## Quando si può fare l'ISEE corrente?
 
@@ -104,7 +104,7 @@ In un solo appuntamento facciamo **ISEE ordinario e corrente gratis**, ti diciam
 ## Hai perso il lavoro o guadagni meno? Controlliamo il tuo ISEE
 
 - **ISEE gratis:** [tutte le informazioni](/isee)
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
+- **Prenota:** [in ufficio a Vigne Nuove](/prenota) (se per un motivo particolare non puoi venire, scrivici)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti

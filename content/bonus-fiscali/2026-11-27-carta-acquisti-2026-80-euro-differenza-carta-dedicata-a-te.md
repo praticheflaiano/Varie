@@ -45,7 +45,7 @@ La **Carta Acquisti** (la vecchia "social card") dà **80 euro ogni due mesi** a
 | **ISEE scaduto** | va rifatto a **gennaio**, altrimenti le ricariche si **sospendono** |
 | **Da noi** | **ISEE gratis** e aiuto per compilare il modulo |
 
-> [Prenota: ISEE gratis e aiuto con il modulo Carta Acquisti](/prenota): a Roma Vigne Nuove o in videochiamata.
+> [Prenota: ISEE gratis e aiuto con il modulo Carta Acquisti](/prenota): nel nostro ufficio a Roma Vigne Nuove.
 
 ## Che differenza c'è tra Carta Acquisti e Carta Dedicata a te?
 
@@ -150,7 +150,7 @@ Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne
 
 **Cosa portare**: documenti e codici fiscali della famiglia, redditi e pensioni, saldi e giacenze dei conti, dati di casa e auto (lista completa nella pagina [ISEE](/isee)). Si può fare anche **in videochiamata**.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
+- **Prenota:** [in ufficio a Vigne Nuove](/prenota)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti

@@ -19,13 +19,16 @@ import rawBody from "~/fragments/isee.html?raw";
  * e si sostituisce la vecchia sezione FAQ con quella generata da faqs (stessa fonte per HTML e JSON-LD).
  */
 
-const AGGIORNATO = "26 novembre 2026";
+const AGGIORNATO = "7 dicembre 2026";
 
 /* Blocco "ISEE 2027 da casa" (id da-casa, dati in src/data/dacasa.ts): i pulsanti "Fai tutto online" puntano a #da-casa. */
 const DACASA_SOSTITUZIONI: [string, string][] = [
   ['<a href="/richiesta" class="c20">Fai tutto online</a>', '<a href="#da-casa" class="c20">Fai tutto online</a>'],
   ['<a href="/richiesta" class="c15">', '<a href="#da-casa" class="c15">'],
   ["Un modulo da 2 minuti e le foto dei documenti. Se manca qualcosa ti scriviamo noi.", "Ci scrivi su WhatsApp e mandi le foto dei documenti dal telefono. La DSU la firmi in ufficio, in pochi minuti."],
+  // ISEE solo in ufficio (Antonio, 29/11 e 7/12/2026): niente videochiamata; per casi particolari ci si contatta
+  ["Vieni da noi o fallo in videochiamata dal divano: redditi e CU li recuperiamo noi.", "Vieni da noi a Vigne Nuove: redditi e CU li recuperiamo noi."],
+  ["<span>Anche in videochiamata</span>", "<span>Documenti anche su WhatsApp</span>"],
 ];
 let body = rawBody;
 for (const [da, a] of DACASA_SOSTITUZIONI) {
@@ -35,7 +38,7 @@ for (const [da, a] of DACASA_SOSTITUZIONI) {
 const BOOK_2027 = "https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G";
 
 const faqs = [
-  { q: "Quanto costa fare l'ISEE a Roma al Centro Pratiche Flaiano?", a: "Niente: la prima DSU dell'anno è gratis, di persona a Vigne Nuove o in videochiamata. La tessera (30 € l'anno per tutta la famiglia) non è obbligatoria, ma te la consigliamo: quando ritiri l'ISEE facciamo insieme una prima consulenza per vedere a quali bonus e agevolazioni hai diritto, e ti avvisiamo quando aprono le domande che ti riguardano, come il bonus TARI e il bonus idrico." },
+  { q: "Quanto costa fare l'ISEE a Roma al Centro Pratiche Flaiano?", a: "Niente: la prima DSU dell'anno è gratis, in ufficio a Vigne Nuove. La tessera (30 € l'anno per tutta la famiglia) non è obbligatoria, ma te la consigliamo: quando ritiri l'ISEE facciamo insieme una prima consulenza per vedere a quali bonus e agevolazioni hai diritto, e ti avvisiamo quando aprono le domande che ti riguardano, come il bonus TARI e il bonus idrico." },
   { q: "Quando scade l'ISEE e quando conviene rifarlo?", a: "L'ISEE vale fino al 31 dicembre dell'anno in cui presenti la DSU (INPS). Quello del 2026 scade il 31 dicembre 2026 e dal 1° gennaio 2027 serve una nuova DSU. Per l'Assegno Unico conviene farla presto, entro febbraio: te lo spieghiamo nella <a href='/blog/assegno-unico-2027-rinnovo-isee-scadenze'>guida al rinnovo</a>." },
   { q: "Quali anni contano per l'ISEE 2027?", a: "I redditi del 2025 e i risparmi e gli immobili al 31 dicembre 2025. La famiglia è quella dichiarata alla data della domanda. Si può fare dal 1° gennaio 2027. Lo conferma anche l'INPS: contano i dati del secondo anno precedente." },
   { q: "Per l'ISEE 2027 serve la giacenza media di quale anno?", a: "Del 2025: per ogni conto, libretto e carta con IBAN servono la giacenza media 2025 e il saldo al 31 dicembre 2025, anche per i conti chiusi durante il 2025. Una DSU presentata a dicembre 2026 è ancora un ISEE 2026: l'ISEE 2027 si fa dal 1° gennaio 2027. Tutto nella <a href='/blog/isee-2027-documenti-quando-rinnovare-roma'>guida all'ISEE 2027</a>." },
@@ -43,7 +46,7 @@ const faqs = [
   { q: "E se dimentico un conto o un reddito?", a: "Va presentata una nuova DSU. Se la rifacciamo perché mancavano dati importanti, nello stesso anno e per la stessa famiglia, chiediamo 25 € di servizio. Non li paghi se cambia la famiglia, per l'ISEE corrente o se l'errore è nostro. Per questo conviene controllare la lista documenti prima di venire." },
   { q: "Ho una casa di proprietà a Roma: cosa cambia?", a: "Per Assegno Unico, bonus nido, bonus nuovi nati, ADI e SFL la casa in cui vivi pesa meno: nei capoluoghi di città metropolitana, come Roma, è esclusa fino a 120.000 €, più 2.500 € per ogni figlio convivente dopo il primo (legge 199/2025)." },
   { q: "Ho buoni postali o titoli di Stato: contano?", a: "Titoli di Stato, buoni e libretti postali sono esclusi dal calcolo fino a 50.000 € per famiglia. Diccelo comunque: verifichiamo noi come vanno indicati." },
-  { q: "Devo portare il 730 o la CU? Posso fare tutto da casa?", a: "No, 730 e CU di solito li recuperiamo noi online, con la tua delega. Quasi tutto lo fai da casa: scrivici su WhatsApp e mandi le foto dei documenti dal telefono (<a href='#da-casa'>ISEE 2027 da casa</a>). La DSU la firma il dichiarante, cioè tu: la firmi in ufficio, in pochi minuti." },
+  { q: "Devo portare il 730 o la CU? Posso fare tutto da casa?", a: "No, 730 e CU di solito li recuperiamo noi online, con la tua delega. Quasi tutto lo fai da casa: scrivici su WhatsApp e mandi le foto dei documenti dal telefono (<a href='#da-casa'>ISEE 2027 da casa</a>). La DSU la firma il dichiarante, cioè tu: la firmi in ufficio, in pochi minuti. L'ISEE lo facciamo in ufficio: se per un motivo particolare non puoi venire, scrivici e vediamo insieme come fare." },
 ];
 
 const ld = JSON.stringify({
@@ -71,7 +74,7 @@ const i3 = body.indexOf(M_FAQ);
 const i4 = body.indexOf(M_GIA);
 const iCome = body.indexOf(M_COME);
 if (!(i2 < iCome && iCome < i3)) throw new Error("isee.astro: \"Come preferisci?\" non è tra i calendari e le domande");
-const part1 = body.slice(0, i1).replace("ISEE 2027 · Vigne Nuove e online", "ISEE 2027 · CAF a Vigne Nuove, Roma · anche online"); // fino al banner del test
+const part1 = body.slice(0, i1).replace("ISEE 2027 · Vigne Nuove e online", "ISEE 2027 · CAF a Vigne Nuove, Roma · in ufficio"); // fino al banner del test
 const part2 = body.slice(i1, i2); // 3 mosse, documenti, prezzo
 const part3a = body.slice(i2, iCome); // calendari ("Quale ISEE devi prenotare?")
 const part3b = body.slice(iCome, i3); // "Come preferisci?"
@@ -88,7 +91,7 @@ const tipi = [
 
 const oraRiga = HOURS.filter((h) => h.open).map((h) => `${h.day.slice(0, 3)} ${h.open}-${h.close}${h.afternoon ? " / " + h.afternoon.open + "-" + h.afternoon.close : ""}`);
 ---
-<BaseLayout title={"ISEE gratis a Roma: CAF Vigne Nuove"} description={"ISEE 2027 gratis a Roma Nord: CAF a Vigne Nuove o in videochiamata. Scadenza 31 dicembre, documenti, rinnovo per l'Assegno Unico. Prenota online."}>
+<BaseLayout title={"ISEE gratis a Roma: CAF Vigne Nuove"} description={"ISEE 2027 gratis a Roma Nord: CAF a Vigne Nuove, in ufficio. Scadenza 31 dicembre, documenti, rinnovo per l'Assegno Unico. Prenota online."}>
   <link slot="head" rel="stylesheet" href="/landing.css" />
   <JsonLdService slot="head" slug="isee" name="ISEE e DSU" description={"Calcolo ISEE ordinario, corrente e universitario: compilazione e invio della DSU all'INPS. Gratuito."} serviceType="Assistenza fiscale - ISEE" offers={[{ name: "ISEE", price: 0 }]} onlineUrl="#da-casa" />
   <script slot="head" type="application/ld+json" set:html={ld} />
