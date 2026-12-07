@@ -13,7 +13,8 @@ sources:
   - "Legge 30 dicembre 2025, n. 199 (legge di bilancio 2026), art. 1, comma 208 (ISEE per le prestazioni familiari e per l'inclusione)"
   - "INPS, Circolare n. 45 del 10 aprile 2026 - Bonus nuovi nati, domande per l'anno 2026"
   - "INPS, scheda Bonus nuovi nati (per ogni figlio nato o adottato dal 1° gennaio 2025), aggiornata al 27 aprile 2026 - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.bonus-nuovi-nati.html"
-  - "INPS, notizia del 28 aprile 2026 'Bonus nuovi nati 2026' (nati dal 1° gennaio al 31 dicembre 2026, 120 giorni, scadenza 12 agosto 2026 per i nati prima dell'apertura, messaggio n. 1268 del 14 aprile 2026) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.04.bonus-nuovi-nati-2026-al-via-le-domande.html"status: published
+  - "INPS, notizia del 28 aprile 2026 'Bonus nuovi nati 2026' (nati dal 1° gennaio al 31 dicembre 2026, 120 giorni, scadenza 12 agosto 2026 per i nati prima dell'apertura, messaggio n. 1268 del 14 aprile 2026) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.04.bonus-nuovi-nati-2026-al-via-le-domande.html"
+status: published
 type: guida
 image: "/og/bonus-nuovi-nati-1000-euro-domanda-120-giorni.jpg"
 image_alt: "Bonus nuovi nati: 1.000 euro per ogni figlio"

@@ -10,11 +10,12 @@ meta_description: "Assegno unico gennaio 2027: date INPS non ancora uscite, si p
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "INPS, Messaggio n. 3931 del 24 dicembre 2025 (calendario dei pagamenti dell'Assegno unico 2026: gennaio 21-22; prima rata e conguagli di norma nell'ultima settimana del mese successivo alla domanda) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15121/Allegati/16503_Messaggio-numero-3931-del-24-12-2025.pdf"
+  - "INPS, Circolare n. 23 del 9 febbraio 2022, par. 6.3 (ISEE al 31/12 per gennaio e febbraio; maggiorazione dal mese di presentazione dell'ISEE) - https://servizi2.inps.it/CircolariZIP/Circolare%20numero%2023%20del%2009-02-2022.pdf"
   - "INPS, Circolare n. 7 del 30 gennaio 2026 (domanda valida negli anni successivi; importo minimo da marzo senza ISEE; arretrati da marzo con DSU entro il 30 giugno 2026; adeguamento dell'1,4% pagato da febbraio, differenza di gennaio da marzo; gennaio e febbraio calcolati con l'ISEE valido al 31 dicembre) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15152/Allegati/16548_Circolare-numero-7-del-30-01-2026.pdf"
   - "INPS, Circolare n. 23 del 9 febbraio 2022, paragrafo 6.3 (mensilità di gennaio e febbraio calcolate con l'ISEE in corso di validità al 31 dicembre dell'anno prima), richiamata dalla circolare n. 7/2026"
   - "D.Lgs. 29 dicembre 2021, n. 230, art. 4, comma 11 (adeguamento annuale di importi e soglie ISEE al costo della vita) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-12-29;230"
   - "INPS, notizia del 2 febbraio 2026 'Assegno Unico 2026: presentazione domanda e aggiornamento importi' - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.assegno-unico-2026-presentazione-domanda-e-aggiornamento-importi.html"
-status: draft
+status: published
 type: informativo
 image: "/og/assegno-unico-gennaio-2027-pagamento-importo-isee.jpg"
 image_alt: "Assegno unico gennaio 2027: date di pagamento, importo e ISEE"
@@ -32,12 +33,12 @@ Il tuo ISEE scade il 31 dicembre e ti chiedi se a gennaio l'**Assegno unico** ar
 |---|---|
 | **Date di gennaio 2027** | **non ancora ufficiali**: l'INPS non ha pubblicato il calendario 2027 (quello del 2026 è uscito il 24 dicembre 2025) |
 | **ISEE scaduto il 31/12** | a gennaio e febbraio l'assegno arriva lo stesso, calcolato con l'**ISEE valido al 31 dicembre 2026** |
-| **Aumento 2027** | nel 2026 gennaio è stato pagato con gli **importi dell'anno prima**: l'aumento è arrivato da febbraio e la differenza di gennaio da marzo |
-| **Prima domanda fatta a dicembre** | la prima rata arriva di norma nell'**ultima settimana di gennaio** |
+| **Aumento a gennaio** | per il 2027 **non ancora comunicato**; nel 2026 gennaio è stato pagato con gli importi dell'anno prima, l'aumento da febbraio e la differenza di gennaio da marzo |
+| **Prima domanda fatta a dicembre** | la prima rata arriva di norma nell'**ultima settimana di gennaio** (regola applicata nel 2026) |
 | **Domanda nuova?** | **no**, se la tua domanda è ancora attiva |
 | **Entro fine febbraio 2027** | fai l'**ISEE 2027**, altrimenti da marzo prendi l'**importo minimo** |
 
-> [Prenota l'ISEE 2027 gratis](/prenota): in ufficio a Roma Vigne Nuove, dal 1° gennaio 2027.
+> [Prenota l'ISEE 2027 gratis](/prenota): in ufficio a Roma Vigne Nuove, da gennaio 2027, quando riapriamo dopo le feste.
 
 ## Quando arriva l'Assegno unico di gennaio 2027?
 
@@ -51,7 +52,7 @@ Le date del calendario valgono per chi prende già l'assegno e **non ha avuto ca
 |---|---|
 | Chi prende già l'assegno, **senza cambiamenti** | nei giorni del calendario 2027, **non ancora uscito** |
 | Chi ha fatto la **prima domanda a dicembre 2026** | di norma nell'**ultima settimana di gennaio** |
-| Chi ha avuto una **variazione** con conguaglio (figlio nato, ISEE nuovo) | di norma nell'**ultima settimana del mese** |
+| Chi ha avuto una **variazione** con conguaglio (figlio nato, ISEE nuovo) | di norma nell'**ultima settimana del mese successivo** alla variazione |
 
 Il giorno in cui vedi i soldi sul conto dipende poi dalla tua banca o da Poste.
 
@@ -84,11 +85,11 @@ Cosa vuol dire in pratica:
 
 **Senza ISEE 2027, da marzo l'assegno scende all'importo minimo.** Con le regole del 2026 lo recuperi se presenti la DSU entro il 30 giugno.
 
-Nel 2026 l'INPS ha applicato queste regole (circolare n. 7/2026):
+Nel 2026 l'INPS ha applicato queste regole (circolari n. 7/2026 e n. 23/2022):
 
 - **da marzo**, senza ISEE, si prende l'**importo minimo**;
 - con la DSU presentata **entro il 30 giugno**, l'INPS ricalcola l'assegno e paga gli **arretrati da marzo**;
-- con la DSU presentata **dopo il 30 giugno**, l'importo giusto vale solo da quel momento.
+- con la DSU presentata **dopo il 30 giugno**, l'importo giusto vale dal mese in cui presenti l'ISEE (circolare INPS n. 23/2022); i mesi già pagati al minimo non si recuperano.
 
 Per il 2027 le regole le conferma l'INPS con la circolare di inizio anno. Tutte le date e i minimi sono nella guida all'[Assegno unico 2027 e al rinnovo dell'ISEE](/blog/assegno-unico-2027-rinnovo-isee-scadenze).
 
@@ -104,7 +105,7 @@ La domanda di Assegno unico **non va rifatta ogni anno**, se non è stata respin
 
 ## L'Assegno unico di gennaio non è arrivato: cosa controllare?
 
-**Prima controlla su MyINPS lo stato della domanda e dei pagamenti, poi l'IBAN.** Se è la prima domanda o hai avuto una variazione, il pagamento arriva di norma nell'ultima settimana del mese, non nei giorni del calendario.
+**Prima controlla su MyINPS lo stato della domanda e dei pagamenti, poi l'IBAN.** Se è la prima domanda o hai avuto una variazione, il pagamento arriva di norma nell'ultima settimana del mese successivo, non nei giorni del calendario.
 
 Se la domanda risulta sospesa o respinta, portaci la ricevuta: vediamo insieme cosa manca. Le date INPS del mese, comprese le pensioni, sono nella pagina [Pagamenti INPS](/pagamenti-inps).
 
@@ -112,7 +113,7 @@ Se la domanda risulta sospesa o respinta, portaci la ricevuta: vediamo insieme c
 
 Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne Nuove**, nel Municipio III di **Roma**. Seguiamo le famiglie di Tufello, Conca d'Oro, Bufalotta, Porta di Roma e di tutta la città.
 
-- Facciamo l'**ISEE 2027 gratis**, in ufficio, dal 1° gennaio.
+- Facciamo l'**ISEE 2027 gratis**, in ufficio, da gennaio 2027, quando riapriamo dopo le feste.
 - Controlliamo che la domanda di Assegno unico sia **attiva** e la **aggiorniamo** se è nato un figlio o è cambiato qualcosa.
 - Domanda o variazione dell'Assegno unico: **15 € in ufficio** (10 € con la [tessera](/tesseramento)), **19 € online** (15 € con la tessera), anche a distanza da tutta Italia.
 

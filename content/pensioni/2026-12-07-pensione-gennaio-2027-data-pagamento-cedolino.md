@@ -9,14 +9,14 @@ tags: ["pensione", "pensionati", "inps", "cedolino", "rivalutazione", "pagamenti
 meta_description: "Pensione gennaio 2027: si paga il secondo giorno bancabile (data INPS non ancora uscita), +3,2% provvisorio, addizionali e conguagli. Aiuto a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
-  - "Legge 23 dicembre 2014, n. 190, art. 1, comma 302 (pensioni pagate il primo giorno bancabile del mese, a gennaio il secondo) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-12-23;190"
+  - "INPS, Circolare n. 148 del 18 dicembre 2020, par. 12.1 (gennaio 2021, con il 1° gennaio di venerdì: Poste lunedì 4, banche martedì 5) - https://servizi2.inps.it/CircolariZIP/Circolare%20numero%20148%20del%2018-12-2020.pdf"
+  - "Legge 23 dicembre 2014, n. 190, art. 1, comma 302, come sostituito dall'art. 1, comma 184, della legge 205/2017 (pensioni pagate il primo giorno bancabile del mese, a gennaio il secondo) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-12-23;190"
   - "INPS, Circolare n. 153 del 19 dicembre 2025 (rinnovo pensioni 2026: par. 1 tutte le pensioni considerate come unico trattamento; par. 7.1 conguagli IRPEF a gennaio e febbraio e rateazione fino a novembre; par. 7.2 addizionali; par. 13.1 calendario 2026, gennaio: Poste 3, banche 5) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16484_Circolare-numero-153-del-19-12-2025.pdf"
   - "INPS, notizia del 22 dicembre 2025 'Pensioni 2026: i nuovi importi e le date di pagamento' - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.pensioni-2026-i-nuovi-importi-e-le-date-di-pagamento.html"
-  - "Decreto MEF 13 novembre 2026, Perequazione delle pensioni con decorrenza dal 1° gennaio 2027 (GU Serie Generale n. 274 del 24 novembre 2026): aumento provvisorio 3,2% - https://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06133/sg"
+  - "Decreto MEF 13 novembre 2026, Perequazione delle pensioni con decorrenza dal 1° gennaio 2027 (GU Serie Generale n. 274 del 24 novembre 2026): art. 1 variazione definitiva per il 2025 +1,4% dal 1° gennaio 2026; art. 2 variazione provvisoria per il 2026 +3,2% dal 1° gennaio 2027, salvo conguaglio - https://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06133/sg"
   - "INPS, comunicato stampa dell'11 novembre 2026 'Pensioni, INPS: perequazione da gennaio, aumento subito nel cedolino' - https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/11/11/Comunicato_52671/Allegati/62003_cs-perequazioni-pensioni.pdf"
-  - "INPS, Messaggio n. 3923 del 27 novembre 2026 (perequazione definitiva 2026 dell'1,40%) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3923-del-27-11-2026_16430.html"
   - "D.L. 31 maggio 2010, n. 78, art. 38, comma 7 (rateazione dei conguagli IRPEF a debito per pensioni fino a 18.000 euro)"
-status: draft
+status: published
 type: informativo
 image: "/og/pensione-gennaio-2027-data-pagamento-cedolino.jpg"
 image_alt: "Pensione gennaio 2027: data di pagamento, aumento e cedolino"
@@ -34,7 +34,7 @@ A gennaio la pensione **non arriva il primo giorno del mese** e il cedolino camb
 |---|---|
 | **Quando arriva** | il **secondo giorno bancabile** di gennaio: la data 2027 l'INPS **non l'ha ancora comunicata** |
 | **Il nostro calcolo (non ufficiale)** | **lunedì 4 gennaio** alle Poste e **martedì 5 gennaio** in banca |
-| **Aumento** | **+3,2% provvisorio** dalla rata di gennaio, per tutti i pensionati |
+| **Aumento** | **+3,2% provvisorio** dalla rata di gennaio, pieno fino a 2.447,40 € lordi al mese (ridotto sopra); l'aumento arriva a gennaio a tutti i pensionati |
 | **Esempio** | 1.000 € lordi al mese → **+32 € lordi** |
 | **Trattenute che ripartono** | **addizionali** regionale e comunale; per chi ha un debito IRPEF del 2026, il **conguaglio** |
 | **Tredicesima e 154,94 €** | **no**: si pagano solo a dicembre |
@@ -44,7 +44,7 @@ A gennaio la pensione **non arriva il primo giorno del mese** e il cedolino camb
 
 ## Quando arriva la pensione di gennaio 2027?
 
-**A gennaio l'INPS paga le pensioni il secondo giorno bancabile del mese, non il primo: la data esatta del 2027 non è ancora ufficiale.** Lo prevede la legge (art. 1, comma 302, della legge 190/2014).
+**A gennaio l'INPS paga le pensioni il secondo giorno bancabile del mese, non il primo: la data esatta del 2027 non è ancora ufficiale.** Lo prevede la legge (art. 1, comma 302, della legge 190/2014, come sostituito dalla legge 205/2017).
 
 Il giorno preciso lo fissa l'INPS nella **circolare sul rinnovo delle pensioni**, che esce a fine anno: quella per il 2026 è la circolare n. 153 del **19 dicembre 2025**. Appena esce quella del 2027, aggiorniamo questa pagina.
 
@@ -55,7 +55,7 @@ Nel 2027 il **1° gennaio** è venerdì ed è festivo, il **2 gennaio** è sabat
 | **Gennaio 2026** (ufficiale, circ. 153/2025) | sabato 3 gennaio | lunedì 5 gennaio |
 | **Gennaio 2027** (nostro calcolo, **non ufficiale**) | lunedì 4 gennaio | martedì 5 gennaio |
 
-Il nostro calcolo segue la regola del secondo giorno bancabile e il calendario 2026, in cui le Poste hanno pagato anche di sabato (3 gennaio e 2 maggio) e le banche il lunedì dopo. La data vera è quella che scriverà l'INPS.
+Il nostro calcolo segue la regola del secondo giorno bancabile: il 1° gennaio è festivo e il 2 e 3 cadono nel fine settimana, quindi il primo giorno bancabile è lunedì 4 e il secondo martedì 5. Nel 2021 il calendario era identico e l'INPS ha pagato lunedì 4 gennaio alle Poste e martedì 5 in banca (circolare n. 148 del 18 dicembre 2020). La data vera è quella che scriverà l'INPS.
 
 Tutte le date INPS del mese sono nella pagina [Pagamenti INPS](/pagamenti-inps).
 
@@ -66,7 +66,7 @@ Tutte le date INPS del mese sono nella pagina [Pagamenti INPS](/pagamenti-inps).
 Con il comunicato dell'**11 novembre 2026** l'INPS ha detto che:
 
 - l'aumento si vede **subito nel cedolino di gennaio**, per **tutti i pensionati**, anche sopra quattro volte il minimo;
-- le eventuali differenze dovute alle nuove regole sulla rivalutazione, **ancora all'esame del Parlamento** con la legge di bilancio 2027, saranno sistemate con un **conguaglio successivo**.
+- le eventuali differenze dovute alle nuove regole sulla rivalutazione, **ancora all'esame del Parlamento** (nella legge di bilancio 2027), saranno sistemate con un **conguaglio successivo**.
 
 | Pensione lorda al mese | Aumento lordo al mese |
 |---|---|
@@ -79,7 +79,7 @@ Sono importi **lordi**: quanto ti resta in tasca dipende dalle tasse. Sopra 2.44
 
 ### Il 3,2% è definitivo?
 
-**No, è provvisorio.** Il dato definitivo arriva con il decreto di fine 2027; se cambia, l'INPS fa un conguaglio. Per il 2026 la rivalutazione definitiva è dell'**1,40%** (messaggio INPS n. 3923 del 27 novembre 2026), la stessa applicata a gennaio 2026: la conferma che non ci sono differenze da sistemare arriva con la circolare di rinnovo.
+**No, è provvisorio.** Il dato definitivo arriva con il decreto di fine 2027; se cambia, l'INPS fa un conguaglio. Per il 2026 la rivalutazione definitiva è dell'**1,4%** (art. 1 dello stesso decreto del 13 novembre 2026), la stessa applicata in via provvisoria da gennaio 2026 (circolare INPS 153/2025): quindi non dovrebbero esserci differenze da sistemare. Lo confermerà l'INPS con la circolare di rinnovo.
 
 ## Perché la pensione di gennaio può sembrare più bassa?
 
@@ -138,10 +138,10 @@ Tutto quello che seguiamo è nella pagina [pensioni](/pensioni).
 Il secondo giorno bancabile di gennaio. L'INPS non ha ancora comunicato la data: secondo il nostro calcolo, non ufficiale, lunedì 4 gennaio alle Poste e martedì 5 gennaio in banca.
 
 ### Perché a gennaio la pensione arriva più tardi?
-Perché la legge 190/2014 prevede che a gennaio le pensioni si paghino il secondo giorno bancabile, mentre negli altri mesi si pagano il primo.
+Perché la legge 190/2014 (come modificata dalla legge 205/2017) prevede che a gennaio le pensioni si paghino il secondo giorno bancabile, mentre negli altri mesi si pagano il primo.
 
 ### Nel cedolino di gennaio 2027 c'è già l'aumento?
-Sì. L'INPS ha comunicato l'11 novembre 2026 che la rivalutazione provvisoria del 3,2% si applica dalla rata di gennaio, per tutti i pensionati.
+Sì. L'INPS ha comunicato l'11 novembre 2026 che la rivalutazione si applica dalla rata di gennaio per tutti i pensionati. Il decreto del 13 novembre 2026 l'ha fissata al 3,2% provvisorio, pieno fino a 2.447,40 euro lordi al mese.
 
 ### Il 3,2% è definitivo?
 No, è provvisorio. Il dato definitivo arriva a fine 2027; se cambia, l'INPS fa un conguaglio nei mesi successivi.
