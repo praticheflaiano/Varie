@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-07. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-08. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -43,7 +43,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Calcolo costo colf e badante 2026: contributi e festività
 - /calcolo-imposte-successione — Calcolo imposte di successione 2026: quanto si paga
 - /calcolo-maternita-congedi — Calcolo maternità e congedi: date e importi
-- /calcolo-naspi — Calcolo NASpI 2026: quanto prendi (max ${eur(MAX)} €) e durata
+- /calcolo-naspi — Calcolo NASpI 2026: calcolatore online, quanto prendi e durata
 - /calcolo-percentuale-invalidita — Calcolo percentuale invalidità civile con la tabella ufficiale
 - /calcolo-tfr-colf-badanti — Calcolo TFR colf e badanti: quanto spetta e come si gestisce
 - /caregiver — Caregiver familiare a Roma: permessi, pensione e contributi
