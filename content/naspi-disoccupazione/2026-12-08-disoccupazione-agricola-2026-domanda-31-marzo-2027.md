@@ -37,8 +37,9 @@ Lavori in agricoltura con contratti a giornata o a stagione? Per le giornate in 
 | **Quanto** | OTD: **40%** della retribuzione di riferimento, con una trattenuta del 9% (per massimo 150 giorni); OTI: 30% della retribuzione effettiva |
 | **Per quanti giorni** | tante quante le **giornate lavorate**, al netto di quelle già coperte, per un massimo di 365 giorni all'anno |
 | **Come arriva** | in **un'unica soluzione**, sul conto, libretto o carta con IBAN intestati a te |
+| **Da noi** | la domanda è **gratis**: la presenta il Patronato ENASC |
 
-> [Prenota: la domanda di disoccupazione agricola la facciamo noi](/prenota): nel nostro ufficio a Roma Vigne Nuove.
+> [Prenota: la domanda di disoccupazione agricola la facciamo noi, gratis](/prenota): nel nostro ufficio a Roma Vigne Nuove.
 
 ## Che cos'è la disoccupazione agricola?
 
@@ -111,7 +112,7 @@ Siamo un **CAF e Patronato** (Patronato ENASC) a **Roma, in zona Vigne Nuove**, 
 - presentiamo la **domanda all'INPS** dal 1° gennaio, senza aspettare l'ultimo momento;
 - verifichiamo lo **stato della domanda** e il pagamento.
 
-Il costo te lo diciamo prima, quando prendi l'appuntamento. Per la NASpI e per l'anticipo leggi la nostra [pagina sulla NASpI](/naspi).
+La domanda di disoccupazione agricola da noi è **gratis**. Per la NASpI e per l'anticipo leggi la nostra [pagina sulla NASpI](/naspi).
 
 ## Domande frequenti
 
@@ -138,6 +139,10 @@ No. La NASpI si chiede entro 68 giorni dalla fine del lavoro e si paga ogni mese
 ### Conta anche il lavoro non agricolo?
 
 Sì, per arrivare ai 102 contributi si possono sommare i giorni di lavoro dipendente non agricolo, purché il lavoro agricolo sia prevalente nell'anno o nel biennio.
+
+### Quanto costa la domanda di disoccupazione agricola al patronato?
+
+Da noi niente: al Centro Pratiche Flaiano, patronato ENASC a Roma Vigne Nuove, la domanda di disoccupazione agricola è gratis.
 
 ## Articoli correlati
 
