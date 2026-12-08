@@ -22,7 +22,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (84)
+## Pagine (85)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -69,6 +69,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /mandato — Compilazione mandato di patronato
 - /naspi — NASpI online e a Roma: domanda gratis con il patronato
 - /naspi/did — DID online: dichiarazione di immediata disponibilità e NASpI
+- /naspi/dis-coll — DIS-COLL 2026: disoccupazione per collaboratori, requisiti e importo
 - /naspi/domanda — Requisiti NASpI 2026 e domanda: chi ha diritto e quando farla
 - /naspi/fondo-garanzia-tfr — Fondo di garanzia INPS: TFR e ultimi stipendi non pagati
 - /naspi/nuovo-lavoro — Lavorare durante la NASpI: limiti di reddito e NASpI-Com
@@ -108,7 +109,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (99, status published o ready)
+## Articoli online (100, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -205,6 +206,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/checklist-primi-7-giorni-perdita-lavoro-roma — Hai perso il lavoro? La checklist dei primi 7 giorni (agg. 2026-11-28)
 - /blog/dimissioni-giusta-causa-naspi — Dimissioni per giusta causa: quando sono ammesse, come darle, preavviso e NASpI (agg. 2026-12-07)
 - /blog/dimissioni-online-senza-spid-come-fare — Dimissioni online senza SPID: come darle tramite patronato, costi, preavviso e NASpI (agg. 2026-11-26)
+- /blog/disoccupazione-agricola-2026-domanda-31-marzo-2027 — Disoccupazione agricola 2026: domanda dal 1° gennaio al 31 marzo 2027, requisiti, importo e durata (agg. 2026-12-08)
 - /blog/finita-naspi-cosa-spetta-adi-sfl — Finita la NASpI cosa spetta? ADI, SFL, Assegno Unico, ISEE corrente e pensione (agg. 2026-11-27)
 - /blog/malattia-durante-naspi-sospensione-60-giorni — Malattia durante la NASpI: quando si sospende, la regola dei 60 giorni e quando riprende (agg. 2026-11-28)
 - /blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa — NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF (agg. 2026-11-28)
