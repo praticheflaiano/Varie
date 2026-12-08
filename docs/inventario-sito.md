@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-07. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-08. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -108,7 +108,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (99, status published o ready)
+## Articoli online (101, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -159,6 +159,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 ### invalidita-civile
 - /blog/adhd-invalidita-civile-indennita-frequenza-104 — ADHD e invalidità civile: indennità di frequenza, legge 104 e cosa portare (agg. 2026-11-30)
 - /blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola — Bando INPS assegni di frequenza e contributi formativi 2026: per chi è e come si chiede (agg. 2026-11-28)
+- /blog/buoni-servizio-non-autosufficienti-lazio-2027-700-euro-domanda — Buoni servizio non autosufficienti Lazio 2027: fino a 700 € al mese per la badante, domanda entro il 30 dicembre (agg. 2026-12-08)
 - /blog/ciechi-sordi-civili-2026-importi-requisiti — Ciechi civili e sordi civili 2026: chi è, cosa spetta, importi e come si chiede a Roma (agg. 2026-11-29)
 - /blog/collocamento-mirato-legge-68-come-iscriversi-roma — Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Roma e quali quote devono rispettare le aziende (agg. 2026-11-29)
 - /blog/contrassegno-disabili-cude-novita-10-anni-riforma — Contrassegno disabili CUDE: 10 anni, gratis e ZTL. Cosa cambia davvero (e cosa non è ancora legge) (agg. 2026-11-26)
@@ -174,6 +175,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta — Percentuale di invalidità per depressione e ansia: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-diabete-tabella-punti — Percentuale di invalidità per il diabete: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-tumore-tabella-punti-cosa-spetta — Percentuale di invalidità per il tumore: tabella, punti e cosa spetta (agg. 2026-11-30)
+- /blog/prestazione-universale-anziani-850-euro-domanda-2027 — Prestazione universale anziani: 850 € al mese oltre all'accompagnamento, chi la prende e cosa cambia nel 2027 (agg. 2026-12-08)
 - /blog/protesi-anca-ginocchio-percentuale-invalidita — Percentuale di invalidità con protesi all'anca o al ginocchio: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-11-29)
 - /blog/trasporto-disabili-roma-lista-attesa-2027-domanda — Trasporto disabili Roma: domanda per la lista d'attesa 2027 entro il 15 gennaio (agg. 2026-11-23)

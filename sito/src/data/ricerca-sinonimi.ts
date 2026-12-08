@@ -206,6 +206,14 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["esenzione ticket", "ticket", "codice esenzione"], ["Esenzione ticket per invalidità e 104", "/blog/esenzione-ticket-invalidita-104-lazio-codici", "guida"]),
   ...gruppo(["trasporto disabili", "trasporto disabili roma"], ["Trasporto disabili a Roma", "/blog/trasporto-disabili-roma-lista-attesa-2027-domanda", "guida"]),
   ...gruppo(
+    ["prestazione universale", "assegno 850 euro anziani", "850 euro anziani", "bonus anziani 850", "decreto anziani", "anziani non autosufficienti inps"],
+    ["Prestazione universale anziani: 850 € al mese", "/blog/prestazione-universale-anziani-850-euro-domanda-2027", "guida", true],
+  ),
+  ...gruppo(
+    ["buoni servizio non autosufficienti", "buoni servizio lazio", "non autosufficienza lazio", "familylazio", "bonus badante lazio", "contributo badante regione lazio"],
+    ["Buoni servizio non autosufficienti Lazio 2027", "/blog/buoni-servizio-non-autosufficienti-lazio-2027-700-euro-domanda", "guida", true],
+  ),
+  ...gruppo(
     ["accompagnamento", "accompagno", "indennita di accompagnamento", "indennita accompagnamento", "assegno di accompagnamento"],
     ["Indennità di accompagnamento 2026", "/blog/indennita-accompagnamento-2026-requisiti-importo-domanda", "guida", true],
     ["Invalidità civile e legge 104", "/invalidita-104", "servizio"],
