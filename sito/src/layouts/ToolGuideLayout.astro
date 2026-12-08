@@ -83,6 +83,9 @@ const article = JSON.stringify({
     <p style="margin:0;display:inline-block;background:#F1EEFF;color:#4B2FE0;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:6px 14px">{kicker}</p>
     <h1 class="mt-5 font-display text-balance" style="font-size:clamp(2.1rem,5.5vw,3.4rem);line-height:1.04">{h1}</h1>
     <p class="ps-lede mt-5 text-lg text-[var(--color-ink-soft)] leading-relaxed">{description}</p>
+    <!-- Sotto i 1200 px lo strumento parte dopo 2-3 schermate (copertina, In breve, Prenota): questo pulsante ci porta
+         subito (8/12/2026, prova sul telefono del calcolo NASpI). Da 1200 px è nascosto (global.css, .ps-vai). -->
+    {Astro.slots.has("tool") && <a href="#strumento" class="ps-vai">Fai subito il calcolo <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>}
     </div>
 
     <figure class="ps-cover mt-8 overflow-hidden rounded-[28px]">
@@ -106,7 +109,7 @@ const article = JSON.stringify({
     </div>
     </div>
 
-    {Astro.slots.has("tool") && <div class="ps-tool mt-8"><slot name="tool" />{nomeCalcolo && <ProssimoPasso calcolo={nomeCalcolo} t={prenota.t} s={prenota.s} />}</div>}
+    {Astro.slots.has("tool") && <div id="strumento" class="ps-tool mt-8"><slot name="tool" />{nomeCalcolo && <ProssimoPasso calcolo={nomeCalcolo} t={prenota.t} s={prenota.s} />}</div>}
 
     <div class="ps-main">
     <div class="prose-article mt-8">
