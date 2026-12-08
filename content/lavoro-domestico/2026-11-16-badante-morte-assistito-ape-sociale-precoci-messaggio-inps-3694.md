@@ -81,6 +81,8 @@ Controlliamo i tuoi contributi, ti diciamo se hai i requisiti e inviamo noi le d
 - **Pensioni e APE sociale:** [come lavoriamo](/pensioni)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
+Vuoi sapere quando puoi andare in pensione e con quale importo? C'è la nostra [stima della pensione](/stima-pensione).
+
 ## Domande frequenti
 
 ### La persona che assistevo è morta: per l'INPS sono stata licenziata?
