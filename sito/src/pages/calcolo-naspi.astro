@@ -34,7 +34,7 @@ const naspiDi = (r: number) => eur(monthlyAmountFromAverageWage(r));
 // Stipendio di 1.500 € lordi per 13 mensilità → retribuzione media (settimane × 4,33, come l'INPS)
 const MEDIA_13 = 1500 * 13 / 52 * NASPI_CONSTANTS.COEFF_WEEKS_TO_MONTHS;
 // Tabella "quanto dura se ho lavorato N mesi": settimane = mesi × 52 / 12; durata = metà delle settimane, in giorni (come calculations.ts).
-const DURATE = [3, 6, 7, 9, 12, 18, 24, 36, 48].map((m) => { const sett = Math.round(m * 52 / 12); const giorni = Math.floor((sett / 2) * 7); return { m, sett, giorni, mesi: giorni / 30 }; });
+const DURATE = [3, 4, 6, 7, 9, 12, 18, 24, 36, 48].map((m) => { const sett = Math.round(m * 52 / 12); const giorni = Math.floor((sett / 2) * 7); return { m, sett, giorni, mesi: giorni / 30 }; });
 const mesiIt = (x: number) => { const r = Math.round(x * 2) / 2; return (Number.isInteger(r) ? String(r) : String(r).replace(".", ",")) + (r === 1 ? " mese" : " mesi"); };
 const d7 = DURATE.find((d) => d.m === 7)!;
 
@@ -47,6 +47,8 @@ const faqs = [
   { q: "Con le dimissioni spetta la NASpI?", a: "No, salvo le dimissioni per giusta causa (per esempio stipendi non pagati) o durante il periodo tutelato di maternità o paternità. Con la risoluzione consensuale spetta solo in casi precisi, come l'accordo firmato all'Ispettorato del lavoro." },
   { q: "Quanto prendo di NASpI con 1.200 € al mese?", a: `Con una retribuzione media di 1.200 € lordi al mese la NASpI 2026 è di ${eur(ESEMPI[0].n)} € lordi al mese nei primi 5 mesi, cioè il 75%. Conta la retribuzione lorda su cui hai versato i contributi, non lo stipendio netto in busta paga.` },
   { q: "Quanto prendo di NASpI con 1.500 € al mese?", a: `Con una retribuzione media di 1.500 € lordi al mese la NASpI 2026 è di ${naspiDi(1500)} € lordi al mese nei primi 5 mesi. Con 2.000 € è di ${naspiDi(2000)} €. Tutti gli importi sono nella tabella qui sopra.` },
+  { q: "Quanto prendo di NASpI se conosco solo lo stipendio netto?", a: "La NASpI si calcola sul lordo, non sul netto. Nella busta paga cerca la voce \"imponibile previdenziale\" (o \"imponibile INPS\"): è il dato giusto e di solito è più alto del netto. Il calcolatore ti dà poi anche il netto stimato mese per mese." },
+  { q: "Quanto dura la NASpI dopo i 50 anni?", a: "Come per tutti: la metà delle settimane di contributi degli ultimi 4 anni, al massimo 24 mesi. L'età non allunga la NASpI. Conta solo dai 55 anni alla domanda: la riduzione del 3% parte dall'ottavo mese invece che dal sesto." },
   { q: "Se ho lavorato 7 mesi quanto mi spetta di NASpI?", a: `Con 7 mesi di contributi negli ultimi 4 anni (circa ${d7.sett} settimane) la NASpI dura la metà: circa ${d7.giorni} giorni, cioè ${mesiIt(d7.mesi)}. L'importo è il 75% della retribuzione media mensile, fino a ${eur(MAX)} € lordi al mese.` },
   { q: "Come vedo quanto mi spetta di NASpI dopo la domanda?", a: "Nella lettera di accoglimento dell'INPS e in MyINPS, nel servizio \"NASpI: consultazione domande\": quando la domanda è \"Accolta in pagamento\", il pulsante con il simbolo dell'euro mostra durata e importo." },
   { q: "Quanto costa fare la domanda NASpI al patronato?", a: "Da noi la domanda NASpI è gratis: la presenta il Patronato ENASC, in ufficio a Roma Vigne Nuove o a distanza da tutta Italia." },

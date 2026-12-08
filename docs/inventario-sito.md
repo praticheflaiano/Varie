@@ -27,7 +27,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
 - /adi-sfl — ADI e SFL: domanda a Roma Vigne Nuove
-- /anticipo-naspi — Anticipo NASpI 2026: calcolo delle 2 rate e domanda gratis
+- /anticipo-naspi — Anticipo NASpI 2026 per aprire partita IVA: calcolo e requisiti
 - /assegno-unico — Assegno Unico: domanda da 10 €
 - /assegno-vedovanza — Assegno di vedovanza 2026: calcolo e requisiti
 - /blog — Blog: guide, scadenze e novità fiscali
@@ -69,7 +69,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /mandato — Compilazione mandato di patronato
 - /naspi — NASpI online e a Roma: domanda gratis con il patronato
 - /naspi/did — DID online: dichiarazione di immediata disponibilità e NASpI
-- /naspi/domanda — Domanda NASpI 2026: requisiti, 68 giorni e come farla
+- /naspi/domanda — Requisiti NASpI 2026 e domanda: chi ha diritto e quando farla
 - /naspi/fondo-garanzia-tfr — Fondo di garanzia INPS: TFR e ultimi stipendi non pagati
 - /naspi/nuovo-lavoro — Lavorare durante la NASpI: limiti di reddito e NASpI-Com
 - /naspi/pagamento — Pagamento NASpI: quando arriva e come controllarlo su MyINPS

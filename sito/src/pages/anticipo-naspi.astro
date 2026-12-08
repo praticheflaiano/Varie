@@ -17,22 +17,25 @@ const faq = [
   { q: "Entro quando si presenta la domanda di anticipo NASpI?", a: "Entro 30 giorni dall'inizio dell'attività autonoma o dell'impresa individuale, o dalla sottoscrizione della quota di cooperativa. Se l'attività era iniziata prima della fine del lavoro dipendente, entro 30 giorni dalla domanda NASpI." },
   { q: "Chi può chiedere l'anticipo NASpI?", a: "Chi ha diritto alla NASpI e vuole avviare un lavoro autonomo, un'impresa individuale, sottoscrivere una quota di una cooperativa in cui lavora come socio, oppure portare a tempo pieno un'attività autonoma iniziata prima della fine del lavoro dipendente." },
   { q: "Cosa succede se trovo lavoro come dipendente dopo l'anticipo?", a: "Se il lavoro dipendente inizia prima della fine del periodo teorico della NASpI, il 30% non viene pagato e va restituito anche il 70% già ricevuto, salvo il lavoro con la cooperativa di cui si è soci." },
+  { q: "Posso chiedere l'anticipo NASpI con la partita IVA già aperta?", a: "Sì, se l'attività è iniziata mentre lavoravi come dipendente e ora la porti avanti a tempo pieno: in questo caso la domanda di anticipo va fatta entro 30 giorni dalla domanda NASpI (scheda INPS \"NASpI anticipata\")." },
+  { q: "Posso chiedere l'anticipo se prendo già la NASpI?", a: "Sì: se apri l'attività mentre prendi la NASpI, fai la domanda di anticipo entro 30 giorni dall'inizio dell'attività. Ricevi la NASpI che ti resta da prendere, in due rate (70% e 30%)." },
+  { q: "Quanto mi spetta di NASpI anticipata?", a: "La NASpI che ti spetterebbe ancora, mese per mese, sommata: il 70% quando la domanda viene accolta e il 30% alla fine del periodo, non oltre 6 mesi dalla domanda. Il calcolatore qui sopra fa il conto per te." },
   { q: "L'anticipo NASpI è tassato?", a: "Sì: ha la tassazione separata (messaggio INPS 3649/2026). Non è tassato solo se tutta la somma va nel capitale della cooperativa in cui lavori come socio." },
 ];
-const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo anticipo NASpI 2026", url: "https://praticheflaiano.it/anticipo-naspi", applicationCategory: "FinanceApplication", operatingSystem: "Web", inLanguage: "it-IT", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } });
+const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo anticipo NASpI 2026", alternateName: ["Calcolo NASpI anticipata", "Simulazione anticipo NASpI"], url: "https://praticheflaiano.it/anticipo-naspi", applicationCategory: "FinanceApplication", operatingSystem: "Web", inLanguage: "it-IT", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } });
 ---
 
 <ToolGuideLayout
-  title="Anticipo NASpI 2026: calcolo delle 2 rate e domanda gratis"
-  description="Anticipo NASpI dal 2026: 70% subito e 30% dopo, domanda entro 30 giorni dall'avvio dell'attività. Calcolo delle due rate e domanda gratis con il patronato, a Roma o online."
+  title="Anticipo NASpI 2026 per aprire partita IVA: calcolo e requisiti"
+  description="NASpI anticipata 2026 per aprire la partita IVA: 70% subito e 30% dopo, domanda entro 30 giorni. Calcolo delle due rate e domanda gratis, a Roma o online."
   path="/anticipo-naspi"
-  h1="Anticipo NASpI 2026: come funziona e quanto ricevi"
+  h1="Anticipo NASpI 2026 (NASpI anticipata): come funziona e quanto ricevi"
   kicker="Calcolatore e domanda gratuita · disoccupazione"
   crumbs={[{ name: "NASpI", href: "/naspi" }, { name: "Anticipo NASpI", href: "/anticipo-naspi" }]}
   category="naspi-disoccupazione"
   prenota={{ t: "Prenota: la domanda di anticipo la facciamo noi, gratis", s: "Patronato ENASC a Roma Vigne Nuove o online da tutta Italia, senza SPID" }}
   calcolo="il calcolo dell'anticipo NASpI"
-  updated="2026-11-28"
+  updated="2026-12-08"
   published="2026-11-25"
   image="/og/anticipo-naspi.jpg"
   imageAlt="Anticipo NASpI 2026: le due rate del 70% e del 30%"
@@ -70,7 +73,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     </div>
   </div>
 
-  <p><strong>Ultimo aggiornamento: 28 novembre 2026.</strong></p>
+  <p><strong>Ultimo aggiornamento: 8 dicembre 2026.</strong></p>
 
   <h2>Chi può chiedere l'anticipo NASpI?</h2>
   <p>Chi ha diritto alla NASpI e vuole:</p>
