@@ -9,8 +9,8 @@
  *   sesto mese, durata pari ai mesi di contributi (max 12), 68 giorni, decorrenza, figurativi, nuovo lavoro, domanda.
  * - INPS, circolare n. 4 del 28/1/2026: reddito di riferimento 1.456,72 € e massimo 1.584,70 € anche per la DIS-COLL nel 2026.
  * - D.Lgs. 22/2015, art. 15 (testo vigente).
- * Servizio: nessun prezzo in /prezzi e DIS-COLL non nell'elenco dei servizi a distanza (seo-locale-prezzi.md): solo in
- * ufficio, "ti diciamo il costo prima". Da chiedere ad Antonio.
+ * Servizio: domanda gratis (Antonio, 8/12/2026; riga in /prezzi). DIS-COLL non è nell'elenco dei servizi a distanza
+ * (seo-locale-prezzi.md): solo in ufficio finché Antonio non decide.
  */
 import NaspiGuideLayout from "~/layouts/NaspiGuideLayout.astro";
 
@@ -39,6 +39,10 @@ const faq = [
         q: 'Posso lavorare mentre prendo la DIS-COLL?',
         a: 'Con un lavoro dipendente di più di 5 giorni la DIS-COLL finisce; fino a 5 giorni si sospende. Un lavoro autonomo con un reddito previsto fino a 5.500 € l\'anno va comunicato all\'INPS entro 30 giorni: la DIS-COLL continua, ridotta dell\'80% di quel reddito. Se non lo comunichi, o il reddito è più alto, la DIS-COLL finisce.',
     },
+    {
+        q: 'Quanto costa la domanda DIS-COLL al patronato?',
+        a: 'Da noi niente: al Centro Pratiche Flaiano, patronato ENASC a Roma Vigne Nuove, la domanda DIS-COLL è gratis. Controlliamo i contributi e la presentiamo noi all\'INPS, senza il tuo SPID.',
+    },
 ];
 ---
 
@@ -49,7 +53,7 @@ const faq = [
     h1="DIS-COLL 2026: la disoccupazione dei collaboratori"
     kicker="Per co.co.co., assegnisti e dottorandi"
     crumb="DIS-COLL"
-    prenotaSub="Patronato ENASC nel nostro ufficio a Roma Vigne Nuove"
+    prenotaSub="Domanda gratis · Patronato ENASC nel nostro ufficio a Roma Vigne Nuove"
     updated="2026-12-08"
     published="2026-12-08"
     image="/og/naspi-dis-coll.jpg"
@@ -125,5 +129,5 @@ const faq = [
         <li>presentiamo la domanda all'INPS entro i 68 giorni, senza il tuo SPID, nel nostro ufficio di Roma;</li>
         <li>ti diciamo cosa comunicare se trovi un nuovo lavoro.</li>
     </ul>
-    <p>Il costo te lo diciamo prima, quando prendi l'appuntamento. Se eri un lavoratore dipendente, per te c'è la <a href="/naspi">NASpI</a>.</p>
+    <p>La domanda DIS-COLL da noi è <strong>gratis</strong>. Se eri un lavoratore dipendente, per te c'è la <a href="/naspi">NASpI</a>.</p>
 </NaspiGuideLayout>
