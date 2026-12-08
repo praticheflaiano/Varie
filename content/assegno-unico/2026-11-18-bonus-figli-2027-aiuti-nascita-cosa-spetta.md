@@ -116,6 +116,8 @@ Quanto spetta alla tua famiglia lo calcoliamo con il tuo **ISEE**.
 3. **Se il bambino va al nido**: tieni le ricevute delle rette per il bonus nido.
 4. Per le novità 2027 **aspetta l'approvazione**: ti avvisiamo noi quando si potrà fare domanda.
 
+> [Calcola l'Assegno Unico](/calcolo-assegno-unico): importo per figlio con il tuo ISEE
+
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
 Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, Roma (Municipio III), vicino a Tufello, Conca d'Oro e Porta di Roma. In un solo appuntamento facciamo l'ISEE e le domande all'INPS per Assegno Unico, bonus nuovi nati e bonus nido, e ti diciamo quali aiuti spettano alla tua famiglia. L'Assegno Unico lo seguiamo anche a distanza, da tutta Italia. Tutti i servizi per i figli: [bonus nido, nuovi nati e maternità](/bonus-famiglia).

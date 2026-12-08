@@ -158,6 +158,8 @@ Nella precompilata molti dati di redditi e conti li inserisce l'INPS, ma vanno c
 
 Per il cittadino la **prima presentazione dell'ISEE dell'anno al CAF è gratuita**: il servizio lo paga l'INPS tramite la convenzione con i CAF. Al Centro Pratiche Flaiano l'ISEE è **gratis**.
 
+> [Calcola l'Assegno di Inclusione](/calcolo-assegno-inclusione): importo con il tuo ISEE e la tua famiglia
+
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
 Siamo un **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquisti Flaiano di **Vigne Nuove** (Municipio III). Seguiamo le famiglie di Tufello, Conca d'Oro, Bufalotta, Porta di Roma e di tutta Roma.

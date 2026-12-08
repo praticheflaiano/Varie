@@ -132,6 +132,8 @@ Se vuoi, guardiamo noi bolletta e ISEE insieme: spesso il problema è solo l'int
 - **Contributo volontario (DL 21/2026)**: ARERA ne ha fissato le regole per **2026 e 2027** (delibere 238/2026 e 397/2026). È per chi **non** ha il bonus sociale, ha l'**ISEE fino a 25.000 €** e consumi bassi (meno di 0,5 MWh a gennaio-febbraio e meno di 3 MWh in 12 mesi). Lo danno solo i **venditori che aderiscono**: per il 2027 l'adesione è tra il 15 luglio e il 31 agosto 2027.
 - **115 € straordinari**: erano solo per chi aveva il bonus elettrico al **21 febbraio 2026** (delibera 81/2026): era un contributo una tantum del 2026.
 
+Per controllare con quale ISEE rientri anche in altri bonus usa [Quale ISEE mi serve](/quale-isee).
+
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
 Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne Nuove**, Municipio III di **Roma**, vicino a Tufello, Talenti, Bufalotta e Porta di Roma.
