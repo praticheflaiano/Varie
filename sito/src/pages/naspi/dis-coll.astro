@@ -1,0 +1,129 @@
+---
+/**
+ * DIS-COLL, disoccupazione dei collaboratori (8/12/2026, chiesta da Antonio insieme al lavoro SEO su NASpI e anticipo).
+ * Sostituisce la pagina /dis-coll del portale domandedisoccupazione.it, che conteneva errori: durata "metà dei mesi"
+ * (invece è pari ai mesi di contributi), amministratori e sindaci "compresi" (invece sono esclusi), limite di 4.800 €
+ * per il lavoro autonomo (non è nella scheda INPS). Verificato l'8/12/2026 su:
+ * - INPS, scheda "DIS-COLL: indennità mensile di disoccupazione" (ultimo aggiornamento 7/4/2025, valori 2025):
+ *   destinatari ed esclusi, 1 mese di contributi dal 1° gennaio dell'anno prima, 75% del reddito medio mensile, 3% dal
+ *   sesto mese, durata pari ai mesi di contributi (max 12), 68 giorni, decorrenza, figurativi, nuovo lavoro, domanda.
+ * - INPS, circolare n. 4 del 28/1/2026: reddito di riferimento 1.456,72 € e massimo 1.584,70 € anche per la DIS-COLL nel 2026.
+ * - D.Lgs. 22/2015, art. 15 (testo vigente).
+ * Servizio: nessun prezzo in /prezzi e DIS-COLL non nell'elenco dei servizi a distanza (seo-locale-prezzi.md): solo in
+ * ufficio, "ti diciamo il costo prima". Da chiedere ad Antonio.
+ */
+import NaspiGuideLayout from "~/layouts/NaspiGuideLayout.astro";
+
+const faq = [
+    {
+        q: 'Chi ha diritto alla DIS-COLL?',
+        a: 'I collaboratori coordinati e continuativi, gli assegnisti di ricerca e i dottorandi con borsa iscritti solo alla Gestione Separata INPS, che hanno perso il lavoro senza volerlo. Sono esclusi pensionati, titolari di partita IVA, amministratori e sindaci di società.',
+    },
+    {
+        q: 'Quanti contributi servono per la DIS-COLL?',
+        a: 'Almeno un mese di contributi nella Gestione Separata tra il 1° gennaio dell\'anno prima della fine del lavoro e la fine del lavoro. Per una collaborazione finita nel 2026, il periodo parte dal 1° gennaio 2025.',
+    },
+    {
+        q: 'Quanto prendo di DIS-COLL nel 2026?',
+        a: 'Il 75% del reddito medio mensile fino a 1.456,72 €, più il 25% della parte che supera questa cifra. Al massimo 1.584,70 € al mese nel 2026, come la NASpI (circolare INPS 4/2026).',
+    },
+    {
+        q: 'Quanto dura la DIS-COLL?',
+        a: 'Tanti mesi quanti sono i mesi di contributi accreditati dal 1° gennaio dell\'anno prima fino alla fine del lavoro, al massimo 12 mesi. Non contano i mesi già usati per una DIS-COLL precedente.',
+    },
+    {
+        q: 'Entro quando si fa la domanda DIS-COLL?',
+        a: 'Entro 68 giorni dalla fine della collaborazione, dell\'assegno di ricerca o della borsa di dottorato. Se la fai entro l\'8° giorno, la DIS-COLL parte dall\'8° giorno; se la fai dopo, dal giorno dopo la domanda.',
+    },
+    {
+        q: 'Posso lavorare mentre prendo la DIS-COLL?',
+        a: 'Con un lavoro dipendente di più di 5 giorni la DIS-COLL finisce; fino a 5 giorni si sospende. Un lavoro autonomo con un reddito previsto fino a 5.500 € l\'anno va comunicato all\'INPS entro 30 giorni: la DIS-COLL continua, ridotta dell\'80% di quel reddito. Se non lo comunichi, o il reddito è più alto, la DIS-COLL finisce.',
+    },
+];
+---
+
+<NaspiGuideLayout
+    title="DIS-COLL 2026: disoccupazione per collaboratori, requisiti e importo"
+    description="DIS-COLL 2026 per co.co.co., assegnisti e dottorandi: un mese di contributi, 75% del reddito, al massimo 1.584,70 € al mese, fino a 12 mesi. Patronato a Roma."
+    path="/naspi/dis-coll"
+    h1="DIS-COLL 2026: la disoccupazione dei collaboratori"
+    kicker="Per co.co.co., assegnisti e dottorandi"
+    crumb="DIS-COLL"
+    prenotaSub="Patronato ENASC nel nostro ufficio a Roma Vigne Nuove"
+    updated="2026-12-08"
+    published="2026-12-08"
+    image="/og/naspi-dis-coll.jpg"
+    imageAlt="DIS-COLL 2026: la disoccupazione dei collaboratori"
+    related={["checklist-primi-7-giorni-perdita-lavoro-roma", "finita-naspi-cosa-spetta-adi-sfl"]}
+    sources={[
+        { t: 'Scheda INPS "DIS-COLL: indennità mensile di disoccupazione" (ultimo aggiornamento 7 aprile 2025)', url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.dis-coll-indennit-mensile-di-disoccupazione-50183.dis-coll-indennit-mensile-di-disoccupazione.html" },
+        { t: "Circolare INPS 28 gennaio 2026, n. 4 (importi 2026 di NASpI e DIS-COLL)", url: "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.01.circolare-numero-4-del-28-01-2026_15147.html" },
+        { t: "Decreto legislativo 4 marzo 2015, n. 22, articolo 15 (testo vigente)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-03-04;22" },
+        { t: "Circolare INPS 27 aprile 2015, n. 83 (calcolo del reddito medio mensile)", url: "https://servizi2.inps.it/CircolariZIP/Circolare%20numero%2083%20del%2027-04-2015.pdf" },
+        { t: "Circolare INPS 4 gennaio 2022, n. 3 (durata pari ai mesi di contributi, riduzione dal sesto mese)" },
+        { t: "Ministero del Lavoro, indicazioni operative SIISL per i beneficiari di NASpI e DIS-COLL (17 dicembre 2024)", url: "https://lavoro.gov.it/notizie/pagine/indicazioni-operative-siisl-beneficiari-naspi-discoll" },
+    ]}
+    faq={faq}
+>
+    <blockquote slot="intro">
+        <p><strong>In breve</strong></p>
+        <ul>
+            <li>La <strong>DIS-COLL</strong> è la disoccupazione di chi lavorava con un <strong>contratto di collaborazione</strong> (co.co.co.), un <strong>assegno di ricerca</strong> o una <strong>borsa di dottorato</strong>, iscritto solo alla Gestione Separata.</li>
+            <li>Serve <strong>un mese di contributi</strong> dal 1° gennaio dell'anno prima della fine del lavoro.</li>
+            <li>È il <strong>75% del reddito medio mensile</strong>, al massimo <strong>1.584,70 € al mese</strong> nel 2026. Dal <strong>sesto mese</strong> scende del 3% al mese.</li>
+            <li>Dura <strong>quanti sono i mesi di contributi</strong> nel periodo, al massimo <strong>12 mesi</strong>.</li>
+            <li>La domanda va fatta entro <strong>68 giorni</strong> dalla fine del lavoro.</li>
+        </ul>
+    </blockquote>
+
+    <h2>Chi ha diritto alla DIS-COLL?</h2>
+    <p><strong>I collaboratori, gli assegnisti di ricerca e i dottorandi con borsa iscritti solo alla Gestione Separata INPS, che hanno perso il lavoro senza volerlo.</strong> Secondo la scheda INPS:</p>
+    <ul>
+        <li><strong>collaboratori coordinati e continuativi</strong>, anche "a progetto";</li>
+        <li><strong>assegnisti di ricerca</strong>;</li>
+        <li><strong>dottorandi con borsa di studio</strong>.</li>
+    </ul>
+    <p>Non hanno diritto i <strong>pensionati</strong>, chi ha una <strong>partita IVA</strong>, gli <strong>amministratori</strong>, i <strong>sindaci</strong> e i revisori di società, associazioni ed enti. Le dimissioni volontarie non danno diritto alla DIS-COLL, perché la disoccupazione deve essere involontaria.</p>
+
+    <h2>Quanti contributi servono?</h2>
+    <p><strong>Basta un mese di contributi nella Gestione Separata dal 1° gennaio dell'anno prima della fine del lavoro.</strong> Esempio: se la collaborazione è finita a ottobre 2026, conta il periodo dal 1° gennaio 2025 a ottobre 2026. Alla domanda devi essere <strong>disoccupato</strong>: la domanda vale già come dichiarazione di immediata disponibilità al lavoro (<a href="/naspi/did">DID</a>).</p>
+
+    <h2>Quanto si prende di DIS-COLL nel 2026?</h2>
+    <p><strong>Il 75% del reddito medio mensile fino a 1.456,72 €, più il 25% della parte sopra, al massimo 1.584,70 € al mese.</strong> Sono gli stessi valori della NASpI 2026 (circolare INPS n. 4 del 28 gennaio 2026).</p>
+    <ul>
+        <li>Il <strong>reddito medio mensile</strong> si ottiene dividendo il reddito soggetto a contributi dell'anno della fine del lavoro e dell'anno prima per i mesi (o frazioni di mese) di collaborazione in quel periodo (circolare INPS 83/2015).</li>
+        <li>Dal <strong>sesto mese</strong> la DIS-COLL scende del <strong>3% ogni mese</strong>.</li>
+        <li>Per il periodo pagato ricevi anche i <strong>contributi figurativi</strong> per la pensione.</li>
+    </ul>
+    <p>La formula dell'importo è la stessa della NASpI: nella pagina del calcolo NASpI c'è una <strong>tabella con l'importo per ogni reddito medio mensile</strong>, da 800 a 3.000 €. La durata invece si conta in modo diverso (vedi sotto).</p>
+    <p class="cta-tool-wrap"><a class="cta-tool" href="/calcolo-naspi"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h8"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Apri il calcolo NASpI 2026</span><span class="cta-tool-s">Tabella degli importi: stessa formula della DIS-COLL</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+
+    <h2>Quanto dura la DIS-COLL?</h2>
+    <p><strong>Tanti mesi quanti sono i mesi di contributi accreditati dal 1° gennaio dell'anno prima alla fine del lavoro, al massimo 12 mesi.</strong> Non contano i mesi già usati per una DIS-COLL precedente. Esempio: con 8 mesi di contributi accreditati nel periodo, la DIS-COLL dura 8 mesi. Attenzione: con compensi bassi la Gestione Separata può accreditare meno mesi di quelli lavorati.</p>
+
+    <h2>Quando si fa la domanda e da quando parte?</h2>
+    <p><strong>Entro 68 giorni dalla fine della collaborazione, dell'assegno di ricerca o della borsa.</strong> Il termine si ferma in caso di maternità o ricovero indennizzabili.</p>
+    <ul>
+        <li>Se fai la domanda entro l'<strong>8° giorno</strong> dalla fine del lavoro, la DIS-COLL parte dall'8° giorno.</li>
+        <li>Se la fai dopo, parte dal <strong>giorno dopo la domanda</strong>.</li>
+    </ul>
+    <p>La domanda si fa online sul sito INPS con SPID, CIE o CNS, al Contact center INPS (803 164 da rete fissa gratis, 06 164 164 da cellulare) oppure tramite un <strong>patronato</strong>. Entro <strong>15 giorni dalla domanda</strong> devi contattare il <strong>centro per l'impiego</strong> per il patto di servizio. Entro 15 giorni dall'inizio della DIS-COLL devi anche entrare nel <a href="/siisl">SIISL</a> e firmare il Patto di attivazione digitale.</p>
+
+    <h2>Posso lavorare mentre prendo la DIS-COLL?</h2>
+    <p><strong>Dipende dal tipo di lavoro: un lavoro dipendente di più di 5 giorni la fa finire.</strong> Le regole della scheda INPS:</p>
+    <ul>
+        <li><strong>lavoro dipendente</strong> fino a 5 giorni: la DIS-COLL si sospende; oltre 5 giorni: finisce;</li>
+        <li><strong>lavoro autonomo</strong> con un reddito previsto <strong>fino a 5.500 € l'anno</strong>: la DIS-COLL continua, ridotta dell'80% di quel reddito, ma devi comunicarlo all'INPS <strong>entro 30 giorni</strong> dall'inizio; se non lo comunichi, o se il reddito è più alto, la DIS-COLL finisce;</li>
+        <li><strong>prestazioni occasionali</strong> e collaborazioni sportive dilettantistiche fino a <strong>5.000 € l'anno</strong>: non vanno comunicate;</li>
+        <li>con una <strong>pensione diretta</strong> la DIS-COLL finisce.</li>
+    </ul>
+
+    <h2>Come ti aiuta il Centro Pratiche Flaiano a Roma</h2>
+    <p>Al Centro Pratiche Flaiano, patronato ENASC a <strong>Roma Vigne Nuove</strong> (Municipio III, vicino a Tufello, Conca d'Oro e Bufalotta):</p>
+    <ul>
+        <li>controlliamo i tuoi contributi nella Gestione Separata e ti diciamo se hai diritto alla DIS-COLL;</li>
+        <li>presentiamo la domanda all'INPS entro i 68 giorni, senza il tuo SPID, nel nostro ufficio di Roma;</li>
+        <li>ti diciamo cosa comunicare se trovi un nuovo lavoro.</li>
+    </ul>
+    <p>Il costo te lo diciamo prima, quando prendi l'appuntamento. Se eri un lavoratore dipendente, per te c'è la <a href="/naspi">NASpI</a>.</p>
+</NaspiGuideLayout>

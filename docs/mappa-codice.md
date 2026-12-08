@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-07. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-08. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-239 file, 4 senza descrizione.
+240 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -222,6 +222,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
 ## sito/src/pages/naspi/
 - `sito/src/pages/naspi/did.astro` — DID online e NASpI (26/11/2026).
+- `sito/src/pages/naspi/dis-coll.astro` — DIS-COLL, disoccupazione dei collaboratori (8/12/2026, chiesta da Antonio insieme al lavoro SEO su NASpI e anticipo).
 - `sito/src/pages/naspi/domanda.astro` — Guida arrivata dal portale domandedisoccupazione.it il 25/11/2026 (stesso testo, verificato quel giorno sulle fonti in fondo).
 - `sito/src/pages/naspi/fondo-garanzia-tfr.astro` — Guida arrivata dal portale domandedisoccupazione.it il 25/11/2026 (stesso testo, verificato quel giorno sulle fonti in fondo).
 - `sito/src/pages/naspi/nuovo-lavoro.astro` — Nuovo lavoro durante la NASpI (26/11/2026).

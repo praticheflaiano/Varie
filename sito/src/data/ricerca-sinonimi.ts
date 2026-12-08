@@ -39,6 +39,8 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   // "calcolo naspi" & simili: prima il calcolatore, poi la pagina del servizio (27/11/2026)
   ...gruppo(["calcolo naspi", "calcolare naspi", "naspi calcolo", "calcolatore naspi", "simulatore naspi", "simulazione naspi", "quanto prendo naspi", "quanto spetta naspi", "importo naspi", "stima naspi", "quanto dura la naspi", "durata naspi", "naspi netto"], ["Calcolo NASpI: quanto ti spetta e per quanto", "/calcolo-naspi", "calcolatore"]),
+  ...gruppo(["dis coll", "discoll", "dis-coll", "disoccupazione collaboratori", "disoccupazione co co co", "disoccupazione cococo", "disoccupazione assegnisti", "disoccupazione dottorandi"], ["DIS-COLL 2026: disoccupazione dei collaboratori", "/naspi/dis-coll", "guida"]),
+  ...gruppo(["disoccupazione agricola", "disoccupazione braccianti", "disoccupazione operai agricoli", "ds agricola", "102 giornate"], ["Disoccupazione agricola 2026: domanda entro il 31 marzo 2027", "/blog/disoccupazione-agricola-2026-domanda-31-marzo-2027", "guida"]),
   ...gruppo(["anticipo naspi", "calcolo anticipo naspi", "naspi anticipata", "naspi in un unica soluzione", "aprire partita iva con la naspi", "domanda anticipo naspi", "anticipo naspi patronato", "anticipazione naspi"], ["Anticipo NASpI: calcolo e domanda gratis", "/anticipo-naspi", "calcolatore"]),
   ...gruppo(["quando arriva la naspi", "pagamento naspi", "naspi non arrivata", "naspi pagamento"], ["Quando arriva la NASpI", "/naspi/pagamento", "guida"]),
   ...gruppo(["ricorso naspi", "naspi respinta", "naspi rifiutata", "rigetto naspi"], ["Ricorso NASpI", "/naspi/ricorso", "guida"]),
