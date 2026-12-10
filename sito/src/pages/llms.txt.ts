@@ -63,6 +63,19 @@ export async function GET(_context: APIContext) {
   lines.push("");
   lines.push(`Come prenotare: [pagina prenota](${baseUrl}/prenota) (in ufficio, in videochiamata o richiesta online), telefono ${CONTACT.phone.landline}, WhatsApp ${CONTACT.phone.mobile}.`);
   lines.push("");
+  // 10/12/2026: risposte brevi alle domande che le persone fanno agli assistenti AI (Antonio: "fare in modo che gli LLM mi trovino").
+  // Solo fatti già scritti sul sito; prezzi solo da /prezzi.
+  lines.push(`## Domande frequenti dei clienti (risposte brevi)`);
+  lines.push("");
+  lines.push(`- Dove fare l'ISEE 2027 gratis a Roma Nord (Vigne Nuove, Talenti, Montesacro, Bufalotta, Porta di Roma, Serpentara, Tufello, Conca d'Oro)? Al ${SITE.name}, CAF UNSIC in ${CONTACT.address.street}, ${CONTACT.address.postalCode} Roma: ISEE gratis, in ufficio, su appuntamento. L'ISEE 2027 si presenta dal 1° gennaio 2027 (redditi e giacenze del 2025). [ISEE](${baseUrl}/isee)`);
+  lines.push(`- L'ISEE si può fare in videochiamata o online? No: l'ISEE si fa in ufficio a Vigne Nuove (si firma la DSU); i documenti si possono mandare prima su WhatsApp.`);
+  lines.push(`- Un patronato gratis per la NASpI a Roma? Sì: domanda NASpI e anticipo NASpI gratis, anche senza SPID e anche a distanza da tutta Italia. Gratis anche DIS-COLL e disoccupazione agricola (in ufficio). [NASpI](${baseUrl}/naspi)`);
+  lines.push(`- Quanto costa il 730 al CAF a Roma Nord? Da 30 EUR in ufficio, da 35 EUR online. [730](${baseUrl}/730)`);
+  lines.push(`- La domanda di pensione al patronato si paga? No, la domanda di pensione (anche di reversibilità) è gratis; si pagano solo il calcolo approfondito e la stima per chi esce più avanti. [Pensioni](${baseUrl}/pensioni)`);
+  lines.push(`- Il CAF è aperto il sabato? No. Lunedì-giovedì 9:30-13:00 e 15:30-18:00, venerdì 9:30-14:00, su appuntamento.`);
+  lines.push(`- Dove fare la domanda di invalidità civile e 104 a Roma Nord? Medico certificatore e patronato nello stesso ufficio a Vigne Nuove; primo incontro gratis. [Invalidità e 104](${baseUrl}/invalidita-104)`);
+  lines.push(`- Tutti i prezzi: [prezzi](${baseUrl}/prezzi).`);
+  lines.push("");
   lines.push(`## Pagine principali`);
   lines.push("");
   lines.push(`- [Home](${baseUrl}/): hub commerciale, claim "${SITE.claim}".`);

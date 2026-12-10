@@ -23,12 +23,15 @@ const AGGIORNATO = "7 dicembre 2026";
 
 /* Blocco "ISEE 2027 da casa" (id da-casa, dati in src/data/dacasa.ts): i pulsanti "Fai tutto online" puntano a #da-casa. */
 const DACASA_SOSTITUZIONI: [string, string][] = [
-  ['<a href="/richiesta" class="c20">Fai tutto online</a>', '<a href="#da-casa" class="c20">Fai tutto online</a>'],
+  ['<a href="/richiesta" class="c20">Fai tutto online</a>', '<a href="#da-casa" class="c20">Documenti da casa</a>'],
   ['<a href="/richiesta" class="c15">', '<a href="#da-casa" class="c15">'],
   ["Un modulo da 2 minuti e le foto dei documenti. Se manca qualcosa ti scriviamo noi.", "Ci scrivi su WhatsApp e mandi le foto dei documenti dal telefono. La DSU la firmi in ufficio, in pochi minuti."],
   // ISEE solo in ufficio (Antonio, 29/11 e 7/12/2026): niente videochiamata; per casi particolari ci si contatta
   ["Vieni da noi o fallo in videochiamata dal divano: redditi e CU li recuperiamo noi.", "Vieni da noi a Vigne Nuove: redditi e CU li recuperiamo noi."],
   ["<span>Anche in videochiamata</span>", "<span>Documenti anche su WhatsApp</span>"],
+  // 10/12/2026: l'AI di Google diceva "ISEE anche in videochiamata o online": tolte le ultime frasi che lo lasciavano intendere
+  ['<span class="c76">Di persona o in video</span>', '<span class="c76">In ufficio a Vigne Nuove</span>'],
+  ['<span class="c12">Fai tutto online</span>', '<span class="c12">Prepara tutto da casa</span>'],
 ];
 let body = rawBody;
 for (const [da, a] of DACASA_SOSTITUZIONI) {
@@ -38,6 +41,9 @@ for (const [da, a] of DACASA_SOSTITUZIONI) {
 const BOOK_2027 = "https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G";
 
 const faqs = [
+  // 10/12/2026: domande che le persone fanno agli assistenti AI ("un buon CAF dove fare l'ISEE 2027", "CAF vicino a me per l'ISEE")
+  { q: "Dove posso fare l'ISEE 2027 gratis a Roma Nord?", a: `Al Centro Pratiche Flaiano, CAF UNSIC a Vigne Nuove (${CONTACT.address.street}, nel Centro Acquisti Flaiano, Municipio III): l'ISEE è gratis e si fa in ufficio, su appuntamento. Siamo comodi per chi abita a Talenti, Montesacro, Bufalotta, Porta di Roma, Serpentara, Tufello, Conca d'Oro, Fidene e Nuovo Salario. L'ISEE 2027 si presenta dal 1° gennaio 2027, ma puoi già prenotare.` },
+  { q: "Posso fare l'ISEE in videochiamata o tutto online?", a: "No: l'ISEE lo facciamo in ufficio a Vigne Nuove, dove firmi la DSU in pochi minuti. Da casa puoi mandarci in anticipo le foto dei documenti su WhatsApp, così all'appuntamento è quasi tutto pronto. Se per un motivo particolare non puoi venire, scrivici e vediamo insieme come fare." },
   { q: "Quanto costa fare l'ISEE a Roma al Centro Pratiche Flaiano?", a: "Niente: la prima DSU dell'anno è gratis, in ufficio a Vigne Nuove. La tessera (30 € l'anno per tutta la famiglia) non è obbligatoria, ma te la consigliamo: quando ritiri l'ISEE facciamo insieme una prima consulenza per vedere a quali bonus e agevolazioni hai diritto, e ti avvisiamo quando aprono le domande che ti riguardano, come il bonus TARI e il bonus idrico." },
   { q: "Quando scade l'ISEE e quando conviene rifarlo?", a: "L'ISEE vale fino al 31 dicembre dell'anno in cui presenti la DSU (INPS). Quello del 2026 scade il 31 dicembre 2026 e dal 1° gennaio 2027 serve una nuova DSU. Per l'Assegno Unico conviene farla presto, entro febbraio: te lo spieghiamo nella <a href='/blog/assegno-unico-2027-rinnovo-isee-scadenze'>guida al rinnovo</a>." },
   { q: "Quali anni contano per l'ISEE 2027?", a: "I redditi del 2025 e i risparmi e gli immobili al 31 dicembre 2025. La famiglia è quella dichiarata alla data della domanda. Si può fare dal 1° gennaio 2027. Lo conferma anche l'INPS: contano i dati del secondo anno precedente." },
@@ -93,7 +99,7 @@ const oraRiga = HOURS.filter((h) => h.open).map((h) => `${h.day.slice(0, 3)} ${h
 ---
 <BaseLayout title={"ISEE gratis a Roma: CAF Vigne Nuove"} description={"ISEE 2027 gratis a Roma Nord: CAF a Vigne Nuove, in ufficio. Scadenza 31 dicembre, documenti, rinnovo per l'Assegno Unico. Prenota online."}>
   <link slot="head" rel="stylesheet" href="/landing.css" />
-  <JsonLdService slot="head" slug="isee" name="ISEE e DSU" description={"Calcolo ISEE ordinario, corrente e universitario: compilazione e invio della DSU all'INPS. Gratuito."} serviceType="Assistenza fiscale - ISEE" offers={[{ name: "ISEE", price: 0 }]} onlineUrl="#da-casa" />
+  <JsonLdService slot="head" slug="isee" name="ISEE e DSU" description={"Calcolo ISEE ordinario, corrente e universitario: compilazione e invio della DSU all'INPS. Gratuito."} serviceType="Assistenza fiscale - ISEE" offers={[{ name: "ISEE", price: 0 }]} soloUfficio />
   <script slot="head" type="application/ld+json" set:html={ld} />
 
   <div class="lp"><Fragment set:html={part1 + "</div>"} /></div>

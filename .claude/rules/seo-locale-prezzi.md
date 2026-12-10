@@ -40,6 +40,7 @@ Si carica quando lavori su: pagine zona, pagine servizio, `/prezzi`, `/tesserame
 - `SEO.astro` mette `max-image-preview:large, max-snippet:-1, max-video-preview:-1` sulle pagine indicizzabili (le noindex hanno solo `noindex, follow`). Copertine in `sito/public/og/` sempre 1200x630.
 - Recensioni Google: "oltre 300" (`REVIEWS` in `sito/src/consts.ts`, aggiornato a mano), mai il numero esatto.
 - `/certificazioni`: indirizzo e modulo restano uguali; la società esterna non si nomina.
+- Assistenti AI (AI Mode di Google, Gemini, ChatGPT), 10/12/2026: per le domande generiche ("un buon CAF dove fare l'ISEE 2027") scelgono dalle schede Google vicine; se la zona è nominata citano anche il sito. Risposte brevi in `sito/src/pages/llms.txt.ts` (sezione "Domande frequenti dei clienti") e FAQ "Dove..." in /isee e nelle pagine zona: stessi fatti di /prezzi e `consts.ts`, mai "a distanza" per l'ISEE (`soloUfficio` in `JsonLdService`). Registro dei test delle domande: documento del progetto `claude/ai-locale-domande.md`.
 
 ## Dati dell'ufficio
 - Email: `consts.ts` usa l'indirizzo del dominio, gli articoli escono con la casella Gmail dell'ufficio (`sync-content.mjs`): arrivano tutte e due.
