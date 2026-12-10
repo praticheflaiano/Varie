@@ -156,6 +156,8 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["tfr colf", "calcolo tfr colf", "calcolo tfr badante", "tfr badante", "liquidazione badante", "liquidazione colf"], ["Calcolo TFR colf e badanti", "/calcolo-tfr-colf-badanti", "calcolatore"]),
 
   // Pensioni
+  ...gruppo(["assegno ordinario di invalidita", "assegno ordinario invalidita", "aoi", "assegno invalidita inps lavoro", "trattenuta assegno invalidita", "assegno invalidita e lavoro"], ["Assegno ordinario di invalidità e lavoro: riduzioni e trattenute", "/blog/assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027", "guida"]),
+  ...gruppo(["contributi figurativi maternita", "maternita fuori rapporto di lavoro", "accredito maternita", "contributi maternita pensione", "maternita senza lavoro contributi"], ["Contributi per la maternità avuta quando non lavoravi", "/blog/contributi-figurativi-maternita-fuori-rapporto-lavoro-domanda", "guida"]),
   ...gruppo(["pensione minima", "minimo pensione", "trattamento minimo", "integrazione al minimo", "minima"], ["Pensione minima 2027: importo e aumenti", "/blog/pensione-minima-2027-quanto-aumenta", "guida"]),
   ...gruppo(
     ["pensione di reversibilita", "reversibilita", "reversibile", "pensione del marito", "pensione della moglie", "reversibilta", "riversibilita", "pensione ai superstiti"],

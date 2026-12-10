@@ -3,16 +3,17 @@ title: "Pensione minima 2027: importo, quanto aumenta con il 3,2% e l'aumento ex
 seo_title: "Pensione minima 2027: importo e quanto aumenta da gennaio"
 slug: "pensione-minima-2027-quanto-aumenta"
 date: 2026-11-20
-last_updated: 2026-11-26
+last_updated: 2026-12-10
 category: "pensioni"
 tags: ["pensione", "pensionati", "perequazione", "rivalutazione", "inps", "legge-di-bilancio-2027"]
-meta_description: "Pensione minima 2027: con la rivalutazione provvisoria del 3,2% il minimo sale a circa 631 € al mese. Cosa cambia per chi prende 619,80 €. Aiuto a Roma."
+meta_description: "Pensione minima 2027: con la rivalutazione provvisoria del 3,2% il minimo sale a 631,43 € al mese. Cosa cambia per chi prende 619,80 €. Aiuto a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Decreto MEF 13 novembre 2026, Perequazione delle pensioni con decorrenza dal 1° gennaio 2027 (GU Serie Generale n. 274 del 24 novembre 2026): aumento provvisorio 3,2% - https://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06133/sg"
   - "INPS, Circolare n. 153 del 19 dicembre 2025 - rinnovo delle pensioni per il 2026, par. 3 e 3.2 - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16484_Circolare-numero-153-del-19-12-2025.pdf"
   - "Legge 29 dicembre 2022, n. 197, art. 1, comma 310, come modificato dalla legge 30 dicembre 2024, n. 207, art. 1, comma 177 (incremento delle pensioni pari o inferiori al minimo)"
   - "INPS, notizia dell'11 novembre 2026 'Pensioni: perequazione da gennaio, aumento subito nel cedolino' - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.pensioni-perequazione-da-gennaio-aumento-subito-nel-cedolino.html"
+  - "INPS, Messaggio n. 4111 del 9 dicembre 2026, Allegato n. 1 (esempio di calcolo con trattamento minimo 2027 di 631,43 € e limiti di reddito 2027, valori provvisori) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16435/Allegati/18096_Messaggio-numero-4111-del-09-12-2026_Allegato-n-1.pdf"
   - "Disegno di legge di bilancio 2027, A.C. 3174 - https://www.camera.it/leg19/126?idDocumento=3174"
 status: published
 type: informativo
@@ -22,15 +23,15 @@ image_alt: "Pensione minima 2027: quanto aumenta da gennaio"
 
 # Pensione minima 2027: importo, quanto aumenta con il 3,2% e l'aumento extra dell'1,3%
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 10 dicembre 2026**
 
-Nel 2026 la **pensione minima** (trattamento minimo INPS) è di **611,85 euro** al mese. Con la **rivalutazione provvisoria del 3,2%** per il 2027 (decreto MEF del 13 novembre 2026), il minimo sale a **circa 631 euro** al mese: è un nostro calcolo, la cifra ufficiale la darà l'INPS con la circolare di dicembre. L'**aumento extra dell'1,3%** (fino a 619,80 euro nel 2026), per come è scritta oggi la legge, **vale solo fino al 2026**.
+Nel 2026 la **pensione minima** (trattamento minimo INPS) è di **611,85 euro** al mese. Con la **rivalutazione provvisoria del 3,2%** per il 2027 (decreto MEF del 13 novembre 2026), il minimo sale a **631,43 euro** al mese: è il valore **provvisorio** che l'INPS ha usato nell'esempio allegato al **messaggio n. 4111 del 9 dicembre 2026**. La conferma arriverà con la circolare INPS sul rinnovo delle pensioni 2027. L'**aumento extra dell'1,3%** (fino a 619,80 euro nel 2026), per come è scritta oggi la legge, **vale solo fino al 2026**.
 
 ## In breve
 
 | | 2026 | 2027 |
 |---|---|---|
-| **Trattamento minimo** | **611,85 €** al mese (7.954,05 € l'anno, valore provvisorio) | **circa 631 €** al mese con il **+3,2%** provvisorio (nostro calcolo: 611,85 + 3,2%); cifra ufficiale con la circolare INPS di dicembre |
+| **Trattamento minimo** | **611,85 €** al mese (7.954,05 € l'anno, valore provvisorio) | **631,43 €** al mese con il **+3,2%** provvisorio (valore provvisorio indicato dall'INPS nell'allegato al messaggio n. 4111/2026); conferma con la circolare INPS sul rinnovo |
 | **Aumento extra per le minime** | **+1,3%**, fino a **7,95 €** in più: massimo **619,80 €** | la legge in vigore lo prevede **solo fino al 2026** |
 | **Da quando** | gennaio 2026 | dalla **rata di gennaio 2027** (INPS, 11 novembre 2026) |
 
@@ -38,7 +39,7 @@ Nel 2026 la **pensione minima** (trattamento minimo INPS) è di **611,85 euro** 
 
 ## Quanto aumenta la pensione minima nel 2027?
 
-Con la rivalutazione provvisoria del **3,2%** il minimo passa da 611,85 a **circa 631 euro** al mese, cioè **circa 19,60 euro** in più (nostro calcolo sul decreto MEF del 13 novembre 2026).
+Con la rivalutazione provvisoria del **3,2%** il minimo passa da 611,85 a **631,43 euro** al mese, cioè **19,58 euro** in più (valore provvisorio usato dall'INPS nel messaggio n. 4111 del 9 dicembre 2026).
 
 Chi oggi prende **619,80 euro** grazie all'aumento extra dell'1,3% vedrebbe, **senza proroga** dell'aumento extra, circa **11-12 euro lordi** in più al mese. Se la legge di bilancio 2027 lo proroga, l'aumento sarà più alto. Aggiorneremo la pagina con la circolare INPS.
 
@@ -84,7 +85,7 @@ Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, Roma (Municipio III
 611,85 euro al mese (valore provvisorio, circolare INPS 153/2025). Chi ha una pensione pari o sotto il minimo arriva fino a 619,80 euro con l'aumento extra dell'1,3%.
 
 **Quanto sarà la pensione minima nel 2027?**
-Circa 631 euro al mese: è il minimo 2026 (611,85 euro) più la rivalutazione provvisoria del 3,2% fissata dal decreto MEF del 13 novembre 2026. La cifra esatta la comunicherà l'INPS con la circolare di dicembre.
+631,43 euro al mese, valore provvisorio: è il minimo 2026 (611,85 euro) più la rivalutazione provvisoria del 3,2% (decreto MEF del 13 novembre 2026), ed è la cifra che l'INPS ha usato nell'allegato al messaggio n. 4111 del 9 dicembre 2026. La conferma arriva con la circolare INPS sul rinnovo delle pensioni.
 
 **Le pensioni minime aumentano anche con l'aumento extra nel 2027?**
 Dipende dalla legge di bilancio 2027: senza proroga, l'aumento extra dell'1,3% finisce con il 2026 e resta solo la rivalutazione del 3,2%.

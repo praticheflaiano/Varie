@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-08. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-10. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -109,7 +109,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (100, status published o ready)
+## Articoli online (102, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -133,7 +133,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/nuovo-bonus-mamme-2026-domanda-inps-31-dicembre — Nuovo bonus mamme 2026: fino a 720 euro, domanda INPS entro il 31 dicembre (agg. 2026-11-26)
 
 ### bonus-fiscali
-- /blog/bollo-auto-2027-esenzione-80-kw-legge-209-2026 — Bollo auto 2027 gratis per un'auto a benzina o diesel fino a 80 kW: ora è legge. Chi non paga (agg. 2026-11-26)
+- /blog/bollo-auto-2027-esenzione-80-kw-legge-209-2026 — Bollo auto 2027 gratis per un'auto a benzina o diesel fino a 80 kW: ora è legge. Chi non paga (agg. 2026-12-10)
 - /blog/bonus-asilo-nido-2026-3600-euro-domanda-inps — Bonus nido 2026: domanda entro il 31 dicembre, importi fino a 3.600 € e ricevute (agg. 2026-12-07)
 - /blog/bonus-dopo-diploma-2026-agevolazioni-neodiplomati — Bonus dopo il diploma 2026: 10 agevolazioni per neodiplomati a Roma (agg. 2026-04-30)
 - /blog/canone-rai-2027-esenzione-over-75-non-detenzione — Esenzione canone RAI 2027: over 75, dichiarazione di non detenzione, scadenze e costo (agg. 2026-11-26)
@@ -176,7 +176,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/percentuale-invalidita-diabete-tabella-punti — Percentuale di invalidità per il diabete: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-tumore-tabella-punti-cosa-spetta — Percentuale di invalidità per il tumore: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/protesi-anca-ginocchio-percentuale-invalidita — Percentuale di invalidità con protesi all'anca o al ginocchio: tabella, punti e cosa spetta (agg. 2026-11-30)
-- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-11-29)
+- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-12-10)
 - /blog/trasporto-disabili-roma-lista-attesa-2027-domanda — Trasporto disabili Roma: domanda per la lista d'attesa 2027 entro il 15 gennaio (agg. 2026-11-23)
 
 ### isee-dsu
@@ -215,16 +215,18 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### pensioni
 - /blog/ape-sociale-2026-ultima-scadenza-30-novembre — APE sociale 2026: ultima scadenza il 30 novembre per la domanda (agg. 2026-11-26)
+- /blog/assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027 — Assegno ordinario di invalidità e lavoro dipendente: quanto si riduce e quanto trattiene l'azienda (messaggio INPS 4111) (agg. 2026-12-10)
 - /blog/assegno-sociale-2026-importo-requisiti-domanda — Assegno sociale 2026: importo, requisiti, limiti di reddito anche per i coniugi e come fare domanda (agg. 2026-11-27)
-- /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma il 5 e 6 dicembre (agg. 2026-12-02)
+- /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma il 5 e 6 dicembre (agg. 2026-12-10)
 - /blog/casa-albergo-monteporzio-inps-bando-2026-domanda — Casa Albergo INPS Monteporzio: bando 2026 per pensionati ex dipendenti pubblici, domanda entro il 20 dicembre (agg. 2026-11-19)
 - /blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo — Cedolino pensione dicembre 2026: pagamento il 1° dicembre, tredicesima, 154,94 € e trattenute (agg. 2026-11-28)
+- /blog/contributi-figurativi-maternita-fuori-rapporto-lavoro-domanda — Contributi per la maternità avuta quando non lavoravi: come averli per la pensione (circolare INPS 120/2026) (agg. 2026-12-10)
 - /blog/falsa-app-inps-mobile-sms-truffa-come-difendersi — Falsa app INPS Mobile via SMS: la truffa segnalata dall'INPS e come difendersi (agg. 2026-11-27)
 - /blog/importo-aggiuntivo-154-euro-pensione-dicembre-2026 — Bonus 154,94 euro sulla pensione di dicembre 2026: a chi spetta e limiti di reddito (agg. 2026-11-28)
 - /blog/importo-aggiuntivo-tredicesima-non-arrivati-cosa-fare — Importo aggiuntivo di 154,94 € o tredicesima non arrivati o più bassi: perché succede e cosa fare (agg. 2026-11-28)
 - /blog/indebiti-inps-send-notifica-digitale-2027-messaggio-3801 — Indebiti INPS dal 2027 con SEND: le lettere di restituzione arrivano in digitale (messaggio 3801) (agg. 2026-11-26)
 - /blog/pensione-gennaio-2027-data-pagamento-cedolino — Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel cedolino (agg. 2026-12-07)
-- /blog/pensione-minima-2027-quanto-aumenta — Pensione minima 2027: importo, quanto aumenta con il 3,2% e l'aumento extra dell'1,3% (agg. 2026-11-26)
+- /blog/pensione-minima-2027-quanto-aumenta — Pensione minima 2027: importo, quanto aumenta con il 3,2% e l'aumento extra dell'1,3% (agg. 2026-12-10)
 - /blog/pensione-reversibilita-quanto-spetta-domanda — Pensione di reversibilità: quanto spetta, a chi e come fare domanda (agg. 2026-12-07)
 - /blog/requisiti-pensione-2027-vecchiaia-anticipata — Requisiti pensione 2027: vecchiaia a 67 anni e 1 mese, anticipata e precoci (agg. 2026-11-26)
 - /blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce — Rivalutazione pensioni 2027: aumento del 3,2% da gennaio e nuove fasce in manovra (agg. 2026-11-26)
