@@ -3,7 +3,7 @@ title: "Bollo auto 2027 gratis per un'auto a benzina o diesel fino a 80 kW: ora 
 seo_title: "Bollo auto 2027 gratis fino a 80 kW: chi non paga nel Lazio"
 slug: "bollo-auto-2027-esenzione-80-kw-legge-209-2026"
 date: 2026-11-18
-last_updated: 2026-11-26
+last_updated: 2026-12-10
 category: "bonus-fiscali"
 tags: ["bollo-auto", "tassa-automobilistica", "lazio", "roma", "novita", "famiglie", "pensionati"]
 meta_description: "Bollo auto 2027 gratis per un'auto a benzina o diesel fino a 80 kW, o una moto: è legge (L. 209/2026). Esenzione nel Lazio, requisiti ed esempi a Roma."
@@ -12,6 +12,8 @@ sources:
   - "Decreto-legge 17 settembre 2026, n. 162, art. 2 (Gazzetta Ufficiale n. 216 del 17 settembre 2026)"
   - "Legge 13 novembre 2026, n. 209, di conversione con modificazioni del D.L. 162/2026 (Gazzetta Ufficiale n. 267 del 16 novembre 2026, in vigore dal 17 novembre 2026)"
   - "Testo vigente dell'art. 2 del D.L. 162/2026 su Normattiva (in vigore dal 17 novembre 2026)"
+  - "Regione Lazio, Tassa Automobilistica 2027 – Informativa ai cittadini (9 dicembre 2026: nessuna domanda, esenzione automatica, assicurazione alla scadenza, verifiche successive, domiciliazione bancaria) - https://www.regione.lazio.it/notizie/tributi-regionali/tassa-automobilistica-regionale-2027"
+  - "Regione Lazio, Deliberazione della Giunta regionale n. 1118 del 13 novembre 2026 (stop cautelativo degli addebiti diretti SDD per i veicoli che possono rientrare nell'esenzione; BUR n. 92 ordinario del 17/11/2026) - https://www.regione.lazio.it/documenti/91737"
 effective_date: 2026-11-17
 status: published
 type: novita
@@ -21,7 +23,7 @@ image_alt: "Bollo auto 2027 gratis per auto fino a 80 kW: chi non paga"
 
 # Bollo auto 2027 gratis per un'auto a benzina o diesel fino a 80 kW: ora è legge. Chi non paga
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 10 dicembre 2026**
 
 Nel 2027 molte persone non pagheranno il **bollo auto** su un veicolo. Lo prevedeva il decreto-legge n. 162 del 17 settembre 2026. Ora il Parlamento lo ha convertito con la **legge 13 novembre 2026, n. 209**, pubblicata in Gazzetta Ufficiale il **16 novembre 2026** e in vigore dal **17 novembre 2026**. L'esenzione (articolo 2 del decreto) è quindi confermata. In sede di conversione i requisiti per i cittadini non sono cambiati: le modifiche riguardano la forma del testo, l'applicazione nelle Regioni a statuto speciale e nelle Province autonome e la ripartizione dei fondi tra le Regioni.
 
@@ -32,10 +34,11 @@ Nel 2027 molte persone non pagheranno il **bollo auto** su un veicolo. Lo preved
 | **Cosa** | esenzione dal **bollo auto** (tassa automobilistica) per l'**anno 2027** |
 | **Per chi** | solo **persone fisiche**, per **un solo veicolo** regolarmente **assicurato** |
 | **Auto** | a **benzina o gasolio**, anche ibride, con potenza **fino a 80 kW** |
-| **Moto e motorini** | a **benzina** (anche ibridi), solo se non hai nessuna auto fino a 80 kW, di qualsiasi alimentazione |
+| **Moto e motorini** | a **benzina** (anche ibridi), solo se non hai nessuna auto fino a 80 kW, di qualsiasi alimentazione; con più motorini è esente quello immatricolato per primo |
 | **Quali pagamenti** | i bolli il cui **termine ordinario di pagamento** cade **dal 1° gennaio al 31 dicembre 2027** |
 | **Fonte** | art. 2 D.L. 162/2026, convertito dalla legge n. 209 del 13/11/2026 |
-| **Istruzioni pratiche** | le modalità operative di Regione Lazio e ACI sono **in corso di definizione** |
+| **Serve la domanda nel Lazio?** | **No**: la Regione Lazio applica l'esenzione **in automatico** (informativa del 9 dicembre 2026) e poi controlla d'ufficio |
+| **Bollo domiciliato in banca** | per i veicoli che possono essere esenti la Regione **ha fermato l'addebito** (delibera n. 1118/2026), ma questo non vuol dire che l'esenzione ti spetti |
 
 > [calcolatore del bollo auto](/calcolo-bollo-auto): scopri se sei esente e quanto paghi, con le tariffe ufficiali della Regione Lazio.
 
@@ -84,13 +87,34 @@ La legge dice esattamente come scegliere, non lo decidi tu:
 
 L'esenzione riguarda i bolli il cui **termine ordinario di pagamento** cade **nel 2027**. Non conta il periodo coperto dal bollo. Se il tuo bollo va pagato entro una data del 2026, quel pagamento **resta dovuto**, anche se copre mesi del 2027.
 
-Conta il termine fissato per legge, **non il giorno in cui paghi**: pagare in anticipo un bollo il cui termine cade nel 2027 non serve. Per i bolli a cavallo d'anno (scadenza a fine 2026, pagamento a inizio 2027) servono le istruzioni pratiche della Regione Lazio e dell'ACI, che al 26 novembre 2026 sono **in corso di definizione**: la Regione Lazio non ha ancora pubblicato indicazioni operative. **Non anticipare il pagamento** e non saltarlo prima di aver controllato la data: aggiorneremo questo articolo appena escono le istruzioni.
+Conta il termine fissato per legge, **non il giorno in cui paghi**: pagare in anticipo un bollo il cui termine cade nel 2027 non serve. La Regione Lazio lo ha ribadito nell'informativa del **9 dicembre 2026**: i bolli con scadenza nel **2026** restano **regolarmente dovuti**. **Non anticipare il pagamento** e non saltarlo prima di aver controllato la data: se hai dubbi, portaci l'ultimo bollo pagato e lo verifichiamo insieme.
 
 ## Esenzione bollo auto 2027 nella Regione Lazio: serve la domanda?
 
-Per la legge **non serve una domanda**: chi ha i requisiti "è esentato". Come la Regione Lazio applicherà l'esenzione in pratica non è ancora stato comunicato.
+**No: nel Lazio non devi presentare nessuna domanda, l'esenzione si applica in automatico se hai i requisiti.** Lo ha scritto la Regione Lazio nell'informativa ai cittadini del **9 dicembre 2026**.
 
-L'articolo 2 non prevede una domanda da parte del cittadino: dice che le persone con i requisiti "sono esentate". Come verrà applicata in pratica (per esempio se gli archivi del bollo riconosceranno l'esenzione in automatico) **è in corso di definizione**. Lo Stato compenserà le Regioni con un trasferimento complessivo di 2.293,5 milioni di euro per il 2027; la quota di ciascuna Regione sarà fissata con decreto del Ministro dell'economia entro il 31 marzo 2027 (art. 2, comma 5).
+In pratica:
+
+- **niente domanda**: l'agevolazione è riconosciuta sulla base dei requisiti di legge;
+- se pensi di avere **tutti i requisiti**, puoi decidere tu di **non pagare** alla scadenza;
+- la Regione **controllerà dopo, d'ufficio**, ogni posizione e aggiornerà l'archivio del bollo;
+- il veicolo deve essere **assicurato** (polizza attiva) **alla data di scadenza** del pagamento: senza assicurazione l'esenzione non spetta.
+
+Lo Stato compenserà le Regioni con un trasferimento complessivo di 2.293,5 milioni di euro per il 2027; la quota di ciascuna Regione sarà fissata con decreto del Ministro dell'economia entro il 31 marzo 2027 (art. 2, comma 5).
+
+Attenzione: se non paghi e poi i requisiti risultano mancanti (per esempio l'auto supera gli 80 kW o hai un'altra auto con potenza minore), il bollo resta dovuto. Per questo conviene controllare **prima** la carta di circolazione di tutti i veicoli a tuo nome.
+
+## Ho il bollo domiciliato in banca: cosa succede?
+
+**Per i veicoli che possono rientrare nell'esenzione la Regione Lazio ha fermato in via cautelativa l'addebito diretto (SDD) del bollo** (delibera di Giunta regionale n. 1118 del 13 novembre 2026).
+
+La Regione precisa che lo stop dell'addebito **non è un riconoscimento dell'esenzione**: tocca a te verificare di avere davvero i requisiti. Se vuoi revocare o gestire tu la domiciliazione puoi farlo:
+
+- **con la tua banca**, chiedendo la revoca del mandato SDD **entro i primi 10 giorni del mese** in cui scade il pagamento;
+- dalla **piattaforma della Regione per la domiciliazione bancaria**, sezione "Le tue istanze", funzione di revoca, sempre **entro i primi 10 giorni del mese** di scadenza.
+
+Se l'addebito è stato fermato ma il tuo veicolo **non ha i requisiti** (per esempio è l'auto più potente quando ne hai due agevolabili), il bollo lo devi pagare tu: controlla il tuo conto per vedere se l'addebito è partito o no.
+
 
 ## E chi ha già un'esenzione per disabilità?
 
@@ -130,7 +154,7 @@ No. Se paghi il bollo di un'auto fino a 80 kW, di qualsiasi alimentazione, la mo
 
 ### Il mio bollo scade a fine 2026: devo pagarlo?
 
-Conta il termine ordinario di pagamento, non il giorno in cui paghi. Se il termine cade entro il 31 dicembre 2026 il bollo è dovuto; se cade dal 1° gennaio 2027 rientra nell'esenzione (art. 2, comma 1). Per i bolli a cavallo d'anno le istruzioni di Regione Lazio e ACI sono in corso di definizione: non pagare in anticipo prima di aver controllato la data.
+Conta il termine ordinario di pagamento, non il giorno in cui paghi. Se il termine cade entro il 31 dicembre 2026 il bollo è dovuto; se cade dal 1° gennaio 2027 rientra nell'esenzione (art. 2, comma 1). La Regione Lazio ha confermato il 9 dicembre 2026 che i bolli con scadenza nel 2026 restano dovuti. Non pagare in anticipo prima di aver controllato la data.
 
 ### Il bollo 2027 si paga o no?
 
@@ -138,7 +162,11 @@ Non si paga su un solo veicolo per persona: un'auto a benzina o gasolio, anche i
 
 ### Devo fare domanda per l'esenzione?
 
-La legge non prevede una domanda del cittadino. Le modalità con cui l'esenzione sarà applicata sono in corso di definizione: aggiorneremo l'articolo appena escono le istruzioni ufficiali.
+No. Nel Lazio l'esenzione si applica in automatico a chi ha i requisiti, senza domanda (informativa della Regione Lazio del 9 dicembre 2026). La Regione poi controlla d'ufficio: se i requisiti mancano, il bollo resta dovuto.
+
+### Ho la domiciliazione bancaria: mi addebitano il bollo 2027?
+
+Per i veicoli che possono essere esenti la Regione Lazio ha fermato l'addebito in banca (delibera n. 1118/2026). Lo stop non vuol dire che l'esenzione ti spetti: se l'addebito è stato fermato ma il veicolo non ha i requisiti, il bollo lo devi pagare tu.
 
 ## Articoli correlati
 
