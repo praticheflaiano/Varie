@@ -109,7 +109,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (102, status published o ready)
+## Articoli online (103, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -152,6 +152,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026 — Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026 (agg. 2026-11-24)
 - /blog/imu-acconto-16-giugno-2026 — IMU Acconto 16 giugno 2026: chi paga, calcolo e F24 (agg. 2026-11-08)
 - /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-12-07)
+- /blog/rottamazione-quater-rate-2027-scadenze — Rottamazione quater 2027: le ultime 4 rate, scadenze con i 5 giorni di tolleranza e cosa succede se ne salti una (agg. 2026-12-10)
 - /blog/rottamazione-quinquies-2026 — Rottamazione quinquies 2026: come funziona, rate, scadenze e decadenza (agg. 2026-11-26)
 - /blog/rottamazione-quinquies-rate-2027-scadenze — Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa succede se ne salti una (agg. 2026-11-27)
 - /blog/rottamazione-quinquies-terza-rata-30-novembre-2026 — Rottamazione quinquies: terza rata entro il 30 novembre 2026, cosa succede se non paghi (agg. 2026-11-27)
