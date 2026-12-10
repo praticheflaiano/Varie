@@ -182,8 +182,8 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 ### isee-dsu
 - /blog/assegno-di-inclusione-2027-isee-rinnovo — Assegno di inclusione 2027: rinnovo dell'ISEE, rinnovo senza mese di stop e prima rata al 50% (agg. 2026-11-28)
 - /blog/bonus-bollette-2027-isee-luce-gas-acqua — Bonus bollette 2027: soglie ISEE, importi e cosa fare se il bonus sociale luce e gas non arriva (agg. 2026-11-27)
-- /blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla — Giacenza media ISEE 2027: cos'è, come si calcola e dove trovarla (agg. 2026-12-03)
-- /blog/giacenza-media-poste-italiane-isee-2027-come-richiederla — Giacenza media Poste Italiane per l'ISEE 2027: come richiederla online o all'ufficio postale (agg. 2026-12-03)
+- /blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla — Giacenza media ISEE 2027: cos'è, come si calcola e dove trovarla (agg. 2026-12-10)
+- /blog/giacenza-media-poste-italiane-isee-2027-come-richiederla — Giacenza media Poste Italiane per l'ISEE 2027: come richiederla online o all'ufficio postale (agg. 2026-12-10)
 - /blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico — ISEE 2026 e DSU entro il 30 giugno per gli arretrati AUU (agg. 2026-04-29)
 - /blog/isee-2027-documenti-quando-rinnovare-roma — ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma (agg. 2026-12-07)
 - /blog/isee-corrente-quando-conviene-roma — ISEE corrente: quando conviene se hai perso il lavoro o guadagni meno (agg. 2026-11-28)
