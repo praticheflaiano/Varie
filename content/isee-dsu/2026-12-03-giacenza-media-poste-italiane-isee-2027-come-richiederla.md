@@ -6,7 +6,7 @@ date: 2026-12-03
 last_updated: 2026-12-10
 category: "isee-dsu"
 tags: ["isee", "poste", "giacenza media", "famiglie", "guida"]
-meta_description: "Giacenza media Poste per l'ISEE 2027: nel 2026 scarica le Consistenze Patrimoniali 2025, non la certificazione ISEE. Passi online e allo sportello. Roma."
+meta_description: "Giacenza media Poste per l'ISEE 2027: nel 2026 servono le Consistenze Patrimoniali 2025, non la sola certificazione ISEE. Passi online e allo sportello. Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Poste Italiane, Rilascio Certificazione per dichiarazione ISEE (certificazione ISEE riferita al 31 dicembre del secondo anno precedente, con l'esempio ISEE 2025 = 31/12/2023; Certificazione Consistenze Patrimoniali riferita al 31/12 dell'anno precedente; prodotti inclusi; richiesta da web con credenziali e secondo fattore o in ufficio postale; minori e rapporti tutelati o amministrati solo allo sportello; buoni cartacei emessi prima del 2005 esclusi), letta il 10/12/2026: https://www.poste.it/prodotti/rilascio-certificazione-ai-fini-isee.html"
@@ -26,7 +26,7 @@ image_alt: "Giacenza media Poste Italiane per l'ISEE 2027: come richiederla"
 
 Hai il conto BancoPosta, un libretto postale o una Postepay Evolution e devi fare l'**ISEE 2027**? Ti servono **saldo al 31/12/2025 e giacenza media 2025**. Poste te li dà in un documento che scarichi da poste.it, ma c'è un dettaglio che sbagliano in tanti: **quale documento scegliere**. Te lo spieghiamo qui, dal nostro CAF di **Roma Vigne Nuove**.
 
-**Quale documento Poste serve per l'ISEE 2027?** Se lo scarichi nel 2026, la **Certificazione Consistenze Patrimoniali con l'anno 2025**, non la certificazione ISEE, che nel 2026 riporta i dati del 2024.
+**Quale documento Poste serve per l'ISEE 2027?** Se lo scarichi nel 2026, la **Certificazione Consistenze Patrimoniali con l'anno 2025**: la certificazione ISEE che trovi nel 2026 riporta i dati del 2024 e per l'ISEE 2027 non serve.
 
 ## In breve
 
@@ -34,13 +34,13 @@ Hai il conto BancoPosta, un libretto postale o una Postepay Evolution e devi far
 |---|---|
 | **Dati che servono** | Saldo al **31/12/2025** e giacenza media **2025** |
 | **Se scarichi nel 2026** | **Consistenze Patrimoniali**, anno **2025** |
-| **Se scarichi da gennaio 2027** | La certificazione **ISEE 2027** (dati al 31/12/2025) |
+| **Se scarichi nel 2027** | La certificazione **ISEE 2027** (dati al 31/12/2025) |
 | **Online** | Area personale di **poste.it**, con credenziali e **secondo fattore** |
 | **Per un figlio minore** | Solo in **ufficio postale**, con documento e codice fiscale del minore |
 
 > [Prenota l'ISEE 2027 gratis](/prenota): porta il documento di Poste, al resto pensiamo noi.
 
-## Perché non devo scegliere la certificazione ISEE?
+## Perché la certificazione ISEE non basta?
 
 **Perché nel 2026 la certificazione ISEE è quella per l'ISEE 2026, con i dati al 31/12/2024.** Poste lo scrive sulla sua pagina: la certificazione ISEE riporta la situazione al 31 dicembre del **secondo anno precedente** (per l'ISEE 2025, il 31/12/2023).
 
@@ -51,7 +51,7 @@ La **Certificazione Consistenze Patrimoniali**, invece, riporta la situazione al
 | Certificazione **ISEE** | 31/12/**2024** | **No** |
 | **Consistenze Patrimoniali**, anno 2025 | 31/12/**2025** | **Sì** |
 
-Da **gennaio 2027** sarà il contrario: la certificazione ISEE disponibile sarà quella dell'ISEE 2027, con i dati al 31/12/2025. In ogni caso, prima di portarla al CAF **controlla che sul documento ci sia 31/12/2025**.
+Nel 2027, quando Poste renderà disponibile la certificazione per l'ISEE 2027 (dati al 31/12/2025), andrà bene anche quella. In ogni caso, prima di portarla al CAF **controlla che sul documento ci sia 31/12/2025**.
 
 ## Come la scarico online?
 
@@ -59,10 +59,10 @@ Da **gennaio 2027** sarà il contrario: la certificazione ISEE disponibile sarà
 
 1. Vai sulla pagina ufficiale [Rilascio Certificazione per dichiarazione ISEE](https://www.poste.it/prodotti/rilascio-certificazione-ai-fini-isee.html) e premi **"Richiedi online"**.
 2. Entra con le credenziali di poste.it e conferma con il secondo fattore.
-3. Nel 2026 scegli **Consistenze Patrimoniali** e l'anno **2025**; da gennaio 2027 puoi scegliere la certificazione **ISEE 2027**.
+3. Nella richiesta seleziona anche la **Certificazione Consistenze Patrimoniali** con l'anno **2025** (è il documento facoltativo che si chiede insieme al report ISEE). Nel 2027, quando sarà disponibile, va bene anche la certificazione **ISEE 2027**.
 4. Scarica il PDF e controlla le date.
 
-Nel documento ci sono i prodotti Poste intestati o cointestati a te: **saldo e giacenza media** per conto BancoPosta, libretti e carte con IBAN come Postepay Evolution; il valore al 31/12 per buoni, fondi e polizze. I **buoni cartacei emessi prima del 2005** non ci sono: se li hai, portali.
+Nel documento ci sono i prodotti Poste intestati o cointestati a te: **saldo e giacenza media** per conto BancoPosta, libretti e carte con IBAN come Postepay Evolution; il valore al 31/12 per buoni e fondi, i premi versati per le polizze. I **buoni cartacei emessi prima del 2005** non ci sono: se li hai, portali.
 
 Per assistenza Poste indica la chat e il Servizio Clienti al numero **06 45 26 33 22** (dal lunedì al sabato, ore 8-20, festivi esclusi).
 
@@ -90,10 +90,10 @@ Portaci il documento di Poste e quelli delle altre banche: controlliamo che sian
 ## Domande frequenti
 
 ### Per l'ISEE 2027 quale documento Poste devo scaricare?
-Se lo scarichi nel 2026, la **Certificazione Consistenze Patrimoniali** con l'anno 2025. Da gennaio 2027 va bene la certificazione ISEE 2027. Su entrambi deve esserci 31/12/2025.
+Se lo scarichi nel 2026, la **Certificazione Consistenze Patrimoniali** con l'anno 2025. Nel 2027, quando uscirà, va bene anche la certificazione ISEE 2027. Su entrambi deve esserci 31/12/2025.
 
 ### Ho scaricato la certificazione ISEE e c'è scritto 2024: va bene?
-No. Sono i dati dell'ISEE 2026. Per l'ISEE 2027 servono quelli al 31/12/2025: scarica le Consistenze Patrimoniali dell'anno 2025.
+No. Sono i dati dell'ISEE 2026. Per l'ISEE 2027 servono quelli al 31/12/2025: richiedi le Consistenze Patrimoniali dell'anno 2025.
 
 ### Posso chiedere la giacenza media di un libretto intestato a mio figlio?
 Sì, se ne hai la responsabilità genitoriale, ma **solo in ufficio postale**, con un documento di identità e il codice fiscale del minore.
