@@ -29,6 +29,8 @@ La **maternità obbligatoria** sono i **5 mesi** in cui la mamma **deve** stare 
 
 Non va confusa con il **congedo parentale**, che viene dopo ed è una scelta.
 
+**Gravidanza a rischio: quanti mesi resti a casa dopo il parto?** Sempre i tuoi **3 mesi** di maternità, pagati all'**80%**: i mesi a casa prima del parto non li accorciano, e dopo resta intero anche il **congedo parentale**.
+
 ## In breve
 
 - **Maternità**: **5 mesi**, obbligatoria, pagata all'**80%**.

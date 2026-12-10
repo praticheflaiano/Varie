@@ -7,6 +7,18 @@ import ScadenzeNaspi from "~/naspi/ScadenzeNaspi";
 
 const faq = [
     {
+        q: 'Quali sono i requisiti della NASpI nel 2026?',
+        a: 'Aver perso il lavoro senza volerlo (licenziamento, anche disciplinare, o fine del contratto a termine), almeno 13 settimane di contributi negli ultimi 4 anni e la domanda entro 68 giorni dalla fine del lavoro. Dal 2025, se nei 12 mesi prima ti eri dimesso da un lavoro a tempo indeterminato, servono 13 settimane anche dopo quelle dimissioni.',
+    },
+    {
+        q: 'Con il licenziamento per giusta causa spetta la NASpI?',
+        a: 'Sì: la NASpI spetta anche a chi è licenziato per motivi disciplinari (circolare INPS 142/2015). In questo caso i 68 giorni per la domanda partono dal 30° giorno dopo la fine del lavoro.',
+    },
+    {
+        q: "Se mi dimetto entro il primo anno del bambino spetta la NASpI?",
+        a: "Sì: le dimissioni durante il periodo tutelato di maternità, da 300 giorni prima della data presunta del parto fino al primo anno di vita del bambino, danno diritto alla NASpI (art. 55 d.lgs. 151/2001, circolare INPS 94/2015). Le dimissioni vanno convalidate all'Ispettorato del lavoro.",
+    },
+    {
         q: 'Entro quanti giorni devo presentare la domanda NASpI?',
         a: 'Entro 68 giorni dalla fine del rapporto di lavoro, a pena di decadenza. In alcuni casi i 68 giorni partono più tardi: dalla fine della maternità, della malattia o dell\'infortunio indennizzati, dalla fine del preavviso pagato, dalla chiusura di una vertenza o, per il licenziamento per giusta causa, dal 30° giorno dopo la cessazione.',
     },
@@ -15,7 +27,7 @@ const faq = [
         a: 'Dall\'8° giorno dopo la fine del lavoro, se presenti la domanda entro quel giorno. Se la presenti dopo, parte dal giorno successivo alla domanda e i giorni di ritardo non vengono pagati. Per il licenziamento per giusta causa il giorno di riferimento è il 38°.',
     },
     {
-        q: 'Mi sono dimesso: ho diritto alla NASpI?',
+        q: 'Se mi licenzio io (dimissioni) mi spetta la NASpI?',
         a: 'Di regola no. Spetta però se le dimissioni sono per giusta causa, se sono avvenute durante il periodo tutelato di maternità o paternità, o in caso di risoluzione consensuale fatta all\'Ispettorato del lavoro o per rifiuto di un trasferimento a più di 50 km (o 80 minuti con i mezzi pubblici).',
     },
     {
@@ -34,13 +46,13 @@ const faq = [
 ---
 
 <NaspiGuideLayout
-    title="Domanda NASpI 2026: requisiti, 68 giorni e come farla"
+    title="Requisiti NASpI 2026 e domanda: chi ha diritto e quando farla"
     description="Domanda NASpI 2026: chi ha diritto, 13 settimane di contributi, entro 68 giorni, da quando parte. Con calcolo delle scadenze. Patronato a Roma."
     path="/naspi/domanda"
     h1="Domanda NASpI 2026: come farla passo per passo"
     kicker="Entro 68 giorni dalla fine del lavoro"
     crumb="Domanda NASpI"
-    updated="2026-11-25"
+    updated="2026-12-08"
     published="2026-11-25"
     image="/og/naspi-domanda.jpg"
     imageAlt="Domanda NASpI 2026: come farla e i 68 giorni"
@@ -49,6 +61,8 @@ const faq = [
         { t: 'Scheda INPS "NASpI: indennità mensile di disoccupazione" (ultimo aggiornamento 2 febbraio 2026)', url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50593.naspi-indennit-mensile-di-disoccupazione.html" },
         { t: "D.Lgs. 4 marzo 2015, n. 22, artt. 1-6 (requisiti, termine di 68 giorni e decorrenza)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-03-04;22" },
         { t: "Circolare INPS 12 maggio 2015, n. 94 (istruzioni operative)", url: "https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=/Circolari/Circolare%20numero%2094%20del%2012-05-2015.htm" },
+        { t: "Circolare INPS 29 luglio 2015, n. 142 (NASpI anche con il licenziamento disciplinare)", url: "https://servizi2.inps.it/CircolariZIP/Circolare%20numero%20142%20del%2029-07-2015.pdf" },
+        { t: "Decreto legislativo 26 marzo 2001, n. 151, articolo 55 (dimissioni nel periodo tutelato)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-26;151" },
         { t: "Circolare INPS 5 giugno 2025, n. 98 (nuovo requisito dopo dimissioni volontarie, legge di bilancio 2025)", url: "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2025.06.circolare-numero-98-del-05-06-2025_14935.html" },
     ]}
     faq={faq}
@@ -117,6 +131,8 @@ const faq = [
         <li>Se trovi un lavoro, apri una partita IVA o fai lavori occasionali mentre prendi la NASpI, devi comunicarlo: leggi la guida sul <a href="/naspi/nuovo-lavoro">nuovo lavoro durante la NASpI</a>.</li>
         <li>Se la domanda viene respinta puoi fare <a href="/naspi/ricorso">ricorso</a>.</li>
     </ul>
+    <p>Vuoi aprire la partita IVA o un'attività? Puoi chiedere tutta la NASpI che ti resta in anticipo, in due rate.</p>
+    <p class="cta-tool-wrap"><a href="/anticipo-naspi" class="cta-tool"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h8"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Apri il calcolatore dell'anticipo NASpI</span><span class="cta-tool-s">Le due rate del 70% e del 30% se apri un'attività</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
 
     <h2>Gli errori che fanno perdere la NASpI</h2>
     <ul>

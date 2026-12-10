@@ -139,6 +139,8 @@ L'INPS chiede di presentare la nuova DSU **quanto prima nel mese di gennaio**. L
 
 Se i requisiti mancano, l'INPS sospende la carta e **recupera le somme** non dovute.
 
+> [Calcola l'Assegno di Inclusione](/calcolo-assegno-inclusione): importo con il tuo ISEE e la tua famiglia
+
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
 Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne Nuove**, nel Municipio III di **Roma**, vicino a Tufello, Conca d'Oro, Bufalotta e Porta di Roma.

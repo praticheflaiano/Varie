@@ -1,4 +1,4 @@
-import React, { useState, useRef, useId } from 'react';
+import React, { useState, useRef, useId, useEffect } from 'react';
 import { Calculator, FileText, Upload, ArrowRight, AlertTriangle, TrendingDown, Calendar, Info } from 'lucide-react';
 import { analyzeContributionDocument } from './geminiService';
 import { calculateNaspiEligibility, calculateNaspiFromDecree, parseItNumber } from './calculations';
@@ -10,6 +10,8 @@ import ConversionCTA from './ConversionCTA';
 /**
  * Calcolatore NASpI (grafica rifatta il 26/11/2026 per la pagina impaginata come gli articoli: ToolGuideLayout).
  * Logica e fonti in calculations.ts. Il testo che spiega le regole sta nella pagina /calcolo-naspi, non qui.
+ * 8/12/2026 (prova sul telefono): a ogni cambio di passo lo strumento torna in cima, se no dopo "Calcola" si restava
+ * in fondo alla tabella e l'importo era 3 schermate più su; l'età parte vuota (prima 30, sbagliato per chi ha 55 anni).
  */
 
 const PASSI = ['Scegli', 'Documento', 'Dati', 'Risultato'];
@@ -27,7 +29,7 @@ const NaspiCalculator: React.FC = () => {
     const [mode, setMode] = useState<CalculatorMode | null>(null);
     const [step, setStep] = useState<number>(0);
     const [loading, setLoading] = useState<boolean>(false);
-    const [inputData, setInputData] = useState<UserInputData>({ age: 30, weeksWorkedLast4Years: 0, totalGrossWagesLast4Years: 0, terminationReason: TerminationReason.INVOLUNTARY, voluntaryException: VoluntaryException.NONE, hasWorked30DaysLastYear: true, terminationDate: oggi(), approvedStartDate: '', approvedDaysDuration: 0, approvedMonthlyAmount: 0 });
+    const [inputData, setInputData] = useState<UserInputData>({ age: 0, weeksWorkedLast4Years: 0, totalGrossWagesLast4Years: 0, terminationReason: TerminationReason.INVOLUNTARY, voluntaryException: VoluntaryException.NONE, hasWorked30DaysLastYear: true, terminationDate: oggi(), approvedStartDate: '', approvedDaysDuration: 0, approvedMonthlyAmount: 0 });
     const [wagesRaw, setWagesRaw] = useState<string>('');
     const [monthlyRaw, setMonthlyRaw] = useState<string>('');
     const [result, setResult] = useState<NaspiResult | null>(null);
@@ -36,7 +38,21 @@ const NaspiCalculator: React.FC = () => {
     const [erroreCampi, setErroreCampi] = useState<string>('');
     const [letto, setLetto] = useState<boolean>(false);
     const fileInputRef = useRef<HTMLInputElement>(null);
+    const boxRef = useRef<HTMLDivElement>(null);
+    const primoPasso = useRef(true);
     const id = useId();
+
+    // Cambio di passo: se la cima dello strumento non si vede, ci torna (lo spazio per la barra in alto lo dà scroll-padding-top di html).
+    useEffect(() => {
+        if (primoPasso.current) { primoPasso.current = false; return; }
+        const el = boxRef.current;
+        if (!el) return;
+        const top = el.getBoundingClientRect().top;
+        if (top < 80 || top > 120) {
+            const piano = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            el.scrollIntoView({ behavior: piano ? 'auto' : 'smooth', block: 'start' });
+        }
+    }, [step]);
     const ids = (s: string) => `${id}-${s}`;
 
     const set = (p: Partial<UserInputData>) => setInputData(prev => ({ ...prev, ...p }));
@@ -79,6 +95,7 @@ const NaspiCalculator: React.FC = () => {
     const handleCalculate = () => {
         setErroreCampi('');
         const dati = { ...inputData };
+        if (!dati.age || dati.age < 14 || dati.age > 99) { setErroreCampi("Scrivi la tua età in anni: serve per sapere da quando l'importo scende del 3%."); return; }
         if (mode === 'forecast') {
             const w = wagesRaw.trim() ? parseItNumber(wagesRaw) : 0;
             if (isNaN(w)) { setErroreCampi("Scrivi l'imponibile solo con numeri, per esempio 45000 oppure 45.000,00."); return; }
@@ -96,7 +113,7 @@ const NaspiCalculator: React.FC = () => {
     const reset = () => { setStep(0); setResult(null); setMode(null); setAvvisi([]); setErroreLettura(''); setErroreCampi(''); setLetto(false); };
 
     return (
-        <div className="bg-white rounded-3xl border-2 border-slate-900 overflow-hidden relative" style={{ boxShadow: '0 6px 0 #14142B' }}>
+        <div ref={boxRef} className="bg-white rounded-3xl border-2 border-slate-900 overflow-hidden relative" style={{ boxShadow: '0 6px 0 #14142B', scrollMarginTop: 12 }}>
             {/* intestazione dello strumento */}
             <div className="bg-slate-900 text-white px-5 py-4 md:px-7 flex flex-wrap items-center justify-between gap-3">
                 <h2 className="text-xl md:text-2xl font-extrabold m-0 flex items-center gap-2"><Calculator className="w-6 h-6" aria-hidden="true" /> Calcola la tua NASpI 2026</h2>
@@ -138,8 +155,8 @@ const NaspiCalculator: React.FC = () => {
 
                 {step === 1 && (
                     <div>
-                        <p className="text-lg font-bold text-slate-900 mb-2">{mode === 'forecast' ? "Carica l'estratto conto contributivo INPS" : 'Carica la lettera INPS di accoglimento'}</p>
-                        <p className="text-slate-700 mb-5">{mode === 'forecast' ? 'Leggiamo le righe degli ultimi 4 anni e contiamo settimane e retribuzioni.' : 'Leggiamo data di inizio, giorni spettanti e importo mensile.'}</p>
+                        <p className="text-lg font-bold text-slate-900 mb-2">{mode === 'forecast' ? "Carica l'estratto conto contributivo INPS o scrivi i dati a mano" : 'Carica la lettera INPS di accoglimento o scrivi i dati a mano'}</p>
+                        <p className="text-slate-700 mb-5">{mode === 'forecast' ? 'Dal documento leggiamo le righe degli ultimi 4 anni e contiamo settimane e retribuzioni.' : 'Dalla lettera leggiamo data di inizio, giorni spettanti e importo mensile.'}</p>
                         {mode === 'forecast' && (
                             <div className="max-w-xs mb-5">
                                 <label htmlFor={ids('fine0')} className={etichetta}>Ultimo giorno di lavoro</label>
@@ -148,15 +165,19 @@ const NaspiCalculator: React.FC = () => {
                             </div>
                         )}
                         {erroreLettura && <div role="alert" className="mb-5 p-4 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm">{erroreLettura}</div>}
-                        <button type="button" onClick={() => fileInputRef.current?.click()} className="w-full border-2 border-dashed border-slate-300 rounded-2xl p-8 hover:border-blue-600 hover:bg-blue-50 transition-colors mb-4 text-center">
-                            <Upload className="w-10 h-10 text-slate-500 mx-auto mb-3" aria-hidden="true" />
-                            <span className="font-bold text-slate-900 block">Scegli il file</span>
+                        <button type="button" onClick={() => fileInputRef.current?.click()} className="w-full border-2 border-dashed border-slate-300 rounded-2xl p-5 hover:border-blue-600 hover:bg-blue-50 transition-colors mb-4 text-center">
+                            <Upload className="w-8 h-8 text-slate-500 mx-auto mb-2" aria-hidden="true" />
+                            <span className="font-bold text-slate-900 block">Carica il documento</span>
                             <span className="text-sm text-slate-700 mt-1 block">PDF o foto, massimo 3 MB</span>
                         </button>
                         <input type="file" ref={fileInputRef} onChange={handleFileChange} className="hidden" accept="image/*,application/pdf" aria-label="Carica il documento" />
+                        <div className="mb-5 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                            <p className="font-bold text-slate-900 mb-1">{mode === 'forecast' ? "Non hai l'estratto conto a portata di mano?" : 'Non hai la lettera a portata di mano?'}</p>
+                            <p className="text-sm text-slate-700 mb-3">{mode === 'forecast' ? 'Scrivi tu settimane e retribuzioni: sotto ogni campo trovi dove leggerle.' : 'Scrivi tu data di inizio, giorni e importo.'}</p>
+                            <button type="button" onClick={() => { setLetto(false); setAvvisi([]); setStep(2); }} className="w-full sm:w-auto px-5 py-3 rounded-full bg-slate-900 text-white font-bold">Scrivo i dati a mano</button>
+                        </div>
                         <p className="text-sm text-slate-700 mb-4">Il documento viene inviato a un servizio di lettura automatica solo per estrarre i dati del calcolo. Noi non lo conserviamo.</p>
                         <div className="flex flex-wrap gap-3">
-                            <button type="button" onClick={() => { setLetto(false); setAvvisi([]); setStep(2); }} className="px-5 py-3 rounded-full bg-slate-900 text-white font-bold">Scrivo i dati a mano</button>
                             <button type="button" onClick={reset} className="px-5 py-3 rounded-full border-2 border-slate-900 text-slate-900 font-bold">Indietro</button>
                         </div>
                     </div>
@@ -173,7 +194,7 @@ const NaspiCalculator: React.FC = () => {
                         <div className="grid sm:grid-cols-2 gap-5">
                             <div>
                                 <label htmlFor={ids('eta')} className={etichetta}>Età alla data della domanda NASpI</label>
-                                <input id={ids('eta')} type="number" inputMode="numeric" min={14} max={99} value={inputData.age} onChange={e => set({ age: +e.target.value })} className={campo} aria-describedby={ids('eta-h')} />
+                                <input id={ids('eta')} type="number" inputMode="numeric" min={14} max={99} value={inputData.age || ''} onChange={e => set({ age: +e.target.value })} className={campo} aria-describedby={ids('eta-h')} placeholder="es. 40" />
                                 <p id={ids('eta-h')} className={aiuto}>Da 55 anni la riduzione del 3% parte più tardi.</p>
                             </div>
                             {mode === 'forecast' && (
@@ -326,22 +347,22 @@ const NaspiCalculator: React.FC = () => {
                                 <div>
                                     <p className="font-bold text-slate-900 mb-3 text-lg">Pagamenti stimati mese per mese</p>
                                     <div className="rounded-2xl border border-slate-200 overflow-x-auto" tabIndex={0} role="region" aria-label="Pagamenti stimati mese per mese">
-                                        <table className="w-full text-sm text-left">
+                                        <table className="w-full text-xs sm:text-sm text-left">
                                             <thead className="bg-slate-100 text-slate-900">
                                                 <tr>
-                                                    <th scope="col" className="p-3">Mese</th>
-                                                    <th scope="col" className="p-3">Lordo</th>
-                                                    <th scope="col" className="p-3">Netto stimato*</th>
-                                                    <th scope="col" className="p-3">Note</th>
+                                                    <th scope="col" className="p-2 sm:p-3">Mese</th>
+                                                    <th scope="col" className="p-2 sm:p-3">Lordo</th>
+                                                    <th scope="col" className="p-2 sm:p-3">Netto stimato*</th>
+                                                    <th scope="col" className="p-2 sm:p-3">Note</th>
                                                 </tr>
                                             </thead>
                                             <tbody>
                                                 {result.schedule.map((row, i) => (
                                                     <tr key={i} className="border-t border-slate-200">
-                                                        <td className="p-3 font-bold text-slate-900">{row.monthYear}</td>
-                                                        <td className="p-3">{eur(row.grossAmount)} €</td>
-                                                        <td className="p-3">{eur(row.netAmount)} €</td>
-                                                        <td className="p-3 text-xs">{row.reductionApplied ? `ridotto del ${row.reductionPercentage}%` : ''}{row.daysPaid < 28 ? `${row.reductionApplied ? ' · ' : ''}${row.daysPaid} giorni` : ''}</td>
+                                                        <td className="p-2 sm:p-3 font-bold text-slate-900">{row.monthYear}</td>
+                                                        <td className="p-2 sm:p-3 whitespace-nowrap">{eur(row.grossAmount)} €</td>
+                                                        <td className="p-2 sm:p-3 whitespace-nowrap">{eur(row.netAmount)} €</td>
+                                                        <td className="p-2 sm:p-3 text-xs">{row.reductionApplied ? `ridotto del ${row.reductionPercentage}%` : ''}{row.daysPaid < 28 ? `${row.reductionApplied ? ' · ' : ''}${row.daysPaid} giorni` : ''}</td>
                                                     </tr>
                                                 ))}
                                             </tbody>

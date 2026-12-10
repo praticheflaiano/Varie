@@ -151,6 +151,8 @@ Variazioni, cessazioni e nuove iscrizioni si comunicano ad **AMA** (portale "La 
 - [ ] Ricevute di pagamento delle rate già versate
 - [ ] Eventuali documenti per le riduzioni (ricovero, residenza all'estero, altro)
 
+Per i bonus sociali su luce e gas e la scelta del fornitore leggi la nostra pagina [luce e gas](/luce-gas).
+
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
 Siamo un **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquisti Flaiano di **Vigne Nuove** (Municipio III). Seguiamo famiglie e pensionati di Tufello, Conca d'Oro, Bufalotta, Porta di Roma e di tutta Roma.
