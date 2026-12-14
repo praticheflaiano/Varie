@@ -178,6 +178,9 @@
     },
     "api/report/avviso.py": {
       "maxDuration": 120
+    },
+    "api/ginevra/cliente.py": {
+      "maxDuration": 20
     }
   },
   "crons": [

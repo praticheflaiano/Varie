@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-14. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-241 file, 4 senza descrizione.
+242 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -293,6 +293,9 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/api/_report/
 - `sito/api/_report/report.py` — Documenti Openapi richiesti dall'ufficio dalla pagina riservata /riservata/report-persona.
 - `sito/api/_report/test_report.py` — Prove del Report Persona con Openapi e GHL finti (un piccolo server locale) e archivio su cartella.
+
+## sito/api/ginevra/
+- `sito/api/ginevra/cliente.py` — Ginevra (assistente AI di GHL, chat e voce): "è già nostro cliente?".
 
 ## sito/api/report/
 - `sito/api/report/avviso.py` — Report Persona - avvisi e manutenzione, senza accesso dell'utente.
