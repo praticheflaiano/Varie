@@ -43,7 +43,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/layout/Breadcrumb.astro` — Briciole di pane visibili (Home > ...) con i dati BreadcrumbList (JsonLdBreadcrumb).
 - `sito/src/components/layout/ClosureNotice.astro` — Avviso di chiusura: compare da solo nei giorni prima e durante la chiusura, poi sparisce (data di Roma, nel browser).
 - `sito/src/components/layout/Footer.astro` — Piè di pagina di tutte le pagine: contatti, orari, colonne da LANDING (campo area) e categorie.
-- `sito/src/components/layout/GinevraVoce.astro` — Ginevra, l'assistente vocale AI di GHL (Voice AI, widget "Ginevra Widget" 6ab66262fad6c0284bd8bf5b), voluta da Antonio il 14/12/2026.
+- `sito/src/components/layout/GinevraVoce.astro` — Ginevra, l'assistente AI di GHL (richiesta di Antonio del 14/12/2026).
 - `sito/src/components/layout/MobileActionBar.astro` — Barra fissa in basso solo su smartphone: le tre azioni che portano un contatto.
 - `sito/src/components/layout/MobileMenu.svelte` — Menu a tendina per telefono (isola Svelte, client:load in Navbar.astro), voci da NAV di consts.ts.
 - `sito/src/components/layout/Navbar.astro` — Barra in alto di tutte le pagine (BaseLayout): logo, voci NAV di consts.ts, Prenota, menu mobile.

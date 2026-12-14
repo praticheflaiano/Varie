@@ -56,7 +56,7 @@ const ogSlug = Astro.url.pathname.replace(/^\/|\/$/g, "").replace(/\//g, "-");
 const sharePath = Astro.url.pathname.replace(/\/$/, "") || "/";
 const NO_SHARE = ["/", "/grazie", "/cerca", "/404", "/certificazioni", "/mandato", "/richiesta", "/prenota", "/info", "/privacy", "/cookie", "/note-legali", "/blog"];
 const showShare = share ?? (!noindex && !NO_SHARE.includes(sharePath) && !sharePath.startsWith("/blog/"));
-// Ginevra (assistente vocale, 14/12/2026): su tutte le pagine tranne quelle riservate o con modulo dedicato.
+// Ginevra (assistente AI, chat e voce, 14/12/2026): su tutte le pagine tranne quelle riservate o con modulo dedicato.
 const NO_GINEVRA = ["/certificazioni", "/mandato", "/riservata", "/grazie"];
 const showGinevra = !NO_GINEVRA.some((p) => sharePath === p || sharePath.startsWith(p + "/"));
 const ogAuto = ogSlug && fs.existsSync(`public/og/p-${ogSlug}.jpg`) ? `/og/p-${ogSlug}.jpg` : undefined;

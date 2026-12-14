@@ -1,74 +1,149 @@
 ---
-// Ginevra, l'assistente vocale AI di GHL (Voice AI, widget "Ginevra Widget" 6ab66262fad6c0284bd8bf5b), voluta da Antonio il 14/12/2026.
-// Lo script di GHL (widgets.leadconnectorhq.com) si carica SOLO al clic sul pulsante: niente dati a GHL e niente peso
-// per chi non usa Ginevra. Il pulsante blu di GHL si nasconde (copriva WhatsApp e la barra in basso del telefono):
-// la finestra si apre con window.leadConnector.chatWidget.openWidget(). Clic contati come /_contatto/ginevra<pagina>.
-const WIDGET_ID = "6ab66262fad6c0284bd8bf5b";
+// Ginevra, l'assistente AI di GHL (richiesta di Antonio del 14/12/2026). Un pulsante apre un piccolo menu con due scelte:
+// "Scrivi a Ginevra" = chat (widget "Ginevra chat (sito)" 6b2068818ed5fa97b6e5911a, agente Conversation AI "Ginevra chat")
+// "Parla con Ginevra" = voce (widget "Ginevra Widget" 6ab66262fad6c0284bd8bf5b, agente AI vocale "Ginevra").
+// Ogni script GHL (widgets.leadconnectorhq.com) si carica SOLO quando si sceglie quella voce: niente dati a GHL e niente
+// peso per chi non usa Ginevra. I due widget possono stare insieme nella pagina, ma window.leadConnector è uno solo:
+// ogni finestra si apre e si chiude con il SUO pulsante (#lc_text-widget--btn nello shadowRoot), che resta nascosto
+// (il pulsante blu di GHL copriva WhatsApp e la barra in basso del telefono). Clic contati come
+// /_contatto/ginevra-chat<pagina> (chat) e /_contatto/ginevra<pagina> (voce).
+const WIDGETS = { chat: "6b2068818ed5fa97b6e5911a", voce: "6ab66262fad6c0284bd8bf5b" };
 ---
 
-<button type="button" class="ginevra-fab" data-ginevra aria-label="Parla con Ginevra, l'assistente vocale">
-  <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8"/></svg>
-  <span class="ginevra-fab__txt">Parla con Ginevra</span>
-</button>
+<div class="ginevra" data-ginevra>
+  <div class="ginevra-menu" id="ginevra-menu" hidden>
+    <p class="ginevra-menu__tit">Ginevra, l'assistente virtuale</p>
+    <button type="button" class="ginevra-menu__btn" data-ginevra-tipo="chat">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+      Scrivi a Ginevra
+    </button>
+    <button type="button" class="ginevra-menu__btn" data-ginevra-tipo="voce">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8"/></svg>
+      Parla con Ginevra
+    </button>
+  </div>
+  <button type="button" class="ginevra-fab" data-ginevra-apri aria-expanded="false" aria-controls="ginevra-menu" aria-label="Chiedi a Ginevra, l'assistente virtuale: scrivi o parla">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>
+    <span class="ginevra-fab__txt">Chiedi a Ginevra</span>
+  </button>
+</div>
 
-<script is:inline define:vars={{ WIDGET_ID }}>
+<script is:inline define:vars={{ WIDGETS }}>
   (function () {
-    var btn = document.querySelector("[data-ginevra]");
-    if (!btn) return;
-    var caricato = false;
-    function nascondiLanciatore() {
-      var w = document.querySelector("chat-widget");
-      var sr = w && w.shadowRoot;
-      if (!sr) return false;
-      if (!sr.getElementById("pf-nascondi")) {
-        var s = document.createElement("style");
-        s.id = "pf-nascondi";
-        s.textContent = "#lc_text-widget--btn,.lc_text-widget--prompt{display:none!important}";
-        sr.appendChild(s);
+    var box = document.querySelector("[data-ginevra]");
+    if (!box) return;
+    var fab = box.querySelector("[data-ginevra-apri]");
+    var menu = box.querySelector("#ginevra-menu");
+    var widget = {}; // tipo -> elemento <chat-widget>
+    var inCarica = {};
+
+    function apriMenu(si) {
+      menu.hidden = !si;
+      fab.setAttribute("aria-expanded", si ? "true" : "false");
+      if (si) menu.querySelector("button").focus();
+    }
+    fab.addEventListener("click", function () { apriMenu(menu.hidden); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !menu.hidden) { apriMenu(false); fab.focus(); }
+    });
+    document.addEventListener("click", function (e) {
+      if (!menu.hidden && !box.contains(e.target)) apriMenu(false);
+    });
+
+    // Testi del widget che GHL lascia in inglese (avviso privacy e consenso del modulo contatti).
+    var TESTI = [
+      ["We collect the details you provide to respond to your inquiry. Message and data rates may apply. See our Privacy Policy to learn how we use and protect your information.",
+       "Usiamo i dati che ci lascia per rispondere alla sua richiesta. Come li trattiamo è spiegato nell'informativa privacy del sito."],
+      ["I agree to receive SMS and email messages at the contact details I provided. Reply STOP to opt out. Message and data rates may apply.",
+       "Accetto di ricevere SMS ed email ai recapiti che ho indicato. Posso dire di no in ogni momento rispondendo STOP."],
+      ["One of our representatives will contact you shortly.", "Una persona del nostro ufficio la ricontatterà al più presto."],
+      ["For more details, please visit our website", "Per saperne di più visiti il nostro sito"]
+    ];
+    function traduci(sr) {
+      var tw = document.createTreeWalker(sr, NodeFilter.SHOW_TEXT);
+      var n;
+      while ((n = tw.nextNode())) {
+        var v = n.nodeValue;
+        if (!v || v.length < 20) continue;
+        for (var i = 0; i < TESTI.length; i++) {
+          if (v.indexOf(TESTI[i][0]) !== -1) n.nodeValue = v.split(TESTI[i][0]).join(TESTI[i][1]);
+        }
       }
-      return true;
     }
-    function apri() {
-      try { window.leadConnector.chatWidget.openWidget(); } catch (e) {}
+    function prepara(w) {
+      var sr = w.shadowRoot;
+      if (!sr || sr.getElementById("pf-nascondi")) return;
+      var s = document.createElement("style");
+      s.id = "pf-nascondi";
+      s.textContent = "#lc_text-widget--btn,.lc_text-widget--prompt{display:none!important}";
+      sr.appendChild(s);
+      traduci(sr);
+      new MutationObserver(function () { traduci(sr); }).observe(sr, { childList: true, subtree: true });
     }
-    // isLoaded è un valore (true/false), non una funzione; la finestra si apre solo quando il widget è disegnato.
-    function pronto() {
-      var cw = window.leadConnector && window.leadConnector.chatWidget;
-      if (!cw) return false;
-      var ok = typeof cw.isLoaded === "function" ? cw.isLoaded() : cw.isLoaded === true;
-      var w = document.querySelector("chat-widget");
-      return !!(ok && w && w.shadowRoot && w.shadowRoot.getElementById("lc_text-widget"));
+    function aperto(w) { return w && w.getAttribute("data-active") === "true"; }
+    function premi(w) {
+      var b = w && w.shadowRoot && w.shadowRoot.getElementById("lc_text-widget--btn");
+      if (b) b.click();
     }
-    btn.addEventListener("click", function () {
-      try { window.va && window.va("pageview", { route: "/_contatto/ginevra", path: "/_contatto/ginevra" + location.pathname }); } catch (e) {}
-      try { window.gtag && window.gtag("event", "click_ginevra", { pagina: location.pathname }); } catch (e) {}
-      if (pronto()) { nascondiLanciatore(); apri(); return; }
-      btn.setAttribute("aria-busy", "true");
-      if (!caricato) {
-        caricato = true;
-        var sc = document.createElement("script");
-        sc.src = "https://widgets.leadconnectorhq.com/loader.js";
-        sc.setAttribute("data-resources-url", "https://widgets.leadconnectorhq.com/chat-widget/loader.js");
-        sc.setAttribute("data-widget-id", WIDGET_ID);
-        document.body.appendChild(sc);
-      }
+    function mostra(tipo) {
+      for (var t in widget) if (t !== tipo && aperto(widget[t])) premi(widget[t]);
+      if (!aperto(widget[tipo])) premi(widget[tipo]);
+    }
+    function carica(tipo, poi) {
+      if (widget[tipo]) { poi(); return; }
+      if (inCarica[tipo]) return;
+      inCarica[tipo] = true;
+      fab.setAttribute("aria-busy", "true");
+      var prima = Array.prototype.slice.call(document.querySelectorAll("chat-widget"));
+      var sc = document.createElement("script");
+      sc.src = "https://widgets.leadconnectorhq.com/loader.js";
+      sc.setAttribute("data-resources-url", "https://widgets.leadconnectorhq.com/chat-widget/loader.js");
+      sc.setAttribute("data-widget-id", WIDGETS[tipo]);
+      document.body.appendChild(sc);
       var giri = 0;
       var t = setInterval(function () {
         giri++;
-        nascondiLanciatore();
-        if (pronto()) { clearInterval(t); btn.removeAttribute("aria-busy"); apri(); }
-        else if (giri > 60) { clearInterval(t); btn.removeAttribute("aria-busy"); }
+        var nuovi = Array.prototype.filter.call(document.querySelectorAll("chat-widget"), function (w) { return prima.indexOf(w) === -1; });
+        nuovi.forEach(prepara);
+        var w = nuovi[0];
+        if (w && w.shadowRoot && w.shadowRoot.getElementById("lc_text-widget--btn")) {
+          clearInterval(t);
+          widget[tipo] = w;
+          inCarica[tipo] = false;
+          fab.removeAttribute("aria-busy");
+          setTimeout(poi, 150);
+        } else if (giri > 80) {
+          clearInterval(t);
+          inCarica[tipo] = false;
+          fab.removeAttribute("aria-busy");
+        }
       }, 250);
+    }
+    Array.prototype.forEach.call(menu.querySelectorAll("[data-ginevra-tipo]"), function (b) {
+      b.addEventListener("click", function () {
+        var tipo = b.getAttribute("data-ginevra-tipo");
+        var rotta = tipo === "chat" ? "/_contatto/ginevra-chat" : "/_contatto/ginevra";
+        try { window.va && window.va("pageview", { route: rotta, path: rotta + location.pathname }); } catch (e) {}
+        try { window.gtag && window.gtag("event", "click_ginevra", { pagina: location.pathname, tipo: tipo }); } catch (e) {}
+        apriMenu(false);
+        carica(tipo, function () { mostra(tipo); });
+      });
     });
   })();
 </script>
 
 <style>
-  .ginevra-fab {
+  .ginevra {
     position: fixed;
     left: 1.5rem;
     bottom: 1.5rem;
     z-index: 40;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.625rem;
+  }
+  .ginevra-fab {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
@@ -85,14 +160,47 @@ const WIDGET_ID = "6ab66262fad6c0284bd8bf5b";
   }
   .ginevra-fab svg { width: 22px; height: 22px; flex: none; }
   .ginevra-fab:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(91, 61, 245, 0.45); }
-  .ginevra-fab:focus-visible { outline: 3px solid var(--color-accent-400); outline-offset: 3px; }
+  .ginevra-fab:focus-visible, .ginevra-menu__btn:focus-visible { outline: 3px solid var(--color-accent-400); outline-offset: 3px; }
   .ginevra-fab[aria-busy="true"] { opacity: 0.75; cursor: progress; }
+  .ginevra-menu {
+    background: #fff;
+    border-radius: 16px;
+    padding: 0.75rem;
+    box-shadow: 0 12px 36px rgba(20, 20, 43, 0.22);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-width: 230px;
+  }
+  .ginevra-menu[hidden] { display: none; }
+  .ginevra-menu__tit { margin: 0 0.25rem 0.125rem; font-size: 0.875rem; font-weight: 700; color: #14142B; }
+  .ginevra-menu__btn {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    width: 100%;
+    min-height: 48px;
+    padding: 0.625rem 0.875rem;
+    border: 0;
+    border-radius: 12px;
+    background: #5B3DF5;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+  }
+  .ginevra-menu__btn:hover { background: #4A2FE0; }
+  .ginevra-menu__btn svg { width: 20px; height: 20px; flex: none; }
   /* Telefono: sopra la barra Prenota / WhatsApp / Chiama, a destra */
   @media (max-width: 767px) {
-    .ginevra-fab {
+    .ginevra {
       left: auto;
       right: 12px;
       bottom: calc(78px + env(safe-area-inset-bottom));
+      align-items: flex-end;
+    }
+    .ginevra-fab {
       width: 52px;
       height: 52px;
       padding: 0;
@@ -101,5 +209,5 @@ const WIDGET_ID = "6ab66262fad6c0284bd8bf5b";
     .ginevra-fab__txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .ginevra-fab svg { width: 24px; height: 24px; }
   }
-  @media print { .ginevra-fab { display: none; } }
+  @media print { .ginevra { display: none; } }
 </style>
