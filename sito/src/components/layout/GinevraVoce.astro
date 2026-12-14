@@ -1,0 +1,105 @@
+---
+// Ginevra, l'assistente vocale AI di GHL (Voice AI, widget "Ginevra Widget" 6ab66262fad6c0284bd8bf5b), voluta da Antonio il 14/12/2026.
+// Lo script di GHL (widgets.leadconnectorhq.com) si carica SOLO al clic sul pulsante: niente dati a GHL e niente peso
+// per chi non usa Ginevra. Il pulsante blu di GHL si nasconde (copriva WhatsApp e la barra in basso del telefono):
+// la finestra si apre con window.leadConnector.chatWidget.openWidget(). Clic contati come /_contatto/ginevra<pagina>.
+const WIDGET_ID = "6ab66262fad6c0284bd8bf5b";
+---
+
+<button type="button" class="ginevra-fab" data-ginevra aria-label="Parla con Ginevra, l'assistente vocale">
+  <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8"/></svg>
+  <span class="ginevra-fab__txt">Parla con Ginevra</span>
+</button>
+
+<script is:inline define:vars={{ WIDGET_ID }}>
+  (function () {
+    var btn = document.querySelector("[data-ginevra]");
+    if (!btn) return;
+    var caricato = false;
+    function nascondiLanciatore() {
+      var w = document.querySelector("chat-widget");
+      var sr = w && w.shadowRoot;
+      if (!sr) return false;
+      if (!sr.getElementById("pf-nascondi")) {
+        var s = document.createElement("style");
+        s.id = "pf-nascondi";
+        s.textContent = "#lc_text-widget--btn,.lc_text-widget--prompt{display:none!important}";
+        sr.appendChild(s);
+      }
+      return true;
+    }
+    function apri() {
+      try { window.leadConnector.chatWidget.openWidget(); } catch (e) {}
+    }
+    // isLoaded è un valore (true/false), non una funzione; la finestra si apre solo quando il widget è disegnato.
+    function pronto() {
+      var cw = window.leadConnector && window.leadConnector.chatWidget;
+      if (!cw) return false;
+      var ok = typeof cw.isLoaded === "function" ? cw.isLoaded() : cw.isLoaded === true;
+      var w = document.querySelector("chat-widget");
+      return !!(ok && w && w.shadowRoot && w.shadowRoot.getElementById("lc_text-widget"));
+    }
+    btn.addEventListener("click", function () {
+      try { window.va && window.va("pageview", { route: "/_contatto/ginevra", path: "/_contatto/ginevra" + location.pathname }); } catch (e) {}
+      try { window.gtag && window.gtag("event", "click_ginevra", { pagina: location.pathname }); } catch (e) {}
+      if (pronto()) { nascondiLanciatore(); apri(); return; }
+      btn.setAttribute("aria-busy", "true");
+      if (!caricato) {
+        caricato = true;
+        var sc = document.createElement("script");
+        sc.src = "https://widgets.leadconnectorhq.com/loader.js";
+        sc.setAttribute("data-resources-url", "https://widgets.leadconnectorhq.com/chat-widget/loader.js");
+        sc.setAttribute("data-widget-id", WIDGET_ID);
+        document.body.appendChild(sc);
+      }
+      var giri = 0;
+      var t = setInterval(function () {
+        giri++;
+        nascondiLanciatore();
+        if (pronto()) { clearInterval(t); btn.removeAttribute("aria-busy"); apri(); }
+        else if (giri > 60) { clearInterval(t); btn.removeAttribute("aria-busy"); }
+      }, 250);
+    });
+  })();
+</script>
+
+<style>
+  .ginevra-fab {
+    position: fixed;
+    left: 1.5rem;
+    bottom: 1.5rem;
+    z-index: 40;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #5B3DF5;
+    color: #fff;
+    padding: 0.875rem 1.25rem;
+    border: 0;
+    border-radius: 999px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(91, 61, 245, 0.35);
+    transition: transform 200ms ease, box-shadow 200ms ease;
+  }
+  .ginevra-fab svg { width: 22px; height: 22px; flex: none; }
+  .ginevra-fab:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(91, 61, 245, 0.45); }
+  .ginevra-fab:focus-visible { outline: 3px solid var(--color-accent-400); outline-offset: 3px; }
+  .ginevra-fab[aria-busy="true"] { opacity: 0.75; cursor: progress; }
+  /* Telefono: sopra la barra Prenota / WhatsApp / Chiama, a destra */
+  @media (max-width: 767px) {
+    .ginevra-fab {
+      left: auto;
+      right: 12px;
+      bottom: calc(78px + env(safe-area-inset-bottom));
+      width: 52px;
+      height: 52px;
+      padding: 0;
+      justify-content: center;
+    }
+    .ginevra-fab__txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ginevra-fab svg { width: 24px; height: 24px; }
+  }
+  @media print { .ginevra-fab { display: none; } }
+</style>
