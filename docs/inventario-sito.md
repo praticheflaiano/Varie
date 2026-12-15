@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-14. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-15. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -109,7 +109,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (104, status published o ready)
+## Articoli online (106, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -118,6 +118,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/guida-730-2026-documenti-scadenze — Dichiarazione dei Redditi 730/2026: Guida Completa con Documenti e Scadenze (agg. 2026-11-28)
 - /blog/precompilata-2026-30-aprile-14-maggio — 730 Precompilato 2026: 30 aprile e 14 maggio (agg. 2026-04-28)
 - /blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari — Scadenze 30 novembre 2026: acconto IRPEF, TARI Roma, rottamazione e APE sociale (agg. 2026-11-26)
+- /blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai — Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità (agg. 2026-12-15)
 
 ### assegno-unico
 - /blog/assegno-maternita-comune-2026-roma — Assegno di maternità dei Comuni 2026: chi può averlo, soglia ISEE, importo e come fare domanda a Roma (agg. 2026-11-27)
@@ -230,6 +231,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/pensione-gennaio-2027-data-pagamento-cedolino — Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel cedolino (agg. 2026-12-07)
 - /blog/pensione-minima-2027-quanto-aumenta — Pensione minima 2027: importo, quanto aumenta con il 3,2% e l'aumento extra dell'1,3% (agg. 2026-12-10)
 - /blog/pensione-reversibilita-quanto-spetta-domanda — Pensione di reversibilità: quanto spetta, a chi e come fare domanda (agg. 2026-12-07)
+- /blog/ratei-pensione-non-riscossi-eredi-domanda-inps — Ratei di pensione non riscossi: come li chiedono gli eredi all'INPS, a chi spettano e quali documenti servono (agg. 2026-12-15)
 - /blog/requisiti-pensione-2027-vecchiaia-anticipata — Requisiti pensione 2027: vecchiaia a 67 anni e 1 mese, anticipata e precoci (agg. 2026-11-26)
 - /blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce — Rivalutazione pensioni 2027: aumento del 3,2% da gennaio e nuove fasce in manovra (agg. 2026-11-26)
 
