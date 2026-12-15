@@ -39,7 +39,8 @@ const GA_ID = "G-R9QW21KB4Y";
 <div id="pf-cookie" class="pf-cookie" role="dialog" aria-live="polite" aria-label="Consenso ai cookie statistici" hidden>
   <p>
     <strong>Ci aiuti a migliorare il sito?</strong> Con il tuo ok usiamo cookie statistici (Google Analytics e Microsoft Clarity)
-    per capire quali pagine sono poco chiare. Niente pubblicità, e puoi cambiare idea quando vuoi. <a href="/cookie">Cookie policy</a>
+    per capire quali pagine sono poco chiare e, se poi ci contatti, colleghiamo le pagine che hai visto alla tua richiesta
+    nel nostro gestionale clienti (GoHighLevel). Niente pubblicità, e puoi cambiare idea quando vuoi. <a href="/cookie">Cookie policy</a>
   </p>
   <div class="pf-cookie-btn">
     <button type="button" data-consenso="no">Rifiuta</button>
@@ -102,18 +103,49 @@ const GA_ID = "G-R9QW21KB4Y";
         try { window.clarity("event", "uso_calcolatore"); window.clarity("upgrade", "uso_calcolatore"); } catch (err) {}
       }, true);
     }
+    // Tracciamento esterno di GHL (link.arcanis.it, richiesta di Antonio del 15/12/2026): collega le pagine visitate
+    // alla scheda del contatto quando la persona poi si fa riconoscere (prenota, scrive a Ginevra). Parte SOLO dopo
+    // "Accetta" dato con il banner nuovo (pf-consenso-v = 2: il vecchio consenso copriva solo Analytics e Clarity).
+    // Lo script di GHL invia anche il contenuto dei moduli inviati: per questo NON si carica nelle pagine con moduli
+    // o strumenti (calcolatori, stima pensione, invalidità, area riservata...), solo dove c'è al massimo la ricerca.
+    var GHL_TRACCIAMENTO = "tk_34b00cdbd5df4637828aaf6ee1532143";
+    var VERSIONE_CONSENSO = "2";
+    var versione = null;
+    try { versione = localStorage.getItem("pf-consenso-v"); } catch (e) {}
+    function avviaGhl() {
+      if (window.__pfGhl || window.__pfUfficio) return;
+      if (/^\/(riservata|mandato|certificazioni|stima-pensione)/.test(location.pathname)) return;
+      if (document.querySelector('.ps-tool, form:not([role="search"])')) return;
+      // Isole ammesse: menu del telefono (solo ricerca) e scadenze NASpI (date, nessun modulo). Le altre sono calcolatori.
+      var isole = document.querySelectorAll("astro-island");
+      for (var i = 0; i < isole.length; i++) {
+        if (!/MobileMenu|ScadenzeNaspi/.test(isole[i].getAttribute("component-url") || "")) return;
+      }
+      window.__pfGhl = true;
+      var s = document.createElement("script");
+      s.src = "https://link.arcanis.it/js/external-tracking.js";
+      s.setAttribute("data-tracking-id", GHL_TRACCIAMENTO);
+      // Collega anche gli invii dei moduli GHL dentro i riquadri (iframe) di /naspi, /info, /successioni,
+      // /dimissioni-online: quei dati vanno già a GHL, qui si aggiunge solo la pagina di provenienza.
+      s.setAttribute("data-iframe-tracking", "true");
+      s.async = true;
+      document.body.appendChild(s);
+    }
     function mostra() { box.hidden = false; }
     function salva(v) {
-      try { localStorage.setItem("pf-consenso", v); } catch (e) {}
+      try { localStorage.setItem("pf-consenso", v); localStorage.setItem("pf-consenso-v", VERSIONE_CONSENSO); } catch (e) {}
+      versione = VERSIONE_CONSENSO;
       window.gtag("consent", "update", { analytics_storage: v === "si" ? "granted" : "denied" });
-      if (v === "si") avviaClarity();
+      if (v === "si") { avviaClarity(); avviaGhl(); }
       else if (window.clarity) {
         try { window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" }); window.clarity("consent", false); } catch (e) {}
       }
       box.hidden = true;
     }
     if (scelta === "si") avviaClarity();
-    if (scelta !== "si" && scelta !== "no") mostra();
+    if (scelta === "si" && versione === VERSIONE_CONSENSO) avviaGhl();
+    // Banner di nuovo a chi aveva accettato prima del 15/12/2026: il consenso nuovo comprende anche GHL
+    if ((scelta !== "si" && scelta !== "no") || (scelta === "si" && versione !== VERSIONE_CONSENSO)) mostra();
     box.addEventListener("click", function (e) {
       var b = e.target.closest("[data-consenso]");
       if (b) salva(b.getAttribute("data-consenso"));
