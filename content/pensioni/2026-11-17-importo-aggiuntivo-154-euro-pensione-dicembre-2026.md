@@ -3,12 +3,13 @@ title: "Bonus 154,94 euro sulla pensione di dicembre 2026: a chi spetta e limiti
 seo_title: "Bonus 154,94 € a chi spetta: pensione di dicembre 2026"
 slug: "importo-aggiuntivo-154-euro-pensione-dicembre-2026"
 date: 2026-11-17
-last_updated: 2026-11-28
+last_updated: 2026-12-15
 category: "pensioni"
 tags: ["pensione", "pensionati", "inps", "tredicesima"]
-meta_description: "Bonus 154,94 € a chi spetta: con la pensione del 1° dicembre 2026, a chi ha pensione fino a 8.108,99 € e reddito sotto 11.931,08 €. Patronato a Roma."
+meta_description: "Bonus 154,94 € a chi spetta: pagato con la pensione del 1° dicembre 2026 a chi ha pensione fino a 8.108,99 € e reddito sotto 11.931,08 €. Patronato a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
+  - "INPS, notizia del 30 novembre 2026 'Pensioni: a dicembre quattordicesima e importo aggiuntivo' (importo aggiuntivo pagato in via provvisoria con la rata di dicembre, in base all'importo della pensione e ai redditi disponibili; avvisi via email, app IO e MyINPS) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.pensioni-a-dicembre-quattordicesima-e-importo-aggiuntivo.html"
   - "INPS, Messaggio n. 3923 del 27 novembre 2026 (pensione di dicembre 2026: quattordicesima a chi ha maturato il diritto nella seconda parte dell'anno e importo aggiuntivo di 154,94 euro; limiti di reddito 2026 calcolati con la perequazione definitiva dell'1,40%) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3923-del-27-11-2026_16430.html"
   - "Legge 23 dicembre 2000, n. 388, art. 70, commi 7-10"
   - "INPS, Circolare n. 153 del 19 dicembre 2025 (rinnovo pensioni 2026, calendario pagamenti) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16484_Circolare-numero-153-del-19-12-2025.pdf"
@@ -23,18 +24,22 @@ image_alt: "Importo aggiuntivo di 154,94 euro sulla pensione di dicembre 2026"
 
 # Bonus 154,94 euro sulla pensione di dicembre 2026: a chi spetta
 
-**Ultimo aggiornamento: 28 novembre 2026** (aggiunte le istruzioni del messaggio INPS n. 3923 del 27 novembre 2026)
+**Ultimo aggiornamento: 15 dicembre 2026** (aggiunta la notizia INPS del 30 novembre 2026; il bonus è stato pagato con la rata del 1° dicembre)
 
-Molti lo chiamano "bonus di Natale" dei pensionati. Il nome ufficiale è **importo aggiuntivo**: sono **154,94 euro** in più che l'INPS paga con la **pensione di dicembre** a chi ha una pensione bassa e redditi bassi. Ecco a chi spetta nel 2026, con i limiti di reddito indicati dall'INPS.
+**Il bonus di 154,94 euro a chi spetta?** Ai pensionati con **pensione fino a 8.108,99 euro** l'anno e **reddito fino a 11.931,08 euro** (23.862,15 in coppia): l'INPS l'ha pagato con la pensione del **1° dicembre 2026** (messaggio INPS 3923/2026).
+
+Molti lo chiamano "bonus di Natale" dei pensionati. Il nome ufficiale è **importo aggiuntivo**. Ecco a chi spetta nel 2026, con i limiti di reddito indicati dall'INPS, e cosa fare se non lo trovi sul cedolino. Se abiti a **Roma**, lo controlliamo insieme.
 
 ## In breve
 
-- **A chi spetta:** ai pensionati con **pensione bassa** (fino a **8.108,99 euro** l'anno) e **reddito basso** (fino a **11.931,08 euro**, o 23.862,15 euro in coppia). Non a tutti.
-- **Quando arriva:** con la pensione di dicembre, pagata **martedì 1° dicembre 2026** (Circolare INPS 153/2025).
-- **Quanto:** **154,94 euro**, una volta l'anno. Se la pensione è appena sopra il minimo, spetta una cifra più bassa.
-- **Limiti di reddito 2026:** **11.931,08 euro** se si è soli; se si è sposati (o uniti civilmente) **11.931,08 euro** di reddito personale e **23.862,15 euro** sommando i redditi della coppia. Valori confermati dal **messaggio INPS n. 3923 del 27 novembre 2026**.
-- **Novità del 27/11/2026:** con il messaggio n. 3923 l'INPS ha confermato che il bonus è stato calcolato e viene pagato **d'ufficio con la rata di dicembre**, **in via provvisoria**: poi controlla i redditi.
-- **Come si chiede:** di solito non serve domanda, l'INPS lo paga d'ufficio a chi risulta averne diritto. Se pensi che ti spetti e non lo trovi sul cedolino, si può chiedere la verifica.
+| | |
+|---|---|
+| **A chi spetta** | pensionati con **pensione fino a 8.108,99 euro** l'anno e **reddito fino a 11.931,08 euro** (23.862,15 euro in coppia). Non a tutti |
+| **Quando è arrivato** | con la pensione di dicembre, pagata **martedì 1° dicembre 2026** (circolare INPS 153/2025) |
+| **Quanto** | **154,94 euro**, una volta l'anno; meno se la pensione è appena sopra il minimo |
+| **Come è pagato** | **d'ufficio** e **in via provvisoria**: poi l'INPS controlla i redditi (messaggio 3923/2026 e notizia INPS del 30/11/2026) |
+| **Dove lo vedi** | nel **cedolino di dicembre**, come voce separata "Importo aggiuntivo (Legge 23 dicembre 2000, n. 388)" |
+| **Se non è arrivato** | se pensi che ti spetti, il patronato può chiedere la verifica e la **ricostituzione** della pensione |
 
 > [Prenota un controllo della pensione](/prenota): verifichiamo se ti spettano il bonus di dicembre, la quattordicesima e le maggiorazioni.
 
@@ -94,7 +99,7 @@ Per il dettaglio della tua situazione (ad esempio se hai più pensioni o una pen
 
 ## Quando arriva il bonus 154 euro a dicembre e dove lo vedo?
 
-Il bonus arriva con la rata di **dicembre 2026**, pagata **martedì 1° dicembre 2026**, sia in banca sia in Posta. Lo trovi nel **cedolino della pensione** di dicembre, sul sito INPS, con SPID, CIE o CNS.
+**Il bonus è arrivato con la pensione di dicembre 2026, pagata martedì 1° dicembre, e lo vedi come voce separata nel cedolino.** È stato pagato sia in banca sia in Posta. Lo trovi nel **cedolino della pensione** di dicembre, sul sito INPS, con SPID, CIE o CNS.
 
 Sul cedolino è una **voce separata** con la dicitura "**Importo aggiuntivo (Legge 23 dicembre 2000, n. 388) – CREDITO ANNO 2026**" (messaggio INPS 3923/2026).
 
@@ -105,7 +110,7 @@ Cosa dice il **messaggio INPS n. 3923 del 27 novembre 2026**:
 - per gli **ex dipendenti pubblici** (pensioni dei sistemi "SIN" e "GPP") e per gli ex iscritti INPGI lo pagano le **sedi INPS**, dopo aver controllato i requisiti;
 - l'INPS manda un avviso per **email, app IO e area riservata MyINPS** a chi ha lasciato contatti validi.
 
-La notizia INPS con tutte le voci del cedolino di dicembre non è ancora uscita: aggiorneremo l'articolo quando esce. Tutte le date sono nel [calendario dei pagamenti INPS](/pagamenti-inps). Per leggere le altre voci del cedolino (tredicesima, trattenute, 730) c'è la nostra [guida al cedolino di dicembre 2026](/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo).
+Il **30 novembre 2026** l'INPS ha ripreso queste regole nella notizia "Pensioni: a dicembre quattordicesima e importo aggiuntivo": le somme sono pagate agli aventi diritto con la rata di dicembre e indicate sul cedolino. Tutte le date sono nel [calendario dei pagamenti INPS](/pagamenti-inps). Per leggere le altre voci del cedolino (tredicesima, trattenute, 730) c'è la nostra [guida al cedolino di dicembre 2026](/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo).
 
 ## Non l'ho ricevuto ma credo che mi spetti: cosa faccio?
 
@@ -123,7 +128,10 @@ Al Patronato ENASC del nostro Centro la verifica la facciamo noi: porta il cedol
 Ai pensionati con pensione annua fino a 8.108,99 euro e reddito personale fino a 11.931,08 euro (23.862,15 euro di coppia se sposati), valori 2026. Non spetta su assegno sociale e invalidità civile.
 
 ### Quando arriva il bonus di 154,94 euro sulla pensione?
-Con la pensione di dicembre, pagata martedì 1° dicembre 2026.
+Con la pensione di dicembre: nel 2026 è stato pagato martedì 1° dicembre, insieme alla tredicesima.
+
+### Non trovo i 154,94 euro sul cedolino di dicembre: cosa faccio?
+Controlla i redditi tuoi e del coniuge che l'INPS ha in archivio: il bonus è calcolato su quelli. Se pensi di averne diritto, il patronato può chiedere la verifica e la ricostituzione della pensione.
 
 ### Cosa vuol dire "Importo aggiuntivo (Legge 23 dicembre 2000, n. 388) - credito anno 2026" sul cedolino?
 È il bonus di 154,94 euro (o una parte, se la pensione è poco sopra il minimo) che l'INPS ti paga per il 2026. È pagato in via provvisoria: l'INPS poi controlla i redditi.

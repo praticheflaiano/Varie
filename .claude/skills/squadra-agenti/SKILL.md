@@ -59,4 +59,5 @@ Porte: una per agente (4411, 4412, 4413…), chi coordina usa 4400. Ogni agente 
 - Limite d'uso dell'organizzazione raggiunto a metà: le modifiche fatte restano; controlla i file a metà prima di integrare e dillo ad Antonio (meglio "non ho finito" che una revisione saltata).
 - Playwright: `waitUntil: 'load'` più 2 s di attesa, mai `networkidle` (GA e Pagefind non lo fanno mai arrivare).
 - Un agente che corregge un file "suo" ma condiviso con un altro gruppo rompe il lavoro dell'altro: in caso di dubbio scrive la modifica nel resoconto invece di farla.
+- Tipo `revisore-fatti` non disponibile nell'Agent tool (sessioni cloud, 15/12/2026): agente `general-purpose` che legge prima `.claude/agents/revisore-fatti.md` e lo segue in sola lettura (`vault/lessons/2026-12-controllo-mensile-strumenti.md`).
 - Il resoconto finale è l'unico output che arriva a chi coordina: chiedi sempre file toccati, fonti con URL, esito build/axe, cose da decidere.

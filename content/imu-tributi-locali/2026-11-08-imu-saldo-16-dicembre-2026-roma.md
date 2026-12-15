@@ -49,7 +49,7 @@ La **scadenza IMU di dicembre 2026** riguarda il **saldo**. Lo versano i proprie
 
 Qui sotto trovi chi paga, le aliquote di Roma Capitale, come si calcola il conguaglio e come si compila l'F24.
 
-## Quando scade il saldo IMU 2026?
+## Scadenza IMU dicembre 2026: entro quando si paga il saldo?
 
 Il saldo IMU 2026 scade **mercoledì 16 dicembre 2026**. È un giorno feriale, quindi **non c'è nessuno slittamento**: il pagamento fatto il 17 dicembre è già in ritardo. Vale per Roma e per tutti i Comuni (legge 160/2019, art. 1, comma 762).
 
