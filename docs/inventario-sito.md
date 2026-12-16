@@ -109,7 +109,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (104, status published o ready)
+## Articoli online (105, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -161,6 +161,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 ### invalidita-civile
 - /blog/adhd-invalidita-civile-indennita-frequenza-104 — ADHD e invalidità civile: indennità di frequenza, legge 104 e cosa portare (agg. 2026-11-30)
 - /blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola — Bando INPS assegni di frequenza e contributi formativi 2026: per chi è e come si chiede (agg. 2026-11-28)
+- /blog/buoni-servizio-non-autosufficienti-lazio-2027-700-euro — Buoni servizio Lazio 2027 per persone non autosufficienti: fino a 700 € al mese, domanda entro il 30 dicembre (agg. 2026-12-16)
 - /blog/ciechi-sordi-civili-2026-importi-requisiti — Ciechi civili e sordi civili 2026: chi è, cosa spetta, importi e come si chiede a Roma (agg. 2026-11-29)
 - /blog/collocamento-mirato-legge-68-come-iscriversi-roma — Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Roma e quali quote devono rispettare le aziende (agg. 2026-11-29)
 - /blog/congedo-malattie-oncologiche-24-mesi-contributi-volontari — Congedo fino a 24 mesi per tumore o invalidità al 74%: come coprire i contributi (circolare INPS 121/2026) (agg. 2026-12-14)
