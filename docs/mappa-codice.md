@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-14. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-16. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-242 file, 4 senza descrizione.
+244 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -19,6 +19,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/blog/LandingArticles.astro` — Articoli del blog collegati a una pagina servizio (per categoria).
 - `sito/src/components/blog/PortaleNaspi.astro` — Guide e strumenti su NASpI e disoccupazione.
 - `sito/src/components/blog/RelatedArticles.astro` — Sezione "Articoli correlati" (ArticleCard) in fondo ad articoli, calcolatori e guide NASpI.
+- `sito/src/components/blog/ServizioCollegato.astro` — Riquadro "servizio collegato" nelle pagine .astro (negli articoli lo inserisce sync-content.mjs).
 - `sito/src/components/blog/WhyFlaiano.astro` — Riquadro scuro "Vuoi che ce ne occupiamo noi?" in fondo ad articoli e guide: testo e pulsanti cambiano con la categoria.
 
 ## sito/src/components/contatti/
@@ -104,6 +105,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/pagamenti.ts` — Banner "Prossimi pagamenti INPS" (home e articoli) e mese principale della pagina /pagamenti-inps.
 - `sito/src/data/recensioni.ts` — Recensioni lasciate dai clienti sulla scheda Google dell'ufficio, trascritte così come sono (controllo del 10/11/2026: 5,0 su 299 recensioni).
 - `sito/src/data/ricerca-sinonimi.ts` — Parole comuni → pagine del sito.
+- `sito/src/data/servizio-collegato.mjs` — Riquadro "servizio collegato" in alto negli articoli più letti (richiesta di Antonio del 17/12/2026).
 - `sito/src/data/situazioni.ts` — Pagine "per situazione di vita" (27/11/2026): per chi non sa come si chiama la pratica ma sa cosa gli è successo.
 
 ## sito/src/fragments/

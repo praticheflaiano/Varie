@@ -37,6 +37,7 @@ Una parola nuova si aggiunge qui nello stesso commit in cui si comincia a usarla
 - **`.nz`**: contenitore obbligatorio degli strumenti React NASpI (colori in fondo a `sito/src/styles/global.css`).
 - **Pagefind**: motore della ricerca interna `/cerca`; l'indice nasce dopo la build (`pagefind --site dist`).
 - **PageAside**: colonna laterale fissa da 1200 px (indice, Prenota, Calcolatori) in articoli, calcolatori e guide NASpI; ha `data-pagefind-ignore`.
+- **provenienza delle prenotazioni (`utm_content`)**: dal 17/12/2026 lo script di `/prenota` aggiunge ai link dei calendari GHL `utm_source=praticheflaiano.it`, `utm_medium=sito`, `utm_campaign=prenota` e `utm_content=<pagina da cui si arriva a /prenota>` (o `diretto`): in GHL dice quale articolo porta l'appuntamento.
 - **pagine virtuali (`/_contatto/`, `/_lettura/`, `/_clic/`, `/_evento/`)**: conteggi senza cookie in Vercel Web Analytics, letti con `aggregate_pageviews` e filtro `startswith(requestPath, '/_…/')`; nei totali delle pagine viste vanno tolte. `/_lettura/s<0-100>-t<fascia><pagina>` (scorrimento e tempo) e `/_clic/<tipo><pagina>` sono a campione (1 pagina su 4: moltiplicare per 4), dal 7/12/2026.
 - **`pdf-btn`**: classe di `sito/public/landing.css` per i pulsanti grandi dentro i frammenti HTML.
 - **`.pl` / `.pl-main` / `.pl-head`**: classi delle pagine elenco su schermi larghi (oggi `/faq`, `/prezzi`, `/stima-pensione`), sezione "SCHERMI LARGHI" di `global.css`.
