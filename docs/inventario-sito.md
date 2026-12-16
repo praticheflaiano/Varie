@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-14. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-16. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -219,7 +219,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/ape-sociale-2026-ultima-scadenza-30-novembre — APE sociale 2026: ultima scadenza il 30 novembre per la domanda (agg. 2026-11-26)
 - /blog/assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027 — Assegno ordinario di invalidità e lavoro dipendente: quanto si riduce e quanto trattiene l'azienda (messaggio INPS 4111) (agg. 2026-12-10)
 - /blog/assegno-sociale-2026-importo-requisiti-domanda — Assegno sociale 2026: importo, requisiti, limiti di reddito anche per i coniugi e come fare domanda (agg. 2026-11-27)
-- /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma il 5 e 6 dicembre (agg. 2026-12-10)
+- /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma il 19 e 20 dicembre (agg. 2026-12-16)
 - /blog/casa-albergo-monteporzio-inps-bando-2026-domanda — Casa Albergo INPS Monteporzio: bando 2026 per pensionati ex dipendenti pubblici, domanda entro il 20 dicembre (agg. 2026-11-19)
 - /blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo — Cedolino pensione dicembre 2026: pagamento il 1° dicembre, tredicesima, 154,94 € e trattenute (agg. 2026-11-28)
 - /blog/contributi-figurativi-maternita-fuori-rapporto-lavoro-domanda — Contributi per la maternità avuta quando non lavoravi: come averli per la pensione (circolare INPS 120/2026) (agg. 2026-12-10)
