@@ -203,6 +203,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Caregiver familiare: permessi e aiuti", "/caregiver", "servizio", true],
     ["Legge sul caregiver familiare", "/blog/legge-caregiver-familiare-ddl-senato-contributo", "guida"],
   ),
+  ...gruppo(["buoni servizio", "buono servizio", "buoni servizio regione lazio", "non autosufficienti", "non autosufficienza", "familylazio", "family lazio", "700 euro badante", "bonus 700 euro", "contributo badante regione lazio", "buoni non autosufficienti"], ["Buoni servizio Lazio 2027 per non autosufficienti: fino a 700 € al mese", "/blog/buoni-servizio-non-autosufficienti-lazio-2027-700-euro", "guida"]),
   ...gruppo(
     ["cude", "contrassegno", "contrassegno disabili", "pass disabili", "tagliando disabili", "parcheggio disabili", "permesso disabili"],
     ["CUDE: il contrassegno disabili", "/cude", "servizio", true],
