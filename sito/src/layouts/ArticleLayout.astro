@@ -14,6 +14,7 @@ import RelatedArticles from "~/components/blog/RelatedArticles.astro";
 import WhyFlaiano from "~/components/blog/WhyFlaiano.astro";
 import AvvisamiWhatsApp from "~/components/blog/AvvisamiWhatsApp.astro";
 import PortaleNaspi from "~/components/blog/PortaleNaspi.astro";
+import { haCanale } from "~/data/servizio-collegato.mjs";
 import BannerPagamenti from "~/components/ui/BannerPagamenti.astro";
 import { PAG_CATEGORIE } from "~/data/pagamenti";
 import ShareBar from "~/components/ui/ShareBar.astro";
@@ -181,7 +182,8 @@ const showToc = tocItems.length >= 4;
 
     <div class="mt-10">
       {article.data.category === "naspi-disoccupazione" && <PortaleNaspi heading="Calcolatori e guide su NASpI e disoccupazione" />}
-      <AvvisamiWhatsApp />
+      {/* il canale WhatsApp è già nel riquadro in alto (servizio-collegato.mjs): non si ripete */}
+      {!haCanale(article.data.slug) && <AvvisamiWhatsApp />}
     </div>
 
     <div class="mt-10">
