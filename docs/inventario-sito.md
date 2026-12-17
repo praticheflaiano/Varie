@@ -163,7 +163,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola — Bando INPS assegni di frequenza e contributi formativi 2026: per chi è e come si chiede (agg. 2026-11-28)
 - /blog/buoni-servizio-non-autosufficienti-lazio-2027-700-euro — Buoni servizio Lazio 2027 per persone non autosufficienti: fino a 700 € al mese, domanda entro il 30 dicembre (agg. 2026-12-16)
 - /blog/ciechi-sordi-civili-2026-importi-requisiti — Ciechi civili e sordi civili 2026: chi è, cosa spetta, importi e come si chiede a Roma (agg. 2026-11-29)
-- /blog/collocamento-mirato-legge-68-come-iscriversi-roma — Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Roma e quali quote devono rispettare le aziende (agg. 2026-11-29)
+- /blog/collocamento-mirato-legge-68-come-iscriversi-roma — Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Roma e quali quote devono rispettare le aziende (agg. 2026-12-17)
 - /blog/congedo-malattie-oncologiche-24-mesi-contributi-volontari — Congedo fino a 24 mesi per tumore o invalidità al 74%: come coprire i contributi (circolare INPS 121/2026) (agg. 2026-12-14)
 - /blog/contrassegno-disabili-cude-novita-10-anni-riforma — Contrassegno disabili CUDE: 10 anni, gratis e ZTL. Cosa cambia davvero (e cosa non è ancora legge) (agg. 2026-11-26)
 - /blog/ernia-del-disco-schiena-percentuale-invalidita — Percentuale di invalidità per ernia del disco e mal di schiena: tabella, punti e cosa spetta (agg. 2026-11-30)
