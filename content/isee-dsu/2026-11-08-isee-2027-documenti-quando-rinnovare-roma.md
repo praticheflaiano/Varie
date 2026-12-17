@@ -3,7 +3,7 @@ title: "ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servo
 slug: "isee-2027-documenti-quando-rinnovare-roma"
 seo_title: "ISEE 2027: a che anno si riferisce, quando farlo e documenti"
 date: 2026-11-08
-last_updated: 2026-12-07
+last_updated: 2026-12-15
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "assegno-unico", "guida"]
 meta_description: "ISEE 2027 si riferisce al 2025: redditi 2025 e patrimonio al 31/12/2025. Si fa dal 1° gennaio 2027, entro febbraio per l'Assegno Unico. Gratis a Roma."
@@ -28,7 +28,7 @@ image_alt: "ISEE 2027 a Roma: documenti e scadenze"
 
 # ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma
 
-**Ultimo aggiornamento: 7 dicembre 2026**
+**Ultimo aggiornamento: 15 dicembre 2026**
 
 L'**ISEE 2026 scade il 31 dicembre 2026**: dal 1° gennaio 2027 serve una nuova DSU (Dichiarazione Sostitutiva Unica, il modulo da cui l'INPS calcola l'ISEE) per Assegno Unico, bonus nido, Assegno di inclusione e sconti sulle tariffe. Qui trovi a che anno si riferisce, quando farlo e i documenti per le famiglie di **Roma**.
 
@@ -98,7 +98,7 @@ Non c'è una scadenza unica: l'ISEE 2027 si può fare **in qualsiasi momento del
 
 - **Assegno Unico:** gennaio e febbraio si pagano con i dati precedenti; da **marzo 2027**, senza ISEE valido, l'importo scende al minimo. Conviene presentarlo **entro fine febbraio**;
 - **Assegno di inclusione:** chiede un ISEE valido per tutta la durata, quindi va rinnovato **a inizio gennaio** ([guida ADI 2027](/blog/assegno-di-inclusione-2027-isee-rinnovo));
-- **bonus nido:** l'INPS guarda l'ISEE valido l'ultimo giorno del mese prima di quello rimborsato, quindi conviene rinnovarlo **a gennaio**.
+- **bonus nido:** l'INPS guarda l'ISEE valido l'ultimo giorno del mese prima di quello rimborsato, quindi conviene rinnovarlo **a gennaio** ([guida al bonus nido](/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps)).
 
 ## Quando non conviene fare l'ISEE?
 
@@ -113,11 +113,11 @@ Prima di rinunciare, però, controlla **tutti** gli aiuti che chiedi: universit�
 
 ## Cosa cambia nell'ISEE 2027?
 
-Al 7 dicembre 2026 **non ci sono nuove regole ufficiali** per l'ISEE 2027: restano quelle in vigore nel 2026, compreso il calcolo più favorevole per le famiglie con figli e la franchigia più alta per la casa a **Roma**.
+Al 15 dicembre 2026 **non ci sono nuove regole ufficiali** per l'ISEE 2027: restano quelle in vigore nel 2026, compreso il calcolo più favorevole per le famiglie con figli e la franchigia più alta per la casa a **Roma**.
 
 La **Legge di bilancio 2026** (legge 199/2025, art. 1, commi 208-209) ha introdotto un nuovo valore dell'ISEE, ma **solo per alcune prestazioni dell'INPS**: Assegno di inclusione (ADI), Supporto per la formazione e il lavoro (SFL), Assegno unico e universale, bonus asilo nido e supporto domiciliare, bonus nuovi nati (messaggio INPS n. 102/2026). Il nuovo modello di DSU è stato approvato con il decreto n. 3 del 2 marzo 2026.
 
-Le fonti ufficiali che abbiamo consultato non indicano una scadenza di queste regole. Il disegno di **legge di bilancio 2027** (A.C. 3174-bis) è ancora in esame nella commissione Bilancio della Camera (dossier della Camera del 2 dicembre 2026): se cambierà qualcosa sull'ISEE aggiorneremo questa guida. Anche un eventuale **nuovo modello di DSU** per il 2027 non è stato pubblicato: oggi si usa quello approvato con il decreto n. 3 del 2 marzo 2026.
+Le fonti ufficiali che abbiamo consultato non indicano una scadenza di queste regole. La **legge di bilancio 2027** (A.C. 3174-bis) al 15 dicembre 2026 **non è ancora approvata**: è all'esame della Camera (dossier della Camera del 2 dicembre 2026). Se cambierà qualcosa sull'ISEE aggiorneremo questa guida. Anche un eventuale **nuovo modello di DSU** per il 2027 non è stato pubblicato: oggi si usa quello approvato con il decreto n. 3 del 2 marzo 2026.
 
 ### Prima casa: per chi vive a Roma la franchigia è più alta
 
@@ -198,4 +198,6 @@ La prima presentazione dell'anno al CAF è gratuita. Da noi l'ISEE è gratis: ve
 - [Assegno unico 2027: rinnovo dell'ISEE e scadenze](/blog/assegno-unico-2027-rinnovo-isee-scadenze)
 - [ISEE corrente: quando conviene a Roma](/blog/isee-corrente-quando-conviene-roma)
 - [Giacenza media ISEE 2027: come si calcola e dove trovarla](/blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla)
+- [Assegno unico gennaio 2027: quando arriva e quanto prendi](/blog/assegno-unico-gennaio-2027-pagamento-importo-isee)
+- [Bonus nido 2026: domanda entro il 31 dicembre](/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps)
 - [ISEE gratis al CAF di Vigne Nuove](/isee)

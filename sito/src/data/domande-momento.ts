@@ -45,7 +45,7 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
     domanda: "Somma aggiuntiva NASpI 2026: quando arriva?",
     risposta:
-      "L'INPS la paga in automatico **dopo il 9 dicembre 2026** (termine per chi vuole rinunciare), con gli arretrati dal 1° gennaio: il 7,1%, 5,3% o 4,8% di quanto hai ricevuto.",
+      "L'INPS la paga in automatico **dopo il 9 dicembre 2026**, con gli arretrati dal 1° gennaio; al 15 dicembre non ha indicato il giorno: lo vedi su MyINPS, in \"Stato di un pagamento\".",
     href: "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026",
   },
   {

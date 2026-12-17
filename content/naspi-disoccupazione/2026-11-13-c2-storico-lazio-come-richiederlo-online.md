@@ -103,7 +103,7 @@ Per avere il quadro completo conviene affiancare l'**estratto conto contributivo
 
 Siamo **Patronato ENASC** e **CAF UNSIC** a **Roma Nord**, nel Centro Acquisti Flaiano di **Vigne Nuove** (Municipio III), vicino a Tufello e Conca d'Oro.
 
-Ti aiutiamo a fare la richiesta sul Portale Lazio Lavoro e a scaricare l'**estratto contributivo INPS**. Se hai perso il lavoro seguiamo la [domanda di NASpI](/naspi) e la DID, e controlliamo le [dimissioni online](/dimissioni-online).
+Ti aiutiamo a fare la richiesta sul Portale Lazio Lavoro e a scaricare l'**estratto contributivo INPS**. Se hai perso il lavoro seguiamo la [domanda di NASpI](/naspi) e la [DID online](/naspi/did), e controlliamo le [dimissioni online](/dimissioni-online).
 
 > [calcolo NASpI 2026](/calcolo-naspi): se hai perso il lavoro, stima quanto prendi al mese e per quanti mesi.
 
@@ -135,6 +135,12 @@ Possono mancare il lavoro domestico, le attività fuori regione e i movimenti pi
 
 ### Cosa porto al Centro per l'impiego?
 Documento d'identità e codice fiscale.
+
+### Quanto tempo ci vuole per avere il C2 storico online?
+La Regione Lazio non indica tempi fissi: il Centro per l'impiego prende in carico la richiesta e, quando il C2 è pronto, ti avvisa con email o SMS. Se ti serve per una scadenza, chiedilo per tempo.
+
+### Il C2 storico e il Percorso lavoratore sono la stessa cosa?
+No. Il C2 storico attesta lo stato di disoccupazione; il **Percorso lavoratore** è l'elenco dei rapporti di lavoro in un periodo, che a volte chiedono le aziende. Chiedi sempre quale dei due ti serve.
 
 ## Articoli correlati
 

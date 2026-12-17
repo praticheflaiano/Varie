@@ -6,7 +6,7 @@ date: 2026-11-25
 last_updated: 2026-12-16
 category: "pensioni"
 tags: ["carta-identita", "cie", "roma-capitale", "municipio-iii", "pensionati", "scadenze", "roma"]
-meta_description: "Carta d'identità cartacea a Roma: per pensione, INPS, banca e Poste vale solo fino al 31 gennaio 2027. Open day CIE e appuntamento al Municipio III."
+meta_description: "Carta d'identità cartacea a Roma: per pensione, INPS, banca e Poste vale fino al 31 gennaio 2027. Come avere la CIE: Agenda CIE o email al Municipio III."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Roma Capitale, notizia del 15 dicembre 2026 \"CIE, open day 19 e 20 dicembre\" - https://www.comune.roma.it/web/it/notizia/cie-open-day-19-20-dicembre-2026.page"
@@ -85,9 +85,9 @@ Gli open day precedenti di dicembre:
 
 Se ti serve la CIE in tempi brevi e abiti nel Municipio III, oltre all'open day puoi chiedere un **appuntamento prioritario** scrivendo al Municipio (vedi sotto). Aggiorneremo questa pagina con le prossime date.
 
-## Come si prenota la CIE per l'open day?
+## Come si prenota la CIE a Roma?
 
-Anche all'open day **serve l'appuntamento**. Si prenota sull'**Agenda CIE del Ministero dell'Interno** (prenotazionicie.interno.gov.it), dal giorno e dall'ora indicati nella notizia di Roma Capitale per ogni open day, fino a esaurimento dei posti. Il giorno dell'appuntamento porta:
+**Si prenota sull'Agenda CIE del Ministero dell'Interno oppure, con la carta cartacea, scrivendo al proprio Municipio per un appuntamento prioritario.** Anche agli open day **serve l'appuntamento**. Si prenota sull'**Agenda CIE del Ministero dell'Interno** (prenotazionicie.interno.gov.it), dal giorno e dall'ora indicati nella notizia di Roma Capitale per ogni open day, fino a esaurimento dei posti. Il giorno dell'appuntamento porta:
 
 - la **prenotazione**;
 - una **fototessera**;

@@ -1,12 +1,12 @@
 ---
-title: "APE sociale 2026: ultima scadenza il 30 novembre per la domanda"
-seo_title: "APE sociale 2026: domanda entro il 30 novembre"
+title: "APE sociale 2026: domande chiuse il 30 novembre. E nel 2027?"
+seo_title: "APE sociale 2026 chiusa il 30 novembre: e nel 2027?"
 slug: "ape-sociale-2026-ultima-scadenza-30-novembre"
 date: 2026-11-10
-last_updated: 2026-11-26
+last_updated: 2026-12-15
 category: "pensioni"
 tags: ["pensione", "scadenza", "inps", "invalidita", "legge-104", "disoccupati"]
-meta_description: "APE sociale 2026: a 63 anni e 5 mesi per disoccupati, caregiver, invalidi dal 74% e lavori gravosi. Ultima domanda di verifica entro il 30 novembre, a Roma."
+meta_description: "APE sociale: domande di verifica 2026 chiuse dal 30 novembre. Per il 2027 serve la legge di bilancio, non ancora approvata. Requisiti e aiuto a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Legge 30 dicembre 2025, n. 199 (legge di bilancio 2026), art. 1, commi 162-163"
@@ -16,6 +16,7 @@ sources:
   - "INPS, Messaggio n. 3694 del 12 novembre 2026 - Chiarimenti in materia di accesso all'APE sociale (contributivi puri e lavoratori domestici con rapporto cessato per decesso del datore)"
   - "INPS, Circolare n. 153 del 19 dicembre 2025, par. 12 (APE sociale: importo fisso, pagamento con disposizione separata) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16484_Circolare-numero-153-del-19-12-2025.pdf"
   - "INPS, scheda APE sociale - verifica requisiti - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.ape-sociale---anticipo-pensionistico---verifica-requisiti.html"
+  - "Disegno di legge di bilancio 2027, A.C. 3174-bis, in esame alla Camera dei deputati al 15 dicembre 2026 (non ancora approvato) - https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.3174-bis.19PDL0221760.pdf"
 status: published
 type: scadenza
 deadline: 2026-11-30
@@ -23,26 +24,29 @@ image: "/og/ape-sociale-2026-ultima-scadenza-30-novembre.jpg"
 image_alt: "APE sociale 2026: ultima scadenza il 30 novembre"
 ---
 
-# APE sociale 2026: ultima scadenza il 30 novembre per la domanda
+# APE sociale 2026: domande chiuse il 30 novembre. E nel 2027?
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 15 dicembre 2026** (scadenza del 30 novembre passata; situazione della legge di bilancio 2027)
 
-L'**APE sociale** è un assegno che l'INPS paga a chi ha almeno **63 anni e 5 mesi** e si trova in una situazione difficile, fino a quando arriva la pensione di vecchiaia. Non è una pensione vera e propria: è un **ponte** pagato dallo Stato.
+**Si può ancora chiedere l'APE sociale?** Per il 2026 **no**: l'ultima domanda di verifica si poteva presentare **entro il 30 novembre 2026** (messaggio INPS 128/2026). Per il 2027 serve una **nuova proroga**, in discussione nella legge di bilancio 2027.
 
-Per il 2026 la domanda di **verifica dei requisiti** si può presentare **non oltre il 30 novembre 2026**. È l'ultima data utile dell'anno.
+L'**APE sociale** è un assegno che l'INPS paga a chi ha almeno **63 anni e 5 mesi** (requisito 2026) e si trova in una situazione difficile, fino a quando arriva la pensione di vecchiaia. Non è una pensione vera e propria: è un **ponte** pagato dallo Stato. Qui trovi le regole del 2026 e cosa sappiamo del 2027, con il nostro patronato a **Roma**.
 
 ## In breve
 
 | | |
 |---|---|
-| **Età** | almeno **63 anni e 5 mesi** |
-| **Contributi** | **30 anni** (36 per i lavori gravosi, 32 per alcune categorie) |
+| **Domande 2026** | **chiuse**: l'ultima domanda di verifica scadeva il **30 novembre 2026** |
+| **Nel 2027** | serve una nuova proroga: la legge di bilancio 2027 al **15 dicembre 2026** è **ancora in discussione** in Parlamento |
+| **Età (regole 2026)** | almeno **63 anni e 5 mesi** |
+| **Contributi (regole 2026)** | **30 anni** (36 per i lavori gravosi, 32 per alcune categorie) |
 | **Per chi** | disoccupati, caregiver, invalidi dal 74%, lavori gravosi |
 | **Importo** | la pensione maturata, fino a **1.500 € lordi al mese** |
-| **Scadenza** | domanda di verifica **entro il 30 novembre 2026** |
 | **Domanda** | all'INPS: online, Contact Center o **patronato** |
 
-## A chi spetta
+> [Prenota un controllo dei contributi](/prenota): ti diciamo se hai i requisiti e quale strada per la pensione conviene.
+
+## A chi spetta (regole 2026)
 
 Oltre all'età servono i contributi e una di queste **quattro condizioni**.
 
@@ -103,12 +107,10 @@ L'APE sociale non è compatibile nemmeno con la disoccupazione (NASpI).
 
 ## Le domande sono due
 
-1. **Domanda di verifica delle condizioni**: l'INPS controlla che tu abbia i requisiti. Va presentata **non oltre il 30 novembre 2026**.
+1. **Domanda di verifica delle condizioni**: l'INPS controlla che tu abbia i requisiti. Per il 2026 si poteva presentare **non oltre il 30 novembre 2026**: il termine è passato.
 2. **Domanda di APE sociale**: è quella che fa partire il pagamento.
 
-Se hai **già tutti i requisiti**, l'INPS dice di presentare le **due domande insieme**: così non perdi mensilità.
-
-Puoi fare domanda anche se i requisiti li hai maturati **negli anni scorsi** e non l'avevi ancora presentata. L'assegno è pagato **entro i limiti dei fondi stanziati**.
+Chi aveva **già tutti i requisiti** poteva presentare le **due domande insieme**, come indica l'INPS. Se hai presentato la domanda di verifica entro il 30 novembre, aspetti la risposta dell'INPS: l'assegno è pagato **entro i limiti dei fondi stanziati**.
 
 ### Come si presenta
 
@@ -116,11 +118,13 @@ Puoi fare domanda anche se i requisiti li hai maturati **negli anni scorsi** e n
 - con il **Contact Center INPS**: 803 164 da fisso, 06 164 164 da cellulare;
 - tramite un **patronato**, come il nostro.
 
-## E nel 2027?
+## Ci sarà l'APE sociale nel 2027?
 
-La legge di bilancio 2026 ha prorogato l'APE sociale **fino al 31 dicembre 2026**, per chi matura i requisiti entro quella data. Per il 2027 serve una nuova proroga: aggiorneremo questa guida quando ci sarà una norma approvata.
+**Dipende dalla legge di bilancio 2027: al 15 dicembre 2026 è ancora in discussione alla Camera e non è approvata.** Finché non è legge, requisiti e scadenze del 2027 non sono certi.
 
-Se sei vicino ai requisiti, **non aspettare**: la scadenza certa è il 30 novembre 2026.
+La legge di bilancio 2026 (legge 199/2025) ha prorogato l'APE sociale **fino al 31 dicembre 2026**, per chi matura i requisiti entro quella data. Per il 2027 serve una nuova norma: se ne discute nel disegno di legge di bilancio 2027 (A.C. 3174-bis), che deve essere approvato da Camera e Senato e pubblicato in Gazzetta Ufficiale. Poi l'INPS dovrà dare le istruzioni e le nuove date per le domande.
+
+Se sei vicino ai requisiti, intanto **controlla i contributi**: quando arriveranno le regole 2027 sarai pronto a fare domanda.
 
 ## Documenti da portare
 
@@ -138,7 +142,7 @@ Siamo **Patronato ENASC** a **Roma Nord**, nel Centro Acquisti Flaiano di **Vign
 
 Prima di presentare la domanda **controlliamo i tuoi contributi**: capita che manchino periodi o che convenga un'altra strada per la pensione. Poi inviamo le due domande all'INPS e seguiamo la risposta.
 
-## Mancano pochi giorni: facciamo il controllo insieme
+## Vuoi capire se potrai chiederla nel 2027? Facciamo il controllo insieme
 
 - **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Pensioni:** [come lavoriamo](/pensioni)
@@ -148,34 +152,37 @@ Vuoi sapere quando puoi andare in pensione e con quale importo? C'è la nostra [
 
 ## Domande frequenti
 
-**Entro quando devo fare domanda?**
-La domanda di verifica dei requisiti va presentata non oltre il 30 novembre 2026.
+### Si può ancora fare domanda di APE sociale nel 2026?
+No. L'ultima domanda di verifica dei requisiti per il 2026 si poteva presentare entro il 30 novembre 2026.
 
-**A che età si prende l'APE sociale?**
-Ad almeno 63 anni e 5 mesi.
+### L'APE sociale è stata prorogata per il 2027?
+Non ancora. La proroga è in discussione nella legge di bilancio 2027, che al 15 dicembre 2026 non è approvata. Requisiti e date del 2027 saranno certi solo dopo la legge e le istruzioni INPS.
 
-**Quanti contributi servono?**
-30 anni per disoccupati, caregiver e invalidi dal 74%; 36 anni per i lavori gravosi (32 per alcuni operai edili e ceramisti). Per le donne c'è una riduzione di 12 mesi per figlio, fino a due anni.
+### A che età si prende l'APE sociale?
+Con le regole 2026, ad almeno 63 anni e 5 mesi.
 
-**Quanto si prende?**
+### Quanti contributi servono?
+Con le regole 2026, 30 anni per disoccupati, caregiver e invalidi dal 74%; 36 anni per i lavori gravosi (32 per alcuni operai edili e ceramisti). Per le donne c'è una riduzione di 12 mesi per figlio, fino a due anni.
+
+### Quanto si prende?
 La pensione maturata al momento della domanda, fino a 1.500 euro lordi al mese, per 12 mensilità.
 
-**Assisto mia madre con la 104: posso averla?**
-Sì, se vive con te, ha l'handicap grave e la assisti da almeno sei mesi, e se hai 63 anni e 5 mesi e 30 anni di contributi.
+### Assisto mia madre con la 104: posso averla?
+Con le regole 2026 sì, se vive con te, ha l'handicap grave e la assisti da almeno sei mesi, e se hai 63 anni e 5 mesi e 30 anni di contributi.
 
-**Posso lavorare mentre prendo l'APE sociale?**
+### Posso lavorare mentre prendo l'APE sociale?
 Solo con lavoro autonomo occasionale fino a 5.000 euro lordi l'anno.
 
-**Sono una badante e la persona che assistevo è morta: conto come disoccupata?**
+### Sono una badante e la persona che assistevo è morta: conto come disoccupata?
 Sì. Con il messaggio n. 3694 del 12 novembre 2026 l'INPS considera la fine del lavoro domestico per morte del datore come licenziamento per giustificato motivo oggettivo. Servono comunque gli altri requisiti.
 
-**Il mio primo contributo è dopo il 1995: posso averla?**
+### Il mio primo contributo è dopo il 1995: posso averla?
 No, con le leggi attuali i contributivi puri (primo contributo, compresi riscatti e figurativi, dopo il 31 dicembre 1995) sono esclusi dall'APE sociale (messaggio INPS n. 3694 del 12 novembre 2026).
 
-**Quando viene pagata l'APE sociale?**
+### Quando viene pagata l'APE sociale?
 Ogni mese, per 12 mensilità (senza tredicesima). L'INPS la paga con un pagamento separato da eventuali altre prestazioni (circolare INPS 153/2025, par. 12) e non pubblica un giorno fisso solo per l'APE sociale: la data la vedi nel servizio INPS "Stato di un pagamento" o nel Fascicolo previdenziale. Se non la trovi, controlliamo noi.
 
-**L'APE sociale passa al coniuge se muoio?**
+### L'APE sociale passa al coniuge se muoio?
 No, non è reversibile.
 
 ## Articoli correlati

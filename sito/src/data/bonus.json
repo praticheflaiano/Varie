@@ -799,7 +799,7 @@
    "ente": "INPS",
    "livello": "nazionale",
    "categoria": "pensione",
-   "a_chi_spetta": "Chi ha almeno 63 anni e 5 mesi e almeno 30 anni di contributi (36 per i lavori gravosi, 32 per alcune categorie come edili e ceramisti) ed è disoccupato che ha finito la NASpI, caregiver, invalido dal 74% o addetto a lavori gravosi. Vale per chi matura i requisiti entro il 31/12/2026.",
+   "a_chi_spetta": "Chi ha almeno 63 anni e 5 mesi e almeno 30 anni di contributi (36 per i lavori gravosi, 32 per alcune categorie come edili e ceramisti) ed è disoccupato che ha finito la NASpI, caregiver, invalido dal 74% o addetto a lavori gravosi. Regole 2026: valeva per chi matura i requisiti entro il 31/12/2026; per il 2027 si attende la legge di bilancio.",
    "requisiti": {
     "residenza": "italia",
     "isee_max": null,
@@ -833,10 +833,10 @@
    },
    "scadenza": {
     "tipo": "data_fissa",
-    "data": "2026-11-30",
-    "testo": "Ultima scadenza per la domanda di verifica dei requisiti nel 2026: 30 novembre 2026."
+    "data": null,
+    "testo": "Domande di verifica 2026 chiuse: l'ultima scadenza era il 30 novembre 2026. Per il 2027 serve una nuova proroga con la legge di bilancio 2027, al 15 dicembre 2026 ancora in discussione in Parlamento: requisiti e date non sono ancora certi."
    },
-   "stato": "scadenza_vicina",
+   "stato": "finestra_chiusa",
    "come_si_chiede": "Domanda di verifica dei requisiti all'INPS (online, Contact Center o patronato); chi ha già i requisiti presenta anche la domanda di APE sociale.",
    "il_centro_controlla": [
     "Anni di contributi",
@@ -1429,11 +1429,11 @@
    },
    "scadenza": {
     "tipo": "data_fissa",
-    "data": "2026-11-30",
-    "testo": "Il bando 2026/2027 è chiuso. È aperto solo il contributo straordinario DiSCo 2026/2027: domande dal 9 al 30 novembre 2026 alle ore 12:00, per chi per un grave evento personale o familiare (dal 1/10/2025 al 10/8/2026) non ha raggiunto i crediti o non ha potuto fare domanda. Requisiti e importi sono nel bando."
+    "data": null,
+    "testo": "Il bando 2026/2027 è chiuso, e anche il contributo straordinario DiSCo 2026/2027 (domande fino al 30 novembre 2026). Le date del bando 2027/2028 non sono ancora pubblicate."
    },
-   "stato": "scadenza_vicina",
-   "come_si_chiede": "La domanda DiSCo la presenti tu sul portale DiSCo. Noi ti facciamo l'ISEE universitario: per il contributo straordinario fallo subito.",
+   "stato": "finestra_chiusa",
+   "come_si_chiede": "La domanda DiSCo la presenti tu sul portale DiSCo. Noi ti facciamo l'ISEE universitario.",
    "il_centro_controlla": [
     "Quale ISEE universitario ti serve (con la famiglia o da studente autonomo)",
     "Documenti da preparare per la DSU"

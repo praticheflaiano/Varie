@@ -1,15 +1,15 @@
 ---
 title: "Bonus nido 2026: domanda entro il 31 dicembre, importi fino a 3.600 € e ricevute"
-seo_title: "Bonus nido 2026: domanda entro il 31 dicembre, quando pagano"
+seo_title: "Bonus nido 2026: domanda entro il 31/12, fino a 3.600 €"
 slug: "bonus-asilo-nido-2026-3600-euro-domanda-inps"
 date: 2026-04-29
-last_updated: 2026-12-07
+last_updated: 2026-12-15
 category: "bonus-fiscali"
 tags: ["bonus", "guida", "famiglie", "inps", "asilo-nido", "isee"]
-meta_description: "Bonus nido 2026: domanda INPS entro il 31 dicembre 2026. Fino a 3.600 € l'anno, pagati dopo il controllo di ogni ricevuta. Ti aiutiamo a Roma."
+meta_description: "Bonus asilo nido 2026: domanda INPS entro il 31 dicembre 2026. Fino a 3.600 € l'anno, pagati dopo il controllo di ogni ricevuta. Ti aiutiamo a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
-  - "INPS, Circolare n. 29 del 27 marzo 2026 (bonus asilo nido dal 2026: domanda valida fino ai 3 anni, ISEE per prestazioni familiari, importi, documenti di spesa) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf"
+  - "INPS, Circolare n. 29 del 27 marzo 2026 (bonus asilo nido dal 2026: domanda entro il 31 dicembre di ogni anno, par. 5, ricontrollata il 15/12/2026; domanda valida fino ai 3 anni, ISEE per prestazioni familiari, importi, documenti di spesa) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf"
   - "INPS, Messaggio n. 1136 del 31 marzo 2026 (apertura del servizio di domanda 2026)"
   - "INPS, notizia del 31 marzo 2026: Bonus asilo nido 2026, attivo il servizio per la domanda - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.bonus-asilo-nido-2026-attivo-il-servizio-per-la-domanda.html"
   - "INPS, notizia del 10 luglio 2026: Bonus nido 2026, nuove semplificazioni con il Decreto lavoro - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.07.bonus-nido-2026-nuove-semplificazioni-con-il-decreto-lavoro.html"
@@ -30,9 +30,9 @@ image_alt: "Bonus nido 2026: domanda INPS entro il 31 dicembre e importi fino a 
 
 # Bonus nido 2026: domanda entro il 31 dicembre, importi e ricevute
 
-**Ultimo aggiornamento: 7 dicembre 2026**
+**Ultimo aggiornamento: 15 dicembre 2026**
 
-**Bonus nido 2026: entro quando la domanda?** Entro il **31 dicembre 2026** (circolare INPS n. 29/2026, par. 5). Chi l'ha già fatta non la rifà. L'INPS rimborsa fino a **3.600 € l'anno** e paga ogni mese **dopo aver controllato la ricevuta**, senza una data fissa ([circolare INPS n. 29 del 27 marzo 2026](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf)).
+**Bonus nido 2026 (bonus asilo nido): entro quando la domanda?** Entro il **31 dicembre 2026** (circolare INPS n. 29/2026, par. 5). Chi l'ha già fatta non la rifà. L'INPS rimborsa fino a **3.600 € l'anno** e paga ogni mese **dopo aver controllato la ricevuta**, senza una data fissa ([circolare INPS n. 29 del 27 marzo 2026](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf)).
 
 ## In breve
 
@@ -152,7 +152,7 @@ Per il 2027 **la data di apertura del servizio INPS non è ancora ufficiale**. C
 
 La domanda presentata dal 2026 **vale fino ad agosto dell'anno in cui il bambino compie 3 anni**. Nel 2027 non serve una domanda nuova: quando l'INPS apre il servizio, entri nella domanda, **scegli i mesi del 2027** e alleghi la prima ricevuta.
 
-Chi invece iscrive il bambino al nido per la prima volta nel 2027 dovrà fare una domanda nuova quando l'INPS apre il servizio: nel 2026 è stato aperto il **31 marzo** (messaggio INPS n. 1136/2026), ma la data del 2027 **l'INPS non l'ha ancora comunicata**. Anche gli importi 2027 non sono stati ancora pubblicati: la legge di bilancio 2027 è in discussione in Parlamento e aggiorneremo questa pagina appena ci sono novità ufficiali sul bonus nido.
+Chi invece iscrive il bambino al nido per la prima volta nel 2027 dovrà fare una domanda nuova quando l'INPS apre il servizio: nel 2026 è stato aperto il **31 marzo** (messaggio INPS n. 1136/2026), ma la data del 2027 **l'INPS non l'ha ancora comunicata**. Anche gli importi 2027 non sono stati ancora pubblicati: al 15 dicembre 2026 la legge di bilancio 2027 è ancora in discussione in Parlamento e aggiorneremo questa pagina appena ci sono novità ufficiali sul bonus nido.
 
 ## Bonus nido, Assegno unico e 730: si possono avere insieme?
 

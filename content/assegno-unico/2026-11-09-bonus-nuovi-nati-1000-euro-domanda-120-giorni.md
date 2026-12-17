@@ -3,7 +3,7 @@ title: "Bonus nuovi nati: 1.000 euro per ogni figlio, domanda entro 120 giorni"
 seo_title: "Bonus nuovi nati 2027: ci sarà? 1.000 € e domanda"
 slug: "bonus-nuovi-nati-1000-euro-domanda-120-giorni"
 date: 2026-11-09
-last_updated: 2026-12-07
+last_updated: 2026-12-15
 category: "assegno-unico"
 tags: ["bonus", "famiglie", "isee", "inps", "patronato"]
 meta_description: "Bonus nuovi nati 2027: per i nati nel 2027 mancano le istruzioni INPS. Oggi 1.000 € con ISEE fino a 40.000 €, domanda entro 120 giorni. Patronato a Roma."
@@ -12,7 +12,7 @@ sources:
   - "Legge 30 dicembre 2024, n. 207 (legge di bilancio 2025), art. 1, commi 206-207"
   - "Legge 30 dicembre 2025, n. 199 (legge di bilancio 2026), art. 1, comma 208 (ISEE per le prestazioni familiari e per l'inclusione)"
   - "INPS, Circolare n. 45 del 10 aprile 2026 - Bonus nuovi nati, domande per l'anno 2026"
-  - "INPS, scheda Bonus nuovi nati (per ogni figlio nato o adottato dal 1° gennaio 2025), aggiornata al 27 aprile 2026 - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.bonus-nuovi-nati.html"
+  - "INPS, scheda Bonus nuovi nati (per ogni figlio nato o adottato dal 1° gennaio 2025), aggiornata al 27 aprile 2026, ricontrollata il 15/12/2026: nessuna istruzione per i nati nel 2027 - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.bonus-nuovi-nati.html"
   - "INPS, notizia del 28 aprile 2026 'Bonus nuovi nati 2026' (nati dal 1° gennaio al 31 dicembre 2026, 120 giorni, scadenza 12 agosto 2026 per i nati prima dell'apertura, messaggio n. 1268 del 14 aprile 2026) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.04.bonus-nuovi-nati-2026-al-via-le-domande.html"
 status: published
 type: guida
@@ -22,11 +22,11 @@ image_alt: "Bonus nuovi nati: 1.000 euro per ogni figlio"
 
 # Bonus nuovi nati: 1.000 euro per ogni figlio, domanda entro 120 giorni
 
-**Ultimo aggiornamento: 7 dicembre 2026**
+**Ultimo aggiornamento: 15 dicembre 2026**
 
 Se nel 2026 è nato tuo figlio, o lo hai adottato o preso in affido preadottivo, puoi avere il **bonus nuovi nati**: **1.000 euro una tantum** per ogni bambino, con **ISEE fino a 40.000 euro**. Il punto delicato è il tempo: la domanda va presentata **entro 120 giorni** dalla nascita o dall'ingresso in famiglia, altrimenti **il bonus si perde**. Vale anche per le famiglie di **Roma**, con le stesse regole di tutta Italia.
 
-**Bonus nuovi nati 2027: ci sarà?** La scheda INPS lo prevede per ogni figlio nato o adottato **dal 1° gennaio 2025** (legge 207/2024, art. 1 comma 206). Per i nati nel 2027, però, le istruzioni INPS **non sono ancora uscite**.
+**Bonus nuovi nati 2027: ci sarà?** La scheda INPS lo prevede per ogni figlio nato o adottato **dal 1° gennaio 2025** (legge 207/2024, art. 1 comma 206). Per i nati nel 2027, però, al 15 dicembre 2026 le istruzioni INPS **non sono ancora uscite**.
 
 ## In breve
 
@@ -70,11 +70,11 @@ Esempio: se tuo figlio è nato il **9 novembre 2026**, hai tempo fino all'inizio
 
 ## Bonus nuovi nati 2027: ci sarà e quando fare domanda?
 
-Per i bambini nati nel 2027 **le istruzioni INPS non sono ancora uscite**: importo, soglia ISEE e data di apertura della domanda non sono ancora ufficiali.
+Per i bambini nati nel 2027 **le istruzioni INPS non sono ancora uscite** (verificato il 15 dicembre 2026): importo, soglia ISEE e data di apertura della domanda non sono ancora ufficiali.
 
 Quello che sappiamo:
 
-- la scheda INPS descrive il bonus come un contributo di **1.000 euro per ogni figlio nato o adottato dal 1° gennaio 2025**;
+- la scheda INPS (aggiornata al 27 aprile 2026) descrive il bonus come un contributo di **1.000 euro per ogni figlio nato o adottato dal 1° gennaio 2025**, ma parla solo delle domande per i nati nel 2025 e nel 2026;
 - finora l'INPS ha pubblicato istruzioni **anno per anno**: per i nati nel 2026 con la circolare n. 45 del 10 aprile 2026 e il messaggio n. 1268 del 14 aprile 2026;
 - nel 2026, per i bambini nati **prima dell'apertura del servizio**, i 120 giorni sono partiti dalla pubblicazione del messaggio INPS (scadenza 12 agosto 2026).
 
@@ -149,5 +149,6 @@ No, si aggiunge. L'Assegno unico va chiesto o aggiornato a parte.
 ## Articoli correlati
 
 - [Assegno unico 2027: rinnovo dell'ISEE e scadenze](/blog/assegno-unico-2027-rinnovo-isee-scadenze)
-- [Bonus asilo nido 2026: domanda INPS e ISEE](/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps)
+- [Bonus nido 2026: domanda entro il 31 dicembre](/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps)
+- [Bonus figli 2027: gli aiuti già in vigore e le novità](/blog/bonus-figli-2027-aiuti-nascita-cosa-spetta)
 - [ISEE 2027: quando rinnovarlo e quali documenti servono](/blog/isee-2027-documenti-quando-rinnovare-roma)
