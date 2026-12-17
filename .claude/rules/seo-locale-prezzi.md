@@ -28,8 +28,8 @@ Si carica quando lavori su: pagine zona, pagine servizio, `/prezzi`, `/tesserame
 
 ## Servizi a distanza (decisione di Antonio, 29/11/2026)
 - Anche a distanza, da tutta Italia: NASpI e anticipo NASpI, successioni, contratti di colf e badanti, dichiarazione dei redditi (730 e Redditi), IMU, TARI e avvisi AMA, pensioni, invalidità civile e 104, contratti d'affitto (registrazione, cedolare secca), Assegno Unico (online), dimissioni online, SIISL (aggiunti da Antonio il 29/11/2026). Asseverazione dei contratti a canone concordato: solo per case a Roma (Antonio, 29/11/2026), anche a distanza ma mai "da tutta Italia".
-- Solo in ufficio: ISEE (non conviene farlo a distanza; confermato da Antonio il 7/12/2026: mai "videochiamata", per casi particolari in cui la persona non può venire si scrive "scrivici e vediamo insieme come fare"), RED. Per servizi non in elenco chiedere ad Antonio prima di scrivere "a distanza".
-- Dove si vede: riquadro in fondo ad articoli e guide (`sito/src/components/blog/WhyFlaiano.astro`, per categoria; per gli articoli NASpI con "dimissioni" nello slug il riquadro delle dimissioni online; mai per colf e badanti, che non usano le dimissioni online), `INLINE_CTA` di `sito/scripts/sync-content.mjs`, occhiello delle pagine servizio, `area="italia"` di `JsonLdService`.
+- Solo in ufficio: ISEE (non conviene farlo a distanza; confermato da Antonio il 7/12/2026: mai "videochiamata", per casi particolari in cui la persona non può venire si scrive "scrivici e vediamo insieme come fare"; ribadito il 17/12/2026: in periodo ne fanno tantissimi in ufficio, l'ISEE online è tempo perso, non spingerlo mai), RED. /prenota lo dice sotto "In videochiamata". Per servizi non in elenco chiedere ad Antonio prima di scrivere "a distanza".
+- Dove si vede: riquadro in fondo ad articoli e guide (`sito/src/components/blog/WhyFlaiano.astro`, per categoria; per gli articoli NASpI con "dimissioni" nello slug il riquadro delle dimissioni online; mai per colf e badanti, che non usano le dimissioni online), `INLINE_CTA` di `sito/scripts/sync-content.mjs`, riquadro "servizio collegato" di `sito/src/data/servizio-collegato.mjs` (per gli articoli ISEE e bonus solo il canale WhatsApp, mai la richiesta a distanza), occhiello delle pagine servizio, `area="italia"` di `JsonLdService`.
 
 ## SEO locale (dal 27/11/2026)
 - Le prenotazioni arrivano soprattutto dalle ricerche di zona ("caf vicino a me", "caf vigne nuove", "caf roma"): curare per prime le pagine zona, la home e le pagine servizio.
@@ -44,5 +44,5 @@ Si carica quando lavori su: pagine zona, pagine servizio, `/prezzi`, `/tesserame
 
 ## Dati dell'ufficio
 - Email: `consts.ts` usa l'indirizzo del dominio, gli articoli escono con la casella Gmail dell'ufficio (`sync-content.mjs`): arrivano tutte e due.
-- Contatti scritti fuori da `consts.ts` (da allineare se cambiano): `sito/src/naspi/ConversionCTA.tsx`, link WhatsApp di `sync-content.mjs`, frammenti HTML.
+- Contatti scritti fuori da `consts.ts` (da allineare se cambiano): `sito/src/naspi/ConversionCTA.tsx`, frammenti HTML (`sync-content.mjs` dal 17/12/2026 legge WhatsApp e canale da `consts.ts`).
 - Calendari in `BOOKING`: `arcanisRemote` ("da remoto", usato da `BookingCTA.astro`, `/prenota` e `/contatti`) era disattivato (404); Antonio lo riattiva il 30/11/2026: controllo nel registro `docs/aggiornamenti-programmati.md` (riga del 01/12/2026).

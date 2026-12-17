@@ -1,6 +1,6 @@
-# Post radar del 10/12/2026 (DA APPROVARE da Antonio)
+# Post radar del 10/12/2026 (approvati da Antonio il 17/12/2026, "Ok tutti")
 
-Niente è programmato. Si programmano solo dopo l'ok di Antonio e dopo che la PR #160 è unita e online (gli articoli devono esistere sul sito). Immagini 1080x1350 in `social/radar/`.
+Date nuove (17/12/2026, l'ufficio è chiuso dal 23/12 al 10/01): 1 il 18/12, 2 il 19/12, 3 il 21/12, 4 il 22/12; il post sul congedo (piano del 14/12) l'11/01/2027. Facebook alle 10:00, Instagram alle 18:30. Immagini 1080x1350 in `social/radar/`, copie JPG pubbliche in `sito/public/social/`.
 
 ## 1. Riforma invalidità: Latina, Rieti e Viterbo entro il 31/12
 Proposta: lun 14/12 · Facebook 9:30 · Instagram 18:30 · Immagine: `social/radar/radar-2026-12-10-invalidita-latina-rieti-viterbo-31-dicembre.png`
@@ -10,7 +10,7 @@ Proposta: lun 14/12 · Facebook 9:30 · Instagram 18:30 · Immagine: `social/rad
 > Basta il certificato del medico, inviato all'INPS: niente più domanda a parte. L'INPS lo ha confermato con il messaggio n. 4115 del 9 dicembre 2026.
 > ✅ A Roma non cambia niente: la riforma c'è già dal 1° marzo 2026.
 > ⚠️ Hai un familiare a Latina, Rieti o Viterbo con un certificato fatto con il vecchio sistema? La domanda all'INPS va presentata entro il 31 dicembre 2026, anche se i 90 giorni scadono dopo. Altrimenti quel certificato non vale più.
-> Il patronato può presentarla anche da Roma.
+> Il patronato può presentarla anche da Roma: da noi entro martedì 22 dicembre, poi siamo chiusi per le feste fino al 10 gennaio.
 > 📍 Vigne Nuove, Roma · 📲 WhatsApp 371 623 0690
 > Hai dubbi sul tuo caso? Scrivicelo nei commenti 👇
 

@@ -1,0 +1,10 @@
+---
+/** Riquadro "servizio collegato" nelle pagine .astro (negli articoli lo inserisce sync-content.mjs). Dati: src/data/servizio-collegato.mjs. */
+import { CONTACT } from "~/consts";
+import { servizioHtml } from "~/data/servizio-collegato.mjs";
+interface Props { chiave?: string }
+const chiave = Astro.props.chiave ?? Astro.url.pathname.replace(/\/$/, "");
+const html = servizioHtml(chiave, { waLink: CONTACT.whatsapp.link, canale: CONTACT.whatsapp.channel });
+if (!html) throw new Error(`[ServizioCollegato] "${chiave}" non è in PAGINE di src/data/servizio-collegato.mjs`);
+---
+<Fragment set:html={html} />
