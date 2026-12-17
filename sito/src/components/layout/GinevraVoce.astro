@@ -75,10 +75,65 @@ const WIDGETS = { chat: "6b2068818ed5fa97b6e5911a", voce: "6ab66262fad6c0284bd8b
       if (!sr || sr.getElementById("pf-nascondi")) return;
       var s = document.createElement("style");
       s.id = "pf-nascondi";
-      s.textContent = "#lc_text-widget--btn,.lc_text-widget--prompt{display:none!important}";
+      s.textContent = "#lc_text-widget--btn,.lc_text-widget--prompt{display:none!important}" +
+        "#pf-microfono{margin:12px 16px 0;padding:10px 12px;border-radius:10px;background:#FFF4E5;color:#14142B;font:14px/1.45 Inter,system-ui,sans-serif;text-align:left}" +
+        "#pf-microfono p{margin:0}" +
+        "#pf-microfono button{margin-top:8px;min-height:36px;padding:6px 12px;border:0;border-radius:8px;background:#5B3DF5;color:#fff;font:inherit;font-weight:700;cursor:pointer}" +
+        "#pf-microfono button:focus-visible{outline:3px solid #14142B;outline-offset:2px}";
       sr.appendChild(s);
       traduci(sr);
       new MutationObserver(function () { traduci(sr); }).observe(sr, { childList: true, subtree: true });
+    }
+
+    // Microfono bloccato (15/12/2026): se il browser nega il microfono il widget vocale di GHL non avvia la chiamata
+    // e non scrive niente. Qui mostriamo noi un avviso sotto "Chiama Ginevra", con la chat come alternativa.
+    var MIC_BLOCCATO = "Il microfono è bloccato per questo sito, quindi la chiamata non parte. Tocca il lucchetto accanto all'indirizzo (su iPhone «aA», poi Impostazioni sito web), metti Microfono su «Consenti» e ricarica la pagina.";
+    var MIC_ASSENTE = "Questo browser non permette di usare il microfono, quindi la chiamata non parte. Apri praticheflaiano.it in Chrome o Safari.";
+    function togliAvviso(w) {
+      var e = w.shadowRoot && w.shadowRoot.getElementById("pf-microfono");
+      if (e) e.remove();
+    }
+    function avvisoMicrofono(w, testo) {
+      var sr = w.shadowRoot;
+      var talk = sr && sr.querySelector(".lc_text-widget--voice-talk-button");
+      if (!talk) return;
+      togliAvviso(w);
+      var box = document.createElement("div");
+      box.id = "pf-microfono";
+      box.setAttribute("role", "alert");
+      var p = document.createElement("p");
+      p.textContent = testo;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Scrivi a Ginevra in chat";
+      b.addEventListener("click", function () { carica("chat", function () { mostra("chat"); }); });
+      box.appendChild(p);
+      box.appendChild(b);
+      // Sotto il riquadro del pulsante (.lc_text-widget--voice-start-call è una riga: accanto lo schiaccerebbe)
+      (talk.closest(".lc_text-widget--voice-start-call") || talk).insertAdjacentElement("afterend", box);
+    }
+    function controllaMicrofono(w) {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { avvisoMicrofono(w, MIC_ASSENTE); return; }
+      if (!navigator.permissions || !navigator.permissions.query) return;
+      navigator.permissions.query({ name: "microphone" }).then(function (st) {
+        if (st.state === "denied") avvisoMicrofono(w, MIC_BLOCCATO); else togliAvviso(w);
+        st.onchange = function () { if (st.state !== "denied") togliAvviso(w); };
+      }).catch(function () {});
+    }
+    function agganciaMicrofono(w) {
+      var sr = w.shadowRoot;
+      if (!sr || sr.__pfMic) return;
+      sr.__pfMic = true;
+      sr.addEventListener("click", function (e) {
+        var path = e.composedPath ? e.composedPath() : [];
+        for (var i = 0; i < path.length; i++) {
+          if (path[i].classList && path[i].classList.contains("lc_text-widget--voice-talk-button")) {
+            setTimeout(function () { controllaMicrofono(w); }, 1200);
+            return;
+          }
+        }
+      }, true);
+      setTimeout(function () { controllaMicrofono(w); }, 1500);
     }
     function aperto(w) { return w && w.getAttribute("data-active") === "true"; }
     function premi(w) {
@@ -109,6 +164,7 @@ const WIDGETS = { chat: "6b2068818ed5fa97b6e5911a", voce: "6ab66262fad6c0284bd8b
         if (w && w.shadowRoot && w.shadowRoot.getElementById("lc_text-widget--btn")) {
           clearInterval(t);
           widget[tipo] = w;
+          if (tipo === "voce") agganciaMicrofono(w);
           inCarica[tipo] = false;
           fab.removeAttribute("aria-busy");
           setTimeout(poi, 150);
