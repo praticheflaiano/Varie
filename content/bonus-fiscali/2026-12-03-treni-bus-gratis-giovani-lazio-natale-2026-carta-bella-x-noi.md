@@ -38,7 +38,7 @@ Hai figli tra i **16 e i 25 anni**? Dall'**8 dicembre 2026 al 6 gennaio 2027** p
 | **Esclusi** | Leonardo express, Civitavecchia express, trasporto combinato non Trenitalia; **ATAC** (bus, tram, metro) non rientra, perché la promo copre solo Cotral e Trenitalia |
 | **Quanto costa** | niente: la carta è **gratuita** e si attiva nell'app con **SPID o CIE** |
 
-> [Prenota: ti aiutiamo con bonus e ISEE per la famiglia](/prenota): a Roma Vigne Nuove o in videochiamata.
+> [Prenota: ti aiutiamo con bonus e ISEE per la famiglia](/prenota): nel nostro ufficio a Roma Vigne Nuove.
 
 ## Cos'è "Natale in Tour 2026"?
 

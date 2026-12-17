@@ -45,7 +45,7 @@ La **Carta Acquisti** (la vecchia "social card") dà **80 euro ogni due mesi** a
 | **ISEE scaduto** | va rifatto a **gennaio**, altrimenti le ricariche si **sospendono** |
 | **Da noi** | **ISEE gratis** e aiuto per compilare il modulo |
 
-> [Prenota: ISEE gratis e aiuto con il modulo Carta Acquisti](/prenota): a Roma Vigne Nuove o in videochiamata.
+> [Prenota: ISEE gratis e aiuto con il modulo Carta Acquisti](/prenota): nel nostro ufficio a Roma Vigne Nuove.
 
 ## Che differenza c'è tra Carta Acquisti e Carta Dedicata a te?
 
@@ -139,6 +139,8 @@ L'INPS chiede di presentare la nuova DSU **quanto prima nel mese di gennaio**. L
 
 Se i requisiti mancano, l'INPS sospende la carta e **recupera le somme** non dovute.
 
+> [Calcola l'Assegno di Inclusione](/calcolo-assegno-inclusione): importo con il tuo ISEE e la tua famiglia
+
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
 Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne Nuove**, nel Municipio III di **Roma**, vicino a Tufello, Conca d'Oro, Bufalotta e Porta di Roma.
@@ -150,7 +152,7 @@ Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne
 
 **Cosa portare**: documenti e codici fiscali della famiglia, redditi e pensioni, saldi e giacenze dei conti, dati di casa e auto (lista completa nella pagina [ISEE](/isee)). Si può fare anche **in videochiamata**.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
+- **Prenota:** [in ufficio a Vigne Nuove](/prenota)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti

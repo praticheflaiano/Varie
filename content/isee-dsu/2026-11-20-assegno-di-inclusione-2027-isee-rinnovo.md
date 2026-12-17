@@ -42,6 +42,8 @@ Chi prende l'**Assegno di inclusione (ADI)** ha due cose da sapere per il 2027. 
 | **Abolizione nel 2027** | **no**: l'ADI è in vigore e la manovra 2027 non lo abolisce |
 | **Aumento nel 2027** | **nessun aumento ufficiale** al 28 novembre 2026 |
 
+> [Prenota: rinnoviamo l'ISEE 2027 per l'Assegno di inclusione](/prenota): gratis, nel nostro ufficio a Roma Vigne Nuove.
+
 ## L'ISEE scade il 31 dicembre: cosa fare
 
 L'ISEE vale fino al **31 dicembre** dell'anno in cui presenti la DSU (INPS, Portale unico ISEE). Quello fatto nel 2026 scade quindi il **31 dicembre 2026**.
@@ -105,7 +107,7 @@ Non confondere l'ADI con il vecchio **Reddito di inclusione (REI)** né con il *
 
 Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, Roma (Municipio III). Facciamo l'**ISEE gratis**, la domanda e il rinnovo dell'ADI e ti seguiamo sulla piattaforma SIISL per il Patto di attivazione digitale. Leggi anche la pagina [ADI e SFL](/adi-sfl).
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
+- **Prenota:** [in ufficio a Vigne Nuove](/prenota) (se per un motivo particolare non puoi venire, scrivici)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti

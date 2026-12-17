@@ -29,12 +29,16 @@ La **maternità obbligatoria** sono i **5 mesi** in cui la mamma **deve** stare 
 
 Non va confusa con il **congedo parentale**, che viene dopo ed è una scelta.
 
+**Gravidanza a rischio: quanti mesi resti a casa dopo il parto?** Sempre i tuoi **3 mesi** di maternità, pagati all'**80%**: i mesi a casa prima del parto non li accorciano, e dopo resta intero anche il **congedo parentale**.
+
 ## In breve
 
 - **Maternità**: **5 mesi**, obbligatoria, pagata all'**80%**.
 - **Gravidanza a rischio o lavoro pericoloso**: si resta a casa **prima**, sempre all'80%.
 - **Lavoro pericoloso anche dopo il parto**: si resta a casa fino ai **7 mesi** del bambino, all'80%.
 - **Congedo parentale**: viene **dopo** la maternità. È facoltativo: fino a **6 mesi** per la mamma, 3 all'80% e poi al 30%.
+
+> [Prenota: inviamo noi la domanda di maternità all'INPS](/prenota): nel nostro ufficio a Roma Vigne Nuove, ti diciamo il costo prima.
 
 > [calcolatore di maternità e congedi](/calcolo-maternita-congedi): scrivi la data del parto e vedi le tue date e quanto prendi.
 
@@ -123,8 +127,6 @@ Se il lavoro resta pericoloso anche dopo il parto e non c'è un'altra mansione, 
 La domanda si fa sul sito INPS, al telefono (803 164 da fisso, 06 164 164 da cellulare) o con un **patronato**.
 
 Attenzione: il diritto all'indennità si perde dopo **1 anno** dalla fine della maternità, se non la chiedi.
-
-> [Prenota un appuntamento](/prenota): inviamo noi la domanda di maternità all'INPS.
 
 ## Se non sei dipendente
 

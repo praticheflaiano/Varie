@@ -1,5 +1,6 @@
 ---
 import AltriCalcolatori from "~/components/tools/AltriCalcolatori.astro";
+import ProssimoPasso from "~/components/tools/ProssimoPasso.astro";
 import PageAside from "~/components/layout/PageAside.astro";
 import "~/styles/calcolatori-larghi.css";
 /**
@@ -92,6 +93,7 @@ const TH = "text-align:left;padding:10px;background:#14142B;color:#fff";
         <button id="cp-b" type="button" style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:14px 26px;font-size:17px;cursor:pointer">Calcola</button>
         <div id="cp-out" aria-live="polite"></div>
       </form>
+      <ProssimoPasso calcolo="il calcolo del congedo parentale" t="Prenota: controlliamo i tuoi mesi e inviamo la domanda" s="Nel nostro ufficio a Roma Vigne Nuove: ti diciamo il costo prima" />
     </div>
   </section>
 

@@ -41,8 +41,10 @@ interface Props {
   sources: Fonte[];
   faq?: { q: string; a: string }[];
   related?: string[];    // slug di articoli del blog da mostrare tra i correlati (in quest'ordine)
+  /** Sottotitolo del pulsante Prenota: di base anche a distanza, che vale per la NASpI ma non per tutti i servizi (es. DIS-COLL, 8/12/2026). */
+  prenotaSub?: string;
 }
-const { title, description, path, h1, kicker, crumb, updated, published, image, imageAlt, sources, faq = [], related = [] } = Astro.props;
+const { title, description, path, h1, kicker, crumb, updated, published, image, imageAlt, sources, faq = [], related = [], prenotaSub = "Patronato ENASC a Roma Vigne Nuove o in videochiamata da tutta Italia" } = Astro.props;
 const url = new URL(path, SITE.url).toString();
 const imageUrl = new URL(image, SITE.url).toString();
 const d = (iso: string) => { const [y, m, g] = iso.split("-").map(Number); return new Date(y, m - 1, g); };
@@ -97,7 +99,7 @@ const article = JSON.stringify({
     {Astro.slots.has("intro") && <div class="prose-article mt-8"><slot name="intro" /></div>}
 
     <div class="mt-6">
-      <a href="/prenota" class="cta-tool"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M9 15l2 2 4-4"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Prenota: la pratica la facciamo noi</span><span class="cta-tool-s">Patronato ENASC a Roma Vigne Nuove o in videochiamata da tutta Italia</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="/prenota" class="cta-tool"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M9 15l2 2 4-4"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Prenota: la pratica la facciamo noi</span><span class="cta-tool-s">{prenotaSub}</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     </div>
 

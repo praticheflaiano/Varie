@@ -9,6 +9,7 @@ import ClosureNotice from "~/components/layout/ClosureNotice.astro";
 import Footer from "~/components/layout/Footer.astro";
 import WhatsAppFab from "~/components/layout/WhatsAppFab.astro";
 import MobileActionBar from "~/components/layout/MobileActionBar.astro";
+import GinevraVoce from "~/components/layout/GinevraVoce.astro";
 import ShareBar from "~/components/ui/ShareBar.astro";
 import Analytics from "~/components/layout/Analytics.astro";
 import fs from "node:fs";
@@ -55,6 +56,9 @@ const ogSlug = Astro.url.pathname.replace(/^\/|\/$/g, "").replace(/\//g, "-");
 const sharePath = Astro.url.pathname.replace(/\/$/, "") || "/";
 const NO_SHARE = ["/", "/grazie", "/cerca", "/404", "/certificazioni", "/mandato", "/richiesta", "/prenota", "/info", "/privacy", "/cookie", "/note-legali", "/blog"];
 const showShare = share ?? (!noindex && !NO_SHARE.includes(sharePath) && !sharePath.startsWith("/blog/"));
+// Ginevra (assistente AI, chat e voce, 14/12/2026): su tutte le pagine tranne quelle riservate o con modulo dedicato.
+const NO_GINEVRA = ["/certificazioni", "/mandato", "/riservata", "/grazie"];
+const showGinevra = !NO_GINEVRA.some((p) => sharePath === p || sharePath.startsWith(p + "/"));
 const ogAuto = ogSlug && fs.existsSync(`public/og/p-${ogSlug}.jpg`) ? `/og/p-${ogSlug}.jpg` : undefined;
 ---
 
@@ -110,6 +114,30 @@ const ogAuto = ogSlug && fs.existsSync(`public/og/p-${ogSlug}.jpg`) ? `/og/p-${o
     <Footer />
     {!hideWhatsAppFab && <WhatsAppFab />}
     {!hideWhatsAppFab && <MobileActionBar {...(mobileBar ?? {})} />}
+    {showGinevra && <GinevraVoce />}
     <Analytics />
+    <!-- WhatsApp con il messaggio già scritto (7/12/2026, piano conversioni approvato da Antonio): i link WhatsApp senza
+         testo o con quello generico ("…vorrei informazioni su...") ricevono il titolo della pagina, così si sa da dove scrive.
+         Solo il titolo (h1), nessun dato della persona; in home resta il testo generico. -->
+    <script is:inline>
+      (function () {
+        if (location.pathname === "/") return;
+        var h = document.querySelector("main h1");
+        var t = h ? h.textContent.replace(/\s+/g, " ").trim() : "";
+        if (!t) return;
+        if (t.length > 90) t = t.slice(0, 87).replace(/\s+\S*$/, "") + "…";
+        var msg = "Ciao, vi scrivo dalla pagina “" + t + "” del vostro sito: vorrei informazioni.";
+        document.querySelectorAll('a[href*="wa.me/"]').forEach(function (a) {
+          if (a.hasAttribute("data-wa-pronto")) return;
+          try {
+            var u = new URL(a.href);
+            var cur = u.searchParams.get("text") || "";
+            if (cur && !/^(Salve|Ciao), vorrei informazioni su\.\.\.$/.test(cur)) return;
+            u.searchParams.set("text", msg);
+            a.href = u.toString();
+          } catch (e) {}
+        });
+      })();
+    </script>
   </body>
 </html>

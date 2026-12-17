@@ -3,9 +3,9 @@ title: "Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Rom
 seo_title: "Collocamento mirato legge 68/99: come iscriversi a Roma"
 slug: "collocamento-mirato-legge-68-come-iscriversi-roma"
 date: 2026-11-29
-last_updated: 2026-11-29
+last_updated: 2026-12-17
 category: "invalidita-civile"
-tags: ["collocamento-mirato", "legge-68", "invalidita", "lavoro", "guida"]
+tags: ["collocamento-mirato", "legge-68", "invalidita", "lavoro", "graduatoria", "guida"]
 meta_description: "Collocamento mirato legge 68/99: chi può iscriversi (oltre il 45%), come si fa a Roma al Centro per l'impiego, le quote delle aziende e la riforma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
@@ -18,6 +18,9 @@ sources:
   - "INPS, messaggio n. 983 del 20 marzo 2025 (domande per la legge 68: chi ha già un verbale oltre il 45% e chi chiede per la prima volta) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/03/Circolare_14871/Allegati/15969_Messaggio-numero-983-del-20-03-2025.pdf"
   - "Ministero del Lavoro, Dichiarazione di immediata disponibilità al lavoro (DID online sul Portale per le politiche attive del lavoro) - https://www.lavoro.gov.it/strumenti-e-servizi/pagine/dichiarazione-di-immediata-disponibilita-al-lavoro"
   - "Legge 12 giugno 1984, n. 222, art. 1 (capacità di lavoro ridotta a meno di un terzo) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1984-06-12;222~art1"
+  - "Regione Lazio, Determinazione n. G17936 del 15/12/2026 e Avviso pubblico per l'avviamento al lavoro delle persone con disabilità, Città Metropolitana di Roma Capitale, anno 2026 (requisiti al 15/12/2026, punteggi, domande dalle 9 del 20/1/2027 alle 13 del 2/2/2027) - https://www.regione.lazio.it/sites/default/files/documentazione/2026/LAV-DD-G17936-15-12-2026-Avviso.pdf"
+  - "Regione Lazio, Comunicazione sui posti disponibili dell'Avviso 2026 (posti resi noti con la graduatoria definitiva) - https://www.regione.lazio.it/sites/default/files/documentazione/2026/LAV-DD-G17936-15-12-2026-Comunicato.pdf"
+  - "Regione Lazio, notizia del 16/12/2026 sull'Avviso pubblico per l'avviamento al lavoro delle persone con disabilità - https://www.regione.lazio.it/notizie/lavoro/Approvazione-Avviso-pubblico-avviamento-lavoro%20-persone-disabilita-art-1-68-99presso-datori-lavoro-pubblici-privati-Vari-profili-professionali-Anno-2026"
 status: published
 type: guida
 image: "/og/collocamento-mirato-legge-68-come-iscriversi-roma.jpg"
@@ -26,9 +29,11 @@ image_alt: "Collocamento mirato legge 68/99: iscrizione al Centro per l'impiego 
 
 # Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Roma e quali quote devono rispettare le aziende
 
-**Ultimo aggiornamento: 29 novembre 2026**
+**Ultimo aggiornamento: 17 dicembre 2026**
 
 Hai un'invalidità civile oltre il 45% e cerchi lavoro? C'è un servizio per te: il **collocamento mirato**, previsto dalla **legge 68 del 1999**. Qui vedi chi può iscriversi, come si fa e quante persone con disabilità devono assumere le aziende.
+
+**Novità di dicembre 2026:** la Regione Lazio ha aperto l'avviso per la nuova graduatoria di Roma e provincia. Le domande si fanno online **dalle 9 del 20 gennaio alle 13 del 2 febbraio 2027**, ma i requisiti contano alla data del **15 dicembre 2026** (sezione più sotto).
 
 ## In breve
 
@@ -40,6 +45,7 @@ Hai un'invalidità civile oltre il 45% e cerchi lavoro? C'è un servizio per te:
 | **Cosa serve prima** | la **DID** online e il **verbale di collocamento mirato** (o la ricevuta) |
 | **Quote delle aziende** | **7%** sopra i 50 dipendenti, **2** persone da 36 a 50, **1** persona da 15 a 35 |
 | **Iscritto = assunto?** | **no**: poi ti candidi alle offerte |
+| **Graduatoria Roma 2026** | domanda online con SPID **dal 20/1 al 2/2/2027**, solo se eri già iscritto e disoccupato al **15/12/2026** |
 | **Riforma** | l'accertamento rientra nella **valutazione di base** dell'INPS |
 
 > [Prenota: ti aiutiamo con i documenti](/prenota): a Vigne Nuove o in videochiamata.
@@ -113,6 +119,44 @@ Sotto i 15 dipendenti non c'è nessuna quota. Gli obblighi si possono **sospende
 
 Intanto **candidati alle offerte riservate** della Regione; gli enti pubblici assumono con concorsi e avvisi.
 
+## Come funziona la graduatoria 2026 per Roma e provincia?
+
+**Se al 15 dicembre 2026 eri iscritto al collocamento mirato in un Centro per l'impiego di Roma o provincia, puoi fare domanda online dal 20 gennaio al 2 febbraio 2027.** Lo prevede l'avviso della Regione Lazio approvato con la Determinazione n. G17936 del 15/12/2026.
+
+Cosa sapere:
+
+- **Requisiti alla data del 15/12/2026**: iscrizione negli elenchi della legge 68 in un Centro per l'impiego della Città Metropolitana di Roma, stato di disoccupazione o DID, età dai 16 anni (18 per gli enti pubblici) fino all'età della pensione. Chi si iscrive dopo il 15 dicembre **non può partecipare** a questo avviso.
+- **Cittadinanza**: italiana o UE; chi non è UE partecipa con il permesso di soggiorno UE di lungo periodo o con la protezione internazionale. Per i posti negli enti pubblici serve almeno la **licenza media**.
+- **Se al 15/12/2026 lavoravi**: sei escluso se il reddito annuo lordo previsto supera **8.500 €** da lavoro dipendente o **5.500 €** da lavoro autonomo. L'avviso fa l'esempio di un contratto di 3 mesi a 850 € al mese: 850 × 12 = 10.200 €, quindi escluso.
+- **Domanda**: solo online, con **SPID**, sul portale bandi della Regione Lazio, **dalle 9:00 del 20/1/2027 alle 13:00 del 2/2/2027**. Ricevi per email (non PEC) un numero di protocollo: **conservalo**, la graduatoria esce con quel codice e non con il nome.
+- **Cosa scrivi nella domanda**: il Centro per l'impiego dove sei iscritto e il tuo **reddito IRPEF 2025** (quello della dichiarazione 2026), oltre a familiari a carico ed età. Allega il verbale di invalidità dei familiari a carico con disabilità e, se non sei cittadino UE, il permesso di soggiorno.
+- **Posti di lavoro**: non sono ancora noti. La Regione li raccoglie nel 2027 e li pubblica con la **graduatoria definitiva**; poi convoca le persone in ordine di punteggio e ognuno sceglie un posto.
+- **Errori**: puoi mandare una nuova domanda entro il termine, vale l'ultima.
+
+Prima della domanda conviene chiedere al tuo Centro per l'impiego (di solito per email) il **certificato di iscrizione** alla legge 68 con data uguale o precedente al 15/12/2026, e controllare che abbia tutti i tuoi verbali.
+
+### Come si calcola il punteggio?
+
+**Si parte da 100 punti, si aggiungono invalidità, familiari a carico ed età e si tolgono punti per il reddito personale.** I criteri vengono dalla delibera regionale n. 501 del 2017.
+
+| Voce | Punti |
+|---|---|
+| Invalidità civile o del lavoro | da **+3,5** (34-40%) a **+28** (91-100%); 71-80% = +20, 51-60% = +11,5, 41-50% = +7,5 |
+| Ogni familiare a carico | **+5**; **+7** se ha una disabilità tra 67% e 79%; **+10** per un figlio minore con disabilità o un familiare con disabilità oltre il 79% (o psichica o intellettiva oltre il 45%) |
+| Genitore solo | **+2** per ogni figlio a carico |
+| Età | 18-35 anni **+5**; 36-45 **+4**; 46-50 **+3**; oltre 50 **+2** |
+| Reddito IRPEF 2025 personale | fino a 8.000 € nessuna sottrazione; 8.000-15.000 € **-4**; 15.000-28.000 € **-8**; 28.000-55.000 € **-18**; 55.000-75.000 € **-22**; oltre **-24** |
+
+Per chi ha una disabilità psichica o intellettiva, o il 100% con indennità di accompagnamento, i punti tolti per il reddito sono **dimezzati**. A parità di punteggio passa avanti il più giovane.
+
+Tre esempi con le regole dell'avviso:
+
+- **Invalidità 75%, 40 anni, due figli a carico, reddito 6.000 €**: 100 + 20 + 4 + 10 = **134 punti**.
+- **Invalidità 50%, 55 anni, nessun familiare a carico, reddito 12.000 €**: 100 + 7,5 + 2 − 4 = **105,5 punti**.
+- **Disabilità psichica al 60%, 30 anni, nessun familiare a carico, reddito 20.000 €**: 100 + 11,5 + 5 − 4 (la metà di 8) = **112,5 punti**.
+
+Un figlio o il coniuge contano a carico solo se rispettano le condizioni dell'avviso (per esempio reddito non oltre 2.840,51 €, 4.000 € per i figli fino a 24 anni, e per i figli l'altro genitore senza un reddito da lavoro sopra le soglie). Informazioni della Regione: email 800818282@regione.lazio.it, call center 06 99774201.
+
 ## Cosa cambia con la riforma della disabilità?
 
 **Con la riforma l'accertamento per la legge 68 rientra nella "valutazione di base" dell'INPS, una sola visita che comprende anche l'invalidità civile.** Lo dice l'art. 5 del D.Lgs. 62/2024.
@@ -123,7 +167,7 @@ Intanto **candidati alle offerte riservate** della Regione; gli enti pubblici as
 
 Per l'INPS, chi ha già un verbale oltre il 45% può ancora chiedere l'accertamento per la legge 68 con i canali di sempre; chi chiede il riconoscimento per la prima volta parte dal certificato medico introduttivo (messaggio INPS 983/2025).
 
-Un punto resta aperto: la guida della Regione Lazio chiede ancora il "verbale di collocamento mirato" o la ricevuta e **non spiega come presentare l'esito della valutazione di base**. Prima di andare al Centro per l'impiego **chiedi conferma all'ufficio** o a noi.
+La guida della Regione Lazio per l'iscrizione chiede ancora il "verbale di collocamento mirato" o la ricevuta. L'avviso del 15/12/2026 per la graduatoria di Roma dice però che, al momento della scelta del posto, vale **in alternativa** il **certificato unitario** della valutazione di base INPS, ma solo se è completo (anche della valutazione multidimensionale per il progetto di vita) e attesta la collocabilità. Chi è iscritto "con riserva" e a quella data non ha nessuno dei due documenti **non può scegliere il posto**. Nel dubbio **chiedi conferma al Centro per l'impiego** o a noi.
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
@@ -132,6 +176,7 @@ Siamo **Patronato ENASC** e **CAF UNSIC** nel Centro Acquisti Flaiano di **Vigne
 - Vediamo con te **se rientri** (percentuale, categoria, verbali).
 - Ti spieghiamo quali **documenti** portare.
 - Se non hai il certificato medico, il **nostro medico in sede** lo prepara e lo invia all'INPS, di persona o in **videochiamata**.
+- Per la **graduatoria 2026** di Roma ti aiutiamo a controllare i requisiti e il reddito 2025 da indicare, e a compilare la domanda online con il tuo SPID dal 20 gennaio 2027.
 
 Il **primo incontro è gratis**; il costo della pratica ti viene detto prima di cominciare. Vedi la pagina [prezzi](/prezzi) e la pagina [invalidità civile e 104](/invalidita-104).
 
@@ -142,6 +187,9 @@ No: serve **oltre il 45%**, quindi dal 46% (art. 1 della legge 68/1999).
 
 ### Devo essere disoccupato per iscrivermi?
 Sì, l'elenco è per chi risulta disoccupato (art. 8). Con un reddito molto basso valgono le regole della Regione Lazio.
+
+### Mi iscrivo ora: posso partecipare alla graduatoria 2026 di Roma?
+No. L'avviso della Regione Lazio (Determinazione G17936 del 15/12/2026) chiede l'iscrizione e la disoccupazione **al 15 dicembre 2026**. Iscriverti serve comunque per le offerte e i prossimi avvisi.
 
 ### Con un'invalidità INAIL posso iscrivermi?
 Sì, se l'INAIL ti ha riconosciuto un'invalidità **superiore al 33%**: serve il certificato INAIL (art. 1 della legge 68/1999).

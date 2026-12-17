@@ -3,7 +3,7 @@ title: "Invalidità civile a Roma: con la riforma basta il certificato del medic
 seo_title: "Invalidità civile a Roma: certificato medico e riforma 2026"
 slug: "riforma-disabilita-roma-certificato-introduttivo-cosa-cambia"
 date: 2026-11-11
-last_updated: 2026-11-29
+last_updated: 2026-12-10
 category: "invalidita-civile"
 tags: ["invalidita", "legge-104", "inps", "guida", "novita"]
 meta_description: "Invalidità civile a Roma: dal 1° marzo 2026 basta il certificato medico introduttivo inviato all'INPS. Chi lo fa, quanto costa con noi, cosa fare dopo."
@@ -17,6 +17,7 @@ sources:
   - "INPS, Disabilità over 70: le novità dal 1° giugno (messaggio n. 1750 del 27 maggio 2026) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.05.disabilit-over-70-le-novit-dal-1-giugno.html"
   - "INPS, brochure Riforma della disabilità, quarta edizione, maggio 2026 - https://www.inps.it/content/dam/inps-site/pdf/schede-servizio/documents/Brochure_Riforma_Disabilit%C3%A0.pdf"
   - "INPS, dossier Riforma della disabilità, fase sperimentale - https://www.inps.it/it/it/inps-comunica/dossier/riforma-della-disabilita/fase-sperimentale.html"
+  - "INPS, Messaggio n. 4115 del 9 dicembre 2026 (avvio in tutta Italia dal 1° gennaio 2027; nelle province non in sperimentazione domanda entro il 31 dicembre 2026) e Allegato n. 1 (province che entrano dal 2027, nel Lazio Latina, Rieti e Viterbo) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html"
   - "Legge 5 febbraio 1992, n. 104, art. 3, comma 3, nel testo modificato dal D.Lgs. 62/2024 - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;104~art3"
 status: published
 type: guida
@@ -26,11 +27,11 @@ image_alt: "Riforma della disabilità a Roma: basta il certificato del medico"
 
 # Invalidità civile a Roma: con la riforma basta il certificato del medico
 
-**Ultimo aggiornamento: 29 novembre 2026**
+**Ultimo aggiornamento: 10 dicembre 2026**
 
 Dal **1° marzo 2026** chi vive a **Roma** chiede l'invalidità civile e gli altri riconoscimenti legati alla disabilità con una procedura nuova: **basta il certificato medico introduttivo**. Non c'è più la domanda da presentare a parte.
 
-È la **riforma della disabilità** (decreto legislativo 62/2024), che oggi si applica in 60 province e dal **1° gennaio 2027** varrà in tutta Italia.
+È la **riforma della disabilità** (decreto legislativo 62/2024), che oggi si applica in 60 province e dal **1° gennaio 2027** varrà in tutta Italia: l'INPS lo ha confermato con il **messaggio n. 4115 del 9 dicembre 2026**. Se un tuo familiare vive a **Latina, Rieti o Viterbo**, leggi la parte sulla scadenza del **31 dicembre 2026**.
 
 ## In breve
 
@@ -40,7 +41,8 @@ Dal **1° marzo 2026** chi vive a **Roma** chiede l'invalidità civile e gli alt
 | **Come si avvia** | solo con il **certificato medico introduttivo**, inviato all'INPS dal medico certificatore |
 | **Chi valuta** | l'**INPS**, con l'Unità di valutazione di base |
 | **Cosa ricevi** | un **unico certificato finale** al posto del vecchio verbale |
-| **In tutta Italia** | dal **1° gennaio 2027** |
+| **In tutta Italia** | dal **1° gennaio 2027** (messaggio INPS n. 4115/2026) |
+| **Latina, Rieti, Viterbo e altre province non ancora coinvolte** | certificato fatto con il vecchio sistema: **domanda all'INPS entro il 31 dicembre 2026**, anche se i 90 giorni scadono dopo |
 | **Quanto costa con noi** | primo incontro **gratis**; costo del certificato e della pratica detto prima di iniziare |
 
 > [Prenota il primo incontro gratuito](/prenota): il nostro medico certificatore fa il certificato e noi seguiamo la pratica.
@@ -56,6 +58,18 @@ Oggi in **60 province**, tra cui **Roma**; dal **1° gennaio 2027** è prevista 
 Conta dove sei **residente o domiciliato**. Nelle altre province resta la procedura di prima: certificato del medico e, entro 90 giorni, domanda all'INPS.
 
 **Se hai 70 anni o più** la regola è diversa. Dal **1° giugno 2026**, anche a Roma, se il medico scrive nel certificato che hai **almeno una malattia cronica** e **condizioni che riducono piano piano l'autonomia**, segui ancora la procedura di prima: certificato e **domanda all'INPS entro 90 giorni**. Se manca una delle due condizioni, vale la procedura nuova (messaggio INPS n. 1750 del 27 maggio 2026).
+
+## Cosa succede il 31 dicembre 2026 nelle province non ancora coinvolte?
+
+**Nelle province dove la riforma parte il 1° gennaio 2027, il certificato fatto con il vecchio sistema va abbinato alla domanda INPS entro il 31 dicembre 2026, altrimenti non vale più.** Lo dice il messaggio INPS n. 4115 del 9 dicembre 2026.
+
+- La scadenza vale **anche se i 90 giorni** dal certificato finirebbero dopo il 31 dicembre.
+- Se la domanda non parte entro quella data, **il certificato non si può più usare** e dal 2027 serve il nuovo certificato introduttivo.
+- Nel **Lazio** le province che entrano dal 2027 sono **Latina, Rieti e Viterbo** (allegato al messaggio). **Roma** e **Frosinone** sono già nella riforma: per loro **non cambia niente**.
+- L'INPS chiede ai medici di fare i certificati **con anticipo**, non a ridosso della scadenza.
+- La domanda la può presentare anche un **patronato**: se un tuo familiare vive in una di queste province, possiamo inviarla noi da Roma.
+
+Dal **1° gennaio 2027**, in tutta Italia, per avviare la pratica basta il **nuovo certificato medico introduttivo**, senza domanda. Per chi ha **70 anni o più** restano le regole del messaggio n. 1750 del 27 maggio 2026 (vedi sopra).
 
 ## Cosa cambia per chi chiede l'invalidità a Roma?
 
@@ -127,7 +141,7 @@ Non sempre. Se il medico certifica una malattia cronica e una perdita progressiv
 Un medico certificatore abilitato sulla piattaforma dell'INPS.
 
 **Vivo fuori Roma: vale anche per me?**
-Dipende dalla provincia. Oggi la riforma si applica in 60 province; dal 1° gennaio 2027 varrà in tutta Italia.
+Dipende dalla provincia. Oggi la riforma si applica in 60 province; dal 1° gennaio 2027 vale in tutta Italia. Nelle province che entrano dal 2027 (nel Lazio Latina, Rieti e Viterbo) un certificato fatto con il vecchio sistema va completato con la domanda entro il 31 dicembre 2026.
 
 **Chi fa la visita?**
 L'Unità di valutazione di base dell'INPS.

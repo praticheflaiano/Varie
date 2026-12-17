@@ -1,5 +1,6 @@
 ---
 import AltriCalcolatori from "~/components/tools/AltriCalcolatori.astro";
+import ProssimoPasso from "~/components/tools/ProssimoPasso.astro";
 import PageAside from "~/components/layout/PageAside.astro";
 import "~/styles/calcolatori-larghi.css";
 /**
@@ -87,6 +88,7 @@ const H2 = "margin:24px 0 0;font-family:'Bricolage Grotesque',sans-serif;font-si
         <button id="mc-b" type="button" style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:14px 26px;font-size:17px;cursor:pointer">Calcola il mio calendario</button>
         <div id="mc-out" aria-live="polite"></div>
       </form>
+      <ProssimoPasso calcolo="il calcolo di maternità e congedi" t="Prenota: controlliamo le date e inviamo le domande" s="Nel nostro ufficio a Roma Vigne Nuove: ti diciamo il costo prima" />
     </div>
   </section>
 

@@ -40,7 +40,7 @@ Hai avuto un bambino nel 2026 ma **non hai la maternità INPS**, perché non lav
 | **Chi paga** | l'**INPS** |
 | **Da noi** | facciamo l'**ISEE gratis** e **presentiamo noi la domanda a Roma Capitale** |
 
-> [Prenota: facciamo noi la domanda di maternità al Comune di Roma](/prenota): a Vigne Nuove o in videochiamata, con l'ISEE gratis.
+> [Prenota: facciamo noi la domanda di maternità al Comune di Roma](/prenota): a Vigne Nuove, con l'ISEE gratis in ufficio.
 
 ## Chi ha diritto all'assegno di maternità del Comune?
 

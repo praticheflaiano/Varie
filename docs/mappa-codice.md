@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-11-30. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-16. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-237 file, 4 senza descrizione.
+244 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -19,6 +19,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/blog/LandingArticles.astro` — Articoli del blog collegati a una pagina servizio (per categoria).
 - `sito/src/components/blog/PortaleNaspi.astro` — Guide e strumenti su NASpI e disoccupazione.
 - `sito/src/components/blog/RelatedArticles.astro` — Sezione "Articoli correlati" (ArticleCard) in fondo ad articoli, calcolatori e guide NASpI.
+- `sito/src/components/blog/ServizioCollegato.astro` — Riquadro "servizio collegato" nelle pagine .astro (negli articoli lo inserisce sync-content.mjs).
 - `sito/src/components/blog/WhyFlaiano.astro` — Riquadro scuro "Vuoi che ce ne occupiamo noi?" in fondo ad articoli e guide: testo e pulsanti cambiano con la categoria.
 
 ## sito/src/components/contatti/
@@ -39,10 +40,11 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/illustrations/ZoneMap.astro` — Mappa SVG stilizzata Municipio III di Roma con punti per le zone servite.
 
 ## sito/src/components/layout/
-- `sito/src/components/layout/Analytics.astro` — Statistiche: Google Analytics 4 con Consent Mode v2 (parte solo dopo "Accetta") + Vercel Web Analytics (senza cookie).
+- `sito/src/components/layout/Analytics.astro` — Statistiche: Google Analytics 4 con Consent Mode v2 e Microsoft Clarity (partono solo dopo "Accetta") + Vercel Web Analytics (senza cookie).
 - `sito/src/components/layout/Breadcrumb.astro` — Briciole di pane visibili (Home > ...) con i dati BreadcrumbList (JsonLdBreadcrumb).
 - `sito/src/components/layout/ClosureNotice.astro` — Avviso di chiusura: compare da solo nei giorni prima e durante la chiusura, poi sparisce (data di Roma, nel browser).
 - `sito/src/components/layout/Footer.astro` — Piè di pagina di tutte le pagine: contatti, orari, colonne da LANDING (campo area) e categorie.
+- `sito/src/components/layout/GinevraVoce.astro` — Ginevra, l'assistente AI di GHL (richiesta di Antonio del 14/12/2026).
 - `sito/src/components/layout/MobileActionBar.astro` — Barra fissa in basso solo su smartphone: le tre azioni che portano un contatto.
 - `sito/src/components/layout/MobileMenu.svelte` — Menu a tendina per telefono (isola Svelte, client:load in Navbar.astro), voci da NAV di consts.ts.
 - `sito/src/components/layout/Navbar.astro` — Barra in alto di tutte le pagine (BaseLayout): logo, voci NAV di consts.ts, Prenota, menu mobile.
@@ -72,6 +74,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/src/components/tools/
 - `sito/src/components/tools/AltriCalcolatori.astro` — Riquadro "Altri calcolatori gratuiti" (27/11/2026) da mettere in fondo alle pagine, dopo il testo.
 - `sito/src/components/tools/InvaliditaPercorso.svelte` — Calcolo della percentuale di invalidità a 4 passi (Per chi è, Malattie con la chat, Gravità, Risultato) nello slot "tool" di /calcolo-percentuale-invalidita, montato con client:load.
+- `sito/src/components/tools/ProssimoPasso.astro` — "Passo successivo" sotto un calcolatore (7/12/2026, piano conversioni approvato da Antonio): dopo il risultato chi ha fatto il calcolo trova subito Prenota e un WhatsApp con il messaggio già scritto …
 
 ## sito/src/components/ui/
 - `sito/src/components/ui/Accordion.svelte` — Vecchie FAQ apribili in Svelte, sostituite da FaqList.astro (27/11/2026): nessun import, non usare.
@@ -102,6 +105,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/pagamenti.ts` — Banner "Prossimi pagamenti INPS" (home e articoli) e mese principale della pagina /pagamenti-inps.
 - `sito/src/data/recensioni.ts` — Recensioni lasciate dai clienti sulla scheda Google dell'ufficio, trascritte così come sono (controllo del 10/11/2026: 5,0 su 299 recensioni).
 - `sito/src/data/ricerca-sinonimi.ts` — Parole comuni → pagine del sito.
+- `sito/src/data/servizio-collegato.mjs` — Riquadro "servizio collegato" in alto negli articoli più letti (richiesta di Antonio del 17/12/2026).
 - `sito/src/data/situazioni.ts` — Pagine "per situazione di vita" (27/11/2026): per chi non sa come si chiama la pratica ma sa cosa gli è successo.
 
 ## sito/src/fragments/
@@ -221,6 +225,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
 ## sito/src/pages/naspi/
 - `sito/src/pages/naspi/did.astro` — DID online e NASpI (26/11/2026).
+- `sito/src/pages/naspi/dis-coll.astro` — DIS-COLL, disoccupazione dei collaboratori (8/12/2026, chiesta da Antonio insieme al lavoro SEO su NASpI e anticipo).
 - `sito/src/pages/naspi/domanda.astro` — Guida arrivata dal portale domandedisoccupazione.it il 25/11/2026 (stesso testo, verificato quel giorno sulle fonti in fondo).
 - `sito/src/pages/naspi/fondo-garanzia-tfr.astro` — Guida arrivata dal portale domandedisoccupazione.it il 25/11/2026 (stesso testo, verificato quel giorno sulle fonti in fondo).
 - `sito/src/pages/naspi/nuovo-lavoro.astro` — Nuovo lavoro durante la NASpI (26/11/2026).
@@ -291,6 +296,9 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/api/_report/report.py` — Documenti Openapi richiesti dall'ufficio dalla pagina riservata /riservata/report-persona.
 - `sito/api/_report/test_report.py` — Prove del Report Persona con Openapi e GHL finti (un piccolo server locale) e archivio su cartella.
 
+## sito/api/ginevra/
+- `sito/api/ginevra/cliente.py` — Ginevra (assistente AI di GHL, chat e voce): "è già nostro cliente?".
+
 ## sito/api/report/
 - `sito/api/report/avviso.py` — Report Persona - avvisi e manutenzione, senza accesso dell'utente.
 - `sito/api/report/persona.py` — Documenti Openapi - funzione della pagina riservata /riservata/report-persona (uso interno dell'ufficio).
@@ -305,6 +313,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
 ## sito/scripts/
 - `sito/scripts/controllo-conoscenza.mjs` — Controllo della conoscenza scritta (regola di Antonio del 28/11/2026): segnala riferimenti a file che non esistono più, CLAUDE.md troppo lungo e regole per cartella i cui `paths` non trovano nessun file.
+- `sito/scripts/esperienza.py` — Tabella "esperienza degli utenti" per pagina (skill esperienza-utenti).
 - `sito/scripts/genera-og-card.py` — Genera le immagini OG 1200x630 degli articoli con lo stesso stile delle schede già pubblicate (fondo viola o blu notte, etichetta categoria verde lime, badge rosa del tipo, titolo bianco).
 - `sito/scripts/generate-og-via-openrouter.py` — Genera immagini OG (Open Graph) per gli articoli del blog via OpenRouter + Google Gemini 2.5 Flash Image (Nano Banana).
 - `sito/scripts/generate-team-hero.py` — Genera l'illustrazione editoriale del team CAF Centro Pratiche Flaiano per la sezione hero della home (4 persone in ufficio).

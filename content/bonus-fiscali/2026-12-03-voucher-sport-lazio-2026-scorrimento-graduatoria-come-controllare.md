@@ -40,7 +40,7 @@ Ad aprile hai chiesto il **Voucher Sport** della Regione Lazio per tuo figlio ma
 | **Entro quando lo sport** | l'attività deve finire entro il **31 maggio 2027** |
 | **Nuove domande?** | no, lo scorrimento riguarda solo chi ha già fatto domanda per il 2026 |
 
-> [Prenota: ti aiutiamo con il voucher e con l'ISEE](/prenota): a Roma Vigne Nuove o in videochiamata.
+> [Prenota: ti aiutiamo con il voucher e con l'ISEE](/prenota): nel nostro ufficio a Roma Vigne Nuove.
 
 ## Cosa cambia con lo scorrimento del Voucher Sport 2026?
 

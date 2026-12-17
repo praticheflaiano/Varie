@@ -11,6 +11,8 @@
  * 29/11/2026 (Antonio): certificato del medico in sede per invalidità e 104 130 € (scritto anche in /calcolo-percentuale-invalidita, FAQ e testo,
  * e in PREZZO_CERTIFICATO di components/tools/InvaliditaPercorso.svelte: se cambia, cambialo lì); controllo della busta paga da 10 € (verifiche di base e
  * spiegazioni; con la tessera compreso nelle consulenze gratuite; calcoli e consulenze approfondite a preventivo); SIISL anche a distanza, stesso prezzo.
+ * 8/12/2026 (Antonio): domanda DIS-COLL e domanda di disoccupazione agricola gratis (pagine /naspi/dis-coll e articolo
+ * disoccupazione-agricola-2026-domanda-31-marzo-2027); a distanza non ancora deciso.
  * consts.ts TESSERAMENTO (30 €/anno). Tutto il resto: preventivo prima. Se cambia un prezzo, cambiarlo anche qui.
  * Ricerche coperte: "quanto costa ... al caf/patronato", "listino prezzi caf", "prezzi patronato".
  */
@@ -21,13 +23,15 @@ import FaqList from "~/components/ui/FaqList.astro";
 import PageAside from "~/components/layout/PageAside.astro";
 import { CONTACT, TESSERAMENTO } from "~/consts";
 
-const AGG = "29 novembre 2026";
+const AGG = "8 dicembre 2026";
 const T = TESSERAMENTO.annual.price;
 
 const prezzi = [
   { nome: "ISEE (DSU)", prezzo: "Gratis", nota: "Anche l'ISEE corrente.", href: "/isee" },
   { nome: "Domanda NASpI", prezzo: "Gratis", nota: "La presenta il Patronato ENASC.", href: "/naspi" },
   { nome: "Domanda di anticipo NASpI", prezzo: "Gratis", nota: "Per chi apre un'attività. La presenta il Patronato ENASC.", href: "/anticipo-naspi" },
+  { nome: "Domanda DIS-COLL", prezzo: "Gratis", nota: "La disoccupazione di co.co.co., assegnisti e dottorandi. La presenta il Patronato ENASC.", href: "/naspi/dis-coll" },
+  { nome: "Domanda di disoccupazione agricola", prezzo: "Gratis", nota: "Per operai agricoli e braccianti, dal 1° gennaio al 31 marzo. La presenta il Patronato ENASC.", href: "/blog/disoccupazione-agricola-2026-domanda-31-marzo-2027" },
   { nome: "SIISL fatto da noi", prezzo: "25 €", nota: "20 € con la tessera. Curriculum e Patto di attivazione digitale compilati da noi, in ufficio o a distanza, compresa la redazione del curriculum online. Da solo con SPID o CIE è gratis; la domanda NASpI resta gratuita.", href: "/siisl" },
   { nome: "Invalidità civile e 104", prezzo: "Primo incontro gratis", nota: "Poi ti diciamo il costo della pratica prima di iniziare.", href: "/invalidita-104" },
   { nome: "Certificato medico per invalidità e 104", prezzo: "130 €", nota: "Il certificato medico introduttivo lo prepara e lo invia all'INPS il nostro medico in sede.", href: "/invalidita-104" },

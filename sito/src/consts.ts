@@ -67,12 +67,12 @@ export const HOURS = [
 ] as const;
 
 /**
- * Chiusure straordinarie (confermate da Antonio il 10/11/2026). Date in formato AAAA-MM-GG, estremi compresi.
+ * Chiusure straordinarie (confermate da Antonio il 10/11/2026; il 4/12/2026 aggiunto lunedì 7 dicembre). Date in formato AAAA-MM-GG, estremi compresi.
  * Usate da: avviso in cima al sito, stato "aperti ora", pagina contatti, dati strutturati.
  * "avviso" = quanti giorni prima mostrare l'avviso in cima alle pagine.
  */
 export const CLOSURES = [
-  { from: "2026-12-08", to: "2026-12-08", avviso: 7, testo: "Martedì 8 dicembre siamo chiusi.", breve: "8 dicembre 2026" },
+  { from: "2026-12-07", to: "2026-12-08", avviso: 7, testo: "Lunedì 7 e martedì 8 dicembre siamo chiusi. Riapriamo mercoledì 9.", breve: "7 e 8 dicembre 2026 (riapriamo mercoledì 9)" },
   { from: "2026-12-23", to: "2027-01-10", avviso: 14, testo: "Chiusi per le feste dal 23 dicembre al 10 gennaio. Riapriamo lunedì 11 gennaio.", breve: "dal 23 dicembre 2026 al 10 gennaio 2027 (riapriamo lunedì 11 gennaio)" },
 ] as const;
 
@@ -105,7 +105,7 @@ export const BOOKING = {
   arcanisGroup: "https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1",
   /** Calendario GHL "Centro pratiche Flaiano" (in sede): da usare per le dimissioni (Antonio, 15/11/2026). */
   centroPratiche: "https://link.arcanis.it/widget/booking/K5geXmjt2N7PefI1LOqM",
-  /** Calendario GHL "Consulenza da remoto" disattivato (404): finché non viene riattivato si prenota via WhatsApp. */
+  /** Calendario GHL "Consulenza da remoto" (30 min): riattivato, verificato il 15/12/2026 (si apre con il modulo dei dati). */
   arcanisRemote: "https://link.arcanis.it/widget/booking/B5HBTQ8m4c7Ab5Ok0zIH",
 } as const;
 

@@ -38,8 +38,10 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Calcolo NASpI: quanto ti spetta e per quanto", "/calcolo-naspi", "calcolatore"],
   ),
   // "calcolo naspi" & simili: prima il calcolatore, poi la pagina del servizio (27/11/2026)
-  ...gruppo(["calcolo naspi", "calcolare naspi", "naspi calcolo", "calcolatore naspi", "simulatore naspi", "simulazione naspi", "quanto prendo naspi", "quanto spetta naspi", "importo naspi", "stima naspi"], ["Calcolo NASpI: quanto ti spetta e per quanto", "/calcolo-naspi", "calcolatore"]),
-  ...gruppo(["anticipo naspi", "calcolo anticipo naspi", "naspi anticipata", "naspi in un unica soluzione", "aprire partita iva con la naspi", "domanda anticipo naspi", "anticipo naspi patronato"], ["Anticipo NASpI: calcolo e domanda gratis", "/anticipo-naspi", "calcolatore"]),
+  ...gruppo(["calcolo naspi", "calcolare naspi", "naspi calcolo", "calcolatore naspi", "simulatore naspi", "simulazione naspi", "quanto prendo naspi", "quanto spetta naspi", "importo naspi", "stima naspi", "quanto dura la naspi", "durata naspi", "naspi netto"], ["Calcolo NASpI: quanto ti spetta e per quanto", "/calcolo-naspi", "calcolatore"]),
+  ...gruppo(["dis coll", "discoll", "dis-coll", "disoccupazione collaboratori", "disoccupazione co co co", "disoccupazione cococo", "disoccupazione assegnisti", "disoccupazione dottorandi"], ["DIS-COLL 2026: disoccupazione dei collaboratori", "/naspi/dis-coll", "guida"]),
+  ...gruppo(["disoccupazione agricola", "disoccupazione braccianti", "disoccupazione operai agricoli", "ds agricola", "102 giornate"], ["Disoccupazione agricola 2026: domanda entro il 31 marzo 2027", "/blog/disoccupazione-agricola-2026-domanda-31-marzo-2027", "guida"]),
+  ...gruppo(["anticipo naspi", "calcolo anticipo naspi", "naspi anticipata", "naspi in un unica soluzione", "aprire partita iva con la naspi", "domanda anticipo naspi", "anticipo naspi patronato", "anticipazione naspi"], ["Anticipo NASpI: calcolo e domanda gratis", "/anticipo-naspi", "calcolatore"]),
   ...gruppo(["quando arriva la naspi", "pagamento naspi", "naspi non arrivata", "naspi pagamento"], ["Quando arriva la NASpI", "/naspi/pagamento", "guida"]),
   ...gruppo(["ricorso naspi", "naspi respinta", "naspi rifiutata", "rigetto naspi"], ["Ricorso NASpI", "/naspi/ricorso", "guida"]),
   ...gruppo(["did", "did online", "immediata disponibilita", "dichiarazione di immediata disponibilita"], ["DID online: la dichiarazione di immediata disponibilità", "/naspi/did", "guida"]),
@@ -95,7 +97,10 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Cartelle esattoriali e rateizzazione", "/cartelle-rateizzazione", "servizio", true],
     ["Rottamazione quinquies: come funziona", "/blog/rottamazione-quinquies-2026", "guida"],
   ),
+  ...gruppo(["rottamazione quater", "quater", "rate rottamazione quater", "scadenze rottamazione quater", "rottamazione quater 2027", "riammissione rottamazione quater"], ["Rottamazione quater 2027: le ultime 4 rate", "/blog/rottamazione-quater-rate-2027-scadenze", "guida"]),
   ...gruppo(["contratto affitto", "contratto di affitto", "affitto", "locazione", "registrazione contratto", "cedolare secca", "canone concordato", "asseverazione", "asseverazione canone concordato", "attestazione canone concordato"], ["Contratti d'affitto: la registrazione", "/contratti-affitto", "servizio", true]),
+  ...gruppo(["scadenze gennaio", "scadenze gennaio 2027", "scadenze di gennaio", "cosa scade a gennaio", "scadenze fiscali gennaio"], ["Scadenze gennaio 2027 a Roma", "/blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai", "guida"]),
+  ...gruppo(["ratei", "rateo", "ratei pensione", "ratei maturati e non riscossi", "ratei non riscossi", "rateo pensione eredi", "quote di pensione agli eredi", "ap161"], ["Ratei di pensione non riscossi: domanda degli eredi", "/blog/ratei-pensione-non-riscossi-eredi-domanda-inps", "guida"]),
   ...gruppo(["canone rai", "rai", "canone tv", "esenzione canone"], ["Esenzione canone RAI", "/blog/canone-rai-2027-esenzione-over-75-non-detenzione", "guida"]),
   ...gruppo(["scadenze", "scadenza", "scadenziario", "calendario fiscale"], ["Scadenze fiscali e INPS", "/scadenze", "servizio"]),
 
@@ -106,6 +111,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Quale ISEE ti serve: il test", "/quale-isee", "calcolatore"],
   ),
   ...gruppo(["isee corrente", "isee aggiornato", "isee dopo licenziamento"], ["ISEE corrente: quando conviene", "/blog/isee-corrente-quando-conviene-roma", "guida"], ["ISEE gratis: lo facciamo noi", "/isee", "servizio", true]),
+  ...gruppo(["giacenza poste", "giacenza media poste", "certificazione isee poste", "bancoposta isee", "libretto postale isee", "postepay isee"], ["Giacenza media Poste per l'ISEE: come richiederla", "/blog/giacenza-media-poste-italiane-isee-2027-come-richiederla", "guida"]),
   ...gruppo(["giacenza media", "saldo e giacenza", "giacenza"], ["Giacenza media ISEE: come si calcola", "/blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla", "guida"]),
 
   // Famiglia
@@ -137,6 +143,11 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Bonus nuovi nati: 1.000 euro per ogni figlio", "/blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni", "guida"],
     ["Bonus nido, nuovi nati e maternità: la domanda", "/bonus-famiglia", "servizio", true],
   ),
+  // 3/12/2026: Fondo "Valore nuovi nati" (legge di bilancio 2027, art. 58)
+  ...gruppo(
+    ["valore nuovi nati", "fondo nuovi nati", "salvadanaio inps", "salvadanaio neonati", "salvadanaio", "100 euro neonati", "100 euro all'anno bambini", "conto neonati inps", "salvadanaio nuovi nati", "100 euro nuovi nati"],
+    ["Fondo Valore nuovi nati 2027: il salvadanaio INPS", "/blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps", "guida"],
+  ),
   ...gruppo(["bonus mamme", "bonus mamma", "bonus mamme lavoratrici"], ["Nuovo bonus mamme", "/blog/nuovo-bonus-mamme-2026-domanda-inps-31-dicembre", "guida"]),
   ...gruppo(["assegno di maternita del comune", "assegno maternita comune", "maternita comune"], ["Assegno di maternità dei Comuni", "/blog/assegno-maternita-comune-2026-roma", "guida"]),
   ...gruppo(
@@ -148,6 +159,8 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["tfr colf", "calcolo tfr colf", "calcolo tfr badante", "tfr badante", "liquidazione badante", "liquidazione colf"], ["Calcolo TFR colf e badanti", "/calcolo-tfr-colf-badanti", "calcolatore"]),
 
   // Pensioni
+  ...gruppo(["assegno ordinario di invalidita", "assegno ordinario invalidita", "aoi", "assegno invalidita inps lavoro", "trattenuta assegno invalidita", "assegno invalidita e lavoro"], ["Assegno ordinario di invalidità e lavoro: riduzioni e trattenute", "/blog/assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027", "guida"]),
+  ...gruppo(["contributi figurativi maternita", "maternita fuori rapporto di lavoro", "accredito maternita", "contributi maternita pensione", "maternita senza lavoro contributi"], ["Contributi per la maternità avuta quando non lavoravi", "/blog/contributi-figurativi-maternita-fuori-rapporto-lavoro-domanda", "guida"]),
   ...gruppo(["pensione minima", "minimo pensione", "trattamento minimo", "integrazione al minimo", "minima"], ["Pensione minima 2027: importo e aumenti", "/blog/pensione-minima-2027-quanto-aumenta", "guida"]),
   ...gruppo(
     ["pensione di reversibilita", "reversibilita", "reversibile", "pensione del marito", "pensione della moglie", "reversibilta", "riversibilita", "pensione ai superstiti"],
@@ -180,6 +193,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["percentuale invalidita", "calcolo invalidita", "calcolo percentuale invalidita", "tabella invalidita", "tabelle invalidita", "tabella percentuali invalidita", "percentuali invalidita", "punteggio invalidita", "calcolo riduzionistico", "formula riduzionistica", "tabella ministeriale invalidita", "invalidita patologie", "percentuale invalidita malattia", "elenco patologie invalidita", "cosa portare visita invalidita", "punti invalidita", "punti di invalidita", "quanta invalidita ho", "quanti punti invalidita", "calcolatore invalidita", "simulatore invalidita", "stima invalidita"], ["Calcolo della percentuale di invalidità civile", "/calcolo-percentuale-invalidita", "calcolatore"]),
   ...gruppo(["percentuale invalidita diabete", "punti invalidita diabete", "invalidita diabete", "diabete invalidita", "diabete tipo 2 invalidita", "diabete tipo 1 invalidita", "tabella invalidita diabete"], ["Percentuale di invalidità per il diabete", "/blog/percentuale-invalidita-diabete-tabella-punti", "guida"]),
   ...gruppo(["percentuale invalidita infarto", "punti invalidita infarto", "invalidita infarto", "invalidita cuore", "percentuale invalidita cuore", "invalidita scompenso cardiaco", "invalidita pacemaker", "invalidita valvola cardiaca"], ["Percentuale di invalidità per infarto e cuore", "/blog/percentuale-invalidita-cuore-infarto-tabella-punti", "guida"]),
+  ...gruppo(["congedo oncologico", "congedo malattie oncologiche", "congedo 24 mesi", "congedo tumore", "contributi volontari congedo", "legge 106 2025", "congedo invalidita 74"], ["Congedo fino a 24 mesi per tumore o invalidità al 74%: i contributi", "/blog/congedo-malattie-oncologiche-24-mesi-contributi-volontari", "guida"]),
   ...gruppo(["percentuale invalidita tumore", "punti invalidita tumore", "invalidita tumore", "invalidita cancro", "invalidita chemioterapia", "invalidita oncologica"], ["Percentuale di invalidità per il tumore", "/blog/percentuale-invalidita-tumore-tabella-punti-cosa-spetta", "guida"]),
   ...gruppo(["percentuale invalidita depressione", "punti invalidita depressione", "invalidita depressione", "invalidita ansia", "percentuale invalidita ansia", "invalidita disturbo ansioso"], ["Percentuale di invalidità per depressione e ansia", "/blog/percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta", "guida"]),
   ...gruppo(["protesi anca invalidita", "protesi ginocchio invalidita", "protesi invalidita", "punti invalidita protesi", "percentuale invalidita protesi", "protesi anca", "protesi ginocchio"], ["Percentuale di invalidità con protesi d'anca o di ginocchio", "/blog/protesi-anca-ginocchio-percentuale-invalidita", "guida"]),
@@ -191,6 +205,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Caregiver familiare: permessi e aiuti", "/caregiver", "servizio", true],
     ["Legge sul caregiver familiare", "/blog/legge-caregiver-familiare-ddl-senato-contributo", "guida"],
   ),
+  ...gruppo(["buoni servizio", "buono servizio", "buoni servizio regione lazio", "non autosufficienti", "non autosufficienza", "familylazio", "family lazio", "700 euro badante", "bonus 700 euro", "contributo badante regione lazio", "buoni non autosufficienti"], ["Buoni servizio Lazio 2027 per non autosufficienti: fino a 700 € al mese", "/blog/buoni-servizio-non-autosufficienti-lazio-2027-700-euro", "guida"]),
   ...gruppo(
     ["cude", "contrassegno", "contrassegno disabili", "pass disabili", "tagliando disabili", "parcheggio disabili", "permesso disabili"],
     ["CUDE: il contrassegno disabili", "/cude", "servizio", true],
@@ -206,7 +221,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   ...gruppo(["ciechi civili", "cieco civile", "cieco assoluto", "cieco parziale", "ventesimista", "ventesimisti", "ipovedente", "ipovedenti", "non vedente", "non vedenti", "sordo", "sordi", "sordo civile", "sordi civili", "sordita", "pensione ai sordi", "indennita di comunicazione", "sordocieco", "sordocecita"], ["Ciechi civili e sordi civili 2026", "/blog/ciechi-sordi-civili-2026-importi-requisiti", "guida"]),
   ...gruppo(["indennita di frequenza", "indennita frequenza", "indennita mensile di frequenza", "frequenza minori", "assegno di frequenza disabili", "minori disabili scuola"], ["Indennità di frequenza per minori con disabilità", "/blog/indennita-frequenza-minori-disabilita-2026", "guida"]),
-  ...gruppo(["collocamento mirato", "legge 68", "legge 68 99", "categorie protette", "collocamento obbligatorio", "assunzioni obbligatorie", "iscrizione liste collocamento", "lavoro disabili", "quota disabili azienda", "centro per l impiego invalidi"], ["Collocamento mirato (legge 68/99)", "/blog/collocamento-mirato-legge-68-come-iscriversi-roma", "guida"]),
+  ...gruppo(["collocamento mirato", "legge 68", "legge 68 99", "categorie protette", "collocamento obbligatorio", "assunzioni obbligatorie", "iscrizione liste collocamento", "lavoro disabili", "quota disabili azienda", "centro per l impiego invalidi", "graduatoria collocamento mirato", "avviso avviamento disabili", "graduatoria legge 68 roma"], ["Collocamento mirato (legge 68/99)", "/blog/collocamento-mirato-legge-68-come-iscriversi-roma", "guida"]),
 
   // Successioni
   ...gruppo(
@@ -215,6 +230,16 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Calcolo imposte di successione", "/calcolo-imposte-successione", "calcolatore"],
   ),
   ...gruppo(["calcolo successione", "calcolo imposte successione", "imposte di successione", "tasse di successione", "imposta di successione", "calcolatore successione"], ["Calcolo imposte di successione", "/calcolo-imposte-successione", "calcolatore"]),
+  ...gruppo(
+    ["successione nipote", "successione nipoti", "zio nipote", "successione zio", "successione fratello", "successione fratelli", "successione cugino", "successione convivente", "franchigia successione", "aliquote successione", "tasse successione figli", "successione coniuge"],
+    ["Tasse di successione per parenti: figli, fratelli, nipoti", "/blog/tasse-successione-parenti-coniuge-figli-fratelli-nipoti", "guida"],
+    ["Calcolo imposte di successione", "/calcolo-imposte-successione", "calcolatore"],
+  ),
+  ...gruppo(
+    ["successione notaio", "notaio successione", "successione caf o notaio", "serve il notaio", "costo notaio successione", "rinuncia eredita", "testamento olografo", "pubblicazione testamento", "vendere casa ereditata"],
+    ["Successione: serve il notaio o basta il CAF?", "/blog/successione-caf-o-notaio-quando-serve", "guida"],
+    ["Successione: ce ne occupiamo noi", "/successioni", "servizio", true],
+  ),
 
   // Auto e documenti
   ...gruppo(
@@ -264,6 +289,15 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["aumenti contratto", "rinnovo contratto", "arretrati contratto", "detassazione aumenti", "imposta sostitutiva 5", "tassa 5 per cento aumenti", "aumento busta paga 2026"],
     ["Aumenti del contratto 2026 tassati al 5%, arretrati compresi", "/blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati", "guida"],
   ),
+
+  // 7/12/2026: domande di Search Console (piano numeri del 7/12)
+  ...gruppo(["assegno unico gennaio", "assegno unico gennaio 2027", "pagamento assegno unico gennaio", "isee scaduto assegno unico"], ["Assegno unico gennaio 2027: quando arriva e quanto prendi", "/blog/assegno-unico-gennaio-2027-pagamento-importo-isee", "guida"]),
+  ...gruppo(["pensione gennaio", "pensione gennaio 2027", "pagamento pensione gennaio", "cedolino gennaio", "cedolino pensione gennaio 2027"], ["Pensione gennaio 2027: data di pagamento, aumento e cedolino", "/blog/pensione-gennaio-2027-data-pagamento-cedolino", "guida"]),
+  ...gruppo(["somma aggiuntiva", "somma aggiuntiva naspi", "somma non imponibile", "bonus naspi", "somma aggiuntiva cassa integrazione"], ["Somma aggiuntiva NASpI 2026: quando arriva e quanto è", "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026", "guida"]),
+  ...gruppo(["c2 storico", "c2 storico online", "portale lazio lavoro", "sil regione lazio", "certificato stato di disoccupazione"], ["C2 storico online nel Lazio: come richiederlo", "/blog/c2-storico-lazio-come-richiederlo-online", "guida"]),
+  ...gruppo(["isee quando non conviene", "isee 2027 documenti", "documenti isee 2027", "a che anno si riferisce isee", "quando fare isee 2027"], ["ISEE 2027: a che anno si riferisce, quando farlo e documenti", "/blog/isee-2027-documenti-quando-rinnovare-roma", "guida"]),
+  ...gruppo(["scadenza tari", "tari 2027", "esenzione tari", "bonus tari", "rate tari roma"], ["TARI Roma: scadenze, esenzione e bonus sociale", "/blog/tari-roma-esenzione-bonus-sociale-riduzioni", "guida"]),
+  ...gruppo(["festivita badanti", "festivita colf", "festivi badante", "ferie badante"], ["Badante convivente 2026: orari, riposi, festività", "/blog/badante-convivente-2026-orari-riposi-ferie-vitto-alloggio", "guida"]),
 
   ...gruppo(
     ["voucher sport", "voucher sport lazio", "voucher sportivo", "bonus sport figli", "graduatoria voucher sport", "sport e salute voucher"],

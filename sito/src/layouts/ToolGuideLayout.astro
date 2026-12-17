@@ -18,6 +18,7 @@ import Disclaimer from "~/components/blog/Disclaimer.astro";
 import RelatedArticles from "~/components/blog/RelatedArticles.astro";
 import ShareBar from "~/components/ui/ShareBar.astro";
 import AltriCalcolatori from "~/components/tools/AltriCalcolatori.astro";
+import ProssimoPasso from "~/components/tools/ProssimoPasso.astro";
 import { getArticlesByCategory } from "~/utils/articles";
 import { readingTime } from "~/utils/reading-time";
 import { formatDateIt } from "~/utils/date";
@@ -42,8 +43,10 @@ interface Props {
   sources: Fonte[];
   faq?: { q: string; a: string }[];
   related?: string[];    // slug di articoli del blog da mostrare tra i correlati (in quest'ordine)
+  calcolo?: string | false; // nome del calcolo per il riquadro "passo successivo" sotto lo strumento (ProssimoPasso); false = niente riquadro
 }
-const { title, description, path, h1, kicker, crumbs, category, prenota = { t: "Prenota: la pratica la facciamo noi", s: "CAF UNSIC e Patronato ENASC a Roma Vigne Nuove o in videochiamata" }, updated, published, image, imageAlt, sources, faq = [], related = [] } = Astro.props;
+const { title, description, path, h1, kicker, crumbs, category, prenota = { t: "Prenota: la pratica la facciamo noi", s: "CAF UNSIC e Patronato ENASC a Roma Vigne Nuove" }, updated, published, image, imageAlt, sources, faq = [], related = [], calcolo } = Astro.props;
+const nomeCalcolo = calcolo === false ? null : calcolo ?? `il calcolo "${h1.split(":")[0]}"`;
 const url = new URL(path, SITE.url).toString();
 const imageUrl = new URL(image, SITE.url).toString();
 const d = (iso: string) => { const [y, m, g] = iso.split("-").map(Number); return new Date(y, m - 1, g); };
@@ -80,6 +83,9 @@ const article = JSON.stringify({
     <p style="margin:0;display:inline-block;background:#F1EEFF;color:#4B2FE0;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:6px 14px">{kicker}</p>
     <h1 class="mt-5 font-display text-balance" style="font-size:clamp(2.1rem,5.5vw,3.4rem);line-height:1.04">{h1}</h1>
     <p class="ps-lede mt-5 text-lg text-[var(--color-ink-soft)] leading-relaxed">{description}</p>
+    <!-- Sotto i 1200 px lo strumento parte dopo 2-3 schermate (copertina, In breve, Prenota): questo pulsante ci porta
+         subito (8/12/2026, prova sul telefono del calcolo NASpI). Da 1200 px è nascosto (global.css, .ps-vai). -->
+    {Astro.slots.has("tool") && <a href="#strumento" class="ps-vai">Fai subito il calcolo <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>}
     </div>
 
     <figure class="ps-cover mt-8 overflow-hidden rounded-[28px]">
@@ -103,7 +109,7 @@ const article = JSON.stringify({
     </div>
     </div>
 
-    {Astro.slots.has("tool") && <div class="ps-tool mt-8"><slot name="tool" /></div>}
+    {Astro.slots.has("tool") && <div id="strumento" class="ps-tool mt-8"><slot name="tool" />{nomeCalcolo && <ProssimoPasso calcolo={nomeCalcolo} t={prenota.t} s={prenota.s} />}</div>}
 
     <div class="ps-main">
     <div class="prose-article mt-8">

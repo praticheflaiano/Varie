@@ -45,6 +45,8 @@ Se sei un **lavoratore dipendente**, le cose da ricordare sono quattro:
 
 Se sei autonomo o in Gestione separata le regole sono diverse: le trovi più sotto.
 
+> [Prenota: controlliamo i tuoi mesi e inviamo la domanda all'INPS](/prenota): nel nostro ufficio a Roma Vigne Nuove, ti diciamo il costo prima.
+
 > [calcolatore del congedo parentale](/calcolo-congedo-parentale): scrivi la data di nascita di tuo figlio e scopri quanti mesi hai e quanto prendi.
 
 > [calcolatore di maternità e congedi](/calcolo-maternita-congedi): il calendario completo dalla maternità al congedo parentale, con date e importi.
@@ -142,8 +144,6 @@ Sono due passaggi:
 La domanda si fa sul sito INPS con SPID o CIE, al telefono (803 164 da fisso, 06 164 164 da cellulare) oppure con un **patronato**.
 
 Come patronato controlliamo quanti mesi ti restano e inviamo la domanda per te.
-
-> [Prenota un appuntamento](/prenota): controlliamo i tuoi mesi e inviamo la domanda all'INPS.
 
 ## Se non sei dipendente
 

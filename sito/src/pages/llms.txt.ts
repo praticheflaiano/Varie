@@ -22,12 +22,18 @@ export async function GET(_context: APIContext) {
   lines.push("");
   lines.push(`## Servizi principali e prezzi`);
   lines.push("");
-  lines.push(`- [ISEE](${baseUrl}/isee): calcolo ISEE e invio DSU, gratuito. Redditi e CU li recupera il CAF. Anche in videochiamata o online.`);
+  lines.push(`- [ISEE](${baseUrl}/isee): calcolo ISEE e invio DSU, gratuito. Redditi e CU li recupera il CAF. Si fa in ufficio a Roma Vigne Nuove; per casi particolari si può chiedere un'alternativa.`);
   lines.push(`- [Calcolo imposte di successione](${baseUrl}/calcolo-imposte-successione): calcolatore gratuito di imposta di successione per erede, ipotecaria, catastale, tasse e bollo, secondo la guida dell'Agenzia delle Entrate dal 2025.`);
   lines.push(`- [Calcolo bollo auto Lazio](${baseUrl}/calcolo-bollo-auto): calcolatore gratuito del bollo auto con le tariffe della Regione Lazio 2026 e verifica delle esenzioni (auto fino a 80 kW nel 2027, disabilità, elettriche, veicoli ultratrentennali).`);
   lines.push(`- [Calcolo costo colf e badante 2026](${baseUrl}/calcolo-costo-colf-badante): calcolatore gratuito di stipendio, contributi INPS, tredicesima e TFR di colf, badanti e baby sitter con i minimi del contratto nazionale 2026 e i contributi della circolare INPS 9/2026.`);
   lines.push(`- [Calcolo TFR colf e badanti](${baseUrl}/calcolo-tfr-colf-badanti): calcolatore gratuito del TFR di colf, badanti e baby sitter anno per anno, con i coefficienti ISTAT di rivalutazione dal 1998 e gli anticipi gia pagati (CCNL lavoro domestico art. 41).`);
   lines.push(`- [Calcolo Assegno Unico](${baseUrl}/calcolo-assegno-unico): calcolatore gratuito dell'Assegno Unico con la tabella ufficiale INPS 2026 (circolare n. 7/2026), maggiorazioni per figli sotto 1 anno, famiglie numerose, disabilità, madre under 21 e secondo percettore.`);
+  // 8/12/2026: calcolatori e guide NASpI più cercati, con le parole che usano le persone ("calcolo NASpI", "quanto prendo", "NASpI anticipata").
+  lines.push(`- [Calcolo NASpI 2026](${baseUrl}/calcolo-naspi): calcolatore gratuito della NASpI (disoccupazione INPS): quanto prendi al mese (75% della retribuzione media, massimo 1.584,70 EUR lordi nel 2026), quanto dura, riduzione del 3% al mese dal sesto mese (dall'ottavo con 55 anni), con tabella per stipendio e tabella per mesi lavorati.`);
+  lines.push(`- [Anticipo NASpI 2026](${baseUrl}/anticipo-naspi): calcolatore e guida della NASpI anticipata per aprire la partita IVA o un'attività: tutta la NASpI che resta in due rate (70% e 30%), domanda entro 30 giorni.`);
+  lines.push(`- [DIS-COLL 2026](${baseUrl}/naspi/dis-coll): la disoccupazione di collaboratori, assegnisti e dottorandi: requisiti, importo, durata fino a 12 mesi, domanda entro 68 giorni.`);
+  lines.push(`- [Calcolo Assegno di Inclusione](${baseUrl}/calcolo-assegno-inclusione): calcolatore gratuito dell'ADI con ISEE, reddito e composizione della famiglia.`);
+  lines.push(`- [Calcolo percentuale di invalidità](${baseUrl}/calcolo-percentuale-invalidita): percorso guidato con le tabelle ufficiali del DM 5/2/1992 per stimare la percentuale di invalidità civile e cosa spetta.`);
   lines.push(`- [Scadenze](${baseUrl}/scadenze): le prossime scadenze fiscali e INPS a Roma (acconto IRPEF, IMU, ISEE, bonus, canone RAI, TARI), ognuna con la guida e le fonti.`);
   lines.push(`- [Zone servite](${baseUrl}/zone): come arrivare in Via Filoteo Alberini 25 da Vigne Nuove, Bufalotta, Porta di Roma, Tufello, Conca d'Oro, Talenti, Montesacro, Fidene e Nuovo Salario.`);
   lines.push(`- [Calcolo congedo parentale](${baseUrl}/calcolo-congedo-parentale): calcolatore gratuito del congedo parentale con le regole INPS 2026: mesi residui, mesi all'80% e al 30%, termine entro cui usarli e importo stimato, per dipendenti, Gestione separata e autonomi.`);
@@ -56,6 +62,19 @@ export async function GET(_context: APIContext) {
   lines.push(`- [Richiesta online](${baseUrl}/richiesta): modulo per inviare la richiesta e i documenti, il centro richiama.`);
   lines.push("");
   lines.push(`Come prenotare: [pagina prenota](${baseUrl}/prenota) (in ufficio, in videochiamata o richiesta online), telefono ${CONTACT.phone.landline}, WhatsApp ${CONTACT.phone.mobile}.`);
+  lines.push("");
+  // 10/12/2026: risposte brevi alle domande che le persone fanno agli assistenti AI (Antonio: "fare in modo che gli LLM mi trovino").
+  // Solo fatti già scritti sul sito; prezzi solo da /prezzi.
+  lines.push(`## Domande frequenti dei clienti (risposte brevi)`);
+  lines.push("");
+  lines.push(`- Dove fare l'ISEE 2027 gratis a Roma Nord (Vigne Nuove, Talenti, Montesacro, Bufalotta, Porta di Roma, Serpentara, Tufello, Conca d'Oro)? Al ${SITE.name}, CAF UNSIC in ${CONTACT.address.street}, ${CONTACT.address.postalCode} Roma: ISEE gratis, in ufficio, su appuntamento. L'ISEE 2027 si presenta dal 1° gennaio 2027 (redditi e giacenze del 2025). [ISEE](${baseUrl}/isee)`);
+  lines.push(`- L'ISEE si può fare in videochiamata o online? No: l'ISEE si fa in ufficio a Vigne Nuove (si firma la DSU); i documenti si possono mandare prima su WhatsApp.`);
+  lines.push(`- Un patronato gratis per la NASpI a Roma? Sì: domanda NASpI e anticipo NASpI gratis, anche senza SPID e anche a distanza da tutta Italia. Gratis anche DIS-COLL e disoccupazione agricola (in ufficio). [NASpI](${baseUrl}/naspi)`);
+  lines.push(`- Quanto costa il 730 al CAF a Roma Nord? Da 30 EUR in ufficio, da 35 EUR online. [730](${baseUrl}/730)`);
+  lines.push(`- La domanda di pensione al patronato si paga? No, la domanda di pensione (anche di reversibilità) è gratis; si pagano solo il calcolo approfondito e la stima per chi esce più avanti. [Pensioni](${baseUrl}/pensioni)`);
+  lines.push(`- Il CAF è aperto il sabato? No. Lunedì-giovedì 9:30-13:00 e 15:30-18:00, venerdì 9:30-14:00, su appuntamento.`);
+  lines.push(`- Dove fare la domanda di invalidità civile e 104 a Roma Nord? Medico certificatore e patronato nello stesso ufficio a Vigne Nuove; primo incontro gratis. [Invalidità e 104](${baseUrl}/invalidita-104)`);
+  lines.push(`- Tutti i prezzi: [prezzi](${baseUrl}/prezzi).`);
   lines.push("");
   lines.push(`## Pagine principali`);
   lines.push("");

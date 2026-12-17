@@ -15,11 +15,19 @@ import { cp, mkdir, rm, stat, readdir, readFile, writeFile } from "node:fs/promi
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
+import { readFileSync } from "node:fs";
+import { servizioHtml, togliCategoria } from "../src/data/servizio-collegato.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const projectRoot = resolve(__dirname, "..");
 const sourceDir = resolve(projectRoot, "..", "content");
 const targetDir = resolve(projectRoot, ".content-mirror");
+
+// WhatsApp e canale letti da consts.ts (fonte unica dei contatti): se non si trovano la build si ferma.
+const CONSTS = readFileSync(resolve(projectRoot, "src/consts.ts"), "utf8");
+const WA_LINK = (CONSTS.match(/link:\s*"(https:\/\/wa\.me\/\d+)"/) || [])[1];
+const WA_CANALE = (CONSTS.match(/channel:\s*"(https:\/\/whatsapp\.com\/channel\/[^"]+)"/) || [])[1];
+if (!WA_LINK || !WA_CANALE) throw new Error("[sync-content] WhatsApp o canale non trovati in src/consts.ts");
 
 // Box CTA contestuale inserito negli articoli (prima della terza sezione H2).
 // Solo prezzi gia pubblicati sul sito.
@@ -38,8 +46,9 @@ const INLINE_CTA = {
   "lavoro-domestico": { t: "Colf e badanti in regola", d: "Assunzione, contributi e chiusura del rapporto all'INPS, anche a distanza.", h: "/colf-badanti", b: "Scopri il servizio" },
   "iva": { t: "Partita IVA e dichiarazioni", d: "Ti diciamo cosa ti serve e quanto costa prima di iniziare.", h: "/prenota", b: "Prenota un appuntamento" },
 };
+// Il messaggio WhatsApp con il titolo dell'articolo lo aggiunge lo script in fondo a BaseLayout.astro.
 const ctaHtml = (c) =>
-  `<aside class="cta-inline"><p class="cta-inline__t">${c.t}</p><p class="cta-inline__d">${c.d}</p><p class="cta-inline__a"><a href="${c.h}">${c.b} →</a> <a href="https://wa.me/393716230690" class="cta-inline__alt" rel="noopener">Scrivici su WhatsApp</a></p></aside>`;
+  `<aside class="cta-inline"><p class="cta-inline__t">${c.t}</p><p class="cta-inline__d">${c.d}</p><p class="cta-inline__a"><a href="${c.h}">${c.b} →</a> <a href="${WA_LINK}" class="cta-inline__alt" rel="noopener">Scrivici su WhatsApp</a></p></aside>`;
 
 async function main() {
   if (!existsSync(sourceDir)) {
@@ -96,9 +105,23 @@ async function main() {
     );
     // un solo H1 per pagina: il titolo lo stampa il layout, quindi si toglie il "# Titolo" iniziale
     out = out.replace(/^(---\n[\s\S]*?\n---\n\s*)# [^\n]*\n/, "$1");
-    // box di invito all'azione dopo la seconda sezione, in base alla categoria
+    const slug = (out.match(/^slug:\s*"?([^"\n]+)"?/m) || [])[1]?.trim();
+    // riquadro "servizio collegato" (src/data/servizio-collegato.mjs) subito dopo la sezione "In breve"
+    const servizio = slug ? servizioHtml(slug, { waLink: WA_LINK, canale: WA_CANALE }) : null;
+    if (servizio) {
+      let dopoInBreve = false;
+      let fatto = false;
+      out = out.replace(/^## [^\n]*$/gm, (h) => {
+        if (fatto) return h;
+        if (dopoInBreve) { fatto = true; return `${servizio}\n\n${h}`; }
+        if (/^## In breve\b/i.test(h)) dopoInBreve = true;
+        return h;
+      });
+      if (!fatto) console.warn(`[sync-content] AVVISO: "${slug}" senza "## In breve" seguito da un'altra sezione, riquadro servizio non inserito`);
+    }
+    // box di invito all'azione prima della terza sezione, in base alla categoria
     const cat = (out.match(/^category:\s*"?([^"\n]+)"?/m) || [])[1];
-    const cta = INLINE_CTA[cat];
+    const cta = slug && togliCategoria(slug) ? null : INLINE_CTA[cat];
     if (cta) {
       let n = 0;
       out = out.replace(/^## [^\n]*$/gm, (h) => {
