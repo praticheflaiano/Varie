@@ -1,14 +1,15 @@
 ---
 title: "Cedolino pensione dicembre 2026: pagamento il 1° dicembre, tredicesima, 154,94 € e trattenute"
-seo_title: "Cedolino pensione dicembre 2026: data, tredicesima e 154,94 €"
+seo_title: "INPS cedolino pensione dicembre 2026: voci e come vederlo"
 slug: "cedolino-pensione-novembre-dicembre-2026-come-leggerlo"
 date: 2026-11-10
-last_updated: 2026-11-28
+last_updated: 2026-12-15
 category: "pensioni"
 tags: ["pensione", "pensionati", "inps", "guida", "tredicesima", "cedolino"]
-meta_description: "Cedolino pensione dicembre 2026: pagamento martedì 1° dicembre con tredicesima, bonus 154,94 € a chi spetta, niente addizionali. Quando si vede. CAF Roma."
+meta_description: "INPS cedolino pensione dicembre 2026: pagato il 1° dicembre con tredicesima, 154,94 € e quattordicesima a chi spetta. Come vederlo con SPID. Aiuto a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
+  - "INPS, notizia del 30 novembre 2026 'Pensioni: a dicembre quattordicesima e importo aggiuntivo' (somme pagate d'ufficio con la rata di dicembre agli aventi diritto, indicate sul cedolino; avvisi via email, app IO e MyINPS) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.pensioni-a-dicembre-quattordicesima-e-importo-aggiuntivo.html"
   - "INPS, Messaggio n. 3923 del 27 novembre 2026 (pensione di dicembre 2026: quattordicesima a chi ha maturato il diritto nella seconda parte dell'anno e importo aggiuntivo di 154,94 euro; limiti di reddito 2026 calcolati con la perequazione definitiva dell'1,40%) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3923-del-27-11-2026_16430.html"
   - "INPS, Pensionati: il cedolino di pensione di dicembre 2025 (26 novembre 2025; regole di dicembre: pagamento, importo aggiuntivo, quattordicesima, addizionali, conguagli 730) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.11.pensionati-il-cedolino-di-pensione-di-dicembre-2025.html"
   - "INPS, Circolare n. 153 del 19 dicembre 2025 (calendario pagamenti 2026: dicembre valuta 1; par. 7.1 conguagli IRPEF a gennaio e febbraio; par. 7.2 addizionali da gennaio a novembre) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16484_Circolare-numero-153-del-19-12-2025.pdf"
@@ -29,22 +30,24 @@ image_alt: "Cedolino pensione dicembre 2026: data di pagamento, tredicesima e tr
 
 # Cedolino pensione dicembre 2026: pagamento il 1° dicembre, tredicesima, 154,94 € e trattenute
 
-**Ultimo aggiornamento: 28 novembre 2026** (aggiunte quattordicesima e importo aggiuntivo dal messaggio INPS n. 3923 del 27 novembre 2026)
+**Ultimo aggiornamento: 15 dicembre 2026** (aggiunta la notizia INPS del 30 novembre 2026; la pensione di dicembre è stata pagata il 1° dicembre)
 
-**Quando viene pagata la pensione di dicembre 2026?** L'INPS la paga **martedì 1° dicembre 2026**, in banca e in Posta, insieme alla **tredicesima** (circolare INPS 153/2025). Nel **cedolino di dicembre 2026** non ci sono le addizionali e c'è il bonus di **154,94 euro** per chi ha redditi bassi.
+**Cosa c'è nel cedolino INPS della pensione di dicembre 2026?** La rata pagata **martedì 1° dicembre 2026** con la **tredicesima**, senza addizionali; a chi ha i requisiti anche **154,94 euro** e **quattordicesima** (circolare INPS 153/2025, messaggio INPS 3923/2026).
 
-Qui trovi quando si vede il cedolino su MyINPS, a chi spettano bonus e quattordicesima, le trattenute e i conguagli.
+Qui trovi come vedere il cedolino con lo SPID, a chi spettano bonus e quattordicesima, le trattenute e i conguagli. Se abiti a **Roma**, lo leggiamo insieme in ufficio.
 
-> **Novità del 27 novembre 2026:** con il **messaggio n. 3923** l'INPS ha confermato che con la rata di dicembre paga la **quattordicesima** a chi ne ha maturato il diritto nella seconda parte del 2026 e l'**importo aggiuntivo di 154,94 euro**. La notizia INPS con tutte le voci del cedolino non è ancora uscita: per le altre voci usiamo le regole del dicembre scorso. Le date di pagamento sono fissate dalla circolare INPS 153/2025.
+> **Cosa ha comunicato l'INPS:** con il **messaggio n. 3923 del 27 novembre 2026** e la notizia del **30 novembre 2026** ("Pensioni: a dicembre quattordicesima e importo aggiuntivo") l'INPS ha confermato che con la rata di dicembre ha pagato d'ufficio la **quattordicesima** a chi ne ha maturato il diritto nella seconda parte del 2026 e l'**importo aggiuntivo di 154,94 euro**, con voci separate sul cedolino e un avviso via email, app IO e MyINPS a chi ha lasciato i contatti. Per le altre voci (addizionali, 730, conguagli) valgono le regole della circolare INPS 153/2025: al 15 dicembre 2026 l'INPS non ha pubblicato altre istruzioni sul cedolino di dicembre.
 
 ## In breve: cedolino pensione dicembre 2026
 
-- **Quando viene pagata la pensione di dicembre 2026:** **martedì 1° dicembre 2026**, in banca e in Posta (circolare INPS 153/2025).
-- **Tredicesima:** arriva **con la pensione di dicembre**, senza domanda.
-- **Bonus 154,94 euro:** l'**importo aggiuntivo** arriva con la rata di dicembre solo a chi ha **pensione e redditi bassi**. Non spetta a tutti.
-- **Quattordicesima a dicembre:** a chi ha compiuto **64 anni da agosto a dicembre 2026** (da luglio per gli ex dipendenti pubblici), a chi è andato in pensione nel 2026 e a chi era stato escluso a luglio perché l'INPS non aveva i suoi redditi, se ha i requisiti (messaggio INPS 3923/2026).
-- **Trattenute:** a dicembre **non ci sono le addizionali** regionale e comunale. Può esserci un rimborso o una trattenuta del **730** non chiusa a novembre.
-- **Quando si vede il cedolino:** nel servizio INPS **"Cedolino della pensione"** (MyINPS o app INPS Mobile), con SPID, CIE o CNS. La notizia INPS sul cedolino di dicembre lo scorso anno è uscita il **26 novembre**.
+| | |
+|---|---|
+| **Quando è stata pagata** | **martedì 1° dicembre 2026**, in banca e in Posta (circolare INPS 153/2025) |
+| **Tredicesima** | pagata **con la pensione di dicembre**, senza domanda |
+| **Bonus 154,94 euro** | solo a chi ha **pensione e redditi bassi**, pagato **in via provvisoria** (messaggio INPS 3923/2026) |
+| **Quattordicesima a dicembre** | a chi ha compiuto **64 anni da agosto a dicembre 2026** (da luglio per gli ex dipendenti pubblici), a chi è andato in pensione nel 2026 e a chi era stato escluso a luglio perché l'INPS non aveva i suoi redditi, se ha i requisiti |
+| **Trattenute** | **niente addizionali** regionale e comunale; può esserci un rimborso o una trattenuta del **730** |
+| **Dove vederlo** | servizio INPS **"Cedolino della pensione"** su inps.it o app INPS Mobile, con **SPID, CIE o CNS** |
 
 > [Prenota un controllo del cedolino](/prenota): ti spieghiamo voce per voce tredicesima, bonus, trattenute e conguagli.
 
@@ -52,15 +55,17 @@ Qui trovi quando si vede il cedolino su MyINPS, a chi spettano bonus e quattordi
 
 ## Quando viene pagata la pensione di dicembre 2026?
 
-La pensione di dicembre 2026 viene pagata **martedì 1° dicembre 2026**, sia in **banca** sia alle **Poste**. È la data del calendario INPS 2026 (circolare n. 153 del 19 dicembre 2025).
+La pensione di dicembre 2026 è stata pagata **martedì 1° dicembre 2026**, sia in **banca** sia alle **Poste**. È la data del calendario INPS 2026 (circolare n. 153 del 19 dicembre 2025).
 
 L'INPS paga le pensioni il **primo giorno bancabile del mese**. Solo a **gennaio** paga il **secondo giorno bancabile**. Se prendi più prestazioni (ad esempio pensione e invalidità civile), arrivano **insieme**, con un unico pagamento.
 
 Il pagamento **in contanti** allo sportello è ammesso solo se l'importo non supera **1.000 euro netti**. Sopra serve un conto, un libretto o una carta con IBAN.
 
-## Quando è visibile il cedolino della pensione di dicembre 2026?
+## Come vedere il cedolino INPS di dicembre 2026 con lo SPID?
 
-L'INPS **non indica un giorno fisso**: il cedolino compare nel servizio **"Cedolino della pensione"** quando la rata del mese è stata elaborata. Di solito l'INPS pubblica la notizia sul cedolino **alla fine del mese prima**: quella di dicembre 2025 è uscita il **26 novembre 2025**, quella di novembre 2026 il **29 ottobre 2026**.
+**Entra su inps.it o nell'app INPS Mobile con SPID, CIE o CNS e apri il servizio "Cedolino della pensione", mese di dicembre 2026.** La rata è stata pagata il 1° dicembre.
+
+L'INPS **non indica un giorno fisso** in cui il cedolino diventa visibile: compare nel servizio quando la rata del mese è stata elaborata.
 
 Per vederlo:
 
@@ -74,13 +79,13 @@ Non hai lo SPID? Vieni in ufficio: lo leggiamo insieme e ti aiutiamo ad attivare
 
 ## Tredicesima 2026: quando arriva e quanto è?
 
-La **tredicesima** arriva **con la pensione di dicembre**, quindi **martedì 1° dicembre 2026**. Non serve fare domanda.
+**La tredicesima è stata pagata con la pensione di dicembre, martedì 1° dicembre 2026, e vale in genere una mensilità.** Non serve fare domanda.
 
 In linea generale vale **una mensilità** di pensione. Chi è andato in pensione **nel corso del 2026** riceve una tredicesima **ridotta**, in proporzione ai mesi di pensione dell'anno. Sulla tredicesima si pagano le tasse (IRPEF): per questo il netto può sembrare più basso della pensione di un mese normale.
 
 ## Bonus 154,94 euro: a chi arriva a dicembre?
 
-Con la rata di dicembre l'INPS paga l'**importo aggiuntivo di 154,94 euro** (art. 70 della legge 388/2000) **solo** a chi ha una **pensione bassa** e **redditi sotto i limiti di legge**. Anche quest'anno l'INPS lo paga **in via provvisoria**, con un controllo successivo sui redditi (messaggio INPS n. 3923 del 27 novembre 2026).
+**I 154,94 euro sono arrivati con la rata di dicembre solo a chi ha pensione bassa e redditi sotto i limiti di legge.** È l'**importo aggiuntivo** dell'art. 70 della legge 388/2000. Anche quest'anno l'INPS lo ha pagato **in via provvisoria**, con un controllo successivo sui redditi (messaggio INPS n. 3923 del 27 novembre 2026).
 
 Per il 2026, in sintesi (circolare INPS 153/2025, limiti confermati dal messaggio 3923/2026):
 
@@ -121,7 +126,7 @@ Se durante l'anno l'INPS ha trattenuto meno IRPEF del dovuto, la differenza a de
 
 ## Quattordicesima a dicembre: a chi arriva?
 
-La quattordicesima si paga a **luglio**. Con il **messaggio n. 3923 del 27 novembre 2026** l'INPS ha confermato che con la rata di **dicembre 2026** la paga d'ufficio a chi ne ha maturato il diritto nella seconda parte dell'anno, se ha gli altri requisiti (età e redditi):
+**A dicembre la quattordicesima è arrivata a chi ha compiuto 64 anni o è andato in pensione nella seconda parte del 2026, se ha i requisiti di reddito.** Di regola si paga a **luglio**. Con il **messaggio n. 3923 del 27 novembre 2026** l'INPS ha confermato che con la rata di **dicembre 2026** la paga d'ufficio a chi ne ha maturato il diritto nella seconda parte dell'anno, se ha gli altri requisiti (età e redditi):
 
 - chi ha compiuto **64 anni dal 1° agosto al 31 dicembre 2026**;
 - chi è diventato **pensionato nel corso del 2026**;
@@ -140,7 +145,7 @@ L'importo di dicembre può essere **più alto** per la **tredicesima**, il **bon
 
 Con il **decreto del Ministero dell'Economia del 13 novembre 2026** (Gazzetta Ufficiale n. 274 del 24 novembre 2026) la rivalutazione provvisoria delle pensioni per il 2027 è del **3,2%**. L'INPS ha comunicato l'11 novembre 2026 che l'aumento si applica dalla **rata di gennaio 2027**. A dicembre quindi non cambia nulla. Fasce ed esempi: [rivalutazione pensioni 2027](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce).
 
-A gennaio l'INPS paga il **secondo giorno bancabile**: la data esatta di gennaio 2027 la trovi nel [calendario dei pagamenti INPS](/pagamenti-inps) appena l'INPS la comunica.
+A gennaio l'INPS paga il **secondo giorno bancabile**. Al 15 dicembre 2026 l'INPS non ha ancora comunicato la data di gennaio 2027: il nostro calcolo, non ufficiale, e cosa cambia nel cedolino sono nell'articolo sulla [pensione di gennaio 2027](/blog/pensione-gennaio-2027-data-pagamento-cedolino).
 
 ## Se prendi l'APE sociale o un assegno di accompagnamento alla pensione
 
@@ -175,13 +180,16 @@ Se sul cedolino trovi una trattenuta che non capisci, manca il bonus di dicembre
 
 ## Domande frequenti
 
-### Quando esce il cedolino della pensione di dicembre 2026?
-L'INPS non indica un giorno fisso. Il 27 novembre 2026 ha pubblicato il messaggio n. 3923 su quattordicesima e importo aggiuntivo; la notizia con tutte le voci del cedolino non è ancora uscita. Aggiorneremo la pagina appena esce.
+### Quando è visibile il cedolino della pensione di dicembre 2026?
+L'INPS non indica un giorno fisso: il cedolino compare nel servizio "Cedolino della pensione" quando la rata è elaborata. La pensione di dicembre è stata pagata il 1° dicembre 2026: se non trovi il cedolino o non riesci ad entrare, portaci i tuoi dati e lo cerchiamo insieme.
+
+### Cosa ha detto l'INPS sul cedolino di dicembre 2026?
+Con il messaggio n. 3923 del 27 novembre e la notizia del 30 novembre 2026 ha confermato quattordicesima e importo aggiuntivo di 154,94 euro, pagati d'ufficio agli aventi diritto con voci separate sul cedolino. Per addizionali e 730 valgono le regole della circolare 153/2025.
 
 ### A chi arriva la quattordicesima con la pensione di dicembre 2026?
 A chi ha compiuto 64 anni dal 1° agosto al 31 dicembre 2026 (dal 1° luglio per gli ex dipendenti pubblici), a chi è andato in pensione nel 2026 e a chi era stato escluso a luglio perché l'INPS non aveva un suo reddito dal 2022 in poi, se ha i requisiti (messaggio INPS n. 3923 del 27 novembre 2026).
 
-### Quando viene pagata la pensione di dicembre 2026?
+### Quando è stata pagata la pensione di dicembre 2026?
 Martedì 1° dicembre 2026, in banca e in Posta, insieme alla tredicesima (circolare INPS 153/2025).
 
 ### Il bonus di 154,94 euro arriva a tutti i pensionati?
@@ -197,12 +205,14 @@ Perché sulla tredicesima si pagano le tasse e, per chi è in pensione da quest'
 No. L'aumento provvisorio del 3,2% (decreto MEF del 13 novembre 2026) si applica dalla rata di gennaio 2027.
 
 ### Quando viene pagata la pensione di gennaio 2027?
-A gennaio l'INPS paga il secondo giorno bancabile del mese. La data esatta per gennaio 2027 non è ancora stata comunicata: la pubblicheremo nel calendario dei pagamenti INPS.
+A gennaio l'INPS paga il secondo giorno bancabile del mese. Al 15 dicembre 2026 la data ufficiale non è ancora uscita: secondo il nostro calcolo, non ufficiale, lunedì 4 gennaio alle Poste e martedì 5 gennaio in banca.
 
 ### Non ho lo SPID: come vedo il cedolino?
 Serve un'identità digitale (SPID, CIE o CNS). In ufficio ti aiutiamo a leggerlo e ad attivarla.
 
 ## Articoli correlati
+
+- [Pensione gennaio 2027: quando viene pagata e cosa cambia nel cedolino](/blog/pensione-gennaio-2027-data-pagamento-cedolino)
 
 - [Bonus 154,94 euro sulla pensione di dicembre 2026: a chi spetta](/blog/importo-aggiuntivo-154-euro-pensione-dicembre-2026)
 - [Rivalutazione pensioni 2027: aumento del 3,2% da gennaio e fasce](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce)

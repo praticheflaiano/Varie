@@ -221,7 +221,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   ...gruppo(["ciechi civili", "cieco civile", "cieco assoluto", "cieco parziale", "ventesimista", "ventesimisti", "ipovedente", "ipovedenti", "non vedente", "non vedenti", "sordo", "sordi", "sordo civile", "sordi civili", "sordita", "pensione ai sordi", "indennita di comunicazione", "sordocieco", "sordocecita"], ["Ciechi civili e sordi civili 2026", "/blog/ciechi-sordi-civili-2026-importi-requisiti", "guida"]),
   ...gruppo(["indennita di frequenza", "indennita frequenza", "indennita mensile di frequenza", "frequenza minori", "assegno di frequenza disabili", "minori disabili scuola"], ["Indennità di frequenza per minori con disabilità", "/blog/indennita-frequenza-minori-disabilita-2026", "guida"]),
-  ...gruppo(["collocamento mirato", "legge 68", "legge 68 99", "categorie protette", "collocamento obbligatorio", "assunzioni obbligatorie", "iscrizione liste collocamento", "lavoro disabili", "quota disabili azienda", "centro per l impiego invalidi"], ["Collocamento mirato (legge 68/99)", "/blog/collocamento-mirato-legge-68-come-iscriversi-roma", "guida"]),
+  ...gruppo(["collocamento mirato", "legge 68", "legge 68 99", "categorie protette", "collocamento obbligatorio", "assunzioni obbligatorie", "iscrizione liste collocamento", "lavoro disabili", "quota disabili azienda", "centro per l impiego invalidi", "graduatoria collocamento mirato", "avviso avviamento disabili", "graduatoria legge 68 roma"], ["Collocamento mirato (legge 68/99)", "/blog/collocamento-mirato-legge-68-come-iscriversi-roma", "guida"]),
 
   // Successioni
   ...gruppo(

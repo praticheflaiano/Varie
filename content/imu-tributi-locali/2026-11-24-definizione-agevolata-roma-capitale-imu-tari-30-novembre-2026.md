@@ -1,12 +1,12 @@
 ---
 title: "Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026"
-seo_title: "Definizione agevolata Roma: IMU TARI entro 30 novembre"
+seo_title: "Definizione agevolata Roma: mensa e nidi fino al 1° febbraio"
 slug: "definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026"
 date: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-15
 category: "imu-tributi-locali"
 tags: ["roma-capitale", "tari", "imu", "definizione-agevolata", "tributi-locali", "scadenze", "roma"]
-meta_description: "Avvisi IMU, TASI o TARI di Roma Capitale non pagati? Entro il 30 novembre 2026 paghi solo il tributo, senza sanzioni e interessi. Dal 1° dicembre mense e asili nido."
+meta_description: "Definizione agevolata Roma Capitale: IMU, TASI e TARI chiuse il 30/11/2026; mensa, trasporto scolastico, nidi e OSP dal 1° dicembre al 1° febbraio 2027."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Roma Capitale, Deliberazione dell'Assemblea Capitolina n. 98 del 4 giugno 2026, \"Regolamento per la definizione agevolata delle entrate ai sensi dei commi da 102 a 109 dell'art. 1 della Legge 30 dicembre 2025, n. 199\" (artt. 2-9) - https://definizioneagevolata.aequaroma.it/normativa"
@@ -23,9 +23,13 @@ image_alt: "Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni
 
 # Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026
 
-**Ultimo aggiornamento: 24 novembre 2026**
+**Ultimo aggiornamento: 15 dicembre 2026**
 
-Hai ricevuto da Roma Capitale un **avviso di accertamento IMU, TASI o TARI** e non l'hai mai pagato? Oppure hai la **TARI del 2023 o del 2024** ancora da saldare? Fino a **lunedì 30 novembre 2026** puoi chiudere il debito pagando **solo il tributo** (più le spese di notifica), **senza sanzioni e senza interessi**. È la **definizione agevolata delle entrate di Roma Capitale**, prevista dal regolamento approvato con la **Deliberazione dell'Assemblea Capitolina n. 98 del 4 giugno 2026**.
+**Scadenza passata per IMU, TASI e TARI.** Il termine per chiedere la definizione agevolata di questi tributi era **lunedì 30 novembre 2026** ed è chiuso. È invece **aperta dal 1° dicembre 2026 al 1° febbraio 2027** la domanda per **mensa scolastica, trasporto scolastico, sezione Ponte, asili nido, suolo pubblico (OSP) e contributo di soggiorno** (notizia di Roma Capitale del 3 novembre 2026). Per le multe le date sono ancora **in corso di definizione**.
+
+**Posso ancora fare la definizione agevolata a Roma?** Per IMU, TASI e TARI **no**, il termine era il 30 novembre 2026. Per mensa, trasporto scolastico, nidi e OSP **sì, fino al 1° febbraio 2027**, online su Aequa Roma.
+
+Hai ricevuto da Roma Capitale un **avviso di accertamento IMU, TASI o TARI** e non l'hai mai pagato? Oppure hai la **TARI del 2023 o del 2024** ancora da saldare? Fino a **lunedì 30 novembre 2026** si poteva chiudere il debito pagando **solo il tributo** (più le spese di notifica), **senza sanzioni e senza interessi**. È la **definizione agevolata delle entrate di Roma Capitale**, prevista dal regolamento approvato con la **Deliberazione dell'Assemblea Capitolina n. 98 del 4 giugno 2026**.
 
 Con la notizia del **3 novembre 2026** il Comune ha anche **prorogato al 30 novembre** la scadenza per IMU e TASI (prima era il 2 novembre) e ha aperto una **seconda finestra, dal 1° dicembre 2026 al 1° febbraio 2027**, per i debiti di **mensa scolastica, trasporto scolastico, sezione Ponte e rette degli asili nido**, oltre a occupazione di suolo pubblico e contributo di soggiorno.
 
@@ -35,19 +39,22 @@ Con la notizia del **3 novembre 2026** il Comune ha anche **prorogato al 30 nove
 |---|---|
 | **Cosa si paga** | solo il tributo originario, le spese di notifica e le eventuali spese di lite stabilite da sentenze definitive |
 | **Cosa si cancella** | sanzioni e interessi (anche di mora e per ritardato pagamento) |
-| **IMU e TASI** | avvisi di accertamento notificati fino al 31/12/2024 → domanda **entro il 30/11/2026** |
-| **TARI** | avvisi per omessa o infedele dichiarazione notificati fino al 31/12/2024 e morosità degli anni 2023 e 2024 → domanda **entro il 30/11/2026** |
-| **Mensa, trasporto scolastico, sezione Ponte, asili nido, OSP, contributo di soggiorno** | domanda **dal 1/12/2026 al 1/2/2027** |
+| **IMU e TASI** | avvisi di accertamento notificati fino al 31/12/2024 → domanda **entro il 30/11/2026: termine chiuso** |
+| **TARI** | avvisi per omessa o infedele dichiarazione notificati fino al 31/12/2024 e morosità degli anni 2023 e 2024 → domanda **entro il 30/11/2026: termine chiuso** |
+| **Mensa, trasporto scolastico, sezione Ponte, asili nido, OSP, contributo di soggiorno** | domanda **aperta dal 1/12/2026 al 1/2/2027** (debiti fino al 2024) |
+| **Multe stradali** | termini **in corso di definizione**: Roma Capitale li fisserà con un provvedimento successivo |
 | **Dove** | solo online, sulla piattaforma di Aequa Roma (definizioneagevolata.aequaroma.it) con SPID o CIE |
 | **Esclusi** | debiti già iscritti a ruolo, passati all'Agenzia delle Entrate-Riscossione (cartelle) o in corso di trasmissione |
 | **Pagamento** | unica soluzione o a rate mensili, prima rata entro 30 giorni dall'accoglimento |
 | **Fonte** | Deliberazione A.C. n. 98/2026, Deliberazione G.C. n. 239/2026, notizia Roma Capitale del 3/11/2026 |
 
-> [Prenota il controllo dei tuoi avvisi](/prenota): portaci gli avvisi IMU, TASI o TARI prima del 30 novembre.
+> [Prenota il controllo dei tuoi debiti con Roma Capitale](/prenota): portaci le richieste di mensa, nido o suolo pubblico prima del 1° febbraio 2027.
 
-## Quali debiti si possono chiudere entro il 30 novembre 2026?
+## Quali debiti si potevano chiudere entro il 30 novembre 2026?
 
-Secondo l'articolo 2 del regolamento e la Deliberazione della Giunta Capitolina n. 239 del 30 luglio 2026, entro il **30 novembre 2026** puoi chiedere la definizione agevolata per:
+**IMU, TASI e TARI non pagati, con avvisi notificati fino al 2024 o morosità TARI 2023-2024: la domanda andava fatta entro il 30 novembre 2026, ora è chiusa.**
+
+Secondo l'articolo 2 del regolamento e la Deliberazione della Giunta Capitolina n. 239 del 30 luglio 2026, entro il **30 novembre 2026** si poteva chiedere la definizione agevolata per:
 
 - **IMU**: avvisi di accertamento **notificati fino al 31 dicembre 2024**;
 - **TASI**: avvisi di accertamento **notificati fino al 31 dicembre 2024**;
@@ -134,7 +141,9 @@ La domanda si può presentare anche **come delegato** di un'altra persona. Roma 
 
 Dopo la domanda (art. 6 del regolamento), per quei debiti **non possono essere iscritti nuovi fermi amministrativi o ipoteche** né avviate **nuove procedure esecutive**; le rate di eventuali dilazioni in corso sono **sospese** fino alla scadenza della prima (o unica) rata della definizione.
 
-## Mensa scolastica, asili nido e trasporto: domande dal 1° dicembre 2026
+## Mensa scolastica, asili nido e trasporto: entro quando si fa la domanda?
+
+**Dal 1° dicembre 2026 al 1° febbraio 2027, online sulla piattaforma di Aequa Roma, per i debiti fino al 2024: paghi l'importo originario senza interessi e penali.**
 
 Con la notizia del 3 novembre 2026 Roma Capitale ha aperto la finestra **dal 1° dicembre 2026 al 1° febbraio 2027** per:
 
@@ -146,15 +155,15 @@ Per i servizi decentrati e per il canone OSP (che fa parte del Canone unico patr
 
 Il **contributo di soggiorno** è invece un'entrata tributaria (art. 2, lett. e): rientrano solo gli avvisi per omessa o infedele dichiarazione notificati fino al 31/12/2024 e si può pagare a rate come per IMU e TARI.
 
-Il regolamento comprende anche le **multe stradali** notificate nel 2023, 2024 e 2025 e altre sanzioni amministrative, ma per queste i termini delle domande sono **in corso di definizione**: Roma Capitale li fisserà con un provvedimento successivo. Per le multe la definizione **non cancella la sanzione**: elimina solo le maggiorazioni semestrali e gli interessi di mora (art. 3, comma 5).
+Il regolamento comprende anche le **multe stradali** notificate nel 2023, 2024 e 2025 e altre sanzioni amministrative, ma per queste i termini delle domande sono **in corso di definizione**: Roma Capitale li fisserà con un provvedimento successivo. Al 15 dicembre 2026 non abbiamo trovato un atto ufficiale con le date: aggiorneremo la pagina quando uscirà. Per le multe la definizione **non cancella la sanzione**: elimina solo le maggiorazioni semestrali e gli interessi di mora (art. 3, comma 5).
 
 ## E se ho già una cartella dell'Agenzia delle Entrate-Riscossione?
 
-Se il debito con Roma Capitale è già diventato una **cartella** (carichi affidati all'AdER), questa definizione agevolata **non vale**. Per i carichi di Roma Capitale affidati all'AdER **dal 1° gennaio 2000 al 31 dicembre 2023** (compresi quelli iscritti a suo tempo da AMA) il Comune ha aderito alla **"rottamazione quinquies"**: secondo l'avviso di Roma Capitale del 3 agosto 2026, la domanda va presentata **all'AdER, solo online, tra il 16 ottobre e il 15 dicembre 2026**. Per questi carichi, secondo lo stesso avviso, l'AdER comunica gli importi entro il 28 febbraio 2027 e si paga entro il 31 marzo 2027 in unica soluzione oppure fino a 54 rate bimestrali (con interessi al 3% annuo dal 1° aprile 2027). Le regole generali sono nella guida sulla [rottamazione quinquies](/blog/rottamazione-quinquies-terza-rata-30-novembre-2026) e alla pagina [cartelle e rateizzazioni](/cartelle-rateizzazione).
+Se il debito con Roma Capitale è già diventato una **cartella** (carichi affidati all'AdER), questa definizione agevolata **non vale**. Per i carichi di Roma Capitale affidati all'AdER **dal 1° gennaio 2000 al 31 dicembre 2023** (compresi quelli iscritti a suo tempo da AMA) il Comune ha aderito alla **"rottamazione quinquies"**: secondo l'avviso di Roma Capitale del 3 agosto 2026, la domanda andava presentata **all'AdER, solo online, tra il 16 ottobre e il 15 dicembre 2026** (ultimo giorno: martedì 15 dicembre). Per questi carichi, secondo lo stesso avviso, l'AdER comunica gli importi entro il 28 febbraio 2027 e si paga entro il 31 marzo 2027 in unica soluzione oppure fino a 54 rate bimestrali (con interessi al 3% annuo dal 1° aprile 2027). Le regole generali sono nella guida sulla [rottamazione quinquies](/blog/rottamazione-quinquies-terza-rata-30-novembre-2026) e alla pagina [cartelle e rateizzazioni](/cartelle-rateizzazione).
 
 ## Il nostro aiuto a Roma Nord
 
-Non sai se il tuo avviso rientra, o non riesci a entrare nella piattaforma? Al **Centro Pratiche Flaiano** di Vigne Nuove, come **CAF UNSIC**, controlliamo con te gli avvisi di IMU, TASI e TARI, ti aiutiamo a leggere il prospetto di Aequa Roma e a scegliere il numero di rate giusto **prima del 30 novembre**. Porta gli avvisi ricevuti e le eventuali ricevute di pagamento. Vedi la pagina [IMU e TARI](/imu-tari).
+Non sai se il tuo avviso rientra, o non riesci a entrare nella piattaforma? Al **Centro Pratiche Flaiano** di Vigne Nuove, come **CAF UNSIC**, controlliamo con te gli avvisi di IMU, TASI e TARI, ti aiutiamo a leggere il prospetto di Aequa Roma e a scegliere il numero di rate giusto. Per mensa, trasporto scolastico, nidi e suolo pubblico la domanda si fa **entro il 1° febbraio 2027**: porta le richieste di pagamento ricevute e le eventuali ricevute. Vedi la pagina [IMU e TARI](/imu-tari).
 
 Serviamo Vigne Nuove, Tufello, Conca d'Oro, Bufalotta, Porta di Roma e tutto il Municipio III Montesacro.
 
@@ -164,17 +173,17 @@ Serviamo Vigne Nuove, Tufello, Conca d'Oro, Bufalotta, Porta di Roma e tutto il 
 
 ## Domande frequenti
 
-### Entro quando si fa la definizione agevolata di IMU e TASI a Roma?
+### Posso ancora fare la definizione agevolata di IMU, TASI e TARI a Roma?
 
-Entro il 30 novembre 2026. La scadenza era il 2 novembre, ma la Giunta Capitolina l'ha spostata al 30 novembre per allinearla a quella della TARI, come comunicato da Roma Capitale il 3 novembre 2026.
+No. Il termine era il 30 novembre 2026: per IMU e TASI la scadenza era il 2 novembre, ma la Giunta Capitolina l'ha spostata al 30 novembre per allinearla a quella della TARI, come comunicato da Roma Capitale il 3 novembre 2026.
+
+### Si possono rottamare le multe a Roma?
+
+Il regolamento comprende le multe stradali notificate nel 2023, 2024 e 2025, ma i termini delle domande sono in corso di definizione: Roma Capitale li fisserà con un provvedimento successivo.
 
 ### Quali avvisi TARI rientrano nella definizione agevolata di Roma Capitale?
 
 Gli avvisi di accertamento per omessa o infedele dichiarazione notificati fino al 31 dicembre 2024 e le morosità ordinarie degli anni d'imposta 2023 e 2024, purché non ancora affidati all'Agenzia delle Entrate-Riscossione.
-
-### Con la definizione agevolata cosa non pago più?
-
-Le sanzioni e gli interessi, compresi quelli di mora. Restano dovuti il tributo originario, le spese di notifica e le eventuali spese di lite stabilite da sentenze definitive.
 
 ### Quante rate posso fare?
 
@@ -194,7 +203,7 @@ Sì, dal 1° dicembre 2026 al 1° febbraio 2027, per gli anni fino al 2024. Si c
 
 ### Ho una cartella dell'Agenzia delle Entrate-Riscossione per la TARI: posso usare questa definizione?
 
-No. Per i debiti di Roma Capitale già affidati all'AdER dal 2000 al 2023 c'è la rottamazione quinquies: secondo Roma Capitale la domanda va presentata all'AdER, online, tra il 16 ottobre e il 15 dicembre 2026, e il primo pagamento è previsto entro il 31 marzo 2027.
+No. Per i debiti di Roma Capitale già affidati all'AdER dal 2000 al 2023 c'è la rottamazione quinquies: secondo Roma Capitale la domanda andava presentata all'AdER, online, tra il 16 ottobre e il 15 dicembre 2026, e il primo pagamento è previsto entro il 31 marzo 2027.
 
 ## Articoli correlati
 

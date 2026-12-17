@@ -3,10 +3,10 @@ title: "TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e 
 slug: "tari-roma-esenzione-bonus-sociale-riduzioni"
 seo_title: "TARI Roma 2026: scadenze rate, esenzione e bonus 25%"
 date: 2026-11-08
-last_updated: 2026-12-07
+last_updated: 2026-12-15
 category: "imu-tributi-locali"
 tags: ["tari", "tributi-locali", "famiglie", "isee", "bonus"]
-meta_description: "TARI Roma 2026: rate al 31 marzo, 31 maggio, 31 agosto e 30 novembre. Esenzione con ISEE fino a 6.500 € e bonus 25%. Aiuto al CAF di Vigne Nuove."
+meta_description: "TARI Roma 2026: rate 31 marzo, 31 maggio, 31 agosto e 30 novembre, ora scadute (rata saltata? ravvedimento). Esenzione con ISEE fino a 6.500 €."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Legge 27 dicembre 2013, n. 147, art. 1, commi 639 e seguenti (istituzione TARI; comma 646 superficie tassabile)"
@@ -15,7 +15,9 @@ sources:
   - "ARERA, Delibera 2/2026/R/com e comunicato stampa del 23 gennaio 2026 (soglia ISEE bonus sociali 9.796 euro) - https://www.arera.it/fileadmin/allegati/com_stampa/26/cs_agg_ISEE_Bonus_sociali.pdf"
   - "Avviso TARI Roma Capitale \"Emissione anno 2026\" del 14/01/2026 (rata unica e 1ª rata 31/03/2026, 2ª rata 31/05/2026, 3ª rata 31/08/2026, 4ª rata 30/11/2026), riportato nella Determinazione del Consiglio regionale del Lazio n. A00088 del 18/02/2026 - https://consiglio.regione.lazio.it/binary/consiglio_regionale/tbl_provvedimenti_dei_dirigenti/DET_A00088_2026_Tari_2026.pdf"
   - "ARERA, Bonus sociale rifiuti: requisiti, soglie ISEE, applicazione nell'anno successivo alla DSU - https://www.arera.it/consumatori/bonus-sociale/bonus-sociale-per-disagio-economico/bonus-sociale-rifiuti-2-1"
-  - "D.Lgs. 14 giugno 2024, n. 87 (sanzioni tributarie)"
+  - "D.Lgs. 14 giugno 2024, n. 87 (sanzioni tributarie) e D.Lgs. 18 dicembre 1997, n. 472, art. 13 (ravvedimento operoso)"
+  - "Agenzia delle Entrate, Risoluzione n. 5/E del 18 gennaio 2021 (codici tributo TEFA, TEFN e TEFZ per il tributo provinciale TEFA, versato separatamente dalla TARI) - https://www1.agenziaentrate.gov.it/servizi/codici/ricerca/SezioneEntiLocali.php?CT=TEFN&Ord=0374"
+  - "Agenzia delle Entrate, codici tributo TARI 3944 (tributo), 3945 (interessi) e 3946 (sanzioni), Risoluzione n. 45/E del 2014 - https://www1.agenziaentrate.gov.it/servizi/codici/ricerca/SezioneEntiLocali.php?CT=3946"
 status: published
 type: guida
 image: "/og/tari-roma-esenzione-bonus-sociale-riduzioni.jpg"
@@ -24,22 +26,23 @@ image_alt: "TARI Roma: esenzione e bonus sociale rifiuti"
 
 # TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno
 
-**Ultimo aggiornamento: 7 dicembre 2026**
+**Ultimo aggiornamento: 15 dicembre 2026**
 
 La **TARI** è la tassa sui rifiuti. A **Roma** la decide Roma Capitale e la gestisce **AMA**, che manda gli avvisi di pagamento. Molte famiglie romane pagano più del dovuto perché non sanno di avere diritto all'**esenzione** o al **bonus sociale del 25%**, oppure perché l'avviso ha metri quadri o occupanti sbagliati.
 
-**Quando si paga la TARI a Roma?** Di regola in **quattro rate: 28 febbraio, 31 maggio, 31 agosto e 30 novembre**. Solo per il **2026** la prima rata è passata al **31 marzo** (regolamento TARI di Roma Capitale, artt. 22 e 31).
+**Quando si paga la TARI a Roma?** Di regola in **quattro rate: 28 febbraio, 31 maggio, 31 agosto e 30 novembre**. Solo per il **2026** la prima rata è passata al **31 marzo** (regolamento TARI di Roma Capitale, artt. 22 e 31). Dopo il **30 novembre 2026** tutte le rate del 2026 sono scadute: se ne manca una, si paga con il [ravvedimento operoso](#se-hai-pagato-in-ritardo).
 
 ## In breve
 
 | | |
 |---|---|
-| **Rate TARI 2026 a Roma** | 31 marzo (anche per l'unica soluzione), 31 maggio, 31 agosto e **30 novembre 2026**, l'ultima |
+| **Rate TARI 2026 a Roma** | 31 marzo (anche per l'unica soluzione), 31 maggio, 31 agosto e **30 novembre 2026**: tutte **già scadute** |
+| **Rata saltata** | si paga con il **ravvedimento operoso** (F24 con sanzione ridotta e interessi), poi si avvisa AMA |
 | **Quando arriva l'avviso** | entro la scadenza della prima rata: gli avvisi 2026 sono stati emessi a **gennaio 2026** |
 | **Se l'avviso non arriva** | **paghi lo stesso**: l'avviso si scarica dal portale del gestore |
+| **TARI 2027** | con il regolamento in vigore prima rata al **28 febbraio 2027**; fanno fede le date dell'avviso |
 | **Esenzione totale** | ISEE ordinario fino a **6.500 €**, per la casa dove vivi; per il 2027 domanda **entro il 28 febbraio 2027** |
 | **Bonus sociale rifiuti** | **-25%** automatico con ISEE fino a **9.796 €** (20.000 € con almeno 4 figli a carico): basta la DSU, lo sconto arriva l'anno dopo |
-| **Chi gestisce gli avvisi** | **AMA S.p.A.**, per conto di Roma Capitale |
 
 > [Prenota il controllo della TARI](/prenota): ISEE gratis, domanda di esenzione e verifica dell'avviso AMA.
 
@@ -47,7 +50,7 @@ Qui sotto trovi le rate del 2026, chi può non pagare, come funziona lo sconto e
 
 ## Scadenza TARI Roma 2026: quando si paga?
 
-**La TARI 2026 di Roma si paga in quattro rate: 31 marzo, 31 maggio, 31 agosto e 30 novembre 2026.** Chi paga tutto insieme versa entro il **31 marzo**. Sono le date scritte sugli avvisi di Roma Capitale "Emissione anno 2026".
+**La TARI 2026 di Roma si pagava in quattro rate: 31 marzo, 31 maggio, 31 agosto e 30 novembre 2026, oggi tutte scadute.** Chi pagava tutto insieme versava entro il **31 marzo**. Sono le date scritte sugli avvisi di Roma Capitale "Emissione anno 2026".
 
 | Rata | Scadenza |
 |---|---|
@@ -68,7 +71,7 @@ Se non ti è arrivato, **devi pagare lo stesso**: il regolamento dice che si pag
 
 ### Quando si paga la TARI 2027 a Roma?
 
-**Con il regolamento oggi in vigore, la prima rata (o l'unica soluzione) torna al 28 febbraio; poi 31 maggio, 31 agosto e 30 novembre.** Lo spostamento al 31 marzo valeva solo per il 2026. Roma Capitale può cambiare le date: quelle che contano sono stampate sull'avviso 2027, e aggiorneremo questa pagina quando arriveranno.
+**Con il regolamento oggi in vigore, la prima rata (o l'unica soluzione) torna al 28 febbraio; poi 31 maggio, 31 agosto e 30 novembre.** Lo spostamento al 31 marzo valeva solo per il 2026. L'avviso 2027 deve arrivare entro la scadenza della prima rata (art. 22): se non arriva, si paga lo stesso scaricandolo dal portale del gestore. Roma Capitale può cambiare le date: quelle che contano sono stampate sull'avviso 2027, e aggiorneremo questa pagina quando arriveranno.
 
 ## Esenzioni e riduzioni TARI a Roma: cosa puoi chiedere?
 
@@ -138,7 +141,7 @@ Variazioni, cessazioni e nuove iscrizioni si comunicano ad **AMA** (portale "La 
 
 ## Se hai pagato in ritardo
 
-**Se una rata è scaduta puoi rimediare con il ravvedimento operoso: paghi la TARI con una sanzione ridotta e gli interessi legali.** Si paga con l'F24 (codice tributo **3944** per la TARI, **3955** per il tributo provinciale TEFA, che a Roma si versa a parte). Prima regolarizzi, meno paghi. Dopo il pagamento va inviata ad AMA la comunicazione di ravvedimento con la quietanza: senza quella, il pagamento potrebbe non essere abbinato all'avviso.
+**Se una rata è scaduta puoi rimediare con il ravvedimento operoso: paghi la TARI con una sanzione ridotta e gli interessi legali.** Si paga con l'F24 (codici tributo **3944** per la TARI, **3945** per gli interessi e **3946** per le sanzioni, Risoluzione dell'Agenzia delle Entrate n. 45/E del 2014; per il tributo provinciale TEFA, che si versa a parte, i codici **TEFA**, **TEFN** per gli interessi e **TEFZ** per le sanzioni, istituiti dalla Risoluzione dell'Agenzia delle Entrate n. 5/E del 2021). Il ravvedimento è previsto dall'art. 13 del D.Lgs. 472/1997, con le regole del D.Lgs. 87/2024 per le violazioni dal 1° settembre 2024. Prima regolarizzi, meno paghi. Dopo il pagamento va inviata ad AMA la comunicazione di ravvedimento con la quietanza: senza quella, il pagamento potrebbe non essere abbinato all'avviso.
 
 ## Quali documenti servono per il controllo della TARI?
 
@@ -182,6 +185,9 @@ No, continua da sola se mantieni i requisiti, ma devi avere un ISEE valido entro
 
 ### L'avviso TARI non mi è arrivato: devo pagare lo stesso?
 Sì. Il regolamento di Roma Capitale dice che si paga entro le scadenze anche se l'avviso non arriva. Puoi scaricarlo dal portale del gestore dopo la registrazione; se non ci riesci, vieni da noi.
+
+### Ho saltato la rata TARI del 30 novembre 2026: cosa faccio?
+La paghi con il ravvedimento operoso: rata, sanzione ridotta e interessi con F24, poi mandi ad AMA la comunicazione con la ricevuta. Prima paghi, meno spendi.
 
 ### L'avviso AMA ha i metri quadri sbagliati: cosa faccio?
 Va presentata una dichiarazione di variazione ad AMA. Controlliamo noi la visura e prepariamo la richiesta.

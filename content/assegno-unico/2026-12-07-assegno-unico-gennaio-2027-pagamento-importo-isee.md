@@ -3,13 +3,13 @@ title: "Assegno unico gennaio 2027: quando arriva, quanto prendi e cosa succede 
 seo_title: "Assegno unico gennaio 2027: quando arriva e quanto prendi"
 slug: "assegno-unico-gennaio-2027-pagamento-importo-isee"
 date: 2026-12-07
-last_updated: 2026-12-07
+last_updated: 2026-12-15
 category: "assegno-unico"
 tags: ["assegno-unico", "inps", "isee", "famiglie", "pagamenti"]
 meta_description: "Assegno unico gennaio 2027: date INPS non ancora uscite, si paga con l'ISEE valido al 31/12/2026. Importo, prime domande e ISEE entro febbraio a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
-  - "INPS, Messaggio n. 3931 del 24 dicembre 2025 (calendario dei pagamenti dell'Assegno unico 2026: gennaio 21-22; prima rata e conguagli di norma nell'ultima settimana del mese successivo alla domanda) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15121/Allegati/16503_Messaggio-numero-3931-del-24-12-2025.pdf"
+  - "INPS, Messaggio n. 3931 del 24 dicembre 2025 (calendario dei pagamenti dell'Assegno unico 2026: gennaio 21-22, dicembre 16-17; prima rata e conguagli di norma nell'ultima settimana del mese successivo alla domanda) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15121/Allegati/16503_Messaggio-numero-3931-del-24-12-2025.pdf"
   - "INPS, Circolare n. 23 del 9 febbraio 2022, par. 6.3 (ISEE al 31/12 per gennaio e febbraio; maggiorazione dal mese di presentazione dell'ISEE) - https://servizi2.inps.it/CircolariZIP/Circolare%20numero%2023%20del%2009-02-2022.pdf"
   - "INPS, Circolare n. 7 del 30 gennaio 2026 (domanda valida negli anni successivi; importo minimo da marzo senza ISEE; arretrati da marzo con DSU entro il 30 giugno 2026; adeguamento dell'1,4% pagato da febbraio, differenza di gennaio da marzo; gennaio e febbraio calcolati con l'ISEE valido al 31 dicembre) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15152/Allegati/16548_Circolare-numero-7-del-30-01-2026.pdf"
   - "INPS, Circolare n. 23 del 9 febbraio 2022, paragrafo 6.3 (mensilità di gennaio e febbraio calcolate con l'ISEE in corso di validità al 31 dicembre dell'anno prima), richiamata dalla circolare n. 7/2026"
@@ -23,7 +23,9 @@ image_alt: "Assegno unico gennaio 2027: date di pagamento, importo e ISEE"
 
 # Assegno unico gennaio 2027: quando arriva, quanto prendi e cosa succede con l'ISEE scaduto
 
-**Ultimo aggiornamento: 7 dicembre 2026**
+**Ultimo aggiornamento: 15 dicembre 2026**
+
+**Cerchi l'Assegno unico di dicembre 2026?** L'INPS lo paga il **16 e 17 dicembre 2026** a chi lo prende già senza variazioni (messaggio INPS n. 3931/2025): tutti i dettagli in [Assegno unico dicembre 2026](/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento).
 
 Il tuo ISEE scade il 31 dicembre e ti chiedi se a gennaio l'**Assegno unico** arriva lo stesso? **Sì**: a gennaio e febbraio 2027 l'INPS paga con l'ISEE che avevi a fine 2026. Qui trovi cosa sappiamo sulle date di gennaio, quanto prendi e cosa fare entro febbraio, con i consigli per le famiglie di **Roma**.
 
@@ -42,7 +44,7 @@ Il tuo ISEE scade il 31 dicembre e ti chiedi se a gennaio l'**Assegno unico** ar
 
 ## Quando arriva l'Assegno unico di gennaio 2027?
 
-**Le date di gennaio 2027 non sono ancora ufficiali: al 7 dicembre 2026 l'INPS non ha pubblicato il calendario dei pagamenti 2027.** Appena esce il messaggio INPS, aggiorniamo questa pagina.
+**Le date di gennaio 2027 non sono ancora ufficiali: al 15 dicembre 2026 l'INPS non ha pubblicato il calendario dei pagamenti 2027.** Appena esce il messaggio INPS, aggiorniamo questa pagina.
 
 Il calendario del 2026 l'INPS l'ha pubblicato con il [messaggio n. 3931 del 24 dicembre 2025](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15121/Allegati/16503_Messaggio-numero-3931-del-24-12-2025.pdf): a gennaio 2026 l'assegno è stato pagato il **21 e 22 gennaio**. Non è detto che nel 2027 le date siano le stesse.
 
@@ -128,7 +130,7 @@ Tutti i dettagli sono nella pagina [Assegno unico](/assegno-unico).
 ## Domande frequenti
 
 ### Quando pagano l'Assegno unico a gennaio 2027?
-L'INPS non ha ancora pubblicato il calendario 2027 (verificato il 7 dicembre 2026). Nel 2026 gennaio è stato pagato il 21 e 22 gennaio; le date 2027 le aggiungiamo appena escono.
+L'INPS non ha ancora pubblicato il calendario 2027 (verificato il 15 dicembre 2026). Nel 2026 gennaio è stato pagato il 21 e 22 gennaio; le date 2027 le aggiungiamo appena escono.
 
 ### Il mio ISEE è scaduto il 31 dicembre: a gennaio prendo il minimo?
 No. Gennaio e febbraio si calcolano con l'ISEE valido al 31 dicembre 2026. Il minimo scatta da marzo solo se non presenti l'ISEE 2027.

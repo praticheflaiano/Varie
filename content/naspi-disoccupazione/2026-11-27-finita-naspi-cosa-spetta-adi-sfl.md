@@ -123,7 +123,7 @@ Da noi la **domanda, il rinnovo o la variazione** dell'Assegno Unico costano **1
 
 **Sì: i periodi di NASpI sono coperti da contributi figurativi** (scheda INPS), che finiscono nel tuo estratto conto.
 
-Se hai **almeno 63 anni e 5 mesi** e **30 anni di contributi** e hai **finito tutta la NASpI**, guarda l'**APE sociale**: l'ultima domanda di verifica del 2026 scade il **30 novembre 2026**. Per il 2027 serve una nuova proroga, **in corso di definizione** (dettagli nell'articolo sull'[APE sociale 2026](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)).
+Se hai **almeno 63 anni e 5 mesi** e **30 anni di contributi** e hai **finito tutta la NASpI**, guarda l'**APE sociale**: le domande di verifica del 2026 si sono chiuse il **30 novembre 2026**. Per il 2027 serve una nuova proroga, in discussione nella legge di bilancio 2027: al **15 dicembre 2026** non è ancora approvata, quindi requisiti e date non sono certi (dettagli nell'articolo sull'[APE sociale 2026](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)).
 
 ## Cambia qualcosa nel 2027 per ADI e SFL?
 

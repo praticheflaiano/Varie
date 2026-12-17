@@ -3,7 +3,7 @@ title: "Badante o colf rimasta senza lavoro per la morte dell'assistito: ora val
 seo_title: "Badante senza lavoro per morte dell'assistito: APE sociale"
 slug: "badante-morte-assistito-ape-sociale-precoci-messaggio-inps-3694"
 date: 2026-11-16
-last_updated: 2026-11-16
+last_updated: 2026-12-15
 category: "lavoro-domestico"
 tags: ["badanti", "colf", "lavoro-domestico", "pensione", "inps", "disoccupati", "novita"]
 meta_description: "Morte dell'assistito: per l'INPS la badante o la colf è come licenziata e può chiedere APE sociale o pensione precoci (messaggio 3694/2026). Aiuto a Roma."
@@ -13,6 +13,7 @@ sources:
   - "Legge 11 dicembre 2016, n. 232, art. 1, commi 179-186 (APE sociale) e comma 199 (lavoratori precoci)"
   - "INPS, Circolare n. 62 del 25 maggio 2022, paragrafo 9"
   - "Legge 30 dicembre 2025, n. 199 (legge di bilancio 2026), art. 1, commi 162-163 (proroga APE sociale 2026)"
+  - "Disegno di legge di bilancio 2027, A.C. 3174-bis, in esame alla Camera dei deputati al 15 dicembre 2026 (non ancora approvato) - https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.3174-bis.19PDL0221760.pdf"
 effective_date: 2026-11-12
 status: published
 type: novita
@@ -22,7 +23,7 @@ image_alt: "Badante senza lavoro per la morte dell'assistito: APE sociale e prec
 
 # Badante o colf rimasta senza lavoro per la morte dell'assistito: ora vale come licenziamento per l'APE sociale
 
-**Ultimo aggiornamento: 16 novembre 2026**
+**Ultimo aggiornamento: 15 dicembre 2026** (domande APE sociale 2026 chiuse il 30 novembre; proroga 2027 ancora in discussione)
 
 Quando muore la persona che assistevi, il rapporto di lavoro domestico finisce. Fino a oggi non era chiaro se questa fine contasse come un **licenziamento** per chiedere l'**APE sociale** o la **pensione anticipata dei lavoratori precoci**. Con il **messaggio n. 3694 del 12 novembre 2026** l'INPS ha chiarito di sì.
 
@@ -34,8 +35,10 @@ Quando muore la persona che assistevi, il rapporto di lavoro domestico finisce. 
 | **Per chi** | **badanti, colf e altri lavoratori domestici** rimasti disoccupati per la morte del datore di lavoro |
 | **Per cosa** | **APE sociale** (categoria disoccupati) e **pensione anticipata dei precoci** (categoria disoccupati) |
 | **Da quando** | il messaggio del 12 novembre 2026 dà istruzioni alle sedi INPS per l'esame delle domande; non indica una data di decorrenza |
-| **Scadenza 2026** | domanda di verifica dell'APE sociale **non oltre il 30 novembre 2026** |
+| **APE sociale 2026** | domande di verifica **chiuse il 30 novembre 2026**; per il 2027 serve la legge di bilancio 2027, **non ancora approvata** al 15 dicembre 2026 |
 | **Attenzione** | chi ha il **primo contributo dal 1° gennaio 1996 in poi** (contributivo puro) **non può avere l'APE sociale** |
+
+> [Prenota un controllo dei contributi](/prenota): a Roma Vigne Nuove o in videochiamata, ti diciamo se hai i requisiti.
 
 ## Perché è importante per le badanti
 
@@ -66,7 +69,7 @@ Se il tuo **primo contributo** (compresi riscatti e contributi figurativi) è da
 
 ## Cosa fare adesso
 
-1. **Controlla le date.** Se hai 63 anni e 5 mesi e 30 anni di contributi, la domanda di verifica dell'APE sociale per il 2026 va fatta **non oltre il 30 novembre 2026**.
+1. **Controlla le date.** Le domande di verifica dell'APE sociale per il 2026 si sono chiuse il **30 novembre 2026**. Per il 2027 serve una nuova proroga, in discussione nella legge di bilancio 2027: al 15 dicembre 2026 non è ancora approvata, quindi requisiti e date non sono certi. Per la pensione dei **precoci** chiedici le scadenze in vigore.
 2. **Recupera i documenti** del rapporto di lavoro: lettera di assunzione, comunicazione di cessazione all'INPS, certificato di morte o dati del datore deceduto, prospetti della NASpI.
 3. **Fai controllare l'estratto contributivo.** Nel lavoro domestico capita spesso che manchino trimestri non versati.
 4. **Se la domanda ti è stata respinta** prima di questo chiarimento perché il lavoro era finito per la morte del datore, parlane con un patronato. Il messaggio non dà indicazioni sulle domande già respinte: ogni caso va valutato, anche con una nuova domanda.
@@ -97,9 +100,9 @@ Sì. Il messaggio parla di lavoratori domestici in generale, quindi anche colf e
 
 No. Servono anche l'età (almeno 63 anni e 5 mesi), almeno 30 anni di contributi (meno per le mamme) e aver finito la NASpI. Il messaggio chiarisce solo che la morte del datore conta come licenziamento.
 
-### Entro quando devo fare domanda?
+### Posso ancora fare domanda di APE sociale?
 
-Per l'APE sociale 2026 la domanda di verifica dei requisiti va presentata non oltre il 30 novembre 2026.
+Per il 2026 no: l'ultima domanda di verifica dei requisiti si poteva presentare entro il 30 novembre 2026. Per il 2027 bisogna aspettare la legge di bilancio 2027, che al 15 dicembre 2026 non è ancora approvata, e poi le istruzioni dell'INPS.
 
 ### Il mio primo contributo è del 1998: posso avere l'APE sociale?
 
@@ -111,6 +114,6 @@ Se è stata respinta solo perché il lavoro era finito per la morte del datore, 
 
 ## Articoli correlati
 
-- [APE sociale 2026: ultima scadenza il 30 novembre](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)
+- [APE sociale 2026: domande chiuse il 30 novembre. E nel 2027?](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)
 - [Colf e badanti a Roma: contributi INPS 2026 e scadenze](/blog/colf-badanti-roma-contributi-inps-2026-scadenze)
 - [Requisiti pensione 2027: vecchiaia, anticipata e precoci](/blog/requisiti-pensione-2027-vecchiaia-anticipata)

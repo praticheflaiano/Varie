@@ -29,6 +29,9 @@
  * (pagina INPS "Che cos'è MyINPS": Accedi, SPID/CIE/CNS, Bacheca, Centro notifiche; scheda Fascicolo: Pensione e Previdenza >
  * Fascicolo, sezione Prestazioni), sezione "dicembre 2026" (nessuna data NASpI ufficiale; avviso INPS in home ricontrollato:
  * somma aggiuntiva pagata dopo il 9/12, giorno non indicato), link a /pagamenti-inps e all'articolo Assegno Unico di dicembre.
+ * 15/12/2026 (domande di Search Console, gruppo "naspi-pagamenti"): termine per la rinuncia alla somma aggiuntiva (9/12) passato;
+ * messaggi INPS di dicembre (feed RSS: n. 4111 e 4115 del 9/12, 4123 del 10/12, 4153 e 4169 del 14/12) e notizie INPS ricontrollati:
+ * nessun giorno di pagamento della somma indicato. FAQ su prossimo pagamento e verifica del pagamento.
  */
 import NaspiGuideLayout from "~/layouts/NaspiGuideLayout.astro";
 import ServizioCollegato from "~/components/blog/ServizioCollegato.astro";
@@ -47,12 +50,16 @@ const faq = [
         a: 'È lo stato della domanda NASpI accolta dall\'INPS: da quel momento i pagamenti possono partire. Lo vedi nel servizio "NASpI: consultazione domande", dove compare anche il pulsante con il simbolo dell\'euro per il dettaglio del pagamento.',
     },
     {
-        q: 'Il prossimo pagamento della NASpI si vede prima che arrivi?',
+        q: 'Come vedere il prossimo pagamento NASpI?',
         a: 'Nei servizi INPS che abbiamo verificato non c\'è un calendario dei pagamenti NASpI futuri. Il pagamento compare in "Stato di un pagamento" (MyINPS, ultimi pagamenti) quando l\'INPS lo ha disposto; lo storico è nel Fascicolo previdenziale, sezione Prestazioni.',
     },
     {
         q: 'La somma aggiuntiva NASpI 2026 arriva con la NASpI di dicembre?',
-        a: 'No, è un pagamento separato. L\'INPS la paga dopo il 9 dicembre 2026, con gli arretrati dal 1° gennaio 2026, ma al 7 dicembre non ha indicato il giorno.',
+        a: 'No, è un pagamento separato. L\'INPS la paga dopo il 9 dicembre 2026, con gli arretrati dal 1° gennaio 2026, ma al 15 dicembre non ha indicato il giorno: controlla "Stato di un pagamento" su MyINPS.',
+    },
+    {
+        q: 'Come verifico il pagamento della disoccupazione INPS?',
+        a: 'Entra in MyINPS con SPID, CIE o CNS: "Stato di un pagamento" mostra i pagamenti degli ultimi due mesi, "NASpI: consultazione domande" lo stato della domanda, il Fascicolo previdenziale del cittadino (sezione Prestazioni) tutti i pagamenti ricevuti nel 2026.',
     },
     {
         q: 'Posso ricevere la NASpI sul conto di un familiare?',
@@ -71,12 +78,12 @@ const faq = [
 
 <NaspiGuideLayout
     title="Pagamento NASpI: quando arriva e come controllarlo su MyINPS"
-    description="Pagamento NASpI: arriva una volta al mese, ma l'INPS non fissa un giorno. Come vederlo su MyINPS e nel Fascicolo, IBAN e tasse. Patronato a Roma."
+    description="Pagamenti NASpI: arrivano una volta al mese, senza un giorno fisso. Come vedere il prossimo pagamento su MyINPS e nel Fascicolo. Patronato a Roma."
     path="/naspi/pagamento"
     h1="Quando arriva la NASpI e come controllare il pagamento"
     kicker="Pagamento mensile, controlli e trattenute"
     crumb="Quando arriva la NASpI"
-    updated="2026-12-07"
+    updated="2026-12-15"
     published="2026-11-26"
     image="/og/naspi-pagamento.jpg"
     imageAlt="Quando arriva la NASpI e come controllare il pagamento"
@@ -106,7 +113,7 @@ const faq = [
             <li>La NASpI si paga <strong>una volta al mese</strong>, su un conto, un libretto o una carta con IBAN <strong>intestati o cointestati a te</strong>.</li>
             <li>L'INPS <strong>non pubblica un calendario</strong> con i giorni di pagamento della NASpI: anche per <strong>dicembre 2026</strong> non c'è una data ufficiale.</li>
             <li>Il pagamento si vede su <strong>MyINPS</strong> con SPID, CIE o CNS: <strong>"Stato di un pagamento"</strong> (ultimi due mesi), <strong>"NASpI: consultazione domande"</strong> e <strong>Fascicolo previdenziale</strong>, sezione Prestazioni.</li>
-            <li>La <strong>somma aggiuntiva NASpI 2026</strong> è un pagamento a parte: l'INPS la paga <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati da gennaio.</li>
+            <li>La <strong>somma aggiuntiva NASpI 2026</strong> è un pagamento a parte: l'INPS la paga <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati da gennaio; al 15 dicembre il giorno non è stato indicato.</li>
             <li>Dal <strong>6° mese</strong> l'importo scende del <strong>3% ogni mese</strong> (dall'<strong>8° mese</strong> se avevi 55 anni quando hai fatto domanda).</li>
         </ul>
     </blockquote>
@@ -121,7 +128,7 @@ const faq = [
 
     <h2>Quando pagano la NASpI a dicembre 2026?</h2>
     <p><strong>L'INPS non ha pubblicato un giorno di pagamento della NASpI di dicembre 2026</strong>: le date che leggi online sono stime. Il tuo pagamento lo vedi su MyINPS appena l'INPS lo dispone.</p>
-    <p>A dicembre 2026 può arrivarti anche un altro pagamento, separato dalla NASpI: la <strong>somma aggiuntiva</strong> (o somma non imponibile) per chi ha un reddito fino a 20.000 euro. L'INPS la paga dopo il 9 dicembre 2026, termine per chi vuole rinunciare, con gli arretrati dal 1° gennaio; il giorno non è stato indicato. Tutto nell'articolo <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma aggiuntiva NASpI 2026: quando arriva e quanto è</a>.</p>
+    <p>A dicembre 2026 può arrivarti anche un altro pagamento, separato dalla NASpI: la <strong>somma aggiuntiva</strong> (o somma non imponibile) per chi ha un reddito fino a 20.000 euro. L'INPS la paga <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati dal 1° gennaio. Il termine per rinunciare è passato; al <strong>15 dicembre</strong> l'INPS non ha indicato il giorno del pagamento, che vedrai su MyINPS come voce separata. Tutto nell'articolo <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma aggiuntiva NASpI 2026: quando arriva e quanto è</a>.</p>
 
     <h2>Quando arriva il primo pagamento della NASpI?</h2>
     <p>Il primo pagamento arriva <strong>dopo che l'INPS ha accolto la domanda</strong>: non c'è un numero di giorni fissato. Di solito comprende tutti i giorni maturati dalla data di inizio della NASpI, quindi può essere più alto delle rate successive.</p>
@@ -186,7 +193,7 @@ const faq = [
         <li><strong>Detrazioni da lavoro</strong>: l'INPS le applica da sé, in base all'importo e ai giorni di NASpI. Se non le vuoi, o vuoi trattenute più alte, devi dirlo all'INPS.</li>
         <li><strong>Detrazioni per familiari a carico</strong>: <strong>non sono automatiche</strong>. Vanno chieste all'INPS con il servizio "Detrazioni fiscali - Domanda e gestione" e aggiornate se cambia qualcosa in famiglia.</li>
         <li><strong>Altri redditi nello stesso anno</strong>: se hai avuto anche uno stipendio, con il <strong>730</strong> si fa il conto finale delle tasse. Puoi avere un rimborso o qualcosa da pagare. La Certificazione Unica della NASpI la trovi nel Fascicolo previdenziale.</li>
-        <li><strong>Somma non imponibile</strong>: nel 2026 l'INPS paga a chi ha redditi bassi una somma in più senza tasse, con gli arretrati del 2026, dopo il 9 dicembre (fino a quel giorno si può rinunciare). La spieghiamo nell'articolo sulla <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma non imponibile NASpI</a>.</li>
+        <li><strong>Somma non imponibile</strong>: nel 2026 l'INPS paga a chi ha redditi bassi una somma in più senza tasse, con gli arretrati del 2026, dopo il 9 dicembre (giorno non ancora indicato dall'INPS al 15 dicembre). La spieghiamo nell'articolo sulla <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma non imponibile NASpI</a>.</li>
     </ul>
 
     <h2>Quando scatta la riduzione del 3% della NASpI?</h2>
