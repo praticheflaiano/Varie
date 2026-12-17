@@ -228,6 +228,16 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Calcolo imposte di successione", "/calcolo-imposte-successione", "calcolatore"],
   ),
   ...gruppo(["calcolo successione", "calcolo imposte successione", "imposte di successione", "tasse di successione", "imposta di successione", "calcolatore successione"], ["Calcolo imposte di successione", "/calcolo-imposte-successione", "calcolatore"]),
+  ...gruppo(
+    ["successione nipote", "successione nipoti", "zio nipote", "successione zio", "successione fratello", "successione fratelli", "successione cugino", "successione convivente", "franchigia successione", "aliquote successione", "tasse successione figli", "successione coniuge"],
+    ["Tasse di successione per parenti: figli, fratelli, nipoti", "/blog/tasse-successione-parenti-coniuge-figli-fratelli-nipoti", "guida"],
+    ["Calcolo imposte di successione", "/calcolo-imposte-successione", "calcolatore"],
+  ),
+  ...gruppo(
+    ["successione notaio", "notaio successione", "successione caf o notaio", "serve il notaio", "costo notaio successione", "rinuncia eredita", "testamento olografo", "pubblicazione testamento", "vendere casa ereditata"],
+    ["Successione: serve il notaio o basta il CAF?", "/blog/successione-caf-o-notaio-quando-serve", "guida"],
+    ["Successione: ce ne occupiamo noi", "/successioni", "servizio", true],
+  ),
 
   // Auto e documenti
   ...gruppo(
