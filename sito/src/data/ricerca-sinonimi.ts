@@ -299,6 +299,16 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["scadenza tari", "tari 2027", "esenzione tari", "bonus tari", "rate tari roma"], ["TARI Roma: scadenze, esenzione e bonus sociale", "/blog/tari-roma-esenzione-bonus-sociale-riduzioni", "guida"]),
   ...gruppo(["festivita badanti", "festivita colf", "festivi badante", "ferie badante"], ["Badante convivente 2026: orari, riposi, festività", "/blog/badante-convivente-2026-orari-riposi-ferie-vitto-alloggio", "guida"]),
 
+  ...gruppo(
+    ["voucher sport", "voucher sport lazio", "voucher sportivo", "bonus sport figli", "graduatoria voucher sport", "sport e salute voucher"],
+    ["Voucher Sport Lazio 2026: scorrimento della graduatoria", "/blog/voucher-sport-lazio-2026-scorrimento-graduatoria-come-controllare", "guida"],
+  ),
+
+  ...gruppo(
+    ["treni gratis giovani", "natale in tour", "lazio in tour", "bella x noi", "bellaxnoi", "carta giovani lazio", "cotral gratis", "bus gratis giovani"],
+    ["Treni e bus gratis per i giovani nel Lazio a Natale 2026", "/blog/treni-bus-gratis-giovani-lazio-natale-2026-carta-bella-x-noi", "guida"],
+  ),
+
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.
   ...gruppo(
