@@ -99,6 +99,8 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   ...gruppo(["rottamazione quater", "quater", "rate rottamazione quater", "scadenze rottamazione quater", "rottamazione quater 2027", "riammissione rottamazione quater"], ["Rottamazione quater 2027: le ultime 4 rate", "/blog/rottamazione-quater-rate-2027-scadenze", "guida"]),
   ...gruppo(["contratto affitto", "contratto di affitto", "affitto", "locazione", "registrazione contratto", "cedolare secca", "canone concordato", "asseverazione", "asseverazione canone concordato", "attestazione canone concordato"], ["Contratti d'affitto: la registrazione", "/contratti-affitto", "servizio", true]),
+  ...gruppo(["scadenze gennaio", "scadenze gennaio 2027", "scadenze di gennaio", "cosa scade a gennaio", "scadenze fiscali gennaio"], ["Scadenze gennaio 2027 a Roma", "/blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai", "guida"]),
+  ...gruppo(["ratei", "rateo", "ratei pensione", "ratei maturati e non riscossi", "ratei non riscossi", "rateo pensione eredi", "quote di pensione agli eredi", "ap161"], ["Ratei di pensione non riscossi: domanda degli eredi", "/blog/ratei-pensione-non-riscossi-eredi-domanda-inps", "guida"]),
   ...gruppo(["canone rai", "rai", "canone tv", "esenzione canone"], ["Esenzione canone RAI", "/blog/canone-rai-2027-esenzione-over-75-non-detenzione", "guida"]),
   ...gruppo(["scadenze", "scadenza", "scadenziario", "calendario fiscale"], ["Scadenze fiscali e INPS", "/scadenze", "servizio"]),
 
