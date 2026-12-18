@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-17. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-18. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -159,7 +159,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/rottamazione-quinquies-2026 — Rottamazione quinquies 2026: come funziona, rate, scadenze e decadenza (agg. 2026-11-26)
 - /blog/rottamazione-quinquies-rate-2027-scadenze — Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa succede se ne salti una (agg. 2026-11-27)
 - /blog/rottamazione-quinquies-terza-rata-30-novembre-2026 — Rottamazione quinquies: terza rata entro il 30 novembre 2026, cosa succede se non paghi (agg. 2026-12-15)
-- /blog/tari-roma-esenzione-bonus-sociale-riduzioni — TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno (agg. 2026-12-15)
+- /blog/tari-roma-esenzione-bonus-sociale-riduzioni — TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno (agg. 2026-12-18)
 
 ### invalidita-civile
 - /blog/adhd-invalidita-civile-indennita-frequenza-104 — ADHD e invalidità civile: indennità di frequenza, legge 104 e cosa portare (agg. 2026-11-30)
