@@ -73,7 +73,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /naspi/domanda — Requisiti NASpI 2026 e domanda: chi ha diritto e quando farla
 - /naspi/fondo-garanzia-tfr — Fondo di garanzia INPS: TFR e ultimi stipendi non pagati
 - /naspi/nuovo-lavoro — Lavorare durante la NASpI: limiti di reddito e NASpI-Com
-- /naspi/pagamento — Pagamento NASpI: quando arriva e come controllarlo su MyINPS
+- /naspi/pagamento — Pagamento NASpI ${MESE}: quando arriva e dove vederlo
 - /naspi/ricorso — Ricorso NASpI: rigetto o decadenza, 90 giorni e come farlo
 - /naspi/sospensione — NASpI sospesa: perché succede, decadenza e come riprenderla
 - /note-legali — Note legali
