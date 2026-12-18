@@ -3,7 +3,7 @@ title: "Assumere una colf o una badante nel 2026: passi, documenti, contratto e 
 seo_title: "Assumere colf o badante 2026: passi, documenti e INPS"
 slug: "assumere-colf-badante-roma-2026-come-fare"
 date: 2026-11-26
-last_updated: 2026-11-26
+last_updated: 2026-12-18
 category: "lavoro-domestico"
 tags: ["colf", "badanti", "assunzione", "lavoro-domestico", "inps", "contratto", "famiglie"]
 meta_description: "Come assumere una colf, una badante o una baby sitter nel 2026: livello, contratto scritto, prova, comunicazione INPS entro il giorno prima. Aiuto a Roma."
@@ -22,7 +22,7 @@ image_alt: "Assumere una colf o una badante nel 2026: passi e documenti"
 
 # Assumere una colf o una badante nel 2026: passi, documenti, contratto e INPS
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 18 dicembre 2026**
 
 Hai trovato la persona giusta per la casa o per un genitore anziano e vuoi metterla in regola. Ecco i passi, nell'ordine giusto: scegliere il livello, scrivere il contratto e comunicare l'assunzione all'INPS **prima** che inizi il lavoro.
 
@@ -115,7 +115,7 @@ La prova va scritta nel contratto ed è pagata. Durante la prova ciascuno può c
 
 ## 7. Dopo l'assunzione: busta paga e contributi
 
-- Ogni volta che paghi, prepari un **prospetto paga** in due copie, firmate.
+- Ogni volta che paghi, prepari un **prospetto paga** in due copie, firmate: cosa deve contenere lo trovi nella guida sulla [busta paga di colf e badanti](/blog/busta-paga-colf-badante-prospetto-paga-come-si-fa).
 - I **contributi** si pagano ogni tre mesi, dal 1° al 10 di aprile, luglio, ottobre e gennaio: importi e modalità nella guida ai [contributi INPS 2026](/blog/colf-badanti-roma-contributi-inps-2026-scadenze).
 - A fine anno consegni il **riepilogo** delle somme pagate, che serve alla lavoratrice per la dichiarazione dei redditi.
 - Ferie, tredicesima, malattia e TFR seguono le regole del contratto: le trovi nella guida su [ferie, tredicesima, malattia e TFR](/blog/ferie-tredicesima-malattia-tfr-colf-badanti-2026).

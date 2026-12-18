@@ -3,7 +3,7 @@ title: "Licenziamento e dimissioni di colf e badanti: preavviso, TFR e comunicaz
 seo_title: "Licenziare la colf o la badante: preavviso, TFR e INPS"
 slug: "licenziamento-dimissioni-colf-badante-preavviso-tfr"
 date: 2026-11-26
-last_updated: 2026-11-26
+last_updated: 2026-12-18
 category: "lavoro-domestico"
 tags: ["colf", "badanti", "lavoro-domestico", "licenziamento", "dimissioni", "tfr", "preavviso"]
 meta_description: "Licenziare o lasciare la colf o la badante: giorni di preavviso, cosa pagare alla fine (TFR, ferie, tredicesima) e comunicazione all'INPS in 5 giorni. A Roma."
@@ -12,6 +12,7 @@ sources:
   - "CCNL sulla disciplina del rapporto di lavoro domestico del 28 ottobre 2025 (in vigore dal 1° novembre 2025), artt. 12, 17, 25, 27, 39, 40, 41, 42 - https://associazionedomina.it/ccnl-lavoro-domestico/"
   - "INPS, scheda Dimissioni, licenziamento e TFR dei lavoratori domestici - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50215.dimissioni-licenziamento-e-tfr-dei-lavoratori-domestici.html"
   - "D.Lgs. 14 settembre 2015, n. 151, art. 26, comma 7 (le dimissioni online non si applicano al lavoro domestico) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;151"
+  - "INPS, notizia del 12 giugno 2026: Deleghe gestione lavoro domestico, nuove regole post decesso (messaggio n. 1972 dell'11 giugno 2026) - https://inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.06.deleghe-gestione-lavoro-domestico-nuove-regole-post-decesso.html"
   - "Legge 11 maggio 1990, n. 108, art. 4 - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-05-11;108"
 status: published
 type: guida
@@ -21,7 +22,7 @@ image_alt: "Licenziamento e dimissioni di colf e badanti: preavviso e TFR"
 
 # Licenziamento e dimissioni di colf e badanti: preavviso, TFR e comunicazione INPS
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 18 dicembre 2026**
 
 Il rapporto con la colf o la badante può finire per tante ragioni: la persona assistita entra in una struttura o viene a mancare, la famiglia non ha più bisogno, la lavoratrice trova un altro lavoro. In ogni caso bisogna rispettare il **preavviso**, pagare le **ultime spettanze** e comunicare la fine del rapporto all'**INPS entro 5 giorni**. Ecco come si fa, secondo il contratto nazionale del lavoro domestico (28 ottobre 2025).
 
@@ -83,7 +84,7 @@ Due casi particolari:
 
 ## Se muore la persona assistita o il datore di lavoro
 
-Quando muore il datore di lavoro, il rapporto può essere chiuso rispettando i normali **termini di preavviso**. I familiari che vivevano con lui, il coniuge e il convivente registrato in anagrafe rispondono **insieme** dei crediti della lavoratrice (stipendi, TFR), nei limiti del periodo di convivenza. La comunicazione all'INPS, in questo caso, si può fare tramite il **Contact center**.
+Quando muore il datore di lavoro, il rapporto può essere chiuso rispettando i normali **termini di preavviso**. I familiari che vivevano con lui, il coniuge e il convivente registrato in anagrafe rispondono **insieme** dei crediti della lavoratrice (stipendi, TFR), nei limiti del periodo di convivenza. La comunicazione all'INPS, in questo caso, la fa un erede o l'intermediario che aveva già la delega, entro **60 giorni dal decesso** (messaggio INPS n. 1972 dell'11 giugno 2026): i passi sono nella guida sulla [morte del datore di lavoro di colf e badanti](/blog/morte-datore-lavoro-colf-badante-cosa-devono-fare-eredi).
 
 Se invece muore la lavoratrice, il TFR e l'indennità di preavviso vanno al coniuge e ai figli o, se erano a suo carico, ai parenti entro il 3° grado e agli affini entro il 2°.
 
@@ -105,7 +106,7 @@ Con l'ultima busta paga va consegnata alla lavoratrice la **dichiarazione dei co
 
 ## La comunicazione all'INPS
 
-La fine del rapporto si comunica all'INPS **entro 5 giorni** dall'ultimo giorno di lavoro, sul portale del lavoro domestico, con l'app INPS Mobile, al Contact center (803 164 da rete fissa, 06 164 164 da cellulare) o tramite un intermediario come il nostro CAF. Senza questa comunicazione il rapporto risulta ancora aperto e l'INPS continua ad aspettarsi i contributi.
+La fine del rapporto si comunica all'INPS **entro 5 giorni** dall'ultimo giorno di lavoro, sul portale del lavoro domestico, con l'app INPS Mobile, al Contact center (803 164 da rete fissa, 06 164 164 da cellulare) o tramite un intermediario come il nostro CAF. Senza questa comunicazione il rapporto risulta ancora aperto e l'INPS continua ad aspettarsi i contributi. Dati da preparare e passi uno per uno: [come comunicare la cessazione all'INPS](/blog/cessazione-rapporto-colf-badante-comunicazione-inps-come-fare).
 
 Ricorda anche di pagare i **contributi dell'ultimo trimestre**: per i rapporti che finiscono, il versamento va fatto entro 10 giorni dalla fine del rapporto.
 
@@ -145,7 +146,7 @@ No. Per il lavoro domestico la procedura online non si applica: basta una letter
 Entro 5 giorni dalla fine del rapporto, online, al Contact center o tramite un intermediario.
 
 **Cosa succede se muore la persona assistita?**
-Il rapporto si chiude con il normale preavviso. I familiari conviventi rispondono insieme di stipendi e TFR. La cessazione all'INPS si può comunicare tramite il Contact center.
+Il rapporto si chiude con il normale preavviso. I familiari conviventi rispondono insieme di stipendi e TFR. Se è morto il datore di lavoro, la cessazione all'INPS la comunica un erede o l'intermediario già delegato, entro 60 giorni dal decesso.
 
 ## Articoli correlati
 

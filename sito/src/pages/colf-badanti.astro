@@ -48,7 +48,12 @@ const guide = [
   { t: "Badante convivente: orari e riposi", d: "54 ore, riposi, festivi, notte, vitto e alloggio.", href: "/blog/badante-convivente-2026-orari-riposi-ferie-vitto-alloggio" },
   { t: "Contributi INPS 2026 e scadenze", d: "Quanto si paga ogni tre mesi e quando.", href: "/blog/colf-badanti-roma-contributi-inps-2026-scadenze" },
   { t: "Ferie, tredicesima, malattia e TFR", d: "Come si calcolano, con esempi.", href: "/blog/ferie-tredicesima-malattia-tfr-colf-badanti-2026" },
+  { t: "Busta paga di colf e badanti", d: "Cosa deve contenere il prospetto paga, copie e firme.", href: "/blog/busta-paga-colf-badante-prospetto-paga-come-si-fa" },
+  { t: "Malattia e infortunio", d: "Chi paga, per quanti giorni e denuncia all'INAIL.", href: "/blog/malattia-infortunio-colf-badante-chi-paga-quanti-giorni" },
   { t: "Licenziamento e dimissioni", d: "Preavviso, ultime spettanze e cessazione INPS.", href: "/blog/licenziamento-dimissioni-colf-badante-preavviso-tfr" },
+  { t: "Cessazione: la comunicazione all'INPS", d: "Entro 5 giorni: come si fa e cosa resta da pagare.", href: "/blog/cessazione-rapporto-colf-badante-comunicazione-inps-come-fare" },
+  { t: "Morte del datore di lavoro", d: "Cosa devono fare gli eredi con INPS, TFR e contributi.", href: "/blog/morte-datore-lavoro-colf-badante-cosa-devono-fare-eredi" },
+  { t: "Badante senza lavoro per la morte dell'assistito", d: "NASpI, APE sociale e pensione dei precoci.", href: "/blog/badante-morte-assistito-ape-sociale-precoci-messaggio-inps-3694" },
 ];
 
 const faqs = [
@@ -58,7 +63,10 @@ const faqs = [
   { q: "La badante vive in casa con noi: cosa devo fare?", a: "Oltre all'assunzione va comunicata la cessione di fabbricato o l'ospitalità entro 48 ore. La prepariamo noi." },
   { q: "La lavoratrice è extracomunitaria: cosa serve?", a: "Un permesso o una carta di soggiorno valido. Se serve, prepariamo anche il contratto di soggiorno." },
   { q: "Ogni quanto si pagano i contributi?", a: "Ogni tre mesi, con il pagamento PagoPA dell'INPS. Ti prepariamo il prospetto con l'importo e la scadenza." },
-  { q: "E se il rapporto finisce?", a: "La cessazione va comunicata all'INPS entro 5 giorni. Ti aiutiamo anche con il calcolo di TFR e ultime spettanze." },
+  { q: "Come si comunica all'INPS la cessazione del rapporto di lavoro domestico?", a: "Entro 5 giorni dalla fine del rapporto, solo per via telematica: sul sito INPS, con l'app INPS Mobile, al Contact center o tramite un intermediario come noi. I passi sono nella guida su <a href='/blog/cessazione-rapporto-colf-badante-comunicazione-inps-come-fare'>come comunicare la cessazione all'INPS</a>. Ti aiutiamo anche con il calcolo di TFR e ultime spettanze." },
+  { q: "È morto il datore di lavoro della badante: chi chiude il rapporto?", a: "Un erede, oppure l'intermediario che aveva già la delega, entro 60 giorni dal decesso (messaggio INPS n. 1972 dell'11 giugno 2026). Stipendi, TFR e contributi restano da pagare. Leggi <a href='/blog/morte-datore-lavoro-colf-badante-cosa-devono-fare-eredi'>cosa devono fare gli eredi</a>." },
+  { q: "Chi paga la malattia della colf o della badante?", a: "La famiglia, non l'INPS: fino a 8, 10 o 15 giorni l'anno secondo l'anzianità, al 50% fino al terzo giorno e al 100% dal quarto. Per l'infortunio sul lavoro paghi i primi 3 giorni, poi interviene l'INAIL. Tutto nella guida su <a href='/blog/malattia-infortunio-colf-badante-chi-paga-quanti-giorni'>malattia e infortunio di colf e badanti</a>." },
+  { q: "La busta paga della colf è obbligatoria?", a: "Sì. Il contratto nazionale chiede un prospetto paga in due copie firmate ogni volta che paghi, e a fine anno l'attestazione delle somme pagate. Leggi <a href='/blog/busta-paga-colf-badante-prospetto-paga-come-si-fa'>cosa deve contenere la busta paga</a>, oppure falla preparare a noi." },
   { q: "Posso detrarre i contributi nel 730?", a: "Sì. I contributi INPS che restano a tuo carico si deducono dal reddito fino a 1.549,37 € l'anno. In più, se la badante assiste una persona non autosufficiente e il tuo reddito non supera 40.000 €, puoi detrarre il 19% delle spese fino a 2.100 €. Con il riepilogo annuale li inseriamo noi nel tuo 730." },
   { q: "Quanto costa una badante convivente nel 2026?", a: "Con la paga minima 2026, una badante convivente che assiste una persona non autosufficiente (livello C super, 54 ore) costa " + tondo(esempi[0].r.costoAnno) + " l'anno tra stipendio, tredicesima, contributi e TFR, cioè " + tondo(esempi[0].r.costoMese) + " al mese in media. Per il tuo caso usa il <a href='/calcolo-costo-colf-badante'>calcolo del costo di colf e badanti</a>." },
   { q: "Qual è la paga minima di una colf nel 2026?", a: "Per una colf a ore di livello B (pulizie, cucina, lavanderia) il minimo 2026 è 7,01 € lordi l'ora. Per una badante convivente di persona non autosufficiente (C super) è 1.193,84 € al mese, più vitto e alloggio." },
@@ -66,7 +74,7 @@ const faqs = [
   { q: "Quanto preavviso serve per licenziare la colf o la badante?", a: "Per 25 ore o più a settimana: 15 giorni fino a 5 anni di anzianità, 30 oltre. Sotto le 25 ore: 8 giorni fino a 2 anni, 15 oltre. Se si dimette la lavoratrice, la metà. Durante la prova non serve preavviso." },
   { q: "Come si calcola il TFR della colf o della badante?", a: "Ogni anno le paghe, la tredicesima e, per chi vive in casa, il valore di vitto e alloggio si dividono per 13,5; il TFR accumulato si rivaluta con l'indice ISTAT. Fai il conto con il <a href='/calcolo-tfr-colf-badanti'>calcolo del TFR di colf e badanti</a>." },
   { q: "Per qualche ora ogni tanto posso usare il Libretto Famiglia?", a: "Per piccoli lavori occasionali sì: il Libretto Famiglia dell'INPS ha un limite di 2.500 € l'anno con la stessa persona. Per un aiuto stabile in casa serve l'assunzione." },
-  { q: "Seguite solo famiglie del Municipio III?", a: "No. L'ufficio è a Vigne Nuove, nel Municipio III, ma seguiamo famiglie di tutta Roma: molte pratiche si fanno su WhatsApp, al telefono o in videochiamata." },
+  { q: "Seguite solo famiglie del Municipio III?", a: "No. L'ufficio è a Vigne Nuove, nel Municipio III, ma seguiamo famiglie di tutta Roma e, a distanza, di tutta Italia: molte pratiche si fanno su WhatsApp, al telefono o in videochiamata." },
 ];
 
 const props = {
