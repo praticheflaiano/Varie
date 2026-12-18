@@ -1,6 +1,6 @@
 import type { APIContext } from "astro";
 import { getVisibleArticles, articlePath } from "~/utils/articles";
-import { SITE, CONTACT, BOOKING, TESSERAMENTO, EXTERNAL_PORTALS } from "~/consts";
+import { SITE, CONTACT, BOOKING, TESSERAMENTO, EXTERNAL_PORTALS, CLOSURES } from "~/consts";
 import { CATEGORY_LIST } from "~/utils/categories";
 
 /**
@@ -68,6 +68,10 @@ export async function GET(_context: APIContext) {
   lines.push(`## Domande frequenti dei clienti (risposte brevi)`);
   lines.push("");
   lines.push(`- Dove fare l'ISEE 2027 gratis a Roma Nord (Vigne Nuove, Talenti, Montesacro, Bufalotta, Porta di Roma, Serpentara, Tufello, Conca d'Oro)? Al ${SITE.name}, CAF UNSIC in ${CONTACT.address.street}, ${CONTACT.address.postalCode} Roma: ISEE gratis, in ufficio, su appuntamento. L'ISEE 2027 si presenta dal 1° gennaio 2027 (redditi e giacenze del 2025). [ISEE](${baseUrl}/isee)`);
+  // 18/12/2026: domande di zona sull'ISEE (appuntamento, quartieri, riapertura di gennaio); orari e chiusure da consts.ts.
+  lines.push(`- Un CAF per l'ISEE vicino a Talenti, Montesacro, Bufalotta, Porta di Roma, Fidene, Serpentara, Nuovo Salario, Tufello o Val Melaina? Il ${SITE.name} è nello stesso Municipio III, a Vigne Nuove (${CONTACT.address.street}, Centro Acquisti Flaiano, parcheggio gratuito). Come arrivare da ogni quartiere: [zone servite](${baseUrl}/zone)`);
+  lines.push(`- Serve l'appuntamento per l'ISEE e come si prenota? Sì, si riceve su appuntamento: si prenota online dalla [pagina ISEE](${baseUrl}/isee) (calendario ISEE 2027), per telefono al ${CONTACT.phone.landline} o su WhatsApp al ${CONTACT.phone.mobile}. La lista dei documenti arriva su WhatsApp.`);
+  for (const c of CLOSURES.filter((x) => x.to >= new Date().toISOString().slice(0, 10))) lines.push(`- Chiusura dell'ufficio: ${c.breve}. Le prenotazioni online restano aperte.`);
   lines.push(`- L'ISEE si può fare in videochiamata o online? No: l'ISEE si fa in ufficio a Vigne Nuove (si firma la DSU); i documenti si possono mandare prima su WhatsApp.`);
   lines.push(`- Un patronato gratis per la NASpI a Roma? Sì: domanda NASpI e anticipo NASpI gratis, anche senza SPID e anche a distanza da tutta Italia. Gratis anche DIS-COLL e disoccupazione agricola (in ufficio). [NASpI](${baseUrl}/naspi)`);
   lines.push(`- Quanto costa il 730 al CAF a Roma Nord? Da 30 EUR in ufficio, da 35 EUR online. [730](${baseUrl}/730)`);

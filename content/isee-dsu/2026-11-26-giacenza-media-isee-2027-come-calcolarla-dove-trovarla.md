@@ -45,7 +45,7 @@ Per l'**ISEE 2027** ti servono, per ogni conto, due numeri: il **saldo al 31 dic
 | **Quale numero conta?** | Il **più alto** tra saldo e giacenza media (lo applichiamo noi nella DSU) |
 | **Quando si fa l'ISEE 2027?** | Dal **1° gennaio 2027**; per l'Assegno Unico meglio **entro febbraio** |
 
-> [Prenota l'ISEE 2027 gratis](/prenota): porta saldi e giacenze, al resto pensiamo noi.
+> [Prenota l'ISEE 2027 gratis](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla): porta saldi e giacenze, al resto pensiamo noi.
 
 ## Cos'è la giacenza media?
 

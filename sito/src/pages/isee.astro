@@ -3,7 +3,7 @@
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import LandingArticles from "~/components/blog/LandingArticles.astro";
 import JsonLdService from "~/components/seo/JsonLdService.astro";
-import { CONTACT, HOURS } from "~/consts";
+import { CONTACT, HOURS, CLOSURES } from "~/consts";
 import DaCasa from "~/components/ui/DaCasa.astro";
 import rawBody from "~/fragments/isee.html?raw";
 
@@ -19,7 +19,7 @@ import rawBody from "~/fragments/isee.html?raw";
  * e si sostituisce la vecchia sezione FAQ con quella generata da faqs (stessa fonte per HTML e JSON-LD).
  */
 
-const AGGIORNATO = "7 dicembre 2026";
+const AGGIORNATO = "18 dicembre 2026";
 
 /* Blocco "ISEE 2027 da casa" (id da-casa, dati in src/data/dacasa.ts): i pulsanti "Fai tutto online" puntano a #da-casa. */
 const DACASA_SOSTITUZIONI: [string, string][] = [
@@ -27,7 +27,7 @@ const DACASA_SOSTITUZIONI: [string, string][] = [
   ['<a href="/richiesta" class="c15">', '<a href="#da-casa" class="c15">'],
   ["Un modulo da 2 minuti e le foto dei documenti. Se manca qualcosa ti scriviamo noi.", "Ci scrivi su WhatsApp e mandi le foto dei documenti dal telefono. La DSU la firmi in ufficio, in pochi minuti."],
   // ISEE solo in ufficio (Antonio, 29/11 e 7/12/2026): niente videochiamata; per casi particolari ci si contatta
-  ["Vieni da noi o fallo in videochiamata dal divano: redditi e CU li recuperiamo noi.", "Vieni da noi a Vigne Nuove: redditi e CU li recuperiamo noi."],
+  ["Vieni da noi o fallo in videochiamata dal divano: redditi e CU li recuperiamo noi.", `Cerchi un CAF per l'ISEE a Roma Nord? Lo facciamo gratis, in ufficio a Vigne Nuove (${CONTACT.address.street}, Municipio III), su appuntamento. Redditi e CU li recuperiamo noi.`],
   ["<span>Anche in videochiamata</span>", "<span>Documenti anche su WhatsApp</span>"],
   // 10/12/2026: l'AI di Google diceva "ISEE anche in videochiamata o online": tolte le ultime frasi che lo lasciavano intendere
   ['<span class="c76">Di persona o in video</span>', '<span class="c76">In ufficio a Vigne Nuove</span>'],
@@ -39,11 +39,29 @@ for (const [da, a] of DACASA_SOSTITUZIONI) {
   body = body.replace(da, a);
 }
 const BOOK_2027 = "https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G";
+const oraRiga = HOURS.filter((h) => h.open).map((h) => `${h.day.slice(0, 3)} ${h.open}-${h.close}${h.afternoon ? " / " + h.afternoon.open + "-" + h.afternoon.close : ""}`);
+// Orari in una frase, da HOURS: giorni di fila con lo stesso orario insieme ("dal lunedì al giovedì 9:30-13:00 e 15:30-18:00, il venerdì 9:30-14:00").
+const ora = (t: string) => t.replace(/^0/, "");
+const fascia = (h: (typeof HOURS)[number]) => (h.open ? `${ora(h.open)}-${ora(h.close!)}${h.afternoon ? " e " + ora(h.afternoon.open) + "-" + ora(h.afternoon.close) : ""}` : "");
+const gruppi: { da: string; a: string; f: string }[] = [];
+for (const h of HOURS.filter((x) => x.open)) {
+  const u = gruppi[gruppi.length - 1];
+  if (u && u.f === fascia(h)) u.a = h.day.toLowerCase();
+  else gruppi.push({ da: h.day.toLowerCase(), a: h.day.toLowerCase(), f: fascia(h) });
+}
+const orariBrevi = gruppi.map((g) => (g.da === g.a ? `il ${g.da} ${g.f}` : `dal ${g.da} al ${g.a} ${g.f}`)).join(", ");
+// Chiusura delle feste ancora in corso o in arrivo (da CLOSURES): compare nelle domande finché non è passata.
+const oggiIso = new Date().toISOString().slice(0, 10);
+const chiusuraFeste = CLOSURES.find((c) => c.to >= oggiIso && c.to >= "2027-01-01");
 
 const faqs = [
   // 10/12/2026: domande che le persone fanno agli assistenti AI ("un buon CAF dove fare l'ISEE 2027", "CAF vicino a me per l'ISEE")
   { q: "Dove posso fare l'ISEE 2027 gratis a Roma Nord?", a: `Al Centro Pratiche Flaiano, CAF UNSIC a Vigne Nuove (${CONTACT.address.street}, nel Centro Acquisti Flaiano, Municipio III): l'ISEE è gratis e si fa in ufficio, su appuntamento. Siamo comodi per chi abita a Talenti, Montesacro, Bufalotta, Porta di Roma, Serpentara, Tufello, Conca d'Oro, Fidene e Nuovo Salario. L'ISEE 2027 si presenta dal 1° gennaio 2027, ma puoi già prenotare.` },
   { q: "Posso fare l'ISEE in videochiamata o tutto online?", a: "No: l'ISEE lo facciamo in ufficio a Vigne Nuove, dove firmi la DSU in pochi minuti. Da casa puoi mandarci in anticipo le foto dei documenti su WhatsApp, così all'appuntamento è quasi tutto pronto. Se per un motivo particolare non puoi venire, scrivici e vediamo insieme come fare." },
+  // 18/12/2026: domande di zona (Search Console: "caf talenti", "caf fidene", "caf nuovo salario", "caf conca d'oro", "caf aperto sabato vicino a me", "appuntamento per isee 2027"). Solo fatti di consts.ts e delle pagine zona.
+  { q: "C'è un CAF per l'ISEE vicino a Talenti, Montesacro, Bufalotta, Porta di Roma, Fidene o Tufello?", a: `Sì: il nostro ufficio è a Vigne Nuove, nello stesso Municipio III, in ${CONTACT.address.street} (Centro Acquisti Flaiano, con parcheggio gratuito). Come arrivare dal tuo quartiere: <a href='/zone/caf-patronato-talenti-montesacro'>Talenti e Montesacro</a>, <a href='/zone/caf-patronato-bufalotta-porta-di-roma'>Bufalotta e Porta di Roma</a>, <a href='/zone/caf-patronato-fidene-serpentara-nuovo-salario'>Fidene, Serpentara e Nuovo Salario</a>, <a href='/zone/caf-patronato-tufello-conca-oro'>Tufello, Conca d'Oro e Val Melaina</a>, <a href='/zone/caf-patronato-vigne-nuove'>Vigne Nuove</a>.` },
+  { q: "Serve l'appuntamento per fare l'ISEE? Come prenoto?", a: `Sì, riceviamo su appuntamento. Prenoti da solo, a qualsiasi ora, dal <a href='${BOOK_2027}'>calendario ISEE 2027</a>: scegli giorno e ora e ricevi la lista dei documenti su WhatsApp. Se preferisci, chiamaci o scrivici su WhatsApp.` },
+  { q: "Il CAF è aperto il sabato per l'ISEE? Quando riaprite a gennaio?", a: `Il sabato e la domenica siamo chiusi. Siamo aperti ${orariBrevi}.${chiusuraFeste ? " Chiusura per le feste: " + chiusuraFeste.breve + "." : ""} Puoi prenotare online anche quando l'ufficio è chiuso.` },
   { q: "Quanto costa fare l'ISEE a Roma al Centro Pratiche Flaiano?", a: "Niente: la prima DSU dell'anno è gratis, in ufficio a Vigne Nuove. La tessera (30 € l'anno per tutta la famiglia) non è obbligatoria, ma te la consigliamo: quando ritiri l'ISEE facciamo insieme una prima consulenza per vedere a quali bonus e agevolazioni hai diritto, e ti avvisiamo quando aprono le domande che ti riguardano, come il bonus TARI e il bonus idrico." },
   { q: "Quando scade l'ISEE e quando conviene rifarlo?", a: "L'ISEE vale fino al 31 dicembre dell'anno in cui presenti la DSU (INPS). Quello del 2026 scade il 31 dicembre 2026 e dal 1° gennaio 2027 serve una nuova DSU. Per l'Assegno Unico conviene farla presto, entro febbraio: te lo spieghiamo nella <a href='/blog/assegno-unico-2027-rinnovo-isee-scadenze'>guida al rinnovo</a>." },
   { q: "Quali anni contano per l'ISEE 2027?", a: "I redditi del 2025 e i risparmi e gli immobili al 31 dicembre 2025. La famiglia è quella dichiarata alla data della domanda. Si può fare dal 1° gennaio 2027. Lo conferma anche l'INPS: contano i dati del secondo anno precedente." },
@@ -87,6 +105,15 @@ const part3a = body.slice(i2, iCome); // calendari ("Quale ISEE devi prenotare?"
 const part3b = body.slice(iCome, i3); // "Come preferisci?"
 const part4 = body.slice(i4); // "Già che ci sei" + chiusura del div c36
 
+// Pagine zona (18/12/2026): collegano la pagina ISEE ai quartieri del Municipio III. Testi diversi = indirizzi diversi.
+const ZONE_LINK = [
+  { name: "da Vigne Nuove", href: "/zone/caf-patronato-vigne-nuove" },
+  { name: "da Talenti e Montesacro", href: "/zone/caf-patronato-talenti-montesacro" },
+  { name: "da Bufalotta e Porta di Roma", href: "/zone/caf-patronato-bufalotta-porta-di-roma" },
+  { name: "da Tufello, Conca d'Oro e Val Melaina", href: "/zone/caf-patronato-tufello-conca-oro" },
+  { name: "da Fidene, Serpentara e Nuovo Salario", href: "/zone/caf-patronato-fidene-serpentara-nuovo-salario" },
+];
+
 const tipi = [
   { c: "c39", t: "Ordinario", d: "Il valore di base: Carta Dedicata a te, bonus sociale su luce, gas e acqua, molte tariffe e riduzioni." },
   { c: "c41", t: "Minorenni", d: "Per gli aiuti ai figli: Assegno Unico, bonus nido, bonus nuovi nati, nido e mensa. Se i genitori non sono sposati e non vivono insieme conta anche l'altro genitore." },
@@ -96,11 +123,10 @@ const tipi = [
   { c: "c40", t: "Famiglie e inclusione (dal 2026)", d: "Calcolo più favorevole per Assegno Unico, ADI, SFL, bonus nido e nuovi nati. Non si chiede a parte: lo calcola l'INPS dalla stessa DSU." },
 ];
 
-const oraRiga = HOURS.filter((h) => h.open).map((h) => `${h.day.slice(0, 3)} ${h.open}-${h.close}${h.afternoon ? " / " + h.afternoon.open + "-" + h.afternoon.close : ""}`);
 ---
-<BaseLayout title={"ISEE gratis a Roma: CAF Vigne Nuove"} description={"ISEE 2027 gratis a Roma Nord: CAF a Vigne Nuove, in ufficio. Scadenza 31 dicembre, documenti, rinnovo per l'Assegno Unico. Prenota online."}>
+<BaseLayout title={"CAF per l'ISEE a Roma Nord: gratis a Vigne Nuove"} description={"CAF per l'ISEE 2027 a Roma Nord (Municipio III): gratis, in ufficio a Vigne Nuove, su appuntamento. Documenti, scadenza 31 dicembre, come prenotare online."}>
   <link slot="head" rel="stylesheet" href="/landing.css" />
-  <JsonLdService slot="head" slug="isee" name="ISEE e DSU" description={"Calcolo ISEE ordinario, corrente e universitario: compilazione e invio della DSU all'INPS. Gratuito."} serviceType="Assistenza fiscale - ISEE" offers={[{ name: "ISEE", price: 0 }]} soloUfficio />
+  <JsonLdService slot="head" slug="isee" name="ISEE e DSU" description={"ISEE ordinario, minorenni, universitario, sociosanitario e corrente: compilazione e invio della DSU all'INPS in ufficio a Roma Vigne Nuove (Municipio III), su appuntamento. Gratuito."} serviceType="Assistenza fiscale - ISEE" offers={[{ name: "ISEE", price: 0 }]} soloUfficio />
   <script slot="head" type="application/ld+json" set:html={ld} />
 
   <div class="lp"><Fragment set:html={part1 + "</div>"} /></div>
@@ -171,7 +197,8 @@ const oraRiga = HOURS.filter((h) => h.open).map((h) => `${h.day.slice(0, 3)} ${h
   <div class="lp"><div class="c36">
     <section class="c44" id="come-prenotare">
       <h2 class="c1">ISEE a Roma Nord: come prenotare</h2>
-      <p class="c4" style="max-width:760px">Siamo al Centro Acquisti Flaiano, nel quartiere Vigne Nuove (Municipio III), e seguiamo anche le famiglie di Tufello, Conca d'Oro, Bufalotta e Porta di Roma. {CONTACT.address.street}, {CONTACT.address.postalCode} {CONTACT.address.locality}.</p>
+      <p class="c4" style="max-width:760px">Il CAF dove fare l'ISEE a Roma Nord è al Centro Acquisti Flaiano, nel quartiere Vigne Nuove (Municipio III): {CONTACT.address.street}, {CONTACT.address.postalCode} {CONTACT.address.locality}. Parcheggio gratuito nel centro acquisti e in strada.</p>
+      <p class="c4" style="max-width:760px"><span set:html={"Come arrivare dal tuo quartiere: " + ZONE_LINK.map((z) => `<a href="${z.href}" style="font-weight:700">${z.name}</a>`).join(" · ") + "."} /></p>
       <ul class="c4" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
         <li><b>Online:</b> <a href={BOOK_2027} style="font-weight:700">calendario ISEE 2027</a> oppure <a href="/prenota" style="font-weight:700">tutti gli appuntamenti</a>. Ti arrivano la lista documenti su WhatsApp e un promemoria il giorno prima.</li>
         <li><b>Telefono:</b> <a href={"tel:" + CONTACT.phone.landlineRaw} style="font-weight:700">{CONTACT.phone.landline}</a></li>

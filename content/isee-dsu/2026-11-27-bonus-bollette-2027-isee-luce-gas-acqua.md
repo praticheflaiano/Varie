@@ -40,7 +40,7 @@ Hai un ISEE basso e paghi le bollette di luce, gas o acqua? Il **bonus sociale**
 | **Condizione chiave** | la bolletta deve essere **intestata a un componente del nucleo ISEE** |
 | **Da noi** | facciamo l'**ISEE 2027 gratis** e controlliamo le tue bollette |
 
-> [Prenota: facciamo l'ISEE 2027 per il bonus bollette](/prenota): gratis, nel nostro ufficio a Roma Vigne Nuove.
+> [Prenota: facciamo l'ISEE 2027 per il bonus bollette](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/bonus-bollette-2027-isee-luce-gas-acqua): gratis, nel nostro ufficio a Roma Vigne Nuove.
 
 ## Come funziona il bonus bollette?
 
@@ -138,7 +138,7 @@ Per controllare con quale ISEE rientri anche in altri bonus usa [Quale ISEE mi s
 
 Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne Nuove**, Municipio III di **Roma**, vicino a Tufello, Talenti, Bufalotta e Porta di Roma.
 
-- Facciamo la **DSU e l'ISEE 2027 gratis**, anche da gennaio.
+- Facciamo la **DSU e l'ISEE 2027 gratis**, in ufficio: tutto nella pagina [ISEE gratis a Roma](/isee).
 - Controlliamo che l'ISEE sia **sotto soglia** e che le bollette siano **intestate a un componente del nucleo**.
 - Ti diciamo se ti conviene una **voltura** e come farla.
 - Guardiamo insieme le bollette se lo sconto non è arrivato.
