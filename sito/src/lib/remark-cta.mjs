@@ -6,7 +6,8 @@
 // Accetta anche i parametri (30/11/2026), es. /calcolo-percentuale-invalidita?malattia=diabete apre il calcolo con la malattia già scelta.
 const TOOL = /^(\/calcolo-[a-z0-9-]+|\/assegno-vedovanza|\/calcolatore[a-z0-9-]*|\/guide\/[^\s]+\.pdf|\/[^\s]+\.pdf|\/anticipo-naspi|\/naspi\/(domanda|fondo-garanzia-tfr))(\?[^#\s]*)?(#.*)?$/i;
 
-const BOOK = /^(\/prenota|https:\/\/link\.arcanis\.it\/widget\/(booking|group)\/[A-Za-z0-9]+)(#.*)?$/i;
+// 18/12/2026: anche con i parametri utm, per i link diretti a un calendario (es. ISEE 2027 negli articoli ISEE).
+const BOOK = /^(\/prenota|https:\/\/link\.arcanis\.it\/widget\/(booking|group)\/[A-Za-z0-9]+)(\?[^#\s]*)?(#.*)?$/i;
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const text = (n) => (n.type === "text" || n.type === "inlineCode" ? n.value : (n.children || []).map(text).join(""));
