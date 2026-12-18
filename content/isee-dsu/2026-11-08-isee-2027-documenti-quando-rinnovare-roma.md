@@ -45,7 +45,7 @@ L'**ISEE 2026 scade il 31 dicembre 2026**: dal 1° gennaio 2027 serve una nuova 
 | **Documenti** | Documenti del nucleo, **730 e CU 2026**, saldi e giacenze 2025, dati di case, mutuo e affitto |
 | **Quanto costa da noi** | **Gratis**, in ufficio a Vigne Nuove ([pagina ISEE](/isee)) |
 
-> [Prenota l'ISEE 2027 gratis](/prenota): in ufficio a Roma Vigne Nuove, scegli tu il giorno.
+> [Prenota l'ISEE 2027 gratis](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/isee-2027-documenti-quando-rinnovare-roma): in ufficio a Roma Vigne Nuove, scegli tu il giorno.
 
 ## A che anno si riferisce l'ISEE 2027?
 
