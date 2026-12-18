@@ -36,10 +36,22 @@
 import NaspiGuideLayout from "~/layouts/NaspiGuideLayout.astro";
 import ServizioCollegato from "~/components/blog/ServizioCollegato.astro";
 
-const faq = [
+/*
+ * 18/12/2026 (richiesta di Antonio: la pagina deve restare aggiornata da sola): il mese nel titolo, nella description,
+ * nell'h1, nell'In breve, nell'h2 del mese e nella prima FAQ si calcola al momento della build (ora di Roma).
+ * L'INPS non pubblica date di pagamento NASpI: nessuna data viene inventata, cambia solo il mese.
+ * Un deploy di produzione il 1° di ogni mese (attività programmata) rinfresca il mese.
+ * Le parti sulla somma aggiuntiva 2026 compaiono solo a dicembre 2026 (DIC_2026).
+ */
+const MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"];
+const oraRoma = new Date(Date.now() + 60 * 60 * 1000); // UTC+1: basta per sapere il mese
+const MESE = `${MESI[oraRoma.getUTCMonth()]} ${oraRoma.getUTCFullYear()}`;
+const DIC_2026 = MESE === "dicembre 2026";
+
+const faqTutte = [
     {
         q: 'Quando paga la NASpI questo mese?',
-        a: 'Non c\'è un giorno fisso: l\'INPS paga la NASpI una volta al mese ma non pubblica un calendario con le date, come fa per pensioni e Assegno Unico. Anche per dicembre 2026 non c\'è una data ufficiale: il giorno del tuo pagamento lo vedi su MyINPS, in "Stato di un pagamento", appena l\'INPS lo ha disposto.',
+        a: `Non c'è un giorno fisso: l'INPS paga la NASpI una volta al mese ma non pubblica un calendario con le date, come fa per pensioni e Assegno Unico. Anche per ${MESE} non c'è una data ufficiale: il giorno del tuo pagamento lo vedi su MyINPS, in "Stato di un pagamento", appena l'INPS lo ha disposto.`,
     },
     {
         q: 'Ogni quanto arriva la NASpI?',
@@ -74,16 +86,17 @@ const faq = [
         a: 'Da noi la domanda NASpI è gratis: la presenta il Patronato ENASC, a Roma Vigne Nuove o a distanza. I prezzi delle altre pratiche sono nella pagina Prezzi.',
     },
 ];
+const faq = DIC_2026 ? faqTutte : faqTutte.filter((f) => !f.q.includes("somma aggiuntiva"));
 ---
 
 <NaspiGuideLayout
-    title="Pagamento NASpI: quando arriva e come controllarlo su MyINPS"
-    description="Pagamenti NASpI: arrivano una volta al mese, senza un giorno fisso. Come vedere il prossimo pagamento su MyINPS e nel Fascicolo. Patronato a Roma."
+    title={`Pagamento NASpI ${MESE}: quando arriva e dove vederlo`}
+    description={`Pagamento NASpI ${MESE}: l'INPS paga una volta al mese, senza un giorno fisso. Dove vedere la data su MyINPS. Patronato a Roma.`}
     path="/naspi/pagamento"
-    h1="Quando arriva la NASpI e come controllare il pagamento"
+    h1={`Pagamento NASpI di ${MESE}: quando arriva e come controllarlo`}
     kicker="Pagamento mensile, controlli e trattenute"
     crumb="Quando arriva la NASpI"
-    updated="2026-12-15"
+    updated="2026-12-18"
     published="2026-11-26"
     image="/og/naspi-pagamento.jpg"
     imageAlt="Quando arriva la NASpI e come controllare il pagamento"
@@ -106,14 +119,14 @@ const faq = [
     faq={faq}
 >
     <Fragment slot="intro">
-    <p><strong>Quando viene pagata la NASpI?</strong> <strong>Una volta al mese, ma non in un giorno fisso</strong>: l'INPS non pubblica un calendario NASpI. Il giorno del tuo pagamento lo vedi su MyINPS, in "Stato di un pagamento" (scheda INPS aggiornata il 13 novembre 2026).</p>
+    <p><strong>Quando viene pagata la NASpI di {MESE}?</strong> <strong>Una volta al mese, ma non in un giorno fisso</strong>: l'INPS non pubblica un calendario NASpI. Il giorno del tuo pagamento lo vedi su MyINPS, in "Stato di un pagamento" (scheda INPS aggiornata il 13 novembre 2026).</p>
     <blockquote>
         <p><strong>In breve</strong></p>
         <ul>
             <li>La NASpI si paga <strong>una volta al mese</strong>, su un conto, un libretto o una carta con IBAN <strong>intestati o cointestati a te</strong>.</li>
-            <li>L'INPS <strong>non pubblica un calendario</strong> con i giorni di pagamento della NASpI: anche per <strong>dicembre 2026</strong> non c'è una data ufficiale.</li>
+            <li>L'INPS <strong>non pubblica un calendario</strong> con i giorni di pagamento della NASpI: anche per <strong>{MESE}</strong> non c'è una data ufficiale.</li>
             <li>Il pagamento si vede su <strong>MyINPS</strong> con SPID, CIE o CNS: <strong>"Stato di un pagamento"</strong> (ultimi due mesi), <strong>"NASpI: consultazione domande"</strong> e <strong>Fascicolo previdenziale</strong>, sezione Prestazioni.</li>
-            <li>La <strong>somma aggiuntiva NASpI 2026</strong> è un pagamento a parte: l'INPS la paga <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati da gennaio; al 15 dicembre il giorno non è stato indicato.</li>
+            {DIC_2026 && <li>La <strong>somma aggiuntiva NASpI 2026</strong> è un pagamento a parte: l'INPS la paga <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati da gennaio; al 15 dicembre il giorno non è stato indicato.</li>}
             <li>Dal <strong>6° mese</strong> l'importo scende del <strong>3% ogni mese</strong> (dall'<strong>8° mese</strong> se avevi 55 anni quando hai fatto domanda).</li>
         </ul>
     </blockquote>
@@ -124,11 +137,14 @@ const faq = [
     <h2>Quando arriva la NASpI ogni mese?</h2>
     <p>La NASpI arriva <strong>una volta al mese</strong>, ma <strong>non in un giorno fisso</strong>: l'INPS non pubblica un calendario dei pagamenti NASpI, come fa invece per le pensioni o per l'Assegno Unico.</p>
     <p>Ogni pagamento riguarda giorni di NASpI già trascorsi. Il giorno preciso può cambiare da un mese all'altro e dipende anche dai tempi della tua banca o di Poste.</p>
-    <p>Su internet girano tabelle con le "date NASpI" di ogni mese: sono <strong>stime</strong>, non date ufficiali. La data giusta per te è quella che trovi nei servizi online dell'INPS, spiegati più sotto. Le date ufficiali degli altri pagamenti INPS (pensioni, Assegno Unico il 16 e 17 dicembre, ADI) le raccogliamo nella pagina <a href="/pagamenti-inps">pagamenti INPS di dicembre 2026</a>; per l'Assegno Unico c'è anche la guida <a href="/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento">Assegno Unico di dicembre 2026</a>.</p>
+    <p>Su internet girano tabelle con le "date NASpI" di ogni mese: sono <strong>stime</strong>, non date ufficiali. La data giusta per te è quella che trovi nei servizi online dell'INPS, spiegati più sotto.</p>
+    {DIC_2026
+        ? <p>Le date ufficiali degli altri pagamenti INPS (pensioni, Assegno Unico il 16 e 17 dicembre, ADI) le raccogliamo nella pagina <a href="/pagamenti-inps">pagamenti INPS di dicembre 2026</a>; per l'Assegno Unico c'è anche la guida <a href="/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento">Assegno Unico di dicembre 2026</a>.</p>
+        : <p>Le date ufficiali degli altri pagamenti INPS (pensioni, Assegno Unico, ADI) le raccogliamo, mese per mese, nella pagina <a href="/pagamenti-inps">pagamenti INPS del mese</a>.</p>}
 
-    <h2>Quando pagano la NASpI a dicembre 2026?</h2>
-    <p><strong>L'INPS non ha pubblicato un giorno di pagamento della NASpI di dicembre 2026</strong>: le date che leggi online sono stime. Il tuo pagamento lo vedi su MyINPS appena l'INPS lo dispone.</p>
-    <p>A dicembre 2026 può arrivarti anche un altro pagamento, separato dalla NASpI: la <strong>somma aggiuntiva</strong> (o somma non imponibile) per chi ha un reddito fino a 20.000 euro. L'INPS la paga <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati dal 1° gennaio. Il termine per rinunciare è passato; al <strong>15 dicembre</strong> l'INPS non ha indicato il giorno del pagamento, che vedrai su MyINPS come voce separata. Tutto nell'articolo <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma aggiuntiva NASpI 2026: quando arriva e quanto è</a>.</p>
+    <h2>Quando pagano la NASpI a {MESE}?</h2>
+    <p><strong>L'INPS non ha pubblicato un giorno di pagamento della NASpI di {MESE}</strong>: le date che leggi online sono stime. Il tuo pagamento lo vedi su MyINPS appena l'INPS lo dispone.</p>
+    {DIC_2026 && <p>A dicembre 2026 può arrivarti anche un altro pagamento, separato dalla NASpI: la <strong>somma aggiuntiva</strong> (o somma non imponibile) per chi ha un reddito fino a 20.000 euro. L'INPS la paga <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati dal 1° gennaio. Il termine per rinunciare è passato; al <strong>15 dicembre</strong> l'INPS non ha indicato il giorno del pagamento, che vedrai su MyINPS come voce separata. Tutto nell'articolo <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma aggiuntiva NASpI 2026: quando arriva e quanto è</a>.</p>}
 
     <h2>Quando arriva il primo pagamento della NASpI?</h2>
     <p>Il primo pagamento arriva <strong>dopo che l'INPS ha accolto la domanda</strong>: non c'è un numero di giorni fissato. Di solito comprende tutti i giorni maturati dalla data di inizio della NASpI, quindi può essere più alto delle rate successive.</p>
@@ -174,7 +190,7 @@ const faq = [
         <li><strong>Obblighi con il centro per l'impiego</strong>: se salti una convocazione senza un giustificato motivo, possono scattare tagli fino alla perdita della NASpI. Controlla anche la tua posizione sulla piattaforma <a href="/siisl">SIISL</a>.</li>
         <li><strong>Lettera di sospensione o decadenza</strong>: se non sei d'accordo, hai <strong>90 giorni</strong> per il <a href="/naspi/ricorso">ricorso NASpI</a>.</li>
     </ul>
-    <p>Se è tutto in ordine e il pagamento non arriva, chiama il Contact center INPS o passa da un patronato con la ricevuta della domanda: a Roma ci trovi a Vigne Nuove, nel Municipio III.</p>
+    <p>Se è tutto in ordine e il pagamento non arriva, chiama il Contact center INPS con la ricevuta della domanda.</p>
 
     <h2>Su quale conto arriva la NASpI?</h2>
     <p>La NASpI arriva su un <strong>conto corrente bancario o postale</strong>, su un <strong>libretto postale</strong> o su una <strong>carta prepagata con IBAN</strong>, purché siano <strong>intestati o cointestati a te</strong>.</p>
@@ -208,11 +224,9 @@ const faq = [
     <h2>Come ti aiuta il Centro Pratiche Flaiano a Roma</h2>
     <p>Al Centro Pratiche Flaiano, patronato ENASC a <strong>Roma Vigne Nuove</strong> (Municipio III, vicino a Tufello, Conca d'Oro, Bufalotta e Porta di Roma), anche a distanza da tutta Italia:</p>
     <ul>
-        <li>controlliamo con te lo stato della domanda e i pagamenti NASpI già fatti;</li>
-        <li>se il pagamento è fermo, cerchiamo il motivo e ti diciamo cosa fare;</li>
-        <li>inviamo per te le comunicazioni NASpI-Com, anche per il cambio di IBAN;</li>
-        <li>ti aiutiamo a chiedere le detrazioni per i familiari a carico e l'Assegno Unico;</li>
-        <li>se l'INPS sospende o toglie la NASpI, valutiamo con te il ricorso.</li>
+        <li>presentiamo la <a href="/naspi/domanda">domanda NASpI</a>, gratis e anche senza SPID: la carichiamo appena riceviamo i documenti;</li>
+        <li>se vuoi aprire una partita IVA o un'attività, presentiamo la domanda di <a href="/anticipo-naspi">anticipo NASpI</a>, gratis;</li>
+        <li>se l'INPS sospende o toglie la NASpI, valutiamo con te il <a href="/naspi/ricorso">ricorso</a>.</li>
     </ul>
     <p>Siamo a Roma nord, in via Filoteo Alberini: chi abita nel Municipio III può passare in sede, gli altri possono prenotare una videochiamata.</p>
 </NaspiGuideLayout>

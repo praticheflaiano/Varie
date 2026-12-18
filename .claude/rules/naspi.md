@@ -15,6 +15,7 @@ Si carica quando lavori su: strumenti React di `sito/src/naspi/`, guide `/naspi/
 ## Decisioni di Antonio
 - 25/11/2026: guide, calcolatori e strumenti NASpI vivono su praticheflaiano.it; il vecchio portale domandedisoccupazione.it rimanda qui pagina per pagina. Le altre guide arrivano una alla volta, solo dopo la verifica sulle fonti ufficiali.
 - 28/11/2026: NASpI e anticipo NASpI gratis (come in `sito/src/pages/prezzi.astro`); promessa "carichiamo subito la domanda appena riceviamo i documenti"; senza SPID (la presenta il patronato); anche online da tutta Italia.
+- 18/12/2026: le pagine NASpI servono a portare visite e a far presentare la **domanda NASpI** e l'**anticipo NASpI** (e il ricorso). Non offrire controlli di pagamenti o di NASpI già in corso, né date di pagamento: l'ufficio non le può vedere e non ci guadagna (in `/naspi/pagamento` la sezione servizio propone solo domanda, anticipo e ricorso).
 - Niente conti alla rovescia finti e niente "importo pieno entro 8 giorni": cambia solo il giorno da cui parte la NASpI. Il confronto "da solo / con noi" non nomina concorrenti.
 
 ## Codice
