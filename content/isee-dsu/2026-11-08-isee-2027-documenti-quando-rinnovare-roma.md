@@ -3,7 +3,7 @@ title: "ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servo
 slug: "isee-2027-documenti-quando-rinnovare-roma"
 seo_title: "ISEE 2027: a che anno si riferisce, quando farlo e documenti"
 date: 2026-11-08
-last_updated: 2026-12-15
+last_updated: 2026-12-18
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "assegno-unico", "guida"]
 meta_description: "ISEE 2027 si riferisce al 2025: redditi 2025 e patrimonio al 31/12/2025. Si fa dal 1° gennaio 2027, entro febbraio per l'Assegno Unico. Gratis a Roma."
@@ -14,6 +14,7 @@ sources:
   - "INPS, Messaggio n. 96 del 13 gennaio 2020 (riscontri di reddito e patrimonio riferiti al secondo anno solare precedente)"
   - "Legge 30 dicembre 2025, n. 199, art. 1, commi 208-209 (ISEE per specifiche prestazioni familiari e per l'inclusione) - scheda Camera dei deputati: https://temi.camera.it/leg19/post/le-novit-sull-indicatore-della-situazione-economica-equivalente-isee.html"
   - "INPS, Messaggio n. 102 del 12 gennaio 2026 e notizia del 13 gennaio 2026 (prestazioni interessate, franchigia casa 91.500 / 120.000 euro, +2.500 euro per figlio dal secondo): https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.01.nuovi-criteri-isee-per-l-inclusione-sociale-aggiornamento-procedure.html"
+  - "Decreto dipartimentale Ministero del lavoro n. 3 del 2 marzo 2026, Allegato A, istruzioni DSU: parte 1 par. 1 (reddito complessivo IRPEF acquisito dagli archivi dell'Agenzia delle entrate) e parte 2 par. 7 (quadro FC5, assegni periodici percepiti per i figli e corrisposti al coniuge e ai figli): https://www.lavoro.gov.it/sites/default/files/documenti-pubblicita-legale/Decreto%20Dipartimentale%20n.%203%20del%202%20marzo%202026-Allegato%20A.pdf"
   - "Decreto Ministero del lavoro n. 3 del 2 marzo 2026 (nuovo modello DSU) e INPS, Messaggio n. 799 del 6 marzo 2026: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15192/Allegati/16613_Messaggio-numero-799-del-06-03-2026.pdf"
   - "INPS, Circolare n. 7 del 30 gennaio 2026 (Assegno unico: domanda valida anche negli anni successivi; senza ISEE importo minimo da marzo; DSU entro il 30 giugno con arretrati; regola 2026, istruzioni 2027 in corso di definizione): https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15152/Allegati/16548_Circolare-numero-7-del-30-01-2026.pdf"
   - "Disegno di legge di bilancio 2027, A.C. 3174, presentato alla Camera il 30 ottobre 2026 - https://www.camera.it/leg19/126?idDocumento=3174"
@@ -28,7 +29,7 @@ image_alt: "ISEE 2027 a Roma: documenti e scadenze"
 
 # ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma
 
-**Ultimo aggiornamento: 15 dicembre 2026**
+**Ultimo aggiornamento: 18 dicembre 2026**
 
 L'**ISEE 2026 scade il 31 dicembre 2026**: dal 1° gennaio 2027 serve una nuova DSU (Dichiarazione Sostitutiva Unica, il modulo da cui l'INPS calcola l'ISEE) per Assegno Unico, bonus nido, Assegno di inclusione e sconti sulle tariffe. Qui trovi a che anno si riferisce, quando farlo e i documenti per le famiglie di **Roma**.
 
@@ -42,7 +43,7 @@ L'**ISEE 2026 scade il 31 dicembre 2026**: dal 1° gennaio 2027 serve una nuova 
 | **Quando si fa** | **Dal 1° gennaio 2027**. Non c'è rinnovo automatico |
 | **Fino a quando vale** | Fino al **31 dicembre 2027**, in qualunque mese lo fai |
 | **Entro quando per l'Assegno Unico** | Meglio **entro febbraio**: con la regola del 2026, da marzo senza ISEE valido l'importo scende al minimo ([guida all'Assegno unico 2027](/blog/assegno-unico-2027-rinnovo-isee-scadenze)) |
-| **Documenti** | Documenti del nucleo, **730 e CU 2026**, saldi e giacenze 2025, dati di case, mutuo e affitto |
+| **Documenti** | Documenti del nucleo, saldi e giacenze 2025, dati di case, mutuo e affitto, **assegni di mantenimento**. **730 e CU di solito non servono**: quei redditi l'INPS li prende dall'Agenzia delle Entrate |
 | **Quanto costa da noi** | **Gratis**, in ufficio a Vigne Nuove ([pagina ISEE](/isee)) |
 
 > [Prenota l'ISEE 2027 gratis](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/isee-2027-documenti-quando-rinnovare-roma): in ufficio a Roma Vigne Nuove, scegli tu il giorno.
@@ -133,11 +134,11 @@ Dal 2025 i **titoli di Stato, i buoni fruttiferi postali e i libretti di risparm
 
 ## Quali documenti servono per l'ISEE 2027?
 
-Per l'ISEE 2027 servono i documenti di **tutta la famiglia**, i **redditi 2025** e i **saldi e le giacenze medie 2025** di conti e carte, più i dati di casa, mutuo e affitto. Per il **rinnovo** valgono gli stessi documenti, aggiornati al 2025.
+Per l'ISEE 2027 servono i documenti di **tutta la famiglia**, i **redditi 2025** che l'INPS non trova da solo (come il **mantenimento**) e i **saldi e le giacenze medie 2025** di conti e carte, più i dati di casa, mutuo e affitto. Per il **rinnovo** valgono gli stessi documenti, aggiornati al 2025.
 
 - [ ] Documento d'identità e codice fiscale di tutti i componenti del nucleo
-- [ ] **730 o modello Redditi 2026** e **CU 2026** (redditi 2025)
 - [ ] Redditi esenti o non dichiarati nel 730 (borse di studio, compensi sportivi, redditi esteri)
+- [ ] **Assegno di mantenimento** ricevuto per i figli o pagato all'ex coniuge e ai figli nel 2025: sentenza o accordo e prova dei pagamenti (vedi sotto)
 - [ ] Per ogni conto, carta prepagata con IBAN, libretto: **saldo al 31/12/2025** e **giacenza media 2025**
 - [ ] Titoli, fondi, polizze vita, buoni postali: **valore al 31/12/2025**
 - [ ] Visure o dati catastali degli immobili posseduti al 31/12/2025
@@ -147,6 +148,20 @@ Per l'ISEE 2027 servono i documenti di **tutta la famiglia**, i **redditi 2025**
 - [ ] Certificati di invalidità o disabilità, se presenti
 
 > [Scarica la lista documenti ISEE 2027 in PDF](/guide/isee-2027-documenti-centro-pratiche-flaiano.pdf): 3 pagine da stampare o tenere sul telefono.
+
+### Devo portare il 730 o la CU per l'ISEE 2027?
+
+**Di solito no**: il reddito complessivo che trovi nel 730 e nella CU l'INPS lo prende **in automatico dall'Agenzia delle Entrate**, insieme alle prestazioni pagate dall'INPS. Nella DSU si scrivono solo i redditi che lì non ci sono, come quelli esenti o esteri (istruzioni della DSU, decreto n. 3 del 2 marzo 2026).
+
+### Assegno di mantenimento: va dichiarato nell'ISEE?
+
+**Sì**, nel quadro FC5 della DSU, con gli importi del **2025** per l'ISEE 2027:
+
+- **lo ricevi per i figli**: va dichiarato. Quello che ricevi per te, come ex coniuge, no: è già nel reddito che arriva dall'Agenzia delle Entrate;
+- **lo paghi all'ex coniuge** dopo separazione o divorzio (anche la parte per i figli): si indica l'importo stabilito dal giudice ed effettivamente pagato, che si sottrae dal tuo reddito: di solito il tuo ISEE scende;
+- **lo paghi per i figli** che vivono con l'altro genitore, se non eravate sposati: si indica quanto hai pagato davvero, **anche senza una sentenza**.
+
+Cosa portare: la **sentenza o l'accordo** di separazione o divorzio, se c'è, e la **prova dei pagamenti del 2025** (bonifici, ricevute o una dichiarazione firmata da chi paga). Se i genitori non vivono insieme, può servire anche un'altra parte della DSU sull'altro genitore: te lo diciamo noi, oppure leggi la [guida ai tipi di ISEE](/blog/tipi-di-isee-differenze-quale-serve).
 
 Non trovi qualcosa? Molti dati li recuperiamo noi online, con la tua delega. Trovi la lista pronta da stampare in [cosa portare](/cosa-portare). Non sai quale ISEE ti serve (ordinario, universitario, sociosanitario)? Leggi [quale ISEE scegliere](/quale-isee).
 
@@ -187,7 +202,10 @@ Prima l'ISEE 2027 ordinario, con i redditi 2025. Se poi il reddito della famigli
 Quando il reddito della famiglia è cambiato molto o c'è un evento come la **perdita del lavoro**. Per aggiornare il patrimonio, invece, si può fare **dal 1° aprile** di ogni anno (INPS, Portale unico ISEE). Con i soli redditi aggiornati vale sei mesi.
 
 ### Per il rinnovo dell'ISEE 2027 servono di nuovo tutti i documenti?
-Sì: ogni anno la DSU si rifà da capo, con i redditi e i saldi dell'anno nuovo (per il 2027 quelli del 2025). Molti dati, come 730 e CU, li recuperiamo noi online.
+Sì: ogni anno la DSU si rifà da capo, con i redditi e i saldi dell'anno nuovo (per il 2027 quelli del 2025). Il 730 e la CU di solito non servono: quei redditi l'INPS li prende dall'Agenzia delle Entrate.
+
+### Il mantenimento dei figli va nell'ISEE?
+Sì. Chi lo riceve per i figli lo dichiara; chi lo paga all'ex coniuge o per i figli che vivono con l'altro genitore lo indica: si sottrae dal suo reddito, quindi di solito il suo ISEE scende. Conta quello del 2025: porta la sentenza o l'accordo e la prova dei pagamenti.
 
 ### Quanto costa l'ISEE al CAF?
 La prima presentazione dell'anno al CAF è gratuita. Da noi l'ISEE è gratis: vedi la pagina [ISEE gratis a Roma](/isee).
