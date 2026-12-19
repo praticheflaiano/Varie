@@ -75,4 +75,4 @@ riservata 0,30 €): ricontrollare il listino prima di accendere.
 ## Non ancora verificato
 
 - Avviso di pagamento da un workflow GHL vero (forma del corpo) e link di pagamento con email già compilata.
-- Richieste Catasto vere (solo sandbox e Openapi finto).
+- Richieste Catasto vere (solo Openapi finto). Il 19/12/2026 sull'anteprima della PR #200 il token in `OPENAPI_TOKEN` riceveva 401 dal Catasto di prova (`/territorio`): token di prova scaduto o senza i permessi Catasto. L'elenco delle province arrivava dalla copia in archivio; i comuni no, quindi il modulo passa al campo libero.
