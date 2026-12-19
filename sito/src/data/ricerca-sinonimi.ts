@@ -335,6 +335,10 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["caf talenti", "patronato talenti", "caf montesacro", "patronato montesacro"],
     ["CAF e patronato Talenti e Montesacro: orari e come arrivare", "/zone/caf-patronato-talenti-montesacro", "servizio", true],
   ),
+  ...gruppo(
+    ["caf labaro", "patronato labaro", "successione labaro", "badante labaro", "colf labaro"],
+    ["CAF e patronato Labaro: successioni e colf anche a distanza", "/zone/caf-patronato-labaro", "servizio", true],
+  ),
 
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.

@@ -40,6 +40,8 @@ interface Props {
   /** Titoli delle due domande sugli orari, se la pagina vuole nominare il quartiere (es. "Il CAF di Vigne Nuove è aperto oggi?"). */
   domandaOggi?: string;
   domandaSabato?: string;
+  /** true se la zona NON è nel Municipio III (es. Labaro, Municipio XV): cambia la frase sull'ISEE. */
+  altroMunicipio?: boolean;
 }
 
 const p = Astro.props;
@@ -56,7 +58,7 @@ const FAQ_COMUNI = [
   { question: p.domandaSabato ?? "Siete aperti il sabato?", answer: `<strong>No, ${giorniChiusi()} siamo chiusi.</strong> Gli orari sono ${orariFrase()}.` },
   { question: "Serve l'appuntamento?", answer: "<strong>Sì, riceviamo su appuntamento</strong>, in sede a Vigne Nuove. Molte pratiche, ma non l'ISEE, si fanno anche a distanza in videochiamata. Puoi prenotare online dalla pagina Prenota o scriverci su WhatsApp al 371 623 0690." },
   // 18/12/2026: la domanda nomina la zona della pagina e porta a /isee (richiesta di Antonio: chi cerca un CAF per l'ISEE in zona deve trovarci).
-  { question: `Dove faccio l'ISEE 2027 gratis se abito a ${p.breadcrumbName.replace(/^(.*), /, "$1 o ").replace(" e ", " o ")}?`, answer: `<strong>Da noi l'ISEE è gratis</strong>: lo facciamo in ufficio a Vigne Nuove, ${CONTACT.address.street}, nel tuo stesso Municipio III, su appuntamento. L'ISEE 2027 si presenta dal 1° gennaio 2027 (redditi e giacenze del 2025): puoi già prenotare. Documenti, tipi di ISEE e calendario nella <a href="/isee">pagina ISEE</a>. Per le altre pratiche ti diciamo il costo prima di iniziare.` },
+  { question: `Dove faccio l'ISEE 2027 gratis se abito a ${p.breadcrumbName.replace(/^(.*), /, "$1 o ").replace(" e ", " o ")}?`, answer: `<strong>Da noi l'ISEE è gratis</strong>: lo facciamo in ufficio a Vigne Nuove, ${CONTACT.address.street}, ${p.altroMunicipio ? "a Roma Nord" : "nel tuo stesso Municipio III"}, su appuntamento. L'ISEE 2027 si presenta dal 1° gennaio 2027 (redditi e giacenze del 2025): puoi già prenotare. Documenti, tipi di ISEE e calendario nella <a href="/isee">pagina ISEE</a>. Per le altre pratiche ti diciamo il costo prima di iniziare.` },
   { question: "Qual è il numero di telefono del Centro Pratiche Flaiano?", answer: "Telefono <strong>06 9784 5429</strong>, WhatsApp <strong>371 623 0690</strong>, email info@praticheflaiano.it." },
 ];
 const faqTutte = [...(p.faqs ?? []), ...FAQ_COMUNI];

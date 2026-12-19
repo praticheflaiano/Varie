@@ -132,7 +132,7 @@ export async function GET(_context: APIContext) {
   lines.push(`## Zone servite`);
   lines.push("");
   lines.push(
-    `Roma Nord - Municipio III: ${ZONE_SERVITE.map((z) => z.name).join(", ")}.`,
+    `Roma Nord - Municipio III: ${ZONE_SERVITE.filter((z) => !("municipio" in z)).map((z) => z.name).join(", ")}. Serviamo anche ${ZONE_SERVITE.filter((z) => "municipio" in z).map((z) => `${z.name} (Municipio ${(z as { municipio: string }).municipio})`).join(", ")}: senza sportello in zona, molte pratiche anche a distanza.`,
   );
   lines.push("");
   lines.push(`Come arrivare dal tuo quartiere:`);
@@ -141,6 +141,7 @@ export async function GET(_context: APIContext) {
   lines.push(`- [CAF e patronato Bufalotta e Porta di Roma](${baseUrl}/zone/caf-patronato-bufalotta-porta-di-roma)`);
   lines.push(`- [CAF e patronato Fidene, Serpentara e Nuovo Salario](${baseUrl}/zone/caf-patronato-fidene-serpentara-nuovo-salario)`);
   lines.push(`- [CAF e patronato Talenti e Montesacro](${baseUrl}/zone/caf-patronato-talenti-montesacro)`);
+  lines.push(`- [CAF e patronato Labaro: successioni e colf anche a distanza](${baseUrl}/zone/caf-patronato-labaro)`);
 
   return new Response(lines.join("\n"), {
     headers: {

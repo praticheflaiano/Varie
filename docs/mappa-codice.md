@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-19. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-246 file, 4 senza descrizione.
+247 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -255,6 +255,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/src/pages/zone/
 - `sito/src/pages/zone/caf-patronato-bufalotta-porta-di-roma.astro` — Pagina zona Bufalotta e Porta di Roma (ZonaPage): trasporti, uffici vicini, FAQ.
 - `sito/src/pages/zone/caf-patronato-fidene-serpentara-nuovo-salario.astro` — Pagina zona Fidene, Serpentara e Nuovo Salario (ZonaPage): trasporti, uffici vicini, FAQ.
+- `sito/src/pages/zone/caf-patronato-labaro.astro` — Pagina zona Labaro (ZonaPage).
 - `sito/src/pages/zone/caf-patronato-talenti-montesacro.astro` — Pagina zona Talenti e Montesacro (ZonaPage): trasporti, uffici vicini, FAQ.
 - `sito/src/pages/zone/caf-patronato-tufello-conca-oro.astro` — Pagina zona Tufello e Conca d'Oro (ZonaPage): trasporti, uffici vicini, FAQ.
 - `sito/src/pages/zone/caf-patronato-vigne-nuove.astro` — Pagina zona Vigne Nuove (ZonaPage), dove sta l'ufficio: trasporti, uffici vicini, FAQ.

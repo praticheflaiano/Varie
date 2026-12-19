@@ -135,6 +135,8 @@ export const ZONE_SERVITE = [
   { name: "Serpentara", primary: false },
   { name: "Talenti", primary: false },
   { name: "Nuovo Salario", primary: false },
+  // Labaro (Antonio, 19/12/2026): zona servita ma nel Municipio XV, non nel III; nessuno sportello, ufficio a Vigne Nuove.
+  { name: "Labaro", primary: false, municipio: "XV" },
 ] as const;
 
 export const TESSERAMENTO = {
