@@ -106,7 +106,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
 
   // ISEE
   ...gruppo(
-    ["isee", "dsu", "dichiarazione sostitutiva unica", "isse", "iseee", "isee 2027", "isee universitario", "isee minorenni", "isee sociosanitario", "rinnovo isee", "fare isee"],
+    ["isee", "dsu", "dichiarazione sostitutiva unica", "isse", "iseee", "isee 2027", "isee universitario", "isee minorenni", "isee sociosanitario", "rinnovo isee", "fare isee", "caf isee", "isee caf", "dove fare isee", "isee gratis", "isee vicino a me", "isee roma nord", "isee vigne nuove", "prenotare isee", "appuntamento isee", "quanto costa isee"],
     ["ISEE gratis: lo facciamo noi", "/isee", "servizio", true],
     ["Quale ISEE ti serve: il test", "/quale-isee", "calcolatore"],
   ),

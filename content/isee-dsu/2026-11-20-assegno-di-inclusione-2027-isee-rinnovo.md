@@ -42,7 +42,7 @@ Chi prende l'**Assegno di inclusione (ADI)** ha due cose da sapere per il 2027. 
 | **Abolizione nel 2027** | **no**: l'ADI è in vigore e la manovra 2027 non lo abolisce |
 | **Aumento nel 2027** | **nessun aumento ufficiale** al 28 novembre 2026 |
 
-> [Prenota: rinnoviamo l'ISEE 2027 per l'Assegno di inclusione](/prenota): gratis, nel nostro ufficio a Roma Vigne Nuove.
+> [Prenota: rinnoviamo l'ISEE 2027 per l'Assegno di inclusione](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/assegno-di-inclusione-2027-isee-rinnovo): gratis, nel nostro ufficio a Roma Vigne Nuove.
 
 ## L'ISEE scade il 31 dicembre: cosa fare
 
@@ -51,8 +51,6 @@ L'ISEE vale fino al **31 dicembre** dell'anno in cui presenti la DSU (INPS, Port
 La scheda INPS dell'ADI chiede un'attestazione ISEE **valida per tutta la durata del beneficio**. Per questo conviene presentare la **nuova DSU a inizio gennaio 2027**: per l'ISEE 2027 contano i **redditi del 2025** e i **patrimoni al 31 dicembre 2025**.
 
 Se nel frattempo **cambia la famiglia** (una nascita, qualcuno che va via di casa), la DSU aggiornata va presentata **entro un mese**, altrimenti si rischia di perdere l'assegno (scheda INPS).
-
-> [Prenota l'ISEE 2027 gratis](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G): l'ISEE 2026 scade il 31 dicembre, rinnovalo a inizio gennaio.
 
 > [calcolatore dell'Assegno di inclusione](/calcolo-assegno-inclusione): scopri quanto ti spetta al mese con la tua famiglia, il tuo reddito e l'affitto.
 

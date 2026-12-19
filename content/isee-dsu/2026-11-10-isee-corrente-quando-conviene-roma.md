@@ -3,7 +3,7 @@ title: "ISEE corrente: quando conviene se hai perso il lavoro o guadagni meno"
 seo_title: "ISEE corrente: quanto dura, quando si può fare e se conviene"
 slug: "isee-corrente-quando-conviene-roma"
 date: 2026-11-10
-last_updated: 2026-11-28
+last_updated: 2026-12-19
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "lavoro", "bonus"]
 meta_description: "ISEE corrente: si chiede se hai perso il lavoro o il reddito è sceso di oltre il 25%. Quanto dura, documenti e quando conviene. Gratis al CAF a Roma Nord."
@@ -21,7 +21,7 @@ image_alt: "ISEE corrente: quando conviene e quanto dura"
 
 # ISEE corrente: quando conviene se hai perso il lavoro o guadagni meno
 
-**Ultimo aggiornamento: 28 novembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 L'ISEE ordinario guarda ai **redditi di due anni prima**. Se nel frattempo hai **perso il lavoro**, ti hanno ridotto l'orario o il reddito della famiglia è sceso molto, quell'ISEE ti fa sembrare più ricco di quanto sei oggi. E rischi di perdere bonus o di prendere meno Assegno unico.
 
@@ -37,7 +37,7 @@ Per questo esiste l'**ISEE corrente**: un aggiornamento dell'ISEE con i redditi 
 | **Redditi considerati** | ultimi **12 mesi** (in alcuni casi gli ultimi **2 mesi** moltiplicati per 6) |
 | **Quanto dura** | **6 mesi** se cambi i redditi; fino al **31 dicembre** se cambi il patrimonio |
 
-> [Prenota l'ISEE corrente gratis](/prenota): facciamo prima i conti e ti diciamo se conviene, nel nostro ufficio a Vigne Nuove.
+> [Prenota l'ISEE corrente gratis](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/isee-corrente-quando-conviene-roma): facciamo prima i conti e ti diciamo se conviene, nel nostro ufficio a Vigne Nuove.
 
 ## Quando si può fare l'ISEE corrente?
 
@@ -100,6 +100,8 @@ L'ISEE corrente aggiorna sempre un ISEE ordinario valido. Dal 1° gennaio 2027 l
 Siamo **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquisti Flaiano di **Vigne Nuove** (Municipio III). Seguiamo famiglie di Tufello, Conca d'Oro, Bufalotta, Porta di Roma e di tutta Roma.
 
 In un solo appuntamento facciamo **ISEE ordinario e corrente gratis**, ti diciamo quale conviene e, come patronato, presentiamo anche la **domanda NASpI** e l'**Assegno unico**.
+
+**Attenzione:** l'ISEE corrente lo facciamo se l'**ISEE ordinario** l'hai fatto da noi. Altrimenti possiamo presentarlo per te con il **tuo SPID**. Scrivici su WhatsApp prima di prenotare: ti spieghiamo come funziona nel tuo caso.
 
 ## Hai perso il lavoro o guadagni meno? Controlliamo il tuo ISEE
 

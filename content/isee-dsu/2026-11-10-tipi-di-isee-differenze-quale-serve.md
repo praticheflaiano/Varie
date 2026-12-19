@@ -53,7 +53,7 @@ Non devi quindi fare una pratica per ogni tipo. Devi però **compilare la DSU gi
 
 I tipi di ISEE sono **sei**: ordinario, minorenni, università, sociosanitario (anche ristretto), sociosanitario per le residenze e corrente. Dal 2026 c'è in più il **calcolo per le prestazioni familiari e l'inclusione**.
 
-> [Prenota il tuo ISEE gratis](/prenota): scegliamo noi il tipo giusto, nel nostro ufficio a Vigne Nuove.
+> [Prenota il tuo ISEE gratis](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/tipi-di-isee-differenze-quale-serve): scegliamo noi il tipo giusto, nel nostro ufficio a Vigne Nuove.
 
 | Tipo di ISEE | Per chi | Chi entra nel calcolo | Esempi di aiuti |
 |---|---|---|---|
