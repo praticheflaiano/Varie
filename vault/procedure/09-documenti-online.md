@@ -27,8 +27,11 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
   3. ok di Antonio sulle condizioni del servizio (in fondo a `/visure-catastali`): rimborso se il documento non arriva,
      nessun rimborso se la ricerca non trova nulla, recesso escluso (Codice del consumo art. 59 c.1 lett. o);
   4. token Openapi vero con credito in `OPENAPI_TOKEN` e `GHL_API_TOKEN` valido (vedi [[procedure/07-report-persona]]);
-  5. in GHL: un prodotto per prezzo con link di pagamento (`DOCUMENTI_LINK_PAGAMENTO`) e un workflow sull'ordine che
-     chiama il webhook (sotto).
+  5. in GHL il workflow sull'ordine che chiama il webhook (sotto). Prodotto e link di pagamento ci sono già (19/12/2026):
+     prodotto "Documenti online - visure catastali e ispezioni ipotecarie" (nascosto dallo store) con 4 prezzi,
+     link di pagamento "Documenti online 10/25/29/49" (telefono obbligatorio, coupon ammessi, ritorno a
+     `/visure-catastali/ordine`), già in `DOCUMENTI_LINK_PAGAMENTO` (produzione e anteprime). Se cambiano i prezzi
+     cambiano anche prezzi e link in GHL e la variabile.
 
 ## Come funziona
 

@@ -162,6 +162,8 @@
     codice = (location.hash.match(/o=([A-Za-z0-9_-]{16,40})/) || [])[1] || "";
     let salvato: { o?: string; email?: string } = {};
     try { salvato = JSON.parse(localStorage.getItem(CHIAVE) || "{}"); } catch {}
+    // Ritorno dal pagamento GHL: l'indirizzo non ha il codice, che è rimasto in questo browser.
+    if (!codice && salvato.o && /^[A-Za-z0-9_-]{16,40}$/.test(salvato.o)) { codice = salvato.o; history.replaceState(null, "", `#o=${codice}`); }
     if (!codice) { caricamento = false; errore = "Manca il codice dell'ordine: apri il link che ti abbiamo mandato per email."; return; }
     if (salvato.o === codice && salvato.email) { email = salvato.email; leggiOrdine(); } else { caricamento = false; chiediEmail = true; }
     return () => clearTimeout(timer);
