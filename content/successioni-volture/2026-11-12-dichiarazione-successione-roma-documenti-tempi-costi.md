@@ -3,7 +3,7 @@ title: "Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e docu
 seo_title: "Dichiarazione di successione al CAF: quanto costa e tempi"
 slug: "dichiarazione-successione-roma-documenti-tempi-costi"
 date: 2026-11-12
-last_updated: 2026-11-28
+last_updated: 2026-12-19
 category: "successioni-volture"
 tags: ["successione", "dichiarazione-di-successione", "imposta-di-successione", "voltura-catastale", "eredita", "agenzia-entrate", "successione-roma", "guida"]
 meta_description: "Quanto costa la successione a Roma: al nostro CAF 600 € tutto compreso, più imposte (ipotecaria, catastale, bollo). Tempi, documenti ed esempi di calcolo."
@@ -31,7 +31,7 @@ image_alt: "Dichiarazione di successione a Roma: documenti, tempi e imposte da p
 
 # Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti
 
-**Ultimo aggiornamento: 28 novembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 Quando muore una persona cara, oltre al dolore arrivano anche le pratiche. Una delle più importanti è la **dichiarazione di successione**: serve a comunicare all'Agenzia delle Entrate cosa lascia il defunto e a chi va. Si presenta **entro 12 mesi** dalla data del decesso, quasi sempre online.
 
@@ -59,7 +59,7 @@ In questa guida trovi, spiegato in modo semplice, quanto costa (il servizio e le
 
 Da noi la successione costa **600 € tutto compreso**: dichiarazione, volture catastali e documenti per sbloccare i conti in banca. Le **imposte dello Stato sono a parte** e te le mostriamo prima della firma.
 
-Il prezzo non cambia con il valore dell'eredità né con il numero degli eredi. Si paga un **acconto di 150 euro** alla consegna dei documenti e il saldo alla consegna della pratica. Solo per casi particolari, con molte proprietà, facciamo un preventivo scritto. I dettagli sono nella pagina [Successioni](/successioni).
+Il prezzo non cambia con il valore dell'eredità né con il numero degli eredi. Si paga un **acconto di 150 euro** alla consegna dei documenti e il saldo alla consegna della pratica. Solo per casi particolari, con molte proprietà, facciamo un preventivo scritto. I dettagli sono nella pagina [Successione a Roma al CAF: prezzo e prenotazione](/successioni).
 
 Il conto finale di una successione è quindi fatto di due parti:
 
@@ -68,7 +68,7 @@ Il conto finale di una successione è quindi fatto di due parti:
 
 ### Serve il notaio per la successione?
 
-Per la dichiarazione di successione **il notaio non serve**: la presentano gli eredi, da soli o tramite un CAF. Il notaio può servire per altre cose, per esempio per pubblicare un testamento scritto a mano, per una rinuncia all'eredità o per vendere la casa.
+Per la dichiarazione di successione **il notaio non serve**: la presentano gli eredi, da soli o tramite un CAF. Il notaio può servire per altre cose, per esempio per pubblicare un testamento scritto a mano, per una rinuncia all'eredità o per vendere la casa. Approfondimento: [successione, CAF o notaio](/blog/successione-caf-o-notaio-quando-serve).
 
 ### Quanto tempo ci vuole per fare la successione?
 
