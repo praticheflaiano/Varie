@@ -1,6 +1,8 @@
 ---
 // Pagina zona Fidene, Serpentara e Nuovo Salario (ZonaPage): trasporti, uffici vicini, FAQ.
 import ZonaPage from "~/components/zone/ZonaPage.astro";
+import { CONTACT } from "~/consts";
+import { orariFrase, giorniChiusi } from "~/utils/orari";
 
 const transport = [
   {
@@ -25,7 +27,7 @@ const transport = [
   },
   {
     title: "Orari: siete aperti oggi? E il sabato?",
-    html: `Siamo aperti <strong>dal lunedì al giovedì 9:30-13:00 e 15:30-18:00</strong> e il <strong>venerdì 9:30-14:00</strong>. Il <strong>sabato e la domenica siamo chiusi</strong>, come il venerdì pomeriggio. Riceviamo su appuntamento: <a href="/prenota">prenota online</a>, chiama lo <a href="tel:+390697845429">06 9784 5429</a> o scrivi su WhatsApp al <a href="https://wa.me/393716230690">371 623 0690</a>. Le chiusure per le feste sono nella <a href="/contatti">pagina contatti</a>.`,
+    html: `Siamo aperti ${orariFrase()}. Il <strong>${giorniChiusi()} siamo chiusi</strong>, come il venerdì pomeriggio. Riceviamo su appuntamento: <a href="/prenota">prenota online</a>, chiama lo <a href="tel:+390697845429">06 9784 5429</a> o scrivi su WhatsApp al <a href="https://wa.me/393716230690">371 623 0690</a>. Le chiusure per le feste sono nella <a href="/contatti">pagina contatti</a>.`,
   },
 ];
 
@@ -47,15 +49,45 @@ const offices = [
     html: `I centri per l'impiego di Roma elencati dalla Regione Lazio sono Casalbertone, Cinecittà, Ostia, Primavalle, Testaccio, Tiburtino e Torre Angela. Non indichiamo qui quale sia il tuo: verificalo sul sito della Regione. Elenco: <a href="https://regione.lazio.it/sites/default/files/2026-10/Lazio-cpi-centro-20-10-2026.pdf" rel="noopener">Regione Lazio, CPI di Roma</a>. Per la NASpI vedi <a href="/naspi">la pagina NASpI</a>.`,
   },
 ];
+// Una sezione per quartiere (19/12/2026, Search Console: "caf nuovo salario", "caf colle salario", "caf fidene", "caf serpentara").
+// Solo fatti già scritti in questa pagina: nessuna linea o durata in più.
+const indirizzo = `${CONTACT.address.street}, Vigne Nuove`;
+const quartieri = [
+  {
+    id: "fidene",
+    title: "CAF a Fidene",
+    html: `Fidene è un quartiere del Municipio III, come Vigne Nuove. Il nostro ufficio è in ${indirizzo}, dentro il Centro Acquisti Flaiano. Da Fidene arrivi con la <strong>linea 341</strong>: ha il capolinea alla stazione di Fidene (FL1) e passa da Bufalotta e da Vigne Nuove. Il tempo dipende da dove parti: usa il pulsante &laquo;Calcola il percorso&raquo; più in basso.`,
+  },
+  {
+    id: "nuovo-salario",
+    title: "CAF a Nuovo Salario",
+    html: `Nuovo Salario è un quartiere del Municipio III, come Vigne Nuove. Il nostro ufficio è in ${indirizzo}. Da Nuovo Salario le circolari <strong>339</strong> e <strong>349</strong> passano dalla stazione di Nuovo Salario (FL1), da Jonio (metro B1) e dal quartiere Vigne Nuove. Le fermate sono su vie interne: controlla la più vicina all'ufficio prima di partire.`,
+  },
+  {
+    id: "colle-salario",
+    title: "CAF a Colle Salario",
+    html: `A Colle Salario non abbiamo uno sportello: il nostro ufficio è a Vigne Nuove, in ${indirizzo}, nello stesso Municipio III. Per Colle Salario non abbiamo trovato una linea diretta verificata verso Via delle Vigne Nuove: usa il pulsante &laquo;Calcola il percorso&raquo; più in basso, che parte dal tuo indirizzo.`,
+  },
+  {
+    id: "serpentara",
+    title: "CAF a Serpentara",
+    html: `Serpentara è un quartiere del Municipio III, come Vigne Nuove. Il nostro ufficio è in ${indirizzo}. Per Serpentara non abbiamo trovato una linea diretta verificata verso Via delle Vigne Nuove: usa il pulsante &laquo;Calcola il percorso&raquo; più in basso, che mostra i mezzi o l'auto dal tuo indirizzo.`,
+  },
+];
 // Domande della zona (27/11/2026): solo fatti già scritti in questa pagina.
 const faqs = [
   { question: "C'è un CAF vicino a Nuovo Salario, Fidene e Serpentara?", answer: "<strong>Sì: sono quartieri del Municipio III</strong>, come Vigne Nuove dove si trova il nostro ufficio, in Via Filoteo Alberini 25 int. 10." },
+  { question: "C'è un CAF a Colle Salario?", answer: `<strong>A Colle Salario non c'è il nostro sportello</strong>: il CAF e patronato è a Vigne Nuove, in ${indirizzo}, nello stesso Municipio III. Una linea diretta verificata verso l'ufficio non l'abbiamo trovata: il pulsante &laquo;Calcola il percorso&raquo; ti mostra come arrivare dal tuo indirizzo. Molte pratiche, ma non l'ISEE, si fanno anche a distanza.` },
+  { question: "C'è un CAF a Nuovo Salario?", answer: `<strong>Il nostro ufficio è a Vigne Nuove</strong> (${indirizzo}), nello stesso Municipio III di Nuovo Salario. Da Nuovo Salario ci sono le circolari 339 e 349, che passano da Vigne Nuove.` },
+  { question: "C'è un CAF a Fidene?", answer: `<strong>Il nostro ufficio è a Vigne Nuove</strong> (${indirizzo}), nello stesso Municipio III di Fidene. Da Fidene c'è la linea 341, che parte dalla stazione di Fidene e passa da Vigne Nuove.` },
+  { question: "C'è un CAF a Serpentara?", answer: `<strong>Il nostro ufficio è a Vigne Nuove</strong> (${indirizzo}), nello stesso Municipio III di Serpentara. Una linea diretta verificata non l'abbiamo trovata: usa il percorso aggiornato dal tuo indirizzo.` },
   { question: "Come arrivo da Fidene?", answer: "Con la <strong>linea 341</strong>, che parte dalla stazione di Fidene e passa da Vigne Nuove. Da Nuovo Salario ci sono le circolari 339 e 349." },
 ];
 ---
 
 <ZonaPage
   faqs={faqs}
+  quartieri={quartieri}
   title="CAF Fidene, Nuovo Salario e Serpentara a Roma: patronato"
   description="CAF e patronato per Fidene, Nuovo Salario, Colle Salario e Serpentara (Roma): Via Filoteo Alberini 25, Vigne Nuove. Linea 341. Sabato chiuso."
   slug="caf-patronato-fidene-serpentara-nuovo-salario"

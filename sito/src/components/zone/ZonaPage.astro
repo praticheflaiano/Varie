@@ -10,7 +10,10 @@ import JsonLdFaq from "~/components/seo/JsonLdFaq.astro";
 import Breadcrumb from "~/components/layout/Breadcrumb.astro";
 import SectionHeading from "~/components/ui/SectionHeading.astro";
 import Button from "~/components/ui/Button.astro";
+import OpenNow from "~/components/home/OpenNow.astro";
+import OrariBreve from "~/components/home/OrariBreve.astro";
 import { CONTACT, LANDING } from "~/consts";
+import { orariFrase, giorniChiusi, chiusureFrase } from "~/utils/orari";
 
 interface Item { title: string; html: string }
 interface Props {
@@ -32,6 +35,11 @@ interface Props {
   otherZones: { name: string; href: string }[];
   /** Domande della zona (vanno prima di quelle comuni). Solo fatti già scritti nella pagina. */
   faqs?: { question: string; answer: string }[];
+  /** Una sezione (h2) per quartiere, prima dei trasporti: "CAF a Nuovo Salario" ecc. Solo fatti già scritti nella pagina. */
+  quartieri?: { id: string; title: string; html: string }[];
+  /** Titoli delle due domande sugli orari, se la pagina vuole nominare il quartiere (es. "Il CAF di Vigne Nuove è aperto oggi?"). */
+  domandaOggi?: string;
+  domandaSabato?: string;
 }
 
 const p = Astro.props;
@@ -43,8 +51,9 @@ const servizi = SERVIZI.map((href) => {
 // Domande frequenti comuni a tutte le zone (27/11/2026): rispondono alle ricerche "caf aperto oggi",
 // "caf aperto sabato", "serve appuntamento", "quanto costa l'isee" (Search Console, ricerche di zona).
 const FAQ_COMUNI = [
-  { question: "Il CAF è aperto oggi?", answer: "Siamo aperti <strong>dal lunedì al giovedì 9:30-13:00 e 15:30-18:00</strong> e il <strong>venerdì 9:30-14:00</strong>. Sabato e domenica chiusi. Riceviamo su appuntamento: prenota online o chiama lo 06 9784 5429." },
-  { question: "Siete aperti il sabato?", answer: "<strong>No, il sabato e la domenica siamo chiusi.</strong> Il venerdì siamo aperti solo la mattina, dalle 9:30 alle 14:00." },
+  // Orari e chiusure letti da HOURS e CLOSURES (consts.ts) tramite ~/utils/orari: mai scritti a mano.
+  { question: p.domandaOggi ?? "Il CAF è aperto oggi?", answer: `Siamo aperti ${orariFrase()}. ${giorniChiusi().replace(/^./, (c) => c.toUpperCase())} chiusi. ${chiusureFrase()} Riceviamo su appuntamento: prenota online o chiama lo 06 9784 5429. Sopra, in cima alla pagina, vedi se in questo momento siamo aperti.` },
+  { question: p.domandaSabato ?? "Siete aperti il sabato?", answer: `<strong>No, ${giorniChiusi()} siamo chiusi.</strong> Gli orari sono ${orariFrase()}.` },
   { question: "Serve l'appuntamento?", answer: "<strong>Sì, riceviamo su appuntamento</strong>, in sede a Vigne Nuove. Molte pratiche, ma non l'ISEE, si fanno anche a distanza in videochiamata. Puoi prenotare online dalla pagina Prenota o scriverci su WhatsApp al 371 623 0690." },
   // 18/12/2026: la domanda nomina la zona della pagina e porta a /isee (richiesta di Antonio: chi cerca un CAF per l'ISEE in zona deve trovarci).
   { question: `Dove faccio l'ISEE 2027 gratis se abito a ${p.breadcrumbName.replace(/^(.*), /, "$1 o ").replace(" e ", " o ")}?`, answer: `<strong>Da noi l'ISEE è gratis</strong>: lo facciamo in ufficio a Vigne Nuove, ${CONTACT.address.street}, nel tuo stesso Municipio III, su appuntamento. L'ISEE 2027 si presenta dal 1° gennaio 2027 (redditi e giacenze del 2025): puoi già prenotare. Documenti, tipi di ISEE e calendario nella <a href="/isee">pagina ISEE</a>. Per le altre pratiche ti diciamo il costo prima di iniziare.` },
@@ -65,7 +74,9 @@ const mapsDir = "https://www.google.com/maps/dir/?api=1&destination=Centro+Prati
         ]}
         class="mb-6"
       />
+      <div class="mb-4"><OpenNow /></div>
       <SectionHeading eyebrow={p.eyebrow} level="h1" title={p.h1} subtitle={p.intro} />
+      <OrariBreve class="mt-4" />
       <div class="mt-6 flex flex-wrap gap-3">
         <Button variant="accent" href="/prenota" icon="heroicons:calendar-days" iconPosition="left">Prenota un appuntamento</Button>
         <Button variant="secondary" href={CONTACT.whatsapp.link} external>WhatsApp {CONTACT.phone.mobile}</Button>
@@ -76,6 +87,12 @@ const mapsDir = "https://www.google.com/maps/dir/?api=1&destination=Centro+Prati
   <section class="section-tight">
     <div class="container-wide grid gap-8 lg:grid-cols-12">
       <div class="lg:col-span-7 space-y-8">
+        {p.quartieri && p.quartieri.map((q) => (
+          <div id={q.id}>
+            <h2 class="font-display text-2xl font-bold text-[var(--color-ink)]">{q.title}</h2>
+            <p class="mt-3 text-[var(--color-ink-soft)] leading-relaxed" set:html={q.html} />
+          </div>
+        ))}
         <div>
           <h2 class="font-display text-2xl font-bold text-[var(--color-ink)]">{p.transportTitle}</h2>
           <p class="mt-3 text-[var(--color-ink-soft)] leading-relaxed">{p.transportIntro}</p>

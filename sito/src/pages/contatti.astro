@@ -7,6 +7,8 @@ import SectionHeading from "~/components/ui/SectionHeading.astro";
 import OpeningHours from "~/components/contatti/OpeningHours.astro";
 import EmbedMap from "~/components/contatti/EmbedMap.astro";
 import Button from "~/components/ui/Button.astro";
+import OpenNow from "~/components/home/OpenNow.astro";
+import OrariBreve from "~/components/home/OrariBreve.astro";
 import { CONTACT, BOOKING, SOCIAL, ZONE_SERVITE } from "~/consts";
 import { Icon } from "astro-icon/components";
 ---
@@ -18,12 +20,14 @@ import { Icon } from "astro-icon/components";
   <section class="bg-mesh-brand">
     <div class="container-wide pt-10 pb-12">
       <Breadcrumb items={[{ name: "Contatti", href: "/contatti" }]} class="mb-6" />
+      <div class="mb-4"><OpenNow /></div>
       <SectionHeading
         eyebrow="Contatti"
         level="h1"
         title="Vieni a trovarci o scrivici"
-        subtitle="Siamo a Roma, in Via Filoteo Alberini 25 int. 10 (Centro Acquisti Flaiano - Vigne Nuove). Aperti dal lunedì al giovedì 9:30-13:00 e 15:30-18:00, il venerdì 9:30-14:00; sabato e domenica chiusi. Puoi prenotare online, telefonare allo 06 9784 5429, scrivere su WhatsApp al 371 623 0690 o inviarci un'email."
+        subtitle="Siamo a Roma, in Via Filoteo Alberini 25 int. 10 (Centro Acquisti Flaiano - Vigne Nuove). Puoi prenotare online, telefonare allo 06 9784 5429, scrivere su WhatsApp al 371 623 0690 o inviarci un'email."
       />
+      <OrariBreve class="mt-4" />
     </div>
   </section>
 

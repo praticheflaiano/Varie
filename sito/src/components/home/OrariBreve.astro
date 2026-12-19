@@ -1,0 +1,46 @@
+---
+/**
+ * Orari in una riga (e prossime chiusure), letti da HOURS e CLOSURES di consts.ts.
+ * Serve alle ricerche "caf aperto oggi / sabato / adesso": gli orari stanno nella prima schermata.
+ * Raggruppa i giorni consecutivi con gli stessi orari; i giorni chiusi sono scritti in fondo.
+ */
+import { HOURS, CLOSURES } from "~/consts";
+
+const slotsOf = (h: (typeof HOURS)[number]) =>
+  h.open ? [`${h.open}-${h.close}`, ...(h.afternoon ? [`${h.afternoon.open}-${h.afternoon.close}`] : [])] : [];
+const chiave = (h: (typeof HOURS)[number]) => slotsOf(h).join(" e ");
+const nome = (d: string) => d.toLowerCase();
+
+const gruppi: { da: string; a: string; orari: string }[] = [];
+const chiusi: string[] = [];
+HOURS.forEach((h) => {
+  if (!h.open) { chiusi.push(nome(h.day)); return; }
+  const k = chiave(h);
+  const ultimo = gruppi[gruppi.length - 1];
+  if (ultimo && ultimo.orari === k) ultimo.a = nome(h.day);
+  else gruppi.push({ da: nome(h.day), a: nome(h.day), orari: k });
+});
+const oggiBuild = new Date().toISOString().slice(0, 10);
+const prossime = CLOSURES.filter((c) => c.to >= oggiBuild);
+const { class: cls = "" } = Astro.props;
+---
+<div class={`orari-breve ${cls}`}>
+  <p class="orari-breve-t">
+    {gruppi.map((g, i) => (
+      <>
+        {i > 0 && " · "}
+        <strong>{g.da === g.a ? g.da : `${g.da}-${g.a}`}</strong> {g.orari.replace(/ e /g, " e ")}
+      </>
+    ))}
+    {chiusi.length > 0 && <> · <strong>{chiusi.join(" e ")}</strong> chiusi</>}
+    . Su appuntamento.
+  </p>
+  {prossime.length > 0 && (
+    <p class="orari-breve-c"><strong>Prossime chiusure:</strong> {prossime.map((c) => c.breve).join("; ")}.</p>
+  )}
+</div>
+<style>
+  .orari-breve { font-size: 15px; line-height: 1.5; color: #3F3F5A; max-width: 620px; }
+  .orari-breve p { margin: 0; }
+  .orari-breve-c { margin-top: 6px !important; color: #14142B; }
+</style>
