@@ -3,7 +3,7 @@ title: "Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa su
 seo_title: "Rottamazione quinquies rate 2027: tutte le scadenze"
 slug: "rottamazione-quinquies-rate-2027-scadenze"
 date: 2026-11-27
-last_updated: 2026-11-27
+last_updated: 2026-12-19
 category: "imu-tributi-locali"
 tags: ["rottamazione-quinquies", "cartelle", "scadenza", "agenzia-entrate-riscossione"]
 meta_description: "Rottamazione quinquies, rate 2027: quarta rata entro il 1° febbraio, poi 31 marzo, 31 maggio, 2 agosto, 30 settembre, 30 novembre. Niente tolleranza. Roma."
@@ -24,7 +24,7 @@ image_alt: "Calendario delle rate 2027 della rottamazione quinquies"
 
 # Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa succede se ne salti una
 
-**Ultimo aggiornamento: 27 novembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 Hai aderito alla **rottamazione-quinquies** delle cartelle e paghi a rate? Dopo la terza rata del 30 novembre 2026, nel **2027** ti aspettano **sei rate**, dalla quarta alla nona. Qui trovi le date esatte, perché **non c'è tolleranza** e cosa fare se hai perso i bollettini.
 
@@ -41,6 +41,10 @@ Hai aderito alla **rottamazione-quinquies** delle cartelle e paghi a rate? Dopo 
 | **Da noi** | controlliamo il piano, le rate pagate e ti aiutiamo a recuperare i moduli |
 
 > [Prenota: controlliamo le tue rate della rottamazione](/prenota): a Roma Vigne Nuove o in videochiamata, porta la Comunicazione dell'Agenzia.
+
+Nel video ufficiale dell'Agenzia delle entrate-Riscossione vedi come leggere la Comunicazione delle somme dovute e come si paga la prima o unica rata. Le scadenze del 2027 sono quelle scritte in questa guida.
+
+> [Video Agenzia delle entrate-Riscossione: Rottamazione-quinquies: la Comunicazione delle somme dovute e la prima o unica rata](https://www.youtube.com/watch?v=CTTpwFLpzrY): Agenzia delle entrate-Riscossione · 3:07
 
 ## Quali sono le scadenze delle rate della rottamazione quinquies nel 2027?
 

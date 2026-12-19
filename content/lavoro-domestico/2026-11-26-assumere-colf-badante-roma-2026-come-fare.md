@@ -3,7 +3,7 @@ title: "Assumere una colf o una badante nel 2026: passi, documenti, contratto e 
 seo_title: "Assumere colf o badante 2026: passi, documenti e INPS"
 slug: "assumere-colf-badante-roma-2026-come-fare"
 date: 2026-11-26
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 category: "lavoro-domestico"
 tags: ["colf", "badanti", "assunzione", "lavoro-domestico", "inps", "contratto", "famiglie"]
 meta_description: "Come assumere una colf, una badante o una baby sitter nel 2026: livello, contratto scritto, prova, comunicazione INPS entro il giorno prima. Aiuto a Roma."
@@ -22,7 +22,7 @@ image_alt: "Assumere una colf o una badante nel 2026: passi e documenti"
 
 # Assumere una colf o una badante nel 2026: passi, documenti, contratto e INPS
 
-**Ultimo aggiornamento: 18 dicembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 Hai trovato la persona giusta per la casa o per un genitore anziano e vuoi metterla in regola. Ecco i passi, nell'ordine giusto: scegliere il livello, scrivere il contratto e comunicare l'assunzione all'INPS **prima** che inizi il lavoro.
 
@@ -38,6 +38,10 @@ Hai trovato la persona giusta per la casa o per un genitore anziano e vuoi mette
 | **Contributi** | ogni tre mesi; nel 2026 da **1,24** a **2,34 €** l'ora |
 
 > [Prenota: l'assunzione la facciamo noi](/prenota): contratto, comunicazione all'INPS e prima busta paga, a Roma Vigne Nuove o in videochiamata.
+
+Questo è lo spot dell'INPS di giugno 2026 sulla video guida per chi assume una colf o una badante, con 1 minuto e mezzo di spiegazione. La guida vera, personale, si apre in MyINPS.
+
+> [Video INPS: Spot servizio di Video guida personalizzata e interattiva per datori di lavoro domestico](https://www.youtube.com/watch?v=w2gyYef-obI): INPS · 1:29
 
 ## 1. Scegli il livello giusto
 

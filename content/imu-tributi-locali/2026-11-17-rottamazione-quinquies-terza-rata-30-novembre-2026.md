@@ -3,7 +3,7 @@ title: "Rottamazione quinquies: terza rata entro il 30 novembre 2026, cosa succe
 seo_title: "Terza rata rottamazione quinquies: scaduta il 30/11/2026"
 slug: "rottamazione-quinquies-terza-rata-30-novembre-2026"
 date: 2026-11-17
-last_updated: 2026-12-15
+last_updated: 2026-12-19
 category: "imu-tributi-locali"
 tags: ["rottamazione-quinquies", "cartelle", "scadenza", "agenzia-entrate-riscossione"]
 meta_description: "Terza rata rottamazione quinquies scaduta il 30 novembre 2026: una rata saltata non fa decadere, la 4ª va pagata entro il 1° febbraio 2027. Aiuto a Roma."
@@ -25,7 +25,7 @@ image_alt: "Rottamazione quinquies: terza rata in scadenza il 30 novembre 2026"
 
 # Rottamazione quinquies: terza rata entro il 30 novembre 2026
 
-**Ultimo aggiornamento: 15 dicembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 **Scadenza passata.** La terza rata della rottamazione-quinquies scadeva **lunedì 30 novembre 2026**, senza tolleranza. Se l'hai pagata, la prossima è la **4ª rata, entro lunedì 1° febbraio 2027**. Se l'hai saltata, non hai ancora perso la rottamazione: leggi qui sotto cosa fare. Tutte le date del prossimo anno sono nel [calendario delle rate 2027](/blog/rottamazione-quinquies-rate-2027-scadenze).
 
@@ -43,6 +43,10 @@ image_alt: "Rottamazione quinquies: terza rata in scadenza il 30 novembre 2026"
 | **Rottamazione-quater** | la rata di novembre (14ª, o 6ª per i riammessi) valeva fino a **lunedì 7 dicembre 2026**; la prossima scade il 28 febbraio 2027 |
 
 > [Prenota per la rottamazione](/prenota): controlliamo quali rate risultano pagate e prepariamo la 4ª rata.
+
+Nel video ufficiale dell'Agenzia delle entrate-Riscossione vedi come leggere la Comunicazione delle somme dovute e come si paga la prima o unica rata. Le date delle rate sono quelle scritte in questa guida.
+
+> [Video Agenzia delle entrate-Riscossione: Rottamazione-quinquies: la Comunicazione delle somme dovute e la prima o unica rata](https://www.youtube.com/watch?v=CTTpwFLpzrY): Agenzia delle entrate-Riscossione · 3:07
 
 ## Quando scadeva la terza rata della rottamazione quinquies?
 

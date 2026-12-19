@@ -1,0 +1,12 @@
+---
+/**
+ * Video ufficiale di un ente pubblico (INPS, Agenzia Entrate-Riscossione, Roma Capitale), 19/12/2026.
+ * Prima del clic nessuna richiesta a YouTube: riquadro del sito con titolo, ente e durata; al clic compare
+ * il lettore youtube-nocookie. L'HTML è lo stesso della citazione markdown (sito/src/lib/video-ufficiale.mjs).
+ * Credito all'ente con link al canale. Al massimo un video per pagina; mai scaricare o ricaricare il video.
+ */
+import { videoUfficialeHtml } from "~/lib/video-ufficiale.mjs";
+interface Props { id: string; titolo: string; ente: string; url: string; durata?: string }
+const html = videoUfficialeHtml(Astro.props);
+---
+<Fragment set:html={html} />

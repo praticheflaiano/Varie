@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-19. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-247 file, 4 senza descrizione.
+249 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -91,6 +91,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/ui/ServiceLanding.astro` — Pagina servizio nello stesso stile delle landing (ISEE, 730, NASpI...): usa le classi di /landing.css.
 - `sito/src/components/ui/ShareBar.astro` — Pulsanti "Condividi": WhatsApp, Facebook, email, copia link e, sui telefoni, il menu di condivisione del sistema.
 - `sito/src/components/ui/SuccessioniCalc.astro` — Calcolatore delle imposte di successione (successioni aperte dal 1/1/2025, autoliquidazione).
+- `sito/src/components/ui/VideoUfficiale.astro` — Video ufficiale di un ente pubblico (INPS, Agenzia Entrate-Riscossione, Roma Capitale), 19/12/2026.
 
 ## sito/src/components/zone/
 - `sito/src/components/zone/ZonaPage.astro` — Struttura comune delle pagine "zona servita".
@@ -137,6 +138,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/lib/rehype-faq.mjs` — Domande frequenti degli articoli come riquadri apribili (richiesta di Antonio del 26/11/2026).
 - `sito/src/lib/remark-cta.mjs` — Trasforma in un grande pulsante i rimandi a calcolatori e documenti scaricabili.
 - `sito/src/lib/tfr-colf.ts` — TFR di colf, badanti e baby sitter (lavoro domestico).
+- `sito/src/lib/video-ufficiale.mjs` — Video ufficiali di enti pubblici (INPS, Agenzia Entrate-Riscossione, Roma Capitale) nel riquadro di YouTube.
 
 ## sito/src/naspi/
 - `sito/src/naspi/AnticipoNaspi.tsx` — Calcolatore anticipo NASpI (grafica rifatta il 26/11/2026 per la pagina impaginata come gli articoli: ToolGuideLayout).

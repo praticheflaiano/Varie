@@ -11,6 +11,7 @@
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import ServiceLanding from "~/components/ui/ServiceLanding.astro";
 import JsonLdService from "~/components/seo/JsonLdService.astro";
+import VideoUfficiale from "~/components/ui/VideoUfficiale.astro";
 import { CONTACT } from "~/consts";
 
 const WA = `${CONTACT.whatsapp.link}?text=${encodeURIComponent("Buongiorno, vorrei richiedere il contrassegno disabili (CUDE). Vi mando la foto del verbale?")}`;
@@ -105,6 +106,10 @@ const usi = [
         ))}
       </div>
       <p style="margin:0;font-size:14px;line-height:1.5;color:#4A4A63">Fonti: Roma Servizi per la Mobilità, pagine sul Contrassegno Unico Disabili Europeo (aggiornate al 15 ottobre 2026); articolo 381 del D.P.R. 495/1992; articolo 188 del Codice della strada. Le regole possono cambiare: per ZTL e targhe fa fede il sito di Roma Servizi per la Mobilità.</p>
+    </section>
+    <section class="c46">
+      <p class="c4" style="max-width:760px;margin:0">Nel video ufficiale di Roma Capitale vedi la nuova procedura per il contrassegno disabili. Per i passaggi a Roma vale quello che trovi in questa pagina.</p>
+      <VideoUfficiale id="qHFLNhBZ3lQ" titolo="ROMA TI SPIEGA: Contrassegno disabili: La nuova procedura" ente="Roma Capitale" url="https://www.youtube.com/@NotizieRomaCapitale" durata="2:58" />
     </section>
   </ServiceLanding>
 </BaseLayout>
