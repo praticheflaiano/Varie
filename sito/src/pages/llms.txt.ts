@@ -1,6 +1,6 @@
 import type { APIContext } from "astro";
 import { getVisibleArticles, articlePath } from "~/utils/articles";
-import { SITE, CONTACT, BOOKING, TESSERAMENTO, EXTERNAL_PORTALS, CLOSURES } from "~/consts";
+import { SITE, CONTACT, BOOKING, TESSERAMENTO, EXTERNAL_PORTALS, CLOSURES, ZONE_SERVITE } from "~/consts";
 import { CATEGORY_LIST } from "~/utils/categories";
 
 /**
@@ -44,7 +44,8 @@ export async function GET(_context: APIContext) {
   lines.push(`- [Domanda NASpI](${baseUrl}/naspi): domanda di disoccupazione all'INPS tramite patronato, gratuita per tutti. SIISL: guida su ${baseUrl}/siisl (da soli gratis, con noi 25 €, 20 € con la tessera). Calcolo NASpI su ${baseUrl}/calcolo-naspi, anticipo NASpI in due rate su ${baseUrl}/anticipo-naspi, guida alla domanda con calcolo delle scadenze su ${baseUrl}/naspi/domanda, Fondo di garanzia INPS (TFR e stipendi non pagati) su ${baseUrl}/naspi/fondo-garanzia-tfr, ricorso contro il rigetto o la decadenza della NASpI su ${baseUrl}/naspi/ricorso.`);
   lines.push(`- [Assegno Unico](${baseUrl}/assegno-unico): domanda 15 EUR in ufficio, 19 EUR online; tesserati 10 EUR in ufficio, 15 EUR online. ISEE gratuito.`);
   lines.push(`- [Invalidità civile e Legge 104](${baseUrl}/invalidita-104): medico certificatore e patronato nello stesso ufficio; primo incontro gratuito.`);
-  lines.push(`- [Successioni](${baseUrl}/successioni): dichiarazione di successione, volture catastali, conti e beni ereditari.`);
+  lines.push(`- [Successioni](${baseUrl}/successioni): dichiarazione di successione, volture catastali, conti e beni ereditari. 600 € tutto compreso (dichiarazione, volture e documenti per la banca; imposte e bolli a parte). In ufficio a Roma Vigne Nuove o a distanza da tutta Italia.`);
+  lines.push(`- [Stima della pensione online](${baseUrl}/stima-pensione): per chi andrà in pensione più avanti, dal tuo estratto conto INPS un prospetto in PDF con le strade di uscita, le date e gli importi stimati. 60 €, consulenza con un operatore compresa (5 € in più se l'estratto lo richiediamo noi).`);
   lines.push(`- [Pensioni](${baseUrl}/pensioni): controllo dell'estratto contributivo, calcolo delle date di uscita, domanda di pensione (vecchiaia, anticipata, APE sociale, reversibilità) tramite patronato, gratuita. A pagamento solo il calcolo approfondito e la stima online per chi andrà in pensione più avanti.`);
   lines.push(`- [ADI e SFL](${baseUrl}/adi-sfl): Assegno di inclusione e Supporto formazione e lavoro: verifica requisiti, ISEE gratuito, domanda INPS e iscrizione SIISL.`);
   lines.push(`- [Dimissioni online](${baseUrl}/dimissioni-online): dimissioni volontarie, per giusta causa e revoca tramite patronato, anche senza SPID; verifica del diritto alla NASpI.`);
@@ -131,8 +132,15 @@ export async function GET(_context: APIContext) {
   lines.push(`## Zone servite`);
   lines.push("");
   lines.push(
-    `Roma Nord - Municipio III: Vigne Nuove, Tufello, Conca d'Oro, Bufalotta, Porta di Roma, Fidene, Castel Giubileo, Serpentara, Talenti, Nuovo Salario.`,
+    `Roma Nord - Municipio III: ${ZONE_SERVITE.map((z) => z.name).join(", ")}.`,
   );
+  lines.push("");
+  lines.push(`Come arrivare dal tuo quartiere:`);
+  lines.push(`- [CAF e patronato Vigne Nuove](${baseUrl}/zone/caf-patronato-vigne-nuove)`);
+  lines.push(`- [CAF e patronato Tufello e Conca d'Oro](${baseUrl}/zone/caf-patronato-tufello-conca-oro)`);
+  lines.push(`- [CAF e patronato Bufalotta e Porta di Roma](${baseUrl}/zone/caf-patronato-bufalotta-porta-di-roma)`);
+  lines.push(`- [CAF e patronato Fidene, Serpentara e Nuovo Salario](${baseUrl}/zone/caf-patronato-fidene-serpentara-nuovo-salario)`);
+  lines.push(`- [CAF e patronato Talenti e Montesacro](${baseUrl}/zone/caf-patronato-talenti-montesacro)`);
 
   return new Response(lines.join("\n"), {
     headers: {

@@ -314,6 +314,28 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Treni e bus gratis per i giovani nel Lazio a Natale 2026", "/blog/treni-bus-gratis-giovani-lazio-natale-2026-carta-bella-x-noi", "guida"],
   ),
 
+  // Zone servite (19/12/2026): chi cerca "caf" più il quartiere va alla pagina della zona.
+  ...gruppo(
+    ["caf vigne nuove", "patronato vigne nuove", "caf vignenuove", "caf a vigne nuove"],
+    ["CAF e patronato Vigne Nuove: orari e come arrivare", "/zone/caf-patronato-vigne-nuove", "servizio", true],
+  ),
+  ...gruppo(
+    ["caf tufello", "patronato tufello", "caf conca d'oro", "caf conca doro", "patronato conca d'oro", "caf val melaina"],
+    ["CAF e patronato Tufello e Conca d'Oro: orari e come arrivare", "/zone/caf-patronato-tufello-conca-oro", "servizio", true],
+  ),
+  ...gruppo(
+    ["caf bufalotta", "patronato bufalotta", "caf porta di roma", "patronato porta di roma"],
+    ["CAF e patronato Bufalotta e Porta di Roma: orari e come arrivare", "/zone/caf-patronato-bufalotta-porta-di-roma", "servizio", true],
+  ),
+  ...gruppo(
+    ["caf fidene", "patronato fidene", "caf serpentara", "patronato serpentara", "caf nuovo salario", "patronato nuovo salario", "caf colle salario"],
+    ["CAF e patronato Fidene, Serpentara e Nuovo Salario: orari e come arrivare", "/zone/caf-patronato-fidene-serpentara-nuovo-salario", "servizio", true],
+  ),
+  ...gruppo(
+    ["caf talenti", "patronato talenti", "caf montesacro", "patronato montesacro"],
+    ["CAF e patronato Talenti e Montesacro: orari e come arrivare", "/zone/caf-patronato-talenti-montesacro", "servizio", true],
+  ),
+
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.
   ...gruppo(
