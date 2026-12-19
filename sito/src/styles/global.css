@@ -809,6 +809,10 @@ article.container-narrow > h1 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); line-he
    lo spazio per la barra in alto lo lascia già scroll-padding-top di html. */
 .ps-vai { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; min-height: 48px; padding: 10px 20px; border-radius: 999px; background: #5B3DF5; color: #fff; font-weight: 800; font-size: 17px; text-decoration: none; }
 .ps-vai:hover { background: #4B2FE0; }
+/* Arrivo su #strumento dopo .ps-vai (19/12/2026): bordo viola che si spegne; senza animazione con movimento ridotto. */
+#strumento:focus { outline: none; }
+#strumento.ps-arrivato { border-radius: 28px; box-shadow: 0 0 0 4px #5B3DF5; transition: box-shadow 1.2s ease-out; }
+@media (prefers-reduced-motion: reduce) { #strumento.ps-arrivato { transition: none; } }
 .ps-head > h1.art-title { font-size: clamp(2.2rem, 4.6vw, 3.6rem); line-height: 1.02; }
 @media (min-width: 1200px) {
   .ps {

@@ -109,7 +109,23 @@ const article = JSON.stringify({
     </div>
     </div>
 
-    {Astro.slots.has("tool") && <div id="strumento" class="ps-tool mt-8"><slot name="tool" />{nomeCalcolo && <ProssimoPasso calcolo={nomeCalcolo} t={prenota.t} s={prenota.s} />}</div>}
+    {Astro.slots.has("tool") && <div id="strumento" class="ps-tool mt-8" tabindex="-1"><slot name="tool" />{nomeCalcolo && <ProssimoPasso calcolo={nomeCalcolo} t={prenota.t} s={prenota.s} />}</div>}
+    <!-- Dopo "Fai subito il calcolo" (19/12/2026, Clarity: era il 60% dei clic "a vuoto" di /calcolo-assegno-inclusione,
+         perché il salto scorre la pagina ma non cambia niente): il calcolatore si illumina un attimo e prende il focus,
+         così chi tocca vede dove è arrivato e il lettore di schermo legge lo strumento. -->
+    <script is:inline>
+      (function () {
+        var vai = document.querySelector("a.ps-vai"), s = document.getElementById("strumento");
+        if (!vai || !s) return;
+        vai.addEventListener("click", function () {
+          setTimeout(function () {
+            try { s.focus({ preventScroll: true }); } catch (e) {}
+            s.classList.remove("ps-arrivato"); void s.offsetWidth; s.classList.add("ps-arrivato");
+            setTimeout(function () { s.classList.remove("ps-arrivato"); }, 1800);
+          }, 50);
+        });
+      })();
+    </script>
 
     <div class="ps-main">
     <div class="prose-article mt-8">
