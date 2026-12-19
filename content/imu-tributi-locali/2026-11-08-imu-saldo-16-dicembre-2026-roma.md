@@ -3,7 +3,7 @@ title: "Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24"
 seo_title: "Scadenza IMU dicembre 2026: saldo mercoledì 16, Roma"
 slug: "imu-saldo-16-dicembre-2026-roma"
 date: 2026-11-08
-last_updated: 2026-12-07
+last_updated: 2026-12-19
 category: "imu-tributi-locali"
 tags: ["imu", "scadenza", "f24", "proprietari", "tributi-locali"]
 meta_description: "Scadenza IMU dicembre 2026: saldo entro mercoledì 16 dicembre. A Roma si usano le aliquote 2025 (nessun prospetto 2026). Calcolo e F24 H501 al CAF."
@@ -18,6 +18,7 @@ sources:
   - "Agenzia delle Entrate - Codici tributo IMU per F24 (3912, 3914, 3916, 3918, 3925, 3930) - https://www1.agenziaentrate.gov.it/servizi/codici/ricerca/Ricorrenti.php"
   - "Risoluzione Agenzia delle Entrate n. 35/E del 12 aprile 2012 e successive (codici tributo IMU per F24)"
   - "D.Lgs. 14 giugno 2024, n. 87 (revisione del sistema sanzionatorio tributario)"
+  - "Decreto del Ministro dell'Economia e delle finanze 14 dicembre 2026, saggio degli interessi legali al 3,40% dal 1° gennaio 2027 (GU Serie Generale n. 291 del 15 dicembre 2026), richiamato dalla circolare INPS n. 126 del 18 dicembre 2026 - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-126-del-18-12-2026_16445.html"
 deadline: 2026-12-16
 status: published
 type: scadenza
@@ -27,7 +28,7 @@ image_alt: "Saldo IMU 16 dicembre 2026 a Roma"
 
 # Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24
 
-**Ultimo aggiornamento: 7 dicembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 La **scadenza IMU di dicembre 2026** riguarda il **saldo**. Lo versano i proprietari di seconde case, case affittate o in comodato, negozi, uffici, box non pertinenziali, terreni e aree edificabili. Se a Roma hai solo la casa in cui vivi (e non è di lusso), **non devi pagare nulla**.
 
@@ -152,7 +153,7 @@ Con più proprietari, **ognuno paga per la propria quota** con il suo F24.
 
 **Paghi l'IMU con il ravvedimento operoso: aggiungi una sanzione ridotta e gli interessi legali, più bassi quanto prima ti metti in regola.**
 
-Dopo il 16 dicembre puoi regolarizzare con il **ravvedimento operoso**: paghi l'imposta, una **sanzione ridotta** e gli **interessi legali**. Prima ti metti in regola, più bassa è la sanzione. Dal 1° settembre 2024 le sanzioni seguono le regole del D.Lgs. 87/2024. Se invece non fai nulla, il Comune può inviarti un avviso di accertamento con sanzione piena.
+Dopo il 16 dicembre puoi regolarizzare con il **ravvedimento operoso**: paghi l'imposta, una **sanzione ridotta** e gli **interessi legali**. Prima ti metti in regola, più bassa è la sanzione. Dal 1° settembre 2024 le sanzioni seguono le regole del D.Lgs. 87/2024. Per i giorni di ritardo del 2026 vale il tasso del 2026; per quelli dal **1° gennaio 2027** il tasso degli interessi legali è il **3,40% l'anno** (decreto MEF del 14 dicembre 2026, Gazzetta Ufficiale n. 291 del 15 dicembre 2026). Se invece non fai nulla, il Comune può inviarti un avviso di accertamento con sanzione piena.
 
 ## Quali documenti servono per il saldo IMU al CAF?
 

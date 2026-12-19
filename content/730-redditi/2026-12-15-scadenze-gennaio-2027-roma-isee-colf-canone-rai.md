@@ -3,7 +3,7 @@ title: "Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RA
 seo_title: "Scadenze gennaio 2027 a Roma: ISEE, colf e canone RAI"
 slug: "scadenze-gennaio-2027-roma-isee-colf-canone-rai"
 date: 2026-12-15
-last_updated: 2026-12-15
+last_updated: 2026-12-19
 category: "730-redditi"
 tags: ["scadenza", "gennaio", "isee", "colf", "canone-rai", "roma"]
 meta_description: "Scadenze di gennaio 2027 a Roma: ISEE nuovo, contributi colf entro l'11, canone RAI, carta d'identità cartacea, rottamazione e bonus mamme. Aiuto al CAF."
@@ -14,6 +14,7 @@ sources:
   - "INPS, scheda 'Assegno di inclusione (ADI)' - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-di-inclusione-adi.html"
   - "Legge 23 dicembre 2014, n. 190, art. 1, comma 302, come sostituito dall'art. 1, comma 184, della legge 205/2017 (pensioni pagate il primo giorno bancabile del mese, a gennaio il secondo) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-12-23;190"
   - "INPS, Circolare n. 153 del 19 dicembre 2025 (rinnovo pensioni 2026: calendario dei pagamenti, conguagli e addizionali a gennaio) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16484_Circolare-numero-153-del-19-12-2025.pdf"
+  - "INPS, notizia del 18 dicembre 2026 'Pensionati: il cedolino di pensione di gennaio 2027' (gennaio 2027: valuta 4 gennaio Poste e 5 gennaio banche, salvo modifiche della legge di bilancio 2027; addizionali 2026 in 11 rate da gennaio) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html"
   - "Decreto MEF 13 novembre 2026, perequazione delle pensioni dal 1° gennaio 2027 (+3,2% provvisorio), GU Serie Generale n. 274 del 24 novembre 2026 - https://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06133/sg"
   - "INPS, scheda Pagamento dei contributi al lavoratore domestico, aggiornata al 20 marzo 2026 (quarto trimestre dal 1° al 10 gennaio; se l'ultimo giorno è domenica o festivo il versamento slitta al giorno successivo non festivo) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50061.pagamento-dei-contributi-al-lavoratore-domestico.html"
   - "Agenzia delle Entrate, Provvedimento del Direttore n. 45059 del 24/03/2016 (dichiarazione di non detenzione del televisore: entro il 31 gennaio per tutto l'anno, dal 1° febbraio al 30 giugno per il secondo semestre)"
@@ -37,7 +38,7 @@ image_alt: "Calendario delle scadenze di gennaio 2027 a Roma: ISEE, colf, canone
 
 # Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità
 
-**Ultimo aggiornamento: 15 dicembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 Gennaio è il mese in cui **scade l'ISEE** e si riparte da capo con bonus e assegni. Se abiti a Roma, qui trovi in ordine le date da segnare tra fine dicembre e il 1° febbraio 2027, con cosa fare per ognuna. Non tutte riguardano tutti: guarda le righe che fanno al caso tuo.
 
@@ -47,7 +48,7 @@ Gennaio è il mese in cui **scade l'ISEE** e si riparte da capo con bonus e asse
 |---|---|---|
 | **31 dicembre 2026** | scade l'**ISEE 2026**; ultimo giorno per **bonus nido** e **bonus mamme** 2026 | chi ha un ISEE 2026; famiglie e lavoratrici madri |
 | **1° gennaio 2027** | si può fare l'**ISEE 2027**, con i redditi 2025 | chi prende Assegno Unico, ADI e bonus |
-| **inizio gennaio** | **pensione** con l'aumento provvisorio del 3,2% (data INPS non ancora uscita) | pensionati INPS |
+| **lunedì 4 gennaio (Poste) / martedì 5 gennaio (banche)** | **pensione** con l'aumento provvisorio del 3,2% | pensionati INPS |
 | **11 gennaio** (lunedì) | **contributi di colf e badanti** di ottobre-dicembre 2026 | famiglie con colf, badante o baby sitter |
 | **13 e 15 gennaio** | domanda per la lista d'attesa del **trasporto disabili** di Roma | maggiorenni con 104 grave e CUDE, o ciechi e ipovedenti gravi |
 | **31 gennaio** (domenica) | **canone RAI**: dichiarazione di non detenzione; finisce la validità in Italia della **carta d'identità cartacea**; **bonus mamme** se il requisito è maturato a dicembre | chi non ha la TV; chi ha ancora la carta di carta; mamme lavoratrici |
@@ -83,9 +84,9 @@ Documenti da portare e a quale anno si riferisce: [ISEE 2027, quando farlo e doc
 
 ## Quando arriva la pensione di gennaio 2027?
 
-**A gennaio la pensione si paga il secondo giorno bancabile del mese: l'INPS non ha ancora comunicato la data esatta del 2027.** Lo prevede la legge 190/2014 (art. 1, comma 302). Il giorno lo fissa la circolare INPS sul rinnovo delle pensioni: per il 2026 è uscita il 19 dicembre 2025.
+**La pensione di gennaio 2027 arriva lunedì 4 gennaio alle Poste e martedì 5 gennaio in banca.** Lo ha comunicato l'INPS il 18 dicembre 2026, salvo modifiche della legge di bilancio 2027: a gennaio si paga il secondo giorno bancabile del mese (legge 190/2014, art. 1, comma 302).
 
-Con la rata di gennaio arriva l'**aumento provvisorio del 3,2%** (decreto MEF del 13 novembre 2026), pieno fino a 2.447,40 € lordi al mese e ridotto sopra. A gennaio 2026 sono ripartite anche le trattenute delle **addizionali** regionale e comunale: per il 2027 lo confermerà l'INPS. Il nostro calcolo della data e come leggere il cedolino: [pensione gennaio 2027, quando arriva](/blog/pensione-gennaio-2027-data-pagamento-cedolino).
+Con la rata di gennaio arriva l'**aumento provvisorio del 3,2%** (decreto MEF del 13 novembre 2026), pieno fino a 2.447,40 € lordi al mese e ridotto sopra. Da gennaio ripartono anche le trattenute delle **addizionali** regionale e comunale del 2026, in 11 rate (INPS, 18 dicembre 2026). Calendario 2027, conguagli e come leggere il cedolino: [pensione gennaio 2027, quando arriva](/blog/pensione-gennaio-2027-data-pagamento-cedolino).
 
 ## Entro quando si pagano i contributi di colf e badanti?
 
@@ -145,7 +146,7 @@ Entro lunedì 11 gennaio 2027, perché il 10 è domenica. Riguardano il trimestr
 
 ### Quando arriva la pensione di gennaio 2027?
 
-Il secondo giorno bancabile di gennaio. L'INPS non ha ancora pubblicato la data ufficiale del 2027: aggiorneremo la guida quando esce.
+Lunedì 4 gennaio 2027 alle Poste e martedì 5 gennaio in banca, come ha comunicato l'INPS il 18 dicembre 2026 (salvo modifiche della legge di bilancio 2027).
 
 ### Entro quando si manda la dichiarazione per non pagare il canone RAI 2027?
 

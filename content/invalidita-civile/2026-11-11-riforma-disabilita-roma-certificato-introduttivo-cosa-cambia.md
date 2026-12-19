@@ -3,7 +3,7 @@ title: "Invalidità civile a Roma: con la riforma basta il certificato del medic
 seo_title: "Invalidità civile a Roma: certificato medico e riforma 2026"
 slug: "riforma-disabilita-roma-certificato-introduttivo-cosa-cambia"
 date: 2026-11-11
-last_updated: 2026-12-10
+last_updated: 2026-12-19
 category: "invalidita-civile"
 tags: ["invalidita", "legge-104", "inps", "guida", "novita"]
 meta_description: "Invalidità civile a Roma: dal 1° marzo 2026 basta il certificato medico introduttivo inviato all'INPS. Chi lo fa, quanto costa con noi, cosa fare dopo."
@@ -18,6 +18,7 @@ sources:
   - "INPS, brochure Riforma della disabilità, quarta edizione, maggio 2026 - https://www.inps.it/content/dam/inps-site/pdf/schede-servizio/documents/Brochure_Riforma_Disabilit%C3%A0.pdf"
   - "INPS, dossier Riforma della disabilità, fase sperimentale - https://www.inps.it/it/it/inps-comunica/dossier/riforma-della-disabilita/fase-sperimentale.html"
   - "INPS, Messaggio n. 4115 del 9 dicembre 2026 (avvio in tutta Italia dal 1° gennaio 2027; nelle province non in sperimentazione domanda entro il 31 dicembre 2026) e Allegato n. 1 (province che entrano dal 2027, nel Lazio Latina, Rieti e Viterbo) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html"
+  - "INPS, notizia del 18 dicembre 2026 'Certificato medico introduttivo: precisazione sull'invio dei dati socioeconomici' (il certificato avvia il procedimento; per le prestazioni economiche vanno comunicati all'INPS i dati socioeconomici, online o tramite patronato) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.certificato-medico-introduttivo-precisazione-sull-invio-dei-dati-socioeconomici.html"
   - "Legge 5 febbraio 1992, n. 104, art. 3, comma 3, nel testo modificato dal D.Lgs. 62/2024 - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;104~art3"
 status: published
 type: guida
@@ -27,7 +28,7 @@ image_alt: "Riforma della disabilità a Roma: basta il certificato del medico"
 
 # Invalidità civile a Roma: con la riforma basta il certificato del medico
 
-**Ultimo aggiornamento: 10 dicembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 Dal **1° marzo 2026** chi vive a **Roma** chiede l'invalidità civile e gli altri riconoscimenti legati alla disabilità con una procedura nuova: **basta il certificato medico introduttivo**. Non c'è più la domanda da presentare a parte.
 
@@ -103,7 +104,8 @@ Alla fine ricevi un **unico certificato finale**, al posto del vecchio verbale.
 
 Per avere i pagamenti vanno inviati all'INPS i **dati socio-economici**: puoi farlo da solo o tramite patronato.
 
-- **Dati per i pagamenti.** Per avere le prestazioni economiche vanno inviati all'INPS i **dati socio-economici**. Si può fare dal sito INPS con SPID o CIE, oppure tramite un **patronato**.
+**Attenzione: il certificato avvia solo la valutazione, non i soldi.** L'INPS lo ha ricordato il **18 dicembre 2026**: il certificato medico introduttivo è l'unico passo per avviare la valutazione di base, ma per avere le **prestazioni economiche** (pensione, assegno, indennità di accompagnamento) devi comunicare all'INPS anche i **dati socioeconomici**, con i servizi online dell'INPS oppure tramite un **patronato**.
+
 - **Progetto di vita.** Puoi chiedere il progetto di vita individuale direttamente dal servizio INPS dedicato. Lo costruiscono con te i servizi sociali del territorio.
 - **Carta della disabilità.** Se rientri nei requisiti puoi chiedere la [Disability Card](/disability-card).
 
