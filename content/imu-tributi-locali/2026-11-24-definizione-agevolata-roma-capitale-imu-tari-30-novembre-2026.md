@@ -3,7 +3,7 @@ title: "Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni ent
 seo_title: "Definizione agevolata Roma: mensa e nidi fino al 1° febbraio"
 slug: "definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026"
 date: 2026-11-24
-last_updated: 2026-12-15
+last_updated: 2026-12-19
 category: "imu-tributi-locali"
 tags: ["roma-capitale", "tari", "imu", "definizione-agevolata", "tributi-locali", "scadenze", "roma"]
 meta_description: "Definizione agevolata Roma Capitale: IMU, TASI e TARI chiuse il 30/11/2026; mensa, trasporto scolastico, nidi e OSP dal 1° dicembre al 1° febbraio 2027."
@@ -23,7 +23,7 @@ image_alt: "Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni
 
 # Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026
 
-**Ultimo aggiornamento: 15 dicembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 **Scadenza passata per IMU, TASI e TARI.** Il termine per chiedere la definizione agevolata di questi tributi era **lunedì 30 novembre 2026** ed è chiuso. È invece **aperta dal 1° dicembre 2026 al 1° febbraio 2027** la domanda per **mensa scolastica, trasporto scolastico, sezione Ponte, asili nido, suolo pubblico (OSP) e contributo di soggiorno** (notizia di Roma Capitale del 3 novembre 2026). Per le multe le date sono ancora **in corso di definizione**.
 
@@ -49,6 +49,10 @@ Con la notizia del **3 novembre 2026** il Comune ha anche **prorogato al 30 nove
 | **Fonte** | Deliberazione A.C. n. 98/2026, Deliberazione G.C. n. 239/2026, notizia Roma Capitale del 3/11/2026 |
 
 > [Prenota il controllo dei tuoi debiti con Roma Capitale](/prenota): portaci le richieste di mensa, nido o suolo pubblico prima del 1° febbraio 2027.
+
+Nel video ufficiale di Roma Capitale vedi come funziona la definizione agevolata delle entrate. Le date che contano sono quelle scritte in questa guida.
+
+> [Video Roma Capitale: Definizione Agevolata delle entrate](https://www.youtube.com/watch?v=EGNQuAWR5E8): Roma Capitale · 5:41
 
 ## Quali debiti si potevano chiudere entro il 30 novembre 2026?
 

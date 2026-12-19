@@ -15,6 +15,7 @@ import ServiceLanding from "~/components/ui/ServiceLanding.astro";
 import JsonLdService from "~/components/seo/JsonLdService.astro";
 import { CONTACT } from "~/consts";
 import PortaleNaspi from "~/components/blog/PortaleNaspi.astro";
+import VideoUfficiale from "~/components/ui/VideoUfficiale.astro";
 
 const CAL_CAF = "https://link.arcanis.it/widget/booking/zHBu5s4PxMYtIC18QbIz";
 const CAL_PATRONATO = "https://link.arcanis.it/widget/booking/jQuQoR920Pc9umdvJnlI";
@@ -91,6 +92,10 @@ const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPa
   <JsonLdService slot="head" slug="siisl" name="Compilazione SIISL per NASpI e DIS-COLL" description="Assistenza in ufficio o a distanza per curriculum e Patto di attivazione digitale sulla piattaforma SIISL, per chi percepisce NASpI o DIS-COLL." serviceType="Assistenza SIISL" offers={[{ name: "Compilazione SIISL", price: 25 }, { name: "Compilazione SIISL con tessera", price: 20 }]} area="italia" />
   <script slot="head" type="application/ld+json" set:html={faqLd} />
   <ServiceLanding {...props}>
+    <section class="c46">
+      <p class="c4" style="max-width:760px;margin:0">Nel video ufficiale dell'INPS, pubblicato il 9 dicembre 2026, vedi a cosa serve la piattaforma SIISL e come si collegano lavoro, formazione e welfare.</p>
+      <VideoUfficiale id="oIRNpxTK39Y" titolo="SIISL, la piattaforma evolve: una galassia digitale che connette lavoro, formazione e welfare" ente="INPS" url="https://www.youtube.com/@INPSCanaleufficiale" durata="2:36" />
+    </section>
     <section class="c46" id="prenota-siisl" style="scroll-margin-top:90px">
       <h2 class="c43">Prenota l'appuntamento giusto</h2>
       <p class="c63">Il calendario cambia a seconda che tu abbia o no SPID o CIE.</p>

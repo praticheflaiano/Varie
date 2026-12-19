@@ -9,6 +9,11 @@ const TOOL = /^(\/calcolo-[a-z0-9-]+|\/assegno-vedovanza|\/calcolatore[a-z0-9-]*
 // 18/12/2026: anche con i parametri utm, per i link diretti a un calendario (es. ISEE 2027 negli articoli ISEE).
 const BOOK = /^(\/prenota|https:\/\/link\.arcanis\.it\/widget\/(booking|group)\/[A-Za-z0-9]+)(\?[^#\s]*)?(#.*)?$/i;
 
+// 19/12/2026: video ufficiali di enti pubblici nel riquadro di YouTube. Citazione con UN solo link a YouTube:
+//   > [Video INPS: <titolo>](https://www.youtube.com/watch?v=<ID>): <Ente>   (facoltativo: "<Ente> · 2:36")
+// Stesso HTML del componente ui/VideoUfficiale.astro (sito/src/lib/video-ufficiale.mjs).
+import { videoUfficialeHtml, canaleDa, idYoutube } from "./video-ufficiale.mjs";
+
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const text = (n) => (n.type === "text" || n.type === "inlineCode" ? n.value : (n.children || []).map(text).join(""));
 
@@ -35,6 +40,17 @@ export default function remarkCta() {
       node.children = node.children.map((c) => {
         if (c.type === "blockquote") {
           const ls = links(c);
+          if (ls.length === 1 && idYoutube(ls[0].url)) {
+            const l = ls[0];
+            const title = text(l).trim().replace(/^Video\s[^:]{1,40}:\s*/i, "");
+            const full = text(c).replace(/\s+/g, " ").trim();
+            const i = full.indexOf(text(l).trim());
+            const resto = (i >= 0 ? full.slice(i + text(l).trim().length) : "").replace(/^[\s,.;:–-]+/, "").trim();
+            const [enteTxt, durata] = resto.split(/\s·\s/);
+            const canale = canaleDa(enteTxt || "");
+            if (!canale || !title) throw new Error(`Video ufficiale: serve "> [Video <Ente>: titolo](youtube): <Ente>" con un ente noto (${l.url})`);
+            return { type: "html", value: videoUfficialeHtml({ id: idYoutube(l.url), titolo: title, ente: canale.nome, url: canale.url, durata }) };
+          }
           if (ls.length === 1 && (TOOL.test(ls[0].url) || BOOK.test(ls[0].url))) {
             const isBook = BOOK.test(ls[0].url);
             const l = ls[0];

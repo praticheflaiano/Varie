@@ -3,7 +3,7 @@ title: "Indebiti INPS dal 2027 con SEND: le lettere di restituzione arrivano in 
 seo_title: "Indebiti INPS con SEND dal 2027: cosa cambia"
 slug: "indebiti-inps-send-notifica-digitale-2027-messaggio-3801"
 date: 2026-11-20
-last_updated: 2026-11-26
+last_updated: 2026-12-19
 category: "pensioni"
 tags: ["pensionati", "inps", "indebito", "send", "assegno-sociale", "invalidita-civile", "roma", "novita"]
 meta_description: "Dal 2027 l'INPS manda con SEND le lettere di indebito su pensioni e assegno sociale: app IO, PEC o raccomandata con ritiro. Chi è escluso e cosa fare a Roma."
@@ -22,7 +22,7 @@ image_alt: "Indebiti INPS dal 2027 con SEND: cosa cambia per i pensionati"
 
 # Indebiti INPS dal 2027 con SEND: le lettere di restituzione arrivano in digitale
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 Quando l'INPS ha pagato una somma che non spettava (un **indebito**), manda una lettera per chiederne la restituzione. Con il **messaggio n. 3801 del 19 novembre 2026** l'INPS ha annunciato che **da gennaio 2027**, dopo una campagna informativa, queste lettere arriveranno **progressivamente tramite SEND**, il Servizio Notifiche Digitali della Pubblica Amministrazione. Riguarda gli indebiti su **pensioni e altre prestazioni previdenziali** e su **assegno o pensione sociale**. Per le **prestazioni di invalidità civile** il passaggio è previsto in una seconda fase, sempre nel 2027.
 
@@ -46,6 +46,10 @@ Chi ha SPID, CIE, app IO o PEC leggerà la lettera online. Chi non ha attivato S
 È una somma che l'INPS ha pagato ma che, dopo un controllo, ritiene **non dovuta**. Alcuni esempi generali: quando i redditi effettivi risultano diversi da quelli usati per calcolare la prestazione, dopo una ricostituzione della pensione, oppure quando la pensione è stata pagata dopo la morte del titolare.
 
 In questi casi l'INPS manda una comunicazione con l'importo da restituire e le modalità: pagamento in un'unica soluzione, trattenuta sulla pensione o rate. Dal 2027, progressivamente, queste comunicazioni passano su SEND, con le eccezioni temporanee spiegate più sotto.
+
+Nel video ufficiale dell'INPS vedi che cos'è un indebito, come nasce, come si recupera e come si apre il servizio per consultarlo. Il video non parla di SEND: per come arriva la lettera vale quello che leggi in questa guida.
+
+> [Video INPS: Video tutorial servizio Visualizzazione indebiti](https://www.youtube.com/watch?v=GU_GDfKiBW4): INPS · 3:17
 
 ## Quali lettere arriveranno con SEND?
 

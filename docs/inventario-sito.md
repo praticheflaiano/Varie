@@ -153,13 +153,13 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/spese-detraibili-entro-31-dicembre-2026-730-2027 — Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027 (agg. 2026-11-24)
 
 ### imu-tributi-locali
-- /blog/definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026 — Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026 (agg. 2026-12-15)
+- /blog/definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026 — Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026 (agg. 2026-12-19)
 - /blog/imu-acconto-16-giugno-2026 — IMU Acconto 16 giugno 2026: chi paga, calcolo e F24 (agg. 2026-11-08)
 - /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-12-07)
 - /blog/rottamazione-quater-rate-2027-scadenze — Rottamazione quater 2027: le ultime 4 rate, scadenze con i 5 giorni di tolleranza e cosa succede se ne salti una (agg. 2026-12-10)
 - /blog/rottamazione-quinquies-2026 — Rottamazione quinquies 2026: come funziona, rate, scadenze e decadenza (agg. 2026-11-26)
-- /blog/rottamazione-quinquies-rate-2027-scadenze — Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa succede se ne salti una (agg. 2026-11-27)
-- /blog/rottamazione-quinquies-terza-rata-30-novembre-2026 — Rottamazione quinquies: terza rata entro il 30 novembre 2026, cosa succede se non paghi (agg. 2026-12-15)
+- /blog/rottamazione-quinquies-rate-2027-scadenze — Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa succede se ne salti una (agg. 2026-12-19)
+- /blog/rottamazione-quinquies-terza-rata-30-novembre-2026 — Rottamazione quinquies: terza rata entro il 30 novembre 2026, cosa succede se non paghi (agg. 2026-12-19)
 - /blog/tari-roma-esenzione-bonus-sociale-riduzioni — TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno (agg. 2026-12-19)
 
 ### invalidita-civile
@@ -169,7 +169,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/ciechi-sordi-civili-2026-importi-requisiti — Ciechi civili e sordi civili 2026: chi è, cosa spetta, importi e come si chiede a Roma (agg. 2026-11-29)
 - /blog/collocamento-mirato-legge-68-come-iscriversi-roma — Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Roma e quali quote devono rispettare le aziende (agg. 2026-12-17)
 - /blog/congedo-malattie-oncologiche-24-mesi-contributi-volontari — Congedo fino a 24 mesi per tumore o invalidità al 74%: come coprire i contributi (circolare INPS 121/2026) (agg. 2026-12-14)
-- /blog/contrassegno-disabili-cude-novita-10-anni-riforma — Contrassegno disabili CUDE: 10 anni, gratis e ZTL. Cosa cambia davvero (e cosa non è ancora legge) (agg. 2026-11-26)
+- /blog/contrassegno-disabili-cude-novita-10-anni-riforma — Contrassegno disabili CUDE: 10 anni, gratis e ZTL. Cosa cambia davvero (e cosa non è ancora legge) (agg. 2026-12-19)
 - /blog/ernia-del-disco-schiena-percentuale-invalidita — Percentuale di invalidità per ernia del disco e mal di schiena: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/esenzione-bollo-auto-disabili-lazio-requisiti-domanda — Esenzione bollo auto per disabili nel Lazio: chi ne ha diritto e come fare domanda (agg. 2026-12-07)
 - /blog/esenzione-ticket-invalidita-104-lazio-codici — Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentuali e come chiederla a Roma (agg. 2026-12-07)
@@ -200,7 +200,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/dichiarazione-iva-2026-scadenza-30-aprile — Dichiarazione IVA 2026: guida alla scadenza del 30 aprile (agg. 2026-04-16)
 
 ### lavoro-domestico
-- /blog/assumere-colf-badante-roma-2026-come-fare — Assumere una colf o una badante nel 2026: passi, documenti, contratto e INPS (agg. 2026-12-18)
+- /blog/assumere-colf-badante-roma-2026-come-fare — Assumere una colf o una badante nel 2026: passi, documenti, contratto e INPS (agg. 2026-12-19)
 - /blog/badante-convivente-2026-orari-riposi-ferie-vitto-alloggio — Badante convivente 2026: orari, riposi, festività, vitto e alloggio secondo il contratto (agg. 2026-11-26)
 - /blog/badante-morte-assistito-ape-sociale-precoci-messaggio-inps-3694 — Badante o colf rimasta senza lavoro per la morte dell'assistito: ora vale come licenziamento per l'APE sociale (agg. 2026-12-15)
 - /blog/busta-paga-colf-badante-prospetto-paga-come-si-fa — Busta paga di colf e badanti: cosa deve contenere il prospetto paga e ogni quanto si fa (agg. 2026-12-18)
@@ -235,7 +235,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/falsa-app-inps-mobile-sms-truffa-come-difendersi — Falsa app INPS Mobile via SMS: la truffa segnalata dall'INPS e come difendersi (agg. 2026-11-27)
 - /blog/importo-aggiuntivo-154-euro-pensione-dicembre-2026 — Bonus 154,94 euro sulla pensione di dicembre 2026: a chi spetta e limiti di reddito (agg. 2026-12-15)
 - /blog/importo-aggiuntivo-tredicesima-non-arrivati-cosa-fare — Importo aggiuntivo di 154,94 € o tredicesima non arrivati o più bassi: perché succede e cosa fare (agg. 2026-11-28)
-- /blog/indebiti-inps-send-notifica-digitale-2027-messaggio-3801 — Indebiti INPS dal 2027 con SEND: le lettere di restituzione arrivano in digitale (messaggio 3801) (agg. 2026-11-26)
+- /blog/indebiti-inps-send-notifica-digitale-2027-messaggio-3801 — Indebiti INPS dal 2027 con SEND: le lettere di restituzione arrivano in digitale (messaggio 3801) (agg. 2026-12-19)
 - /blog/pensione-gennaio-2027-data-pagamento-cedolino — Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel cedolino (agg. 2026-12-15)
 - /blog/pensione-minima-2027-quanto-aumenta — Pensione minima 2027: importo, quanto aumenta con il 3,2% e l'aumento extra dell'1,3% (agg. 2026-12-10)
 - /blog/pensione-reversibilita-quanto-spetta-domanda — Pensione di reversibilità: quanto spetta, a chi e come fare domanda (agg. 2026-12-07)
@@ -244,7 +244,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce — Rivalutazione pensioni 2027: aumento del 3,2% da gennaio e nuove fasce in manovra (agg. 2026-11-26)
 
 ### red-invciv-accas
-- /blog/red-2026-scadenza-28-febbraio-2027-messaggio-inps-3568 — Modello RED 2026: scadenza 1° marzo 2027, chi deve farlo e quando si fa il RED 2027 (agg. 2026-11-26)
+- /blog/red-2026-scadenza-28-febbraio-2027-messaggio-inps-3568 — Modello RED 2026: scadenza 1° marzo 2027, chi deve farlo e quando si fa il RED 2027 (agg. 2026-12-19)
 - /blog/red-icric-iclav-accas-ps-2026-guida — Modello RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli e cosa rischi se li salti (agg. 2026-11-26)
 
 ### successioni-volture

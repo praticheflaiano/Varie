@@ -3,7 +3,7 @@ title: "Modello RED 2026: scadenza 1° marzo 2027, chi deve farlo e quando si fa
 seo_title: "Modello RED 2026 scadenza 1° marzo 2027: chi deve farlo"
 slug: "red-2026-scadenza-28-febbraio-2027-messaggio-inps-3568"
 date: 2026-11-10
-last_updated: 2026-11-26
+last_updated: 2026-12-19
 category: "red-invciv-accas"
 tags: ["inps", "pensionati", "red", "assegno sociale", "caf", "novita"]
 meta_description: "Modello RED 2026 (redditi 2025) e ACC.AS/PS: scadenza 1° marzo 2027. Il RED 2027 si fa da settembre 2027. Chi deve farlo e documenti. CAF a Roma."
@@ -30,7 +30,7 @@ image_alt: "Modello RED 2026: scadenza 1 marzo 2027"
 
 # Modello RED 2026: scadenza 1° marzo 2027, chi deve farlo e quando si fa il RED 2027
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 Il **modello RED 2026** dichiara i **redditi del 2025** e va presentato entro **lunedì 1° marzo 2027** (messaggio INPS n. 3697 del 12 novembre 2026). Lo stesso termine vale per la dichiarazione **ACC.AS/PS** di chi prende l'assegno sociale. Il **RED 2027**, sui redditi del 2026, si farà invece **da settembre 2027**.
 
@@ -49,6 +49,10 @@ Le prime due campagne sono partite il **1° settembre 2026**; la data di avvio d
 Le campagne dell'anno dopo (RED 2027 sui redditi 2026, ACC.AS/PS 2027 e solleciti 2026) vanno dal **1° settembre 2027 al 2 marzo 2028**.
 
 > [Prenota il modello RED](/prenota): lo prepariamo e lo inviamo noi all'INPS entro il 1° marzo 2027.
+
+Questo è lo spot dell'INPS della campagna RED precedente: ti fa vedere come aprire la guida in MyINPS. La guida personale, con i tuoi dati, la trovi solo dentro MyINPS. Le scadenze di quest'anno sono quelle scritte in questa guida.
+
+> [Video INPS: Spot videoguida sollecito RED](https://www.youtube.com/watch?v=9S5Stuxx-v0): INPS
 
 ## Qual è la scadenza del modello RED 2026?
 

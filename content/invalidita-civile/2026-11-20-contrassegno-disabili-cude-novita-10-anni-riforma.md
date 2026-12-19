@@ -3,7 +3,7 @@ title: "Contrassegno disabili CUDE: 10 anni, gratis e ZTL. Cosa cambia davvero (
 seo_title: "Nuovo CUDE europeo: cosa cambia per il contrassegno disabili"
 slug: "contrassegno-disabili-cude-novita-10-anni-riforma"
 date: 2026-11-20
-last_updated: 2026-11-26
+last_updated: 2026-12-19
 category: "invalidita-civile"
 tags: ["cude", "contrassegno-disabili", "disabilita", "ztl", "codice-della-strada", "legge-104"]
 meta_description: "Nuovo CUDE europeo: 10 anni, gratis online, valido in tutta la UE. Al 26/11/2026 è ancora uno schema di decreto. Cosa vale oggi a Roma e cosa fare."
@@ -26,7 +26,7 @@ image_alt: "Contrassegno disabili CUDE: cosa cambia con la riforma"
 
 # Contrassegno disabili CUDE: 10 anni, gratis e ZTL. Cosa cambia davvero (e cosa non è ancora legge)
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 Sui social gira una tabella "**Novità CUDE 2027**": contrassegno da 10 anni, gratis e digitale, valido in tutta l'Unione europea, ZTL aperte in tutti i Comuni. Molte di queste cose **sono vere**, ma vengono da **due schemi di decreto** che il Parlamento sta ancora esaminando. **Oggi non è cambiato niente**: al 26 novembre 2026 nessuno dei due decreti è stato approvato in via definitiva. Il tuo CUDE vale come prima e, se scade, va rinnovato con le regole di adesso.
 
@@ -43,6 +43,10 @@ Sui social gira una tabella "**Novità CUDE 2027**": contrassegno da 10 anni, gr
 | "**2027**" | **Data non ufficiale**: nessuna delle due norme ha ancora una data di entrata in vigore | - |
 
 > [Prenota per il contrassegno CUDE](/prenota): prima richiesta o rinnovo, ti aiutiamo con la domanda al Comune di Roma.
+
+Nel video ufficiale di Roma Capitale vedi la nuova procedura per il contrassegno disabili. Per i passaggi a Roma vale quello che trovi in questa guida.
+
+> [Video Roma Capitale: ROMA TI SPIEGA: Contrassegno disabili: La nuova procedura](https://www.youtube.com/watch?v=qHFLNhBZ3lQ): Roma Capitale · 2:58
 
 ## Il CUDE è valido in tutta Italia?
 
