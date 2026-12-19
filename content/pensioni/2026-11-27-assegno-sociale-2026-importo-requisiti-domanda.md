@@ -3,7 +3,7 @@ title: "Assegno sociale 2026: importo, requisiti, limiti di reddito anche per i 
 seo_title: "Assegno sociale 2026: importo, requisiti e limiti di reddito"
 slug: "assegno-sociale-2026-importo-requisiti-domanda"
 date: 2026-11-27
-last_updated: 2026-11-27
+last_updated: 2026-12-19
 category: "pensioni"
 tags: ["assegno sociale", "pensioni", "inps", "patronato", "reddito", "roma"]
 meta_description: "Assegno sociale 2026: 546,24 € al mese per 13 mesi, da 67 anni, con 10 anni in Italia e reddito sotto 7.101,12 €. Limiti per i coniugi e domanda a Roma."
@@ -17,6 +17,7 @@ sources:
   - "INPS, notizia del 6 febbraio 2026 'Riduzione IRPEF e incremento delle maggiorazioni sociali' (pensionati con almeno 70 anni, pagamento da marzo 2026 con arretrati) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.riduzione-irpef-e-incremento-delle-maggiorazioni-sociali.html"
   - "INPS, Messaggio n. 1974 del 12 giugno 2026 (campagna proattiva sull'assegno sociale) e notizia 'Assegno sociale: avvio campagna proattiva' - https://inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.06.assegno-sociale-avvio-campagna-proattiva.html"
   - "INPS, Messaggio n. 1997 del 15 giugno 2026 (nuova procedura guidata per la domanda) e notizia 'Assegno sociale ordinario: aggiornato il servizio' - https://inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.06.assegno-sociale-ordinario-aggiornato-il-servizio.html"
+  - "INPS, Messaggio n. 4258 del 18 dicembre 2026 (domanda di assegno sociale ordinario: dal 4 gennaio 2027 la procedura confronta già in compilazione i redditi dichiarati con quelli negli archivi INPS: righe contributive dell'anno nell'archivio UNEX e tabella dei redditi pagati dall'INPS dall'Archivio unico dei redditi) e notizia del 18 dicembre 2026 'Assegno sociale: nuova funzionalità nel servizio' - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4258-del-18-12-2026_16444.html"
   - "Decreto MEF 13 novembre 2026, Perequazione delle pensioni con decorrenza dal 1° gennaio 2027 (GU Serie Generale n. 274 del 24 novembre 2026) - https://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06133/sg"
 status: published
 type: guida
@@ -26,7 +27,7 @@ image_alt: "Assegno sociale 2026: importo, requisiti e limiti di reddito"
 
 # Assegno sociale 2026: importo, requisiti, limiti di reddito anche per i coniugi e come fare domanda
 
-**Ultimo aggiornamento: 27 novembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 Hai compiuto **67 anni**, hai pochi o nessun contributo e un reddito basso? L'**assegno sociale** è l'aiuto dell'INPS per chi è in queste condizioni. Qui trovi l'importo 2026, i limiti di reddito (anche se sei sposato), come si calcola, come fare domanda e quando si perde.
 
@@ -102,7 +103,12 @@ Il calcolo vero lo fa l'INPS sui redditi dichiarati: noi lo rifacciamo con te pr
 
 **La domanda si presenta all'INPS online con SPID, CIE o CNS, tramite un patronato oppure chiamando il Contact Center (803 164 da fisso, 06 164164 da cellulare).**
 
-Da giugno 2026 la procedura online è **guidata** e chiede subito più documenti (messaggio INPS 1997/2026). Se in MyINPS hai dato il consenso ai "servizi proattivi", l'INPS può scriverti per dirti che potresti averne diritto (messaggio INPS 1974/2026).
+Da giugno 2026 la procedura online è **guidata** e chiede subito più documenti (messaggio INPS 1997/2026). **Dal 4 gennaio 2027**, mentre compili la domanda, l'INPS **confronta i redditi che dichiari con quelli che ha già nei suoi archivi** (messaggio INPS n. 4258 del 18 dicembre 2026):
+
+- controlla se per l'anno della domanda risultano **contributi di lavoro** a tuo nome;
+- ti mostra una **tabella dei redditi che ti paga già l'INPS** (pensioni e prestazioni a sostegno del reddito), prima il totale e poi il dettaglio.
+
+Per questo conviene avere sotto mano i redditi giusti prima di iniziare: noi li controlliamo con te prima di inviare la domanda. Se in MyINPS hai dato il consenso ai "servizi proattivi", l'INPS può scriverti per dirti che potresti averne diritto (messaggio INPS 1974/2026).
 
 Cosa preparare:
 
