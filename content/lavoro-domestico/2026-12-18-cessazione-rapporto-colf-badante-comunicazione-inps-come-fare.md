@@ -16,7 +16,7 @@ sources:
   - "INPS, Messaggio n. 13156 del 14 agosto 2013 (contributi dei rapporti cessati entro 10 giorni, art. 8 del D.P.R. 1403/1971; contributi su mancato preavviso e ferie non godute) - https://servizi2.inps.it/MessaggiZIP/Messaggio numero 13156 del 14-08-2013.pdf"
   - "INPS, scheda Pagamento dei contributi al lavoratore domestico (ultimo aggiornamento 20 marzo 2026) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50061.pagamento-dei-contributi-al-lavoratore-domestico.html"
   - "CCNL sulla disciplina del rapporto di lavoro domestico del 28 ottobre 2025, artt. 34 e 40 - https://associazionedomina.it/ccnl-lavoro-domestico/"
-status: draft
+status: published
 type: guida
 image: "/og/cessazione-rapporto-colf-badante-comunicazione-inps-come-fare.jpg"
 image_alt: "Cessazione del rapporto con colf o badante: comunicazione all'INPS"
@@ -51,10 +51,9 @@ Vale per ogni modo in cui il rapporto finisce:
 
 - **licenziamento** da parte della famiglia;
 - **dimissioni** della lavoratrice;
-- **fine del contratto a termine**;
-- chiusura **durante il periodo di prova**.
+- **fine del contratto a termine**.
 
-Lo stesso termine di 5 giorni vale per le altre novità del rapporto: la **proroga** di un contratto a termine e la **trasformazione** (per esempio da tempo determinato a indeterminato, o il cambio della casa dove si lavora).
+Vanno comunicate all'INPS anche le altre novità del rapporto: la **proroga** di un contratto a termine e la **trasformazione** (per esempio da tempo determinato a indeterminato, o il cambio della casa dove si lavora).
 
 Attenzione a non confondere le date. I **giorni di preavviso** contano prima: la data da comunicare è quella in cui il rapporto finisce davvero. Per i giorni di preavviso leggi la guida su [licenziamento e dimissioni di colf e badanti](/blog/licenziamento-dimissioni-colf-badante-preavviso-tfr).
 
@@ -62,9 +61,9 @@ Attenzione a non confondere le date. I **giorni di preavviso** contano prima: la
 
 Si comunica **solo per via telematica**: dal 1° aprile 2011 i moduli di carta non valgono più. Hai quattro strade.
 
-1. **Online**, sul sito dell'INPS, nel servizio dedicato al lavoro domestico. Entri con SPID, carta d'identità elettronica o CNS.
+1. **Online**, sul sito dell'INPS, nel Cassetto per il lavoro domestico, con le tue credenziali di accesso.
 2. **App INPS Mobile**, con le stesse credenziali.
-3. **Contact center INPS**: 803 164 da telefono fisso (gratis) oppure 06 164 164 da cellulare.
+3. **Contact center INPS**: 803 164 da telefono fisso (numero gratuito da rete fissa) oppure 06 164 164 da cellulare.
 4. **Un intermediario** dell'INPS, come il nostro ufficio: la invia lui per te.
 
 ## Quali dati servono?
@@ -72,7 +71,7 @@ Si comunica **solo per via telematica**: dal 1° aprile 2011 i moduli di carta n
 Servono pochi dati, ma devono essere giusti. Tienili davanti prima di iniziare:
 
 - il **codice fiscale** del datore di lavoro e quello della lavoratrice;
-- il **codice del rapporto di lavoro**: lo trovi sulla ricevuta dell'assunzione e sugli avvisi di pagamento dei contributi;
+- il **codice del rapporto di lavoro**;
 - la **data di fine** del rapporto;
 - il **motivo**: licenziamento, dimissioni, fine del termine.
 
@@ -92,7 +91,7 @@ Restano due cose: quello che spetta alla lavoratrice e i contributi all'INPS.
 - i ratei di **tredicesima**;
 - le **ferie** maturate e non fatte;
 - l'eventuale **indennità di preavviso**;
-- il **TFR**, che spetta sempre, anche per poche ore a settimana.
+- il **TFR**, che spetta sempre.
 
 > [calcolo del TFR di colf e badanti](/calcolo-tfr-colf-badanti): TFR anno per anno, con le rivalutazioni ISTAT e gli anticipi già pagati.
 
@@ -102,7 +101,7 @@ Insieme le consegni l'**attestazione delle somme pagate nell'anno**: il contratt
 
 ## Cosa succede se non comunichi la cessazione?
 
-Per l'INPS il rapporto **resta aperto**. Continuano ad arrivare gli avvisi dei contributi e, sulla carta, la lavoratrice risulta ancora alle tue dipendenze. Questo può crearle problemi anche con la domanda di disoccupazione.
+Per l'INPS il rapporto **resta aperto**. Continuano ad arrivare gli avvisi dei contributi e, sulla carta, la lavoratrice risulta ancora alle tue dipendenze.
 
 Se ti accorgi che i 5 giorni sono passati, **comunica subito lo stesso**: prima chiudi, meno cose restano da sistemare. Per i contributi pagati in ritardo l'INPS applica sanzioni.
 
@@ -137,7 +136,7 @@ Sì. Puoi chiamare il Contact center INPS all'803 164 da telefono fisso o allo 0
 
 ### La colf si è dimessa: deve fare le dimissioni online?
 
-No. Per il lavoro domestico la procedura online delle dimissioni non si applica. Basta una lettera firmata con la data; poi tu comunichi la cessazione all'INPS.
+No. Per il lavoro domestico la procedura online delle dimissioni non si applica. Se la lavoratrice si dimette, conserva la sua comunicazione e comunica tu la cessazione all'INPS entro 5 giorni.
 
 ### Devo avvisare anche il Centro per l'impiego o l'INAIL?
 

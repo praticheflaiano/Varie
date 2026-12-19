@@ -13,7 +13,7 @@ sources:
   - "Ministero del Lavoro, tabella dei minimi retributivi del lavoro domestico con decorrenza 1° gennaio 2026 - https://www.lavoro.gov.it/notizie/pagine/lavoro-domestico-accordo-sui-minimi-retributivi-2026"
   - "INPS, notizia del 3 febbraio 2026: Lavoratori domestici, i contributi dovuti per il 2026 (circolare n. 9 del 3 febbraio 2026) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.lavoratori-domestici-i-contributi-dovuti-per-il-2026.html"
   - "INPS, scheda Pagamento dei contributi al lavoratore domestico (ultimo aggiornamento 20 marzo 2026) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50061.pagamento-dei-contributi-al-lavoratore-domestico.html"
-status: draft
+status: published
 type: guida
 image: "/og/busta-paga-colf-badante-prospetto-paga-come-si-fa.jpg"
 image_alt: "Busta paga di colf e badanti: il prospetto paga"
@@ -59,7 +59,7 @@ La copia firmata da lei è la tua ricevuta: dimostra che quella paga è stata co
 
 **Deve indicare le voci della retribuzione e le trattenute.** Secondo l'articolo 34 del contratto, le voci della retribuzione sono:
 
-1. la **paga minima** del livello, più l'indennità di funzione per i livelli D e D super;
+1. la **paga minima** del livello (art. 35);
 2. gli **scatti di anzianità**, se maturati;
 3. l'eventuale **compenso sostitutivo di vitto e alloggio**;
 4. l'eventuale **superminimo**, cioè quello che dai in più rispetto al minimo.
@@ -84,7 +84,7 @@ Quanto valgono i contributi INPS per ogni ora nel 2026 lo trovi nella guida ai [
 
 ## Vitto e alloggio vanno in busta paga?
 
-**Per chi vive in casa, vitto e alloggio sono dati in natura e hanno un valore fissato dal contratto.** Nel 2026 è di 6,66 € al giorno. Quel valore non si paga in denaro quando la lavoratrice mangia e dorme da te, ma conta per tredicesima, ferie e TFR.
+**Per chi vive in casa, vitto e alloggio sono dati in natura e hanno un valore fissato dal contratto.** Il valore 2026 è nella tabella dei minimi 2026 del Ministero del Lavoro (art. 36). Quel valore non si paga in denaro quando la lavoratrice mangia e dorme da te, ma conta per tredicesima, ferie e TFR.
 
 Si paga invece in denaro, come **compenso sostitutivo**, quando vitto e alloggio spettano ma non vengono dati: per esempio durante le ferie. In quel caso è una voce del prospetto.
 
@@ -108,7 +108,7 @@ Le paghe minime e i contributi cambiano ogni anno. **I valori 2027 non sono anco
 
 Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne Nuove**, nel Municipio III di **Roma**, a due passi da Tufello, Conca d'Oro e Porta di Roma. Il servizio colf e badanti si fa in ufficio oppure **a distanza da tutta Italia**.
 
-- Ti diamo il **prospetto paga** ogni mese o ogni trimestre, pronto da firmare.
+- Ti diamo il **prospetto paga** a ogni pagamento della retribuzione (di solito ogni mese), pronto da firmare.
 - Teniamo il conto di **ferie, malattia, tredicesima e TFR**.
 - Ti prepariamo l'avviso dei **contributi** ogni tre mesi.
 - A fine anno ti diamo il **riepilogo** per te e l'attestazione per la lavoratrice.

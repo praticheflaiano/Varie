@@ -10,11 +10,11 @@ meta_description: "Muore chi aveva assunto la badante: gli eredi chiudono il rap
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "INPS, notizia del 12 giugno 2026: Deleghe gestione lavoro domestico, nuove regole post decesso (messaggio INPS n. 1972 dell'11 giugno 2026) - https://inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.06.deleghe-gestione-lavoro-domestico-nuove-regole-post-decesso.html"
-  - "CCNL sulla disciplina del rapporto di lavoro domestico del 28 ottobre 2025, art. 40, commi 7 e 8 (morte del datore di lavoro, familiari obbligati in solido), artt. 41 e 42 - https://associazionedomina.it/ccnl-lavoro-domestico/"
+  - "CCNL sulla disciplina del rapporto di lavoro domestico del 28 ottobre 2025, art. 40, commi 7 e 8 (morte del datore di lavoro, familiari obbligati in solido), art. 41 (TFR) - https://associazionedomina.it/ccnl-lavoro-domestico/"
   - "INPS, scheda Dimissioni, licenziamento e TFR dei lavoratori domestici (ultimo aggiornamento 3 novembre 2026) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50215.dimissioni-licenziamento-e-tfr-dei-lavoratori-domestici.html"
   - "INPS, scheda Cessazione lavoratore domestico - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.cessazione-lavoratore-domestico-50177.cessazione-lavoratore-domestico.html"
   - "INPS, Messaggio n. 13156 del 14 agosto 2013 (contributi dei rapporti cessati entro 10 giorni, art. 8 del D.P.R. 1403/1971) - https://servizi2.inps.it/MessaggiZIP/Messaggio numero 13156 del 14-08-2013.pdf"
-status: draft
+status: published
 type: guida
 image: "/og/morte-datore-lavoro-colf-badante-cosa-devono-fare-eredi.jpg"
 image_alt: "Morte del datore di lavoro di colf e badanti: cosa fanno gli eredi"
@@ -54,7 +54,7 @@ Non sai a nome di chi è il rapporto? Guarda la ricevuta dell'assunzione o un av
 
 No. Il contratto nazionale dice che, se muore il datore di lavoro, il rapporto **può essere chiuso rispettando i termini di preavviso** (art. 40, comma 7). I giorni di preavviso dipendono dall'orario e dall'anzianità: li trovi nella guida su [licenziamento e dimissioni](/blog/licenziamento-dimissioni-colf-badante-preavviso-tfr).
 
-Se la famiglia vuole che la lavoratrice resti, per esempio per assistere il coniuge rimasto, il rapporto va messo in regola a nome del nuovo datore di lavoro. Scrivici prima di decidere: vediamo insieme la strada giusta per il tuo caso.
+Se la famiglia vuole che la lavoratrice resti, per esempio per assistere il coniuge rimasto, il rapporto va intestato a una persona diversa dal defunto. Scrivici prima di decidere: vediamo insieme la strada giusta per il tuo caso.
 
 ## Chi può comunicare la cessazione all'INPS?
 
@@ -62,8 +62,10 @@ Dopo il decesso **non si possono più inserire nuove deleghe** per gestire quel 
 
 1. **L'intermediario che aveva già la delega.** Se al momento del decesso la delega era attiva (o in corso di attivazione), può comunicare lui la cessazione, entro 60 giorni dal decesso.
 2. **L'erede, da solo.** Entro gli stessi 60 giorni può:
-   - chiamare il **Contact center** INPS con il **PIN telefonico** che si genera in MyINPS (si entra con SPID, CIE o CNS);
+   - chiamare il **Contact center** INPS con il **PIN telefonico** che si genera in MyINPS (si entra con SPID almeno di livello 2, CIE di livello 3 o CNS);
    - oppure mandare una **PEC** alla sede INPS competente.
+
+   Se gli eredi sono più di uno, basta che lo faccia uno di loro.
 3. **Un intermediario scelto dall'erede**, anche senza delega precedente. Manda alla PEC della sede INPS competente il **modulo AP17** oppure una dichiarazione firmata dall'erede, con la copia del suo documento.
 
 Per la telefonata servono il **codice fiscale del datore di lavoro** e il **codice del rapporto di lavoro**.

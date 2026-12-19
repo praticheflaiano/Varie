@@ -13,7 +13,7 @@ sources:
   - "INPS, Indennità di malattia e visite mediche di controllo: l'indennità non spetta ai collaboratori familiari, colf e badanti (ultimo aggiornamento 21 settembre 2026) - https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit--di-malattia-e-visite-mediche-di-controllo.html"
   - "INPS, scheda Cessazione lavoratore domestico (le comunicazioni all'INPS valgono anche per l'INAIL) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.cessazione-lavoratore-domestico-50177.cessazione-lavoratore-domestico.html"
   - "D.P.R. 30 giugno 1965, n. 1124 (assicurazione contro gli infortuni sul lavoro e le malattie professionali) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1965-06-30;1124"
-status: draft
+status: published
 type: guida
 image: "/og/malattia-infortunio-colf-badante-chi-paga-quanti-giorni.jpg"
 image_alt: "Malattia e infortunio di colf e badanti: chi paga"
@@ -75,11 +75,11 @@ Per una **malattia oncologica** documentata dall'ASL i periodi di conservazione 
 
 ## E per chi vive in casa, vitto e alloggio?
 
-**Il valore di vitto e alloggio si aggiunge solo se non li riceve.** Se la badante malata resta in casa tua, continua ad avere vitto e alloggio e non c'è altro da pagare. Se non è ricoverata in ospedale e non è a casa tua, per i giorni pagati le spetta anche la quota sostitutiva.
+**Il valore di vitto e alloggio si aggiunge solo se non li riceve.** Se la badante malata resta in casa tua, continua ad avere vitto e alloggio e non c'è altro da pagare. Se non è ricoverata in ospedale e non è a casa tua, le spetta anche il compenso sostitutivo di vitto e alloggio.
 
 ## Si può licenziare durante la malattia?
 
-**Durante il periodo di conservazione del posto no.** E la malattia **sospende** sia il periodo di prova sia il preavviso: i giorni ricominciano a contare quando rientra.
+**Il contratto garantisce la conservazione del posto** per 10, 45 o 180 giorni di calendario, secondo l'anzianità: prima di qualsiasi comunicazione di licenziamento scrivici. La malattia **sospende** sia il periodo di prova sia il preavviso: i giorni ricominciano a contare quando rientra.
 
 Finito il periodo di conservazione, il rapporto si può chiudere con le regole normali: le trovi nella guida su [licenziamento e dimissioni di colf e badanti](/blog/licenziamento-dimissioni-colf-badante-preavviso-tfr).
 
@@ -89,7 +89,7 @@ Finito il periodo di conservazione, il rapporto si può chiudere con le regole n
 
 Il posto è conservato per gli stessi periodi della malattia: 10, 45 o 180 giorni di calendario secondo l'anzianità. Anche l'infortunio sospende prova e preavviso.
 
-La lavoratrice assunta in regola è assicurata all'INAIL: la comunicazione di assunzione fatta all'INPS vale anche per l'INAIL.
+Per l'infortunio valgono le prestazioni dell'INAIL previste dal DPR 1124/1965 (art. 29 del contratto).
 
 ## Come si fa la denuncia di infortunio all'INAIL?
 
@@ -144,7 +144,7 @@ I primi 3 giorni la famiglia, con la retribuzione piena. Dopo, le prestazioni le
 
 ### Posso licenziare la badante mentre è in malattia?
 
-Non durante il periodo di conservazione del posto: 10, 45 o 180 giorni di calendario secondo l'anzianità. La malattia sospende anche il preavviso.
+Il contratto garantisce la conservazione del posto per 10, 45 o 180 giorni di calendario, secondo l'anzianità, e la malattia sospende il preavviso. Prima di qualsiasi comunicazione di licenziamento scrivici.
 
 ## Articoli correlati
 
