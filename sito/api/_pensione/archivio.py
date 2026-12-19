@@ -11,7 +11,7 @@ import re
 
 CODICE = re.compile(r"^[A-Za-z0-9_-]{16,40}$")
 NOME = re.compile(r"[a-z]+\.(pdf|json|bin)")
-GRUPPO = re.compile(r"(email|tel)/[a-f0-9]{16,64}|attesa/pratiche|pagamenti/aperti")
+GRUPPO = re.compile(r"(email|tel)/[a-f0-9]{16,64}|attesa/pratiche|pagamenti/aperti|crm/attesa")
 
 
 def configurato():

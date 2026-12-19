@@ -111,13 +111,47 @@ def link_pagamento(centesimi):
 
 # ---------- archivio delle pratiche ----------
 
-def _crm(codice, pratica, evento):
-    """Porta la pratica nel CRM (contatto, opportunità, note, compiti). Non blocca mai la pratica."""
+def _crm(codice, pratica, evento=None):
+    """Porta la pratica nel CRM (contatto, opportunità, note, compiti, email). Non blocca mai la pratica.
+    Le scritture non riuscite restano nella pratica e la pratica finisce nell'elenco `crm/attesa`."""
     try:
+        prima = crm.in_attesa(pratica)
         if crm.sincronizza(codice, pratica, evento):
             salva(codice, pratica)
+        dopo = crm.in_attesa(pratica)
+        if dopo and not prima:
+            archivio.segna("crm/attesa", codice)
+        elif prima and not dopo:
+            archivio.togli("crm/attesa", codice)
     except Exception as e:
         print("pratiche: CRM non aggiornato", type(e).__name__)
+
+
+_riprese = {}  # codice -> ultimo tentativo: se GHL è giù ogni tentativo costa fino a 10 secondi di attesa
+
+
+def riprova_crm(codice, pratica, sempre=False):
+    """Ripete le scritture nel CRM rimaste in attesa (se ce ne sono), al massimo ogni 10 minuti per pratica
+    quando la chiede il cliente o l'ufficio aprendo la pratica. Restituisce la pratica."""
+    if pratica and crm.in_attesa(pratica) and crm.configurato() and (sempre or time.time() - _riprese.get(codice, 0) > 600):
+        _riprese[codice] = time.time()
+        _crm(codice, pratica)
+    return pratica
+
+
+def riprova_crm_tutte(massimo=50):
+    """Per il cron giornaliero: tutte le pratiche con scritture nel CRM in attesa."""
+    for codice in archivio.elenco("crm/attesa")[:massimo]:
+        pratica = carica(codice)
+        if pratica and crm.in_attesa(pratica):
+            riprova_crm(codice, pratica, sempre=True)
+        else:
+            archivio.togli("crm/attesa", codice)
+
+
+def salute():
+    """Stato del collegamento con GHL, senza dati personali (per il controllo di ogni mattina)."""
+    return {"quando": adesso(), "attivo": attivo(), "ghl": crm.stato(), "crm_in_attesa": len(archivio.elenco("crm/attesa"))}
 
 
 def impronta_email(email):

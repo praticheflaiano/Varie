@@ -74,6 +74,11 @@ def nuova(**modifiche):
     return corpo["codice"]
 
 
+def chiama_get(nome):
+    with urllib.request.urlopen(f"http://127.0.0.1:{PORTE[nome]}/api/stima/{nome}") as r:
+        return r.status, json.loads(r.read())
+
+
 def stato(codice, azione="stato", nascita="1962-03-10"):
     return chiama("pratica", {"c": codice, "n": nascita, "azione": azione})
 
@@ -246,14 +251,45 @@ esiti["revisione"] = []
 os.environ["GHL_API_BASE"] = "http://127.0.0.1:9"
 c = nuova(email="senza-crm@example.com")
 assert stato(c)[1]["stato"] == "ricevuta"
-#    ... poi il CRM torna raggiungibile: il contatto nasce al pagamento e recupera la nota del questionario
+p = pratiche.carica(c)
+assert [a["tipo"] for a in p["crm"]["pendenti"]] == ["nota", "email"] and c in pratiche.archivio.elenco("crm/attesa"), p["crm"]
+#    ... poi il CRM torna raggiungibile: il contatto nasce al pagamento e arriva tutto quello rimasto in attesa,
+#    nell'ordine: nota del questionario, email con il link della pratica, nota del pagamento
 os.environ["GHL_API_BASE"] = f"http://127.0.0.1:{ghl.server_port}"
 chiamate.clear()
 stato(c, "simula-pagamento")
 assert [x[:2] for x in chiamate][:3] == [("POST", "/contacts/upsert"), ("GET", "/opportunities/pipelines"), ("POST", "/opportunities/")], chiamate
-note = [x[2]["body"] for x in chiamate if x[1].endswith("/notes")]
-assert len(note) == 2 and "questionario ricevuto" in note[0] and "pagamento registrato" in note[1], note
-assert not any(x[1] == "/conversations/messages" for x in chiamate), "nessuna email ripetuta nel recupero"
+scritture = [x for x in chiamate if x[1].endswith("/notes") or x[1] == "/conversations/messages"]
+assert [x[1] for x in scritture] == ["/contacts/cont_1/notes", "/conversations/messages", "/contacts/cont_1/notes"], scritture
+assert "questionario ricevuto" in scritture[0][2]["body"] and "il link della tua pratica" in scritture[1][2]["subject"] and "pagamento registrato" in scritture[2][2]["body"]
+assert "pendenti" not in pratiche.carica(c)["crm"] and c not in pratiche.archivio.elenco("crm/attesa")
+#    Token rifiutato (scaduto o ruotato) con il contatto già nel CRM: niente si perde, il cron lo ripete
+ghl_rifiuta = []
+_fai_vero = GhlFinto._fai
+
+
+def _fai_forse(self):
+    if ghl_rifiuta:
+        self.rfile.read(int(self.headers.get("content-length") or 0))
+        self.send_response(401); self.send_header("content-length", "0"); self.end_headers()
+        return
+    _fai_vero(self)
+
+
+GhlFinto.do_GET = GhlFinto.do_POST = GhlFinto.do_PUT = _fai_forse
+ghl_rifiuta.append(1)
+chiamate.clear()
+st, sal = chiama_get("pratica")
+assert st == 200 and sal["ghl"] == "rifiutato" and sal["crm_in_attesa"] == 0 and set(sal) == {"quando", "attivo", "ghl", "crm_in_attesa"}, sal
+assert stato(c, "avvia")[1]["stato"] == "consegnata"
+p = pratiche.carica(c)
+assert [a["tipo"] for a in p["crm"]["pendenti"]] == ["nota", "email"] and chiama_get("pratica")[1]["crm_in_attesa"] == 1, p["crm"]
+ghl_rifiuta.clear()
+chiamate.clear()
+pratiche.riprova_crm_tutte()
+assert [x[1] for x in chiamate if x[0] == "POST"] == ["/contacts/cont_1/notes", "/conversations/messages"], chiamate
+sal = chiama_get("pratica")[1]
+assert "pendenti" not in pratiche.carica(c)["crm"] and sal["ghl"] == "ok" and sal["crm_in_attesa"] == 0, sal
 #    Ricalcolo dall'ufficio di una stima consegnata: nuovo calcolo, CRM aggiornato, email al cliente
 assert stato(c, "avvia")[1]["stato"] == "consegnata"
 n = esiti["chiamate"]; chiamate.clear()

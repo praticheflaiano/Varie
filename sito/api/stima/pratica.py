@@ -11,8 +11,10 @@ Ufficio (intestazione x-stima-token = STIMA_PENSIONE_TOKEN, basta il codice; pag
   dettaglio, pdf, rilascia (rende scaricabile un prospetto trattenuto), carica-estratto
   (con "pdf": base64), riprova (rimette in coda un calcolo fallito), segna-pagata, calcola,
   ricalcola (rifà da capo una stima consegnata o da rivedere, es. dopo una correzione delle regole)
+GET (anche cron giornaliero di Vercel): ripete le scritture nel CRM rimaste in attesa e restituisce lo stato
+  del collegamento con GHL, senza dati personali: {"quando", "attivo", "ghl", "crm_in_attesa"}.
 """
-import base64, hmac, os, sys
+import base64, hmac, os, sys, time
 from http.server import BaseHTTPRequestHandler
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -22,6 +24,7 @@ import pratiche  # noqa: E402
 
 
 AZIONI_UFFICIO = ("dettaglio", "pdf", "rilascia", "carica-estratto", "riprova", "segna-pagata", "calcola", "ricalcola")
+ultima_ripresa = 0.0  # la ripresa delle scritture nel CRM parte al massimo ogni 10 minuti per istanza
 
 
 class handler(BaseHTTPRequestHandler):
@@ -30,6 +33,7 @@ class handler(BaseHTTPRequestHandler):
         p = pratiche.carica(codice)
         if not p or "stato" not in p:
             return pratiche.rispondi(self, 404, {"errore": "non-trovato"})
+        p = pratiche.riprova_crm(codice, p)
         if azione == "pdf":
             pdf = archivio.leggi(codice, "prospetto.pdf")
             return pratiche.rispondi(self, 200 if pdf else 404, {"pdf_base64": base64.b64encode(pdf).decode()} if pdf else {"errore": "non-trovato"})
@@ -61,6 +65,19 @@ class handler(BaseHTTPRequestHandler):
         self.send_header("content-length", "0")
         self.end_headers()
 
+    def do_GET(self):
+        global ultima_ripresa
+        if not archivio.configurato():
+            return pratiche.rispondi(self, 503, {"errore": "non-configurato"})
+        try:
+            if time.time() - ultima_ripresa > 600:
+                ultima_ripresa = time.time()
+                pratiche.riprova_crm_tutte()
+            pratiche.rispondi(self, 200, pratiche.salute())
+        except Exception as e:
+            print("pratica: salute non disponibile", type(e).__name__)
+            pratiche.rispondi(self, 500, {"errore": "archivio"})
+
     def do_POST(self):
         ufficio = pratiche.token_ok(self.headers)
         if not ufficio and self.headers.get("x-stima-token") and not pratiche.entro_limite(("ufficio", pratiche.ip(self.headers)), 10):
@@ -86,6 +103,7 @@ class handler(BaseHTTPRequestHandler):
                 if not pratiche.entro_limite(("errati", pratiche.ip(self.headers)), 20):
                     return pratiche.rispondi(self, 429, {"errore": "troppi-tentativi"})
                 return pratiche.rispondi(self, 404, {"errore": "non-trovato"})
+            p = pratiche.riprova_crm(codice, p)
             if azione == "simula-pagamento" and not pratiche.in_produzione():
                 p = pratiche.paga(codice, "simulato")
             elif azione == "reclama":

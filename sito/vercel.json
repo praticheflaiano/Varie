@@ -218,6 +218,10 @@
     {
       "path": "/api/report/avviso",
       "schedule": "17 4 * * *"
+    },
+    {
+      "path": "/api/stima/pratica",
+      "schedule": "37 4 * * *"
     }
   ]
 }
