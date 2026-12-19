@@ -32,6 +32,11 @@ const zone = [
     name: "Tufello, Conca d'Oro e Val Melaina",
     text: "Linee 38, 336 e 338 da Conca d'Oro, linee 339 e 349 da Tufello e Val Melaina. Uffici pubblici di riferimento.",
   },
+  {
+    href: "/zone/caf-patronato-labaro",
+    name: "Labaro",
+    text: "Municipio XV, senza sportello in zona: successioni, colf e badanti e altre pratiche anche a distanza. L'ISEE in ufficio a Vigne Nuove.",
+  },
 ];
 ---
 
@@ -68,7 +73,7 @@ const zone = [
       <div class="mt-10 rounded-[28px] bg-[var(--color-brand-50)] p-6">
         <h2 class="font-display text-xl font-bold text-[var(--color-brand-900)]">Vuoi venire in ufficio?</h2>
         <p class="mt-3 text-sm text-[var(--color-ink-soft)] leading-relaxed">
-          Tutte queste zone sono nel Municipio III, come il nostro ufficio: {CONTACT.address.street}, {CONTACT.address.postalCode} {CONTACT.address.locality}. Riceviamo su appuntamento, dal lunedì al venerdì (sabato chiuso). Indicazioni, orari e chiusure per le feste sono nella <a href="/contatti">pagina contatti</a>.
+          Tutte queste zone, tranne Labaro (Municipio XV), sono nel Municipio III, come il nostro ufficio: {CONTACT.address.street}, {CONTACT.address.postalCode} {CONTACT.address.locality}. Riceviamo su appuntamento, dal lunedì al venerdì (sabato chiuso). Indicazioni, orari e chiusure per le feste sono nella <a href="/contatti">pagina contatti</a>.
         </p>
         <div class="mt-5 flex flex-wrap gap-3">
           <Button variant="accent" href="/prenota" icon="heroicons:calendar-days" iconPosition="left">Prenota un appuntamento</Button>

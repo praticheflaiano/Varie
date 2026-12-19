@@ -1,0 +1,91 @@
+---
+// Pagina zona Labaro (ZonaPage). Antonio, 19/12/2026: "per cose come la successione, gestione delle badanti, penso che potrebbero
+// anche venire da noi". Labaro è nel Municipio XV (fonte: turismoroma.it, Roma Capitale), non nel III: a Labaro non abbiamo uno sportello.
+// Niente linee bus, tempi o distanze (non verificati): per arrivare c'è il pulsante "Calcola il percorso" di ZonaPage.
+// Prezzi solo come in /prezzi (successione "600 € tutto compreso"); colf e badanti senza prezzo, preventivo su WhatsApp.
+import ZonaPage from "~/components/zone/ZonaPage.astro";
+import { CONTACT } from "~/consts";
+
+const indirizzo = `${CONTACT.address.street}, Vigne Nuove`;
+
+const quartieri = [
+  {
+    id: "caf-labaro",
+    title: "CAF a Labaro",
+    html: `A Labaro non abbiamo uno sportello. Il nostro CAF e patronato è a Vigne Nuove, in ${indirizzo}, dentro il Centro Acquisti Flaiano (Municipio III); Labaro è nel Municipio XV. Per venire in ufficio usa il pulsante &laquo;Calcola il percorso&raquo; più in basso: parte dal tuo indirizzo e mostra le soluzioni aggiornate. Molte pratiche però si fanno anche a distanza, senza venire.`,
+  },
+  {
+    id: "successioni-colf-a-distanza",
+    title: "Successioni e colf e badanti, anche a distanza",
+    html: `<strong>Successione:</strong> la dichiarazione costa <strong>600 € tutto compreso</strong> (dichiarazione, volture e documenti per la banca; imposte e bolli a parte) e la puoi seguire anche a distanza. Scopri come funziona nella <a href="/successioni">pagina successioni</a>.<br /><br /><strong>Colf e badanti:</strong> contratto, comunicazioni INPS, prospetti paga, contributi trimestrali, TFR e cessazione, anche a distanza. Il costo non è fisso: scrivici su WhatsApp e ti mandiamo un preventivo. Tutto nella <a href="/colf-badanti">pagina colf e badanti</a>.`,
+  },
+  {
+    id: "altre-pratiche-a-distanza",
+    title: "Le altre pratiche che puoi fare a distanza",
+    html: `Anche a distanza: <a href="/naspi">NASpI</a>, <a href="/pensioni">pensioni</a>, <a href="/invalidita-104">invalidità civile e 104</a>, <a href="/730">dichiarazione dei redditi 730</a> e <a href="/dimissioni-online">dimissioni online</a>. L'ISEE e il RED, invece, si fanno solo in ufficio a Vigne Nuove, su appuntamento.`,
+  },
+];
+
+const transport = [
+  {
+    title: "Come arrivare da Labaro",
+    html: `Non indichiamo linee o tempi di viaggio da Labaro perché non li abbiamo verificati. Usa il pulsante &laquo;Calcola il percorso&raquo; qui sotto: parte dal tuo indirizzo e mostra le soluzioni aggiornate, a piedi, in auto o con i mezzi.`,
+  },
+  {
+    title: "Dove siamo",
+    html: `${indirizzo}, dentro il Centro Acquisti Flaiano. Riceviamo su appuntamento: <a href="/prenota">prenota online</a>, chiama lo <a href="tel:${CONTACT.phone.landlineRaw}">${CONTACT.phone.landline}</a> o scrivi su WhatsApp. Orari e chiusure per le feste sono nella <a href="/contatti">pagina contatti</a>.`,
+  },
+];
+
+const offices = [
+  {
+    title: "Municipio XV",
+    html: `Labaro fa parte del Municipio XV di Roma Capitale (fonte: <a href="https://www.turismoroma.it/it/luoghi/parco-del-labaro-colli-doro" rel="noopener">Turismo Roma, Parco del Labaro-Colli d'Oro</a>). Per orari e servizi del tuo Municipio controlla il sito di Roma Capitale.`,
+  },
+  {
+    title: "Il nostro ufficio: Municipio III",
+    html: `Il nostro ufficio è a Vigne Nuove, nel Municipio III. Per la domanda di invalidità civile vedi <a href="/invalidita-104">la pagina invalidità e 104</a>, per la NASpI <a href="/naspi">la pagina NASpI</a>.`,
+  },
+];
+
+const faqs = [
+  {
+    question: "C'è un CAF a Labaro?",
+    answer: `<strong>A Labaro non c'è il nostro sportello</strong>: il CAF e patronato è a Vigne Nuove, in ${indirizzo}, nel Municipio III (Labaro è nel Municipio XV). Molte pratiche si fanno anche a distanza; l'ISEE e il RED, invece, solo in ufficio. Per venire in ufficio, il pulsante &laquo;Calcola il percorso&raquo; ti mostra come arrivare dal tuo indirizzo.`,
+  },
+  {
+    question: "Posso fare la successione da Labaro senza venire in ufficio?",
+    answer: `<strong>Sì, la successione si può seguire anche a distanza.</strong> Costa 600 € tutto compreso: dichiarazione, volture e documenti per la banca. Imposte e bolli si pagano a parte. Scrivici su WhatsApp al ${CONTACT.phone.mobile}. Tutto nella <a href="/successioni">pagina successioni</a>.`,
+  },
+  {
+    question: "Fate i contratti per colf e badanti per chi abita a Labaro?",
+    answer: `<strong>Sì, anche a distanza.</strong> Seguiamo contratto, comunicazioni INPS, prospetti paga, contributi trimestrali, TFR e cessazione. Il costo si decide caso per caso: scrivici su WhatsApp e ti mandiamo un preventivo. Tutto nella <a href="/colf-badanti">pagina colf e badanti</a>.`,
+  },
+];
+---
+
+<ZonaPage
+  faqs={faqs}
+  quartieri={quartieri}
+  altroMunicipio={true}
+  title="CAF Labaro a Roma: successioni e colf anche a distanza"
+  description="CAF e patronato per chi abita a Labaro (Roma): successioni, colf e badanti, NASpI e pensioni anche a distanza. Ufficio a Vigne Nuove, sabato chiuso."
+  slug="caf-patronato-labaro"
+  breadcrumbName="Labaro"
+  eyebrow="Zone servite · Labaro"
+  h1="CAF e patronato per Labaro: successioni e colf anche a distanza"
+  intro="A Labaro non abbiamo uno sportello: il nostro ufficio è a Vigne Nuove, Roma, in Via Filoteo Alberini 25 int. 10 (Municipio III). Successioni, contratti di colf e badanti e molte altre pratiche si fanno anche a distanza. L'ISEE e il RED solo in ufficio. Aperti dal lunedì al venerdì, sabato chiuso."
+  transportTitle="Come arrivare da Labaro"
+  transportIntro="Per venire in ufficio da Labaro, il percorso aggiornato dal tuo indirizzo è nel pulsante qui sotto."
+  transport={transport}
+  officesTitle="Il tuo Municipio e il nostro ufficio"
+  officesIntro="Labaro e il nostro ufficio sono in due Municipi diversi."
+  offices={offices}
+  officesNote="Orari e sportelli degli enti pubblici cambiano: prima di andare controlla sempre il sito ufficiale."
+  otherZones={[
+    { name: "Vigne Nuove", href: "/zone/caf-patronato-vigne-nuove" },
+    { name: "Talenti e Montesacro", href: "/zone/caf-patronato-talenti-montesacro" },
+    { name: "Fidene, Serpentara, Nuovo Salario", href: "/zone/caf-patronato-fidene-serpentara-nuovo-salario" },
+    { name: "Tufello, Conca d'Oro, Val Melaina", href: "/zone/caf-patronato-tufello-conca-oro" },
+  ]}
+/>
