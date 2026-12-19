@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-18. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-19. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -109,7 +109,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (111, status published o ready)
+## Articoli online (115, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -199,12 +199,16 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/dichiarazione-iva-2026-scadenza-30-aprile — Dichiarazione IVA 2026: guida alla scadenza del 30 aprile (agg. 2026-04-16)
 
 ### lavoro-domestico
-- /blog/assumere-colf-badante-roma-2026-come-fare — Assumere una colf o una badante nel 2026: passi, documenti, contratto e INPS (agg. 2026-11-26)
+- /blog/assumere-colf-badante-roma-2026-come-fare — Assumere una colf o una badante nel 2026: passi, documenti, contratto e INPS (agg. 2026-12-18)
 - /blog/badante-convivente-2026-orari-riposi-ferie-vitto-alloggio — Badante convivente 2026: orari, riposi, festività, vitto e alloggio secondo il contratto (agg. 2026-11-26)
 - /blog/badante-morte-assistito-ape-sociale-precoci-messaggio-inps-3694 — Badante o colf rimasta senza lavoro per la morte dell'assistito: ora vale come licenziamento per l'APE sociale (agg. 2026-12-15)
+- /blog/busta-paga-colf-badante-prospetto-paga-come-si-fa — Busta paga di colf e badanti: cosa deve contenere il prospetto paga e ogni quanto si fa (agg. 2026-12-18)
+- /blog/cessazione-rapporto-colf-badante-comunicazione-inps-come-fare — Cessazione del rapporto di lavoro domestico: come comunicare all'INPS la fine del lavoro di colf e badanti (agg. 2026-12-18)
 - /blog/colf-badanti-roma-contributi-inps-2026-scadenze — Colf e badanti a Roma: contributi INPS 2026, scadenze e cosa deve fare la famiglia (agg. 2026-11-28)
-- /blog/ferie-tredicesima-malattia-tfr-colf-badanti-2026 — Ferie, tredicesima, malattia e TFR di colf e badanti: come si calcolano nel 2026 (agg. 2026-11-26)
-- /blog/licenziamento-dimissioni-colf-badante-preavviso-tfr — Licenziamento e dimissioni di colf e badanti: preavviso, TFR e comunicazione INPS (agg. 2026-11-26)
+- /blog/ferie-tredicesima-malattia-tfr-colf-badanti-2026 — Ferie, tredicesima, malattia e TFR di colf e badanti: come si calcolano nel 2026 (agg. 2026-12-18)
+- /blog/licenziamento-dimissioni-colf-badante-preavviso-tfr — Licenziamento e dimissioni di colf e badanti: preavviso, TFR e comunicazione INPS (agg. 2026-12-18)
+- /blog/malattia-infortunio-colf-badante-chi-paga-quanti-giorni — Malattia e infortunio di colf e badanti: chi paga, quanti giorni e cosa deve fare la famiglia (agg. 2026-12-18)
+- /blog/morte-datore-lavoro-colf-badante-cosa-devono-fare-eredi — Morte del datore di lavoro di colf e badanti: cosa devono fare gli eredi con INPS, TFR e contributi (agg. 2026-12-18)
 
 ### naspi-disoccupazione
 - /blog/bonus-donne-2026-assunzione-disoccupate — Bonus Donne 2026: chi assume una disoccupata non paga i contributi (agg. 2026-11-26)

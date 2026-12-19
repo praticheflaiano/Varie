@@ -3,7 +3,7 @@ title: "Ferie, tredicesima, malattia e TFR di colf e badanti: come si calcolano 
 seo_title: "Colf e badanti: ferie, tredicesima, malattia e TFR 2026"
 slug: "ferie-tredicesima-malattia-tfr-colf-badanti-2026"
 date: 2026-11-26
-last_updated: 2026-11-26
+last_updated: 2026-12-18
 category: "lavoro-domestico"
 tags: ["colf", "badanti", "lavoro-domestico", "tredicesima", "ferie", "tfr", "malattia"]
 meta_description: "Colf e badanti: 26 giorni di ferie, tredicesima a dicembre, malattia pagata fino a 15 giorni, TFR diviso 13,5. Regole del contratto 2025 ed esempi. A Roma."
@@ -20,7 +20,7 @@ image_alt: "Ferie, tredicesima, malattia e TFR di colf e badanti 2026"
 
 # Ferie, tredicesima, malattia e TFR di colf e badanti: come si calcolano nel 2026
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 18 dicembre 2026**
 
 Dicembre è il mese della **tredicesima**, e molte famiglie che hanno una colf o una badante si chiedono quanto pagare. In questa guida trovi le regole del **contratto nazionale del lavoro domestico** (28 ottobre 2025) su tredicesima, ferie, malattia e TFR, con esempi di calcolo.
 
@@ -82,6 +82,8 @@ La lavoratrice deve avvisare subito, entro l'orario di inizio, e poi far avere i
 
 I giorni pagati sono al **50%** fino al terzo giorno e al **100%** dal quarto. Per una malattia oncologica documentata i periodi di conservazione del posto aumentano del 50%. Per chi vive in casa, il valore in denaro di vitto e alloggio si aggiunge solo se la lavoratrice non è ricoverata in ospedale e non resta in casa vostra (dove continua a ricevere vitto e alloggio).
 
+Chi paga in caso di infortunio sul lavoro, come si fa la denuncia all'INAIL e cosa succede a prova e preavviso lo trovi nella guida su [malattia e infortunio di colf e badanti](/blog/malattia-infortunio-colf-badante-chi-paga-quanti-giorni).
+
 Per la **maternità** la lavoratrice non può lavorare nei 2 mesi prima del parto e nei 3 mesi dopo, e non può essere licenziata dall'inizio della gravidanza fino alla fine del congedo, salvo giusta causa. L'indennità di maternità la paga l'INPS, se ci sono i contributi richiesti.
 
 ## Il TFR
@@ -97,15 +99,11 @@ Alla fine del rapporto, per qualsiasi motivo, alla lavoratrice spetta il **tratt
 
 > [calcolo del TFR di colf e badanti](/calcolo-tfr-colf-badanti): TFR anno per anno, con le rivalutazioni ISTAT e gli anticipi già pagati.
 
-### Come si gestisce il TFR, anno per anno
+### Come si gestisce il TFR
 
-1. **Ogni anno si calcola la quota.** A fine dicembre si fa il conto della quota dell'anno e della rivalutazione del TFR già accumulato. La quota dell'anno in corso non si rivaluta.
-2. **Il TFR resta alla famiglia.** Non si versa all'INPS né a un fondo: è una somma che la famiglia deve alla lavoratrice e paga alla fine. Conviene metterla da parte ogni anno, così alla fine non arriva tutta insieme.
-3. **Ogni anno il TFR già accumulato cresce** dell'1,5% più il 75% dell'aumento dei prezzi misurato dall'ISTAT. Esempio dell'INPS: con 900 € al mese la quota annua è di 866,67 €; dopo 22 anni, con le rivalutazioni, il TFR arriva a **25.128,17 €**.
-4. **Si paga sempre alla fine del rapporto**: per dimissioni, licenziamento o morte, anche per poche ore a settimana. Secondo l'INPS spetta anche se il rapporto finisce durante la prova, purché sia durato almeno 15 giorni. Se muore la lavoratrice, il TFR va al coniuge e ai figli o, se erano a suo carico, ai parenti entro il 3° grado e agli affini entro il 2°.
-5. **Si può pagare ogni anno.** La legge lo consente se una delle due parti lo chiede e l'altra è d'accordo (liquidazione frazionata). Conviene scriverlo e farsi firmare la ricevuta.
-6. **Anticipo.** Su richiesta della lavoratrice si anticipa fino al **70%** del TFR maturato, non più di una volta l'anno. Il contratto nazionale lo prevede senza un minimo di anni; la legge generale chiede 8 anni di servizio.
-7. **Cosa tenere.** Ogni anno un prospetto del TFR maturato, firmato da tutte e due le parti, e le ricevute di anticipi e pagamenti. Con il servizio Unsicolf il conteggio lo teniamo noi.
+Il TFR **resta alla famiglia**: non si versa all'INPS né a un fondo, e si paga alla lavoratrice quando il rapporto finisce, per qualsiasi motivo. Su richiesta si può anticipare fino al **70%** del TFR maturato, non più di una volta l'anno. Conviene fare il conto ogni dicembre e metterlo da parte.
+
+Il conto anno per anno, con le rivalutazioni ISTAT, gli anticipi e gli esempi, è nella pagina del calcolo qui sopra. Con il servizio Unsicolf lo teniamo noi.
 
 > [calcolo del costo di colf e badanti](/calcolo-costo-colf-badante): vedi tredicesima e TFR del tuo rapporto con i valori 2026.
 

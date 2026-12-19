@@ -60,4 +60,5 @@ Porte: una per agente (4411, 4412, 4413…), chi coordina usa 4400. Ogni agente 
 - Playwright: `waitUntil: 'load'` più 2 s di attesa, mai `networkidle` (GA e Pagefind non lo fanno mai arrivare).
 - Un agente che corregge un file "suo" ma condiviso con un altro gruppo rompe il lavoro dell'altro: in caso di dubbio scrive la modifica nel resoconto invece di farla.
 - Tipo `revisore-fatti` non disponibile nell'Agent tool (sessioni cloud, 15/12/2026): agente `general-purpose` che legge prima `.claude/agents/revisore-fatti.md` e lo segue in sola lettura (`vault/lessons/2026-12-controllo-mensile-strumenti.md`).
+- Chi coordina è a sua volta un sotto-agente (18/12/2026): lì lo strumento Agent può mancare, quindi niente squadra e niente `revisore-fatti`. Si lavora in serie, gli articoli nuovi restano `status: draft`, l'elenco dei dati con le fonti va in `reviews/AAAA-MM-GG-fatti-<tema>-elenco-per-revisore.md` e la PR si apre come bozza: la revisione la lancia la sessione principale.
 - Il resoconto finale è l'unico output che arriva a chi coordina: chiedi sempre file toccati, fonti con URL, esito build/axe, cose da decidere.
