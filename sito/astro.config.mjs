@@ -84,6 +84,8 @@ export default defineConfig({
         // Stima pensione: in sitemap solo quando il servizio è attivo (prima è noindex).
         if (p === "/stima-pensione" && !process.env.PUBLIC_STIMA_PENSIONE_API) return false;
         if (p.startsWith("/riservata")) return false; // area riservata dell'ufficio
+        // Documenti online: in prova, in sitemap solo quando è attivo; la pagina dell'ordine mai.
+        if ((p === "/visure-catastali" && process.env.PUBLIC_DOCUMENTI_ATTIVO !== "1") || p === "/visure-catastali/ordine") return false;
         if (p === "/stima-pensione/recupera" || p === "/stima-pensione/pratica" || p === "/stima-pensione/ufficio") return false;
         const t = p.match(/^\/blog\/tag\/([^/]+)$/);
         if (t && (!TAGS_IN_SITEMAP || THIN.tags.has(t[1]))) return false;

@@ -1,0 +1,487 @@
+"""
+Documenti online (visure catastali e ispezioni ipotecarie) venduti dal sito: pagina /visure-catastali.
+
+Il cliente sceglie il documento, scrive i dati, firma le dichiarazioni e paga sul checkout di GHL.
+Dopo il pagamento la richiesta parte da sola verso Openapi (API Catasto), con la stessa logica della
+pagina riservata (`_report/report.py`: controlli dei dati, invio, stato, archivio, allegato nel CRM).
+Il documento si scarica dalla pagina dell'ordine e arriva per email; resta anche nel contatto GHL.
+
+IN PROVA dal 19/12/2026: in produzione gli ordini si accettano solo con DOCUMENTI_ATTIVO=1, che va acceso
+dopo l'autorizzazione scritta di Openapi alla rivendita (CGC v.3.0, art. 7.3) e l'ok di Antonio sui prezzi.
+
+Stati di un ordine:
+  attesa_pagamento   dati e firma salvati, si aspetta l'avviso di pagamento di GHL
+  pagato             pagamento registrato, la richiesta a Openapi sta per partire
+  in_lavorazione     richiesta partita, si aspetta il documento
+  pronto             documento in archivio, scaricabile dal cliente
+  da_verificare      pagato ma Openapi ha rifiutato o non ha risposto: lo segue l'ufficio (compito nel CRM)
+
+Archivio (Vercel Blob privato, come la stima pensione):
+  documenti/ordini/<codice>.json          l'ordine
+  documenti/attesa/<codice>.json          segnaposto degli ordini in attesa di pagamento (impronte di email e telefono)
+  documenti/aperti/<id>.json              pagamenti arrivati senza un ordine da abbinare
+  documenti/blocchi/<codice>.json         blocco: la richiesta a Openapi parte una volta sola
+  I file del documento stanno con la richiesta Openapi: report/file/<richiesta>/<n>.bin
+
+Variabili d'ambiente (progetto Vercel praticheflaiano-sito), oltre a quelle di report.py:
+  DOCUMENTI_ATTIVO          "1" = accetta ordini in produzione (sulle anteprime è sempre acceso)
+  DOCUMENTI_LINK_PAGAMENTO  JSON {"1000": "https://...", "2500": "https://...", ...}: prezzo in centesimi -> link GHL
+  DOCUMENTI_TOKEN           segreto dell'avviso di pagamento (intestazione x-documenti-token); se manca vale STIMA_PENSIONE_TOKEN
+"""
+import hashlib, json, os, re, secrets, sys, time
+from datetime import datetime, timedelta, timezone
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(QUI, "..", "_report"))
+sys.path.insert(0, os.path.join(QUI, "..", "_pensione"))
+import archivio  # noqa: E402
+import crm  # noqa: E402
+import report  # noqa: E402
+
+VERSIONE_CONDIZIONI = "2026-12-19"
+EMAIL = re.compile(r"^[^\s@]+@[^\s@]+\.[^\s@]{2,}$")
+CODICE = re.compile(r"^[A-Za-z0-9_-]{16,40}$")
+ATTESA_ORE = 72                 # un ordine non pagato entro 3 giorni non si abbina più a un pagamento
+FINESTRA_UNICO = 3 * 3600       # pagamento senza email/telefono riconosciuti: vale se c'è UN solo ordine in attesa da meno di 3 ore
+BLOCCO_SECONDI = 400
+
+# Prezzi di vendita IVA compresa, in centesimi. PROPOSTA del 19/12/2026, da approvare con Antonio, poi da scrivere anche
+# in sito/src/pages/prezzi.astro. Regola di Antonio: minimo 10 €, ricarico più alto sui documenti economici e via via più basso.
+# Costo Openapi con IVA (listino Catasto del 12/11/2026, in report.VOCI_CATASTO senza IVA): fino a 3 € -> 10 €; 3-10 € x3;
+# 10-20 € x2,2; 20-40 € x1,7; oltre 40 € x1,5; arrotondato all'euro. Il 19/12/2026 il listino Catasto dava le due ricerche
+# immobili a 0,60 € (+ IVA) invece di 0,30 €: il prezzo di vendita resta il minimo di 10 €. Ricontrollare il listino prima di accendere.
+PREZZI = {
+    "catasto-ricerca-nazionale": 1000,
+    "catasto-ricerca-persona": 1000,
+    "catasto-visura-soggetto": 1000,
+    "catasto-visura-immobile": 1000,
+    "catasto-elaborato-planimetrico": 2500,
+    "catasto-estratto-mappa": 2500,
+    "catasto-nota": 2500,
+    "catasto-ipoteche-soggetto": 2900,
+    "catasto-ipoteche-immobile": 2900,
+    "catasto-ipoteche-nazionale": 4900,
+}
+ORDINE_VOCI = list(PREZZI)
+
+
+def prezzo_da_regola(costo_iva_esclusa):
+    """La regola di Antonio applicata al costo Openapi (centesimi, IVA esclusa). Serve ai test e quando cambia il listino."""
+    c = costo_iva_esclusa * 1.22
+    if c <= 300:
+        return 1000
+    fattore = 3 if c <= 1000 else 2.2 if c <= 2000 else 1.7 if c <= 4000 else 1.5
+    return max(1000, int(round(c * fattore / 100)) * 100)
+
+
+# ---------- ambiente ----------
+
+def in_produzione():
+    return os.environ.get("VERCEL_ENV") == "production"
+
+
+def attivo():
+    return not in_produzione() or os.environ.get("DOCUMENTI_ATTIVO") == "1"
+
+
+def token_ok(headers):
+    atteso = os.environ.get("DOCUMENTI_TOKEN") or os.environ.get("STIMA_PENSIONE_TOKEN") or ""
+    dato = headers.get("x-documenti-token") or headers.get("x-stima-token") or ""
+    return bool(atteso) and secrets.compare_digest(dato, atteso)
+
+
+def adesso():
+    return datetime.now(timezone.utc)
+
+
+def iso(quando=None):
+    return (quando or adesso()).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _secondi_da(testo):
+    try:
+        return (adesso() - datetime.strptime(testo, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)).total_seconds()
+    except (TypeError, ValueError):
+        return 10 ** 9
+
+
+def impronta_email(email):
+    return hashlib.sha256(str(email or "").strip().lower().encode()).hexdigest()[:40] if EMAIL.match(str(email or "").strip()) else ""
+
+
+def impronta_telefono(telefono):
+    cifre = re.sub(r"\D", "", str(telefono or ""))
+    return hashlib.sha256(("tel:" + cifre[-9:]).encode()).hexdigest()[:40] if len(cifre) >= 9 else ""
+
+
+def link_pagamento(centesimi):
+    try:
+        link = (json.loads(os.environ.get("DOCUMENTI_LINK_PAGAMENTO") or "{}") or {}).get(str(centesimi), "")
+    except ValueError:
+        link = ""
+    return link if isinstance(link, str) and link.startswith("https://") else ""
+
+
+# ---------- archivio ----------
+
+def _leggi(percorso):
+    dati = archivio._leggi(percorso)
+    try:
+        return json.loads(dati) if dati else None
+    except ValueError:
+        return None
+
+
+def _scrivi(percorso, dati, sovrascrivi=True):
+    return archivio._scrivi(percorso, json.dumps(dati, ensure_ascii=False).encode(), "application/json", sovrascrivi)
+
+
+def _elenco(cartella):
+    """Nomi (senza .json) dei file di una cartella dell'archivio."""
+    base = os.environ.get("STIMA_ARCHIVIO_DIR")
+    if base:
+        try:
+            nomi = os.listdir(os.path.join(base, cartella))
+        except FileNotFoundError:
+            nomi = []
+    else:
+        from vercel.blob.sync import query_blobs
+        nomi = [b.pathname.rsplit("/", 1)[-1] for b in query_blobs(prefix=cartella.rstrip("/") + "/")]
+    return [n[:-5] for n in nomi if n.endswith(".json") and CODICE.match(n[:-5])]
+
+
+def carica(codice):
+    return _leggi(f"documenti/ordini/{codice}.json") if CODICE.match(str(codice or "")) else None
+
+
+def salva(o):
+    o["aggiornato"] = iso()
+    _scrivi(f"documenti/ordini/{o['codice']}.json", o)
+
+
+def _togli_attesa(codice):
+    report._elimina(f"documenti/attesa/{codice}.json")
+
+
+# ---------- catalogo pubblico ----------
+
+def catalogo():
+    """Documenti in vendita, con campi e prezzo di vendita (IVA compresa)."""
+    voci = []
+    for ident in ORDINE_VOCI:
+        v = report.voce(ident)
+        if not v:
+            continue
+        voci.append({"id": ident, "nome": v["nome"], "descrizione": v["descrizione"], "tempi": v["tempi"], "prezzo": PREZZI[ident],
+                     "campi": [{k: c[k] for k in ("chiave", "nome", "tipo", "obbligatorio", "aiuto", "scelte")} for c in v["campi"]]})
+    return voci
+
+
+# ---------- CRM ----------
+
+def _contatto(o):
+    """Contatto GHL del cliente (creato o aggiornato con email e telefono). Restituisce l'id o None."""
+    if not crm.configurato():
+        return None
+    if (o.get("crm") or {}).get("contatto"):
+        return o["crm"]["contatto"]
+    c = o["cliente"]
+    corpo = {"locationId": crm.LOCATION, "email": c["email"], "firstName": c["nome"], "lastName": c["cognome"],
+             "source": "Documenti online (sito)", "tags": ["documenti-online"]}
+    if c.get("telefono"):
+        corpo["phone"] = c["telefono"]
+    esito = crm._prova("contatto", lambda: crm._api("POST", "/contacts/upsert", corpo))
+    ident = ((esito or {}).get("contact") or {}).get("id")
+    if ident:
+        o["crm"] = {**(o.get("crm") or {}), "contatto": ident}
+    return ident
+
+
+def _nota(o, testo):
+    ident = _contatto(o)
+    if ident:
+        crm._prova("nota", lambda: crm._api("POST", f"/contacts/{ident}/notes", {"body": testo}))
+
+
+def _compito(o, titolo, testo):
+    ident = _contatto(o)
+    if ident:
+        crm._prova("compito", lambda: crm._api("POST", f"/contacts/{ident}/tasks", {"title": titolo, "body": testo, "dueDate": iso(), "completed": False}))
+
+
+def _email(o, oggetto, righe):
+    ident = _contatto(o)
+    if ident:
+        crm._email(ident, oggetto, righe)
+        return True
+    return False
+
+
+def link_ordine(o):
+    return f"{o.get('sito') or 'https://praticheflaiano.it'}/visure-catastali/ordine#o={o['codice']}"
+
+
+def _riepilogo(o):
+    return "\n".join(f"{c['nome']}: {c['valore']}" for c in o.get("campi") or [])
+
+
+# ---------- ordine ----------
+
+def _pulito(testo, n=80):
+    return " ".join(str(testo or "").split())[:n]
+
+
+def crea(dati, sito, ip=""):
+    """Registra l'ordine prima del pagamento. Restituisce (ordine, None) oppure (None, motivo)."""
+    ident = str(dati.get("documento") or "")
+    if ident not in PREZZI or not report.voce(ident):
+        return None, "Documento non disponibile."
+    v = report.voce(ident)
+    c = dati.get("cliente") if isinstance(dati.get("cliente"), dict) else {}
+    cliente = {"nome": _pulito(c.get("nome"), 60), "cognome": _pulito(c.get("cognome"), 60), "email": _pulito(c.get("email"), 120).lower(),
+               "telefono": re.sub(r"[^\d+]", "", str(c.get("telefono") or ""))[:16]}
+    if not cliente["nome"] or not cliente["cognome"]:
+        return None, "Scrivi nome e cognome."
+    if not EMAIL.match(cliente["email"]):
+        return None, "L'email non sembra valida: controllala, ti mandiamo lì il documento."
+    if cliente["telefono"] and not impronta_telefono(cliente["telefono"]):
+        return None, "Il numero di telefono è troppo corto."
+    consensi = dati.get("consensi") if isinstance(dati.get("consensi"), dict) else {}
+    for chiave in ("condizioni", "privacy", "titolo", "esecuzione"):
+        if consensi.get(chiave) is not True:
+            return None, "Per procedere servono tutte le dichiarazioni e i consensi."
+    firma = _pulito(dati.get("firma"), 130)
+    if report.normale(firma) != report.normale(f"{cliente['nome']} {cliente['cognome']}") and report.normale(firma) != report.normale(f"{cliente['cognome']} {cliente['nome']}"):
+        return None, "Per firmare scrivi il tuo nome e cognome, uguali a quelli dei tuoi dati."
+    valori = dati.get("valori") if isinstance(dati.get("valori"), dict) else {}
+    ricerca, leggibili, _, costo = report.prepara(v, valori, [])
+    if ricerca is None:
+        return None, leggibili
+    codice = secrets.token_urlsafe(15)
+    o = {"codice": codice, "creato": iso(), "stato": "attesa_pagamento", "documento": ident, "titolo": v["nome"], "campi": leggibili, "ricerca": ricerca,
+         "prezzo": PREZZI[ident], "costo_openapi": costo, "cliente": cliente, "sito": sito or "https://praticheflaiano.it", "prova": not in_produzione(),
+         "consensi": {"versione": VERSIONE_CONDIZIONI, **{k: True for k in ("condizioni", "privacy", "titolo", "esecuzione")}},
+         "firma": {"testo": firma, "quando": iso(), "ip": hashlib.sha256(("ip:" + ip).encode()).hexdigest()[:24] if ip else ""},
+         "storia": [{"quando": iso(), "evento": "ordine registrato"}], "crm": {}}
+    salva(o)
+    _scrivi(f"documenti/attesa/{codice}.json", {"creato": o["creato"], "email": impronta_email(cliente["email"]), "tel": impronta_telefono(cliente["telefono"])})
+    _nota(o, f"DOCUMENTI ONLINE - ordine registrato, in attesa di pagamento\n{o['titolo']} - {o['prezzo'] / 100:.2f} € IVA compresa\n{_riepilogo(o)}"
+             f"\nFirma: {firma} ({o['firma']['quando']}), condizioni versione {VERSIONE_CONDIZIONI}\nPagina dell'ordine: {link_ordine(o)}")
+    salva(o)
+    return o, None
+
+
+def _in_attesa():
+    """[(creato, codice, impronte)] degli ordini in attesa di pagamento ancora validi."""
+    attese = []
+    for codice in _elenco("documenti/attesa"):
+        a = _leggi(f"documenti/attesa/{codice}.json") or {}
+        if _secondi_da(a.get("creato")) <= ATTESA_ORE * 3600:
+            attese.append((a.get("creato", ""), codice, a))
+    return sorted(attese, reverse=True)
+
+
+def paga(codice, come, riferimento="", importo=""):
+    """Segna pagato un ordine in attesa e fa partire la richiesta. Ripetibile senza effetti."""
+    o = carica(codice)
+    if not o:
+        return None
+    if o["stato"] == "attesa_pagamento":
+        o["pagamento"] = {"quando": iso(), "come": come, "riferimento": _pulito(riferimento, 120), "importo": _pulito(importo, 20)}
+        o["stato"] = "pagato"
+        o["storia"].append({"quando": iso(), "evento": f"pagamento registrato ({come})"})
+        salva(o)
+        _togli_attesa(codice)
+        _nota(o, f"DOCUMENTI ONLINE - pagamento registrato ({come}), riferimento {o['pagamento']['riferimento'] or 'n.d.'}, importo {o['pagamento']['importo'] or 'n.d.'}"
+                 f"\n{o['titolo']}: la richiesta a Openapi parte ora.\nPagina dell'ordine: {link_ordine(o)}")
+        salva(o)
+        return avvia(o)
+    return o
+
+
+def paga_da_contatto(email="", telefono="", riferimento="", importo=""):
+    """Avviso di pagamento di GHL: ordine in attesa con la stessa email, poi con lo stesso telefono (il più recente);
+    altrimenti, se c'è UN solo ordine in attesa da meno di 3 ore, è il suo; altrimenti il pagamento resta aperto e
+    il cliente lo abbina dalla pagina dell'ordine (vedi `reclama`). Restituisce il codice dell'ordine o None."""
+    i_email, i_tel = impronta_email(email), impronta_telefono(telefono)
+    attese = _in_attesa()
+    for chiave, impronta in (("email", i_email), ("tel", i_tel)):
+        if impronta:
+            for _, codice, a in attese:
+                if a.get(chiave) == impronta:
+                    paga(codice, "ghl", riferimento, importo)
+                    return codice
+    # avviso ripetuto: stesso riferimento appena registrato
+    if riferimento:
+        for codice in _elenco("documenti/ordini")[-200:]:
+            o = carica(codice) or {}
+            if (o.get("pagamento") or {}).get("riferimento") == _pulito(riferimento, 120) and _secondi_da(o["pagamento"].get("quando")) <= 900:
+                return codice
+    recenti = [x for x in attese if _secondi_da(x[0]) <= FINESTRA_UNICO]
+    if len(recenti) == 1:
+        paga(recenti[0][1], "ghl-unico-in-attesa", riferimento, importo)
+        return recenti[0][1]
+    _scrivi(f"documenti/aperti/{secrets.token_urlsafe(15)}.json", {"quando": iso(), "email": i_email, "tel": i_tel, "riferimento": _pulito(riferimento, 120), "importo": _pulito(importo, 20)})
+    print("documenti: pagamento senza ordine da abbinare, registrato come aperto")
+    return None
+
+
+def reclama(o, contatto):
+    """Il cliente scrive l'email o il telefono usati per pagare: se c'è un pagamento aperto arrivato dopo l'ordine, l'ordine è pagato."""
+    if not o or o["stato"] != "attesa_pagamento":
+        return o
+    testo = str(contatto or "").strip()
+    i_email = impronta_email(testo)
+    i_tel = "" if i_email else impronta_telefono(testo)
+    for ident in _elenco("documenti/aperti"):
+        a = _leggi(f"documenti/aperti/{ident}.json") or {}
+        if a.get("quando", "") >= o["creato"] and ((i_email and a.get("email") == i_email) or (i_tel and a.get("tel") == i_tel)):
+            report._elimina(f"documenti/aperti/{ident}.json")
+            return paga(o["codice"], "ghl-indicato-dal-cliente", a.get("riferimento"), a.get("importo"))
+    return o
+
+
+def avvia(o):
+    """Manda la richiesta a Openapi (una volta sola: file di blocco) e collega il cliente nel CRM."""
+    if o["stato"] != "pagato":
+        return o
+    blocco = f"documenti/blocchi/{o['codice']}.json"
+    if not archivio._scrivi(blocco, json.dumps({"quando": iso()}).encode(), "application/json", False):
+        b = _leggi(blocco) or {}
+        if _secondi_da(b.get("quando")) < BLOCCO_SECONDI:
+            return o
+        _scrivi(blocco, {"quando": iso()})
+    v = report.voce(o["documento"])
+    if not v or not report._token():
+        return _da_verificare(o, "Openapi non è configurato (manca il token) oppure il documento non è più disponibile.")
+    c = o["cliente"]
+    r = report.richiedi(v, o["ricerca"], o["campi"], [], o["costo_openapi"], {"nome": c["nome"], "cognome": c["cognome"], "cf": ""}, "cliente-sito",
+                        f"Ordine dal sito {o['codice'][:8]} - {c['email']}")
+    r["ordine"] = o["codice"]
+    contatto = _contatto(o)
+    r["ghl"] = {"stato": "trovato", "contatto": contatto, "nome": f"{c['nome']} {c['cognome']}", "come": "cliente del sito"} if contatto else {"stato": "senza_persona"}
+    report.salva(r)
+    o["richiesta"] = r["codice"]
+    o["storia"].append({"quando": iso(), "evento": "richiesta inviata a Openapi"})
+    salva(o)
+    return _da_richiesta(o, report.allega(r))
+
+
+def _da_richiesta(o, r):
+    """Porta nell'ordine lo stato della richiesta Openapi."""
+    if not r:
+        return o
+    if r["stato"] == "pronto":
+        o["stato"] = "pronto"
+        o["file"] = [{"n": f["n"], "nome": f["nome"], "tipo": f["tipo"], "dimensione": f["dimensione"]} for f in r.get("file") or [] if f["tipo"] == "application/pdf"]
+        o["pronto"] = r.get("pronta") or iso()
+        o["storia"].append({"quando": iso(), "evento": "documento pronto"})
+        if r.get("avviso"):
+            o["avviso"] = r["avviso"]
+        salva(o)
+        return consegna(o)
+    if r["stato"] in ("errore", "annullata"):
+        return _da_verificare(o, r.get("errore") or "Openapi ha rifiutato la richiesta.")
+    if r["stato"] == "da_scegliere":
+        return _da_verificare(o, "Openapi ha trovato più risultati e va scelto quello giusto dalla pagina riservata.")
+    if o["stato"] != "in_lavorazione":
+        o["stato"] = "in_lavorazione"
+        salva(o)
+    return o
+
+
+def _da_verificare(o, motivo):
+    if o["stato"] == "da_verificare":
+        return o
+    o["stato"], o["motivo"] = "da_verificare", str(motivo)[:300]
+    o["storia"].append({"quando": iso(), "evento": "da verificare in ufficio"})
+    salva(o)
+    _compito(o, f"Documenti online: ordine pagato da verificare ({o['titolo']})",
+             f"Motivo: {o['motivo']}\nCliente: {o['cliente']['nome']} {o['cliente']['cognome']} - {o['cliente']['email']} {o['cliente']['telefono']}"
+             f"\n{_riepilogo(o)}\nRichiesta nella pagina riservata: {o.get('richiesta') or 'non partita'}\nSe non si può fare: rimborso dal pagamento GHL."
+             f"\nPagina dell'ordine: {link_ordine(o)}")
+    _email(o, f"Il tuo ordine: {o['titolo']}", [
+        f"Ciao {o['cliente']['nome']},", f"abbiamo ricevuto il pagamento per: {o['titolo']}.",
+        "Il servizio del Catasto non ci ha ancora consegnato il documento: lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. "
+        "Se il documento non si può avere, ti rimborsiamo.", f"Il tuo ordine: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a>", "Centro Pratiche Flaiano"])
+    return o
+
+
+def consegna(o):
+    if o.get("email_inviata"):
+        return o
+    if _email(o, f"Il tuo documento è pronto: {o['titolo']}", [
+            f"Ciao {o['cliente']['nome']},", f"il tuo documento è pronto: {o['titolo']}.",
+            f"Scaricalo da qui: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a> (ti chiediamo l'email con cui hai fatto l'ordine).",
+            "Il PDF resta scaricabile per 12 mesi. Se hai bisogno di aiuto per leggerlo, rispondi a questa email.", "Centro Pratiche Flaiano"]):
+        o["email_inviata"] = iso()
+        salva(o)
+    return o
+
+
+def aggiorna(o):
+    """Fa avanzare un ordine: avvia la richiesta se è pagato, controlla Openapi se è in lavorazione."""
+    if not o:
+        return o
+    if o["stato"] == "pagato":
+        return avvia(o)
+    if o["stato"] == "in_lavorazione" and o.get("richiesta"):
+        r = report.carica(o["richiesta"])
+        if r:
+            if r["stato"] in ("in_lavorazione", "pronto_da_scaricare"):
+                r = report.controlla(r)
+            return _da_richiesta(o, r)
+    if o["stato"] == "pronto" and not o.get("email_inviata"):
+        return consegna(o)
+    return o
+
+
+def aggiorna_tutti():
+    """Per il cron giornaliero: ordini pagati o in lavorazione."""
+    for codice in _elenco("documenti/ordini"):
+        o = carica(codice)
+        if o and o["stato"] in ("pagato", "in_lavorazione") or (o and o["stato"] == "pronto" and not o.get("email_inviata")):
+            try:
+                aggiorna(o)
+            except Exception as e:
+                print("documenti: aggiornamento non riuscito", type(e).__name__)
+
+
+# ---------- cliente ----------
+
+def stesso_cliente(o, email):
+    return bool(o) and impronta_email(email) == impronta_email(o["cliente"]["email"])
+
+
+def file(o, n):
+    voce = next((f for f in o.get("file") or [] if str(f["n"]) == str(n)), None)
+    return (voce, report.file(o["richiesta"], voce["n"])) if voce and o.get("richiesta") else (None, None)
+
+
+def vista(o):
+    stato = o["stato"]
+    return {"codice": o["codice"], "stato": stato, "titolo": o["titolo"], "campi": o["campi"], "prezzo": o["prezzo"], "creato": o["creato"],
+            "pagamento": link_pagamento(o["prezzo"]) if stato == "attesa_pagamento" else "",
+            "simula": stato == "attesa_pagamento" and not in_produzione() and not link_pagamento(o["prezzo"]),
+            "prova": bool(o.get("prova")) or report.in_prova(), "avviso": o.get("avviso"),
+            "file": [{"n": f["n"], "nome": f["nome"], "scaricabile": f["dimensione"] <= report.MAX_PDF_RISPOSTA} for f in o.get("file") or []] if stato == "pronto" else [],
+            "scade": iso(datetime.strptime(o["creato"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(days=report.CONSERVAZIONE_GIORNI))[:10]}
+
+
+def configurazione():
+    prezzi = sorted(set(PREZZI.values()))
+    return {"attivo": attivo(), "openapi": bool(report._token()), "prova_openapi": report.in_prova(), "ghl": crm.configurato(),
+            "archivio": archivio.configurato(), "link_pagamento": {str(p): bool(link_pagamento(p)) for p in prezzi},
+            "avviso_pagamento": bool(os.environ.get("DOCUMENTI_TOKEN") or os.environ.get("STIMA_PENSIONE_TOKEN"))}
+
+
+_limiti = {}
+
+
+def entro_limite(chiave, massimo, finestra=3600):
+    ora = time.time()
+    n, da = _limiti.get(chiave, (0, ora))
+    if ora - da > finestra:
+        n, da = 0, ora
+    _limiti[chiave] = (n + 1, da)
+    return n < massimo
