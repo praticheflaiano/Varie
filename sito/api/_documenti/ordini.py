@@ -197,24 +197,70 @@ def _contatto(o):
     return ident
 
 
-def _nota(o, testo):
+# Ogni scrittura nel CRM che non riesce (token GHL rifiutato, GHL che non risponde) resta nell'ordine in
+# o["crm"]["pendenti"] e viene ripetuta da sola: a ogni apertura della pagina dell'ordine e con il cron giornaliero
+# (riprova_crm). Così un token scaduto non fa perdere note, compiti ed email: arrivano appena GHL torna raggiungibile.
+MAX_PENDENTI = 30
+
+
+def _esegui(ident, azione):
+    """Una scrittura nel CRM. True se GHL l'ha accettata."""
+    tipo = azione["tipo"]
+    if tipo == "nota":
+        esito = crm._prova("nota", lambda: crm._api("POST", f"/contacts/{ident}/notes", {"body": azione["testo"]}))
+    elif tipo == "compito":
+        esito = crm._prova("compito", lambda: crm._api("POST", f"/contacts/{ident}/tasks", {"title": azione["titolo"], "body": azione["testo"], "dueDate": iso(), "completed": False}))
+    else:
+        html = "".join(f"<p>{r}</p>" for r in azione["righe"])
+        esito = crm._prova("email al cliente", lambda: crm._api("POST", "/conversations/messages", {"type": "Email", "contactId": ident, "subject": azione["oggetto"], "html": html}))
+    return esito is not None
+
+
+def _crm(o, azione):
+    """Esegue subito la scrittura nel CRM o, se non riesce, la mette in attesa nell'ordine."""
+    azione = {**azione, "quando": azione.get("quando") or iso()}
     ident = _contatto(o)
-    if ident:
-        crm._prova("nota", lambda: crm._api("POST", f"/contacts/{ident}/notes", {"body": testo}))
+    if ident and _esegui(ident, azione):
+        if azione.get("consegna"):
+            o["email_inviata"] = iso()
+        return True
+    if crm.configurato():
+        pendenti = (o.setdefault("crm", {}).setdefault("pendenti", []))
+        pendenti.append(azione)
+        del pendenti[:-MAX_PENDENTI]
+    return False
+
+
+def riprova_crm(o):
+    """Ripete le scritture nel CRM rimaste in attesa. Restituisce quante sono ancora in attesa."""
+    pendenti = (o.get("crm") or {}).get("pendenti") or []
+    if not pendenti or not crm.configurato():
+        return len(pendenti)
+    ident = _contatto(o)
+    if not ident:
+        return len(pendenti)
+    restano = []
+    for azione in pendenti:
+        if _esegui(ident, azione):
+            if azione.get("consegna"):
+                o["email_inviata"] = iso()
+        else:
+            restano.append(azione)
+    o["crm"]["pendenti"] = restano
+    salva(o)
+    return len(restano)
+
+
+def _nota(o, testo):
+    _crm(o, {"tipo": "nota", "testo": testo})
 
 
 def _compito(o, titolo, testo):
-    ident = _contatto(o)
-    if ident:
-        crm._prova("compito", lambda: crm._api("POST", f"/contacts/{ident}/tasks", {"title": titolo, "body": testo, "dueDate": iso(), "completed": False}))
+    _crm(o, {"tipo": "compito", "titolo": titolo, "testo": testo})
 
 
-def _email(o, oggetto, righe):
-    ident = _contatto(o)
-    if ident:
-        crm._email(ident, oggetto, righe)
-        return True
-    return False
+def _email(o, oggetto, righe, consegna=False):
+    return _crm(o, {"tipo": "email", "oggetto": oggetto, "righe": righe, "consegna": consegna})
 
 
 def link_ordine(o):
@@ -408,43 +454,88 @@ def _da_verificare(o, motivo):
 
 
 def consegna(o):
-    if o.get("email_inviata"):
+    """Email al cliente con il link dell'ordine. Una volta sola: se GHL non risponde resta in attesa (riprova_crm)."""
+    if o.get("email_inviata") or o.get("email_preparata"):
         return o
-    if _email(o, f"Il tuo documento è pronto: {o['titolo']}", [
-            f"Ciao {o['cliente']['nome']},", f"il tuo documento è pronto: {o['titolo']}.",
-            f"Scaricalo da qui: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a> (ti chiediamo l'email con cui hai fatto l'ordine).",
-            "Il PDF resta scaricabile per 12 mesi. Se hai bisogno di aiuto per leggerlo, rispondi a questa email.", "Centro Pratiche Flaiano"]):
-        o["email_inviata"] = iso()
-        salva(o)
+    o["email_preparata"] = iso()
+    _email(o, f"Il tuo documento è pronto: {o['titolo']}", [
+        f"Ciao {o['cliente']['nome']},", f"il tuo documento è pronto: {o['titolo']}.",
+        f"Scaricalo da qui: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a> (ti chiediamo l'email con cui hai fatto l'ordine).",
+        "Il PDF resta scaricabile per 12 mesi. Se hai bisogno di aiuto per leggerlo, rispondi a questa email.", "Centro Pratiche Flaiano"], consegna=True)
+    salva(o)
     return o
 
 
 def aggiorna(o):
-    """Fa avanzare un ordine: avvia la richiesta se è pagato, controlla Openapi se è in lavorazione."""
+    """Fa avanzare un ordine: avvia la richiesta se è pagato, controlla Openapi se è in lavorazione,
+    ripete le scritture nel CRM rimaste in attesa."""
     if not o:
         return o
     if o["stato"] == "pagato":
-        return avvia(o)
-    if o["stato"] == "in_lavorazione" and o.get("richiesta"):
+        o = avvia(o)
+    elif o["stato"] == "in_lavorazione" and o.get("richiesta"):
         r = report.carica(o["richiesta"])
         if r:
             if r["stato"] in ("in_lavorazione", "pronto_da_scaricare"):
                 r = report.controlla(r)
-            return _da_richiesta(o, r)
-    if o["stato"] == "pronto" and not o.get("email_inviata"):
-        return consegna(o)
+            o = _da_richiesta(o, r)
+    elif o["stato"] == "pronto":
+        o = consegna(o)
+    if (o.get("crm") or {}).get("pendenti"):
+        riprova_crm(o)
     return o
 
 
+def _da_seguire(o):
+    return o and (o["stato"] in ("pagato", "in_lavorazione") or (o["stato"] == "pronto" and not o.get("email_preparata"))
+                  or (o.get("crm") or {}).get("pendenti"))
+
+
 def aggiorna_tutti():
-    """Per il cron giornaliero: ordini pagati o in lavorazione."""
+    """Per il cron giornaliero: ordini pagati o in lavorazione, consegne e scritture nel CRM in attesa."""
     for codice in _elenco("documenti/ordini"):
         o = carica(codice)
-        if o and o["stato"] in ("pagato", "in_lavorazione") or (o and o["stato"] == "pronto" and not o.get("email_inviata")):
+        if _da_seguire(o):
             try:
                 aggiorna(o)
             except Exception as e:
                 print("documenti: aggiornamento non riuscito", type(e).__name__)
+
+
+_salute = {}
+
+
+def _ghl_stato():
+    """ok / rifiutato (token scaduto o cambiato) / irraggiungibile / manca. Una lettura gratuita, ricordata 10 minuti."""
+    if not crm.configurato():
+        return "manca"
+    if _salute.get("quando", 0) > time.time() - 600:
+        return _salute["ghl"]
+    try:
+        crm._api("GET", f"/locations/{crm.LOCATION}")
+        stato = "ok"
+    except crm.urllib.error.HTTPError as e:
+        stato = "rifiutato" if e.code in (401, 403) else "irraggiungibile"
+    except Exception:
+        stato = "irraggiungibile"
+    _salute.update(ghl=stato, quando=time.time())
+    return stato
+
+
+def salute():
+    """Stato del servizio per il controllo giornaliero: nessun dato dei clienti, solo conteggi."""
+    conti = {"in_attesa_pagamento": 0, "da_verificare": 0, "fermi": 0, "crm_in_attesa": 0}
+    for codice in _elenco("documenti/ordini"):
+        o = carica(codice) or {}
+        if o.get("stato") == "da_verificare":
+            conti["da_verificare"] += 1
+        if o.get("stato") in ("pagato", "in_lavorazione") and _secondi_da((o.get("pagamento") or {}).get("quando")) > 6 * 3600:
+            conti["fermi"] += 1
+        conti["crm_in_attesa"] += len((o.get("crm") or {}).get("pendenti") or [])
+    conti["in_attesa_pagamento"] = len(_in_attesa())
+    return {"quando": iso(), "attivo": attivo(), "ghl": _ghl_stato(),
+            "openapi": "manca" if not report._token() else ("prova" if report.in_prova() else "vero"),
+            "link_pagamento": all(link_pagamento(p) for p in set(PREZZI.values())), **conti}
 
 
 # ---------- cliente ----------
