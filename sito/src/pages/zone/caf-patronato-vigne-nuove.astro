@@ -1,6 +1,8 @@
 ---
 // Pagina zona Vigne Nuove (ZonaPage), dove sta l'ufficio: trasporti, uffici vicini, FAQ.
 import ZonaPage from "~/components/zone/ZonaPage.astro";
+import { CONTACT } from "~/consts";
+import { orariFrase, giorniChiusi } from "~/utils/orari";
 
 const transport = [
   {
@@ -21,7 +23,7 @@ const transport = [
   },
   {
     title: "Orari: siete aperti oggi? E il sabato?",
-    html: `Siamo aperti <strong>dal lunedì al giovedì 9:30-13:00 e 15:30-18:00</strong> e il <strong>venerdì 9:30-14:00</strong>. Il <strong>sabato e la domenica siamo chiusi</strong>, come il venerdì pomeriggio. Riceviamo su appuntamento: <a href="/prenota">prenota online</a>, chiama lo <a href="tel:+390697845429">06 9784 5429</a> o scrivi su WhatsApp al <a href="https://wa.me/393716230690">371 623 0690</a>. Le chiusure per le feste sono nella <a href="/contatti">pagina contatti</a>.`,
+    html: `Siamo aperti ${orariFrase()}. Il <strong>${giorniChiusi()} siamo chiusi</strong>, come il venerdì pomeriggio. Riceviamo su appuntamento: <a href="/prenota">prenota online</a>, chiama lo <a href="tel:+390697845429">06 9784 5429</a> o scrivi su WhatsApp al <a href="https://wa.me/393716230690">371 623 0690</a>. Le chiusure per le feste sono nella <a href="/contatti">pagina contatti</a>.`,
   },
 ];
 
@@ -45,6 +47,7 @@ const offices = [
 ];
 // Domande della zona (27/11/2026): solo fatti già scritti in questa pagina.
 const faqs = [
+  { question: "Il CAF di Vigne Nuove è in Via Filoteo Alberini?", answer: `<strong>Sì</strong>: ${CONTACT.address.street}, ${CONTACT.address.postalCode} ${CONTACT.address.locality}, dentro il Centro Acquisti Flaiano (Municipio III). Per prenotare scegli giorno e ora online, chiama lo 06 9784 5429 o scrivi su WhatsApp al 371 623 0690.` },
   { question: "Il CAF è in Via delle Vigne Nuove?", answer: "No: siamo in <strong>Via Filoteo Alberini 25, interno 10</strong>, dentro il Centro Acquisti Flaiano. Dalla fermata Vigne Nuove/Lumiere della linea 38 sono circa 6 minuti a piedi." },
   { question: "C'è parcheggio vicino al CAF?", answer: "<strong>Sì, gratuito</strong>, dentro il Centro Acquisti Flaiano e in strada." },
 ];
@@ -58,7 +61,9 @@ const faqs = [
   breadcrumbName="Vigne Nuove"
   eyebrow="Zone servite · Vigne Nuove"
   h1="CAF e patronato a Vigne Nuove, Roma"
-  intro="Il CAF UNSIC e patronato ENASC di Vigne Nuove è in Via Filoteo Alberini 25 int. 10, dentro il Centro Acquisti Flaiano (Municipio III, Roma). Siamo aperti dal lunedì al venerdì, il sabato siamo chiusi. Qui trovi orari, telefono, come arrivare e gli uffici pubblici del quartiere."
+  intro="Il CAF UNSIC e patronato ENASC di Vigne Nuove è in Via Filoteo Alberini 25 int. 10, dentro il Centro Acquisti Flaiano (Municipio III, Roma). Si prenota online, al telefono (06 9784 5429) o su WhatsApp (371 623 0690). Sabato e domenica chiusi. Qui sotto trovi gli orari, come arrivare e gli uffici pubblici del quartiere."
+  domandaOggi="Il CAF di Vigne Nuove è aperto oggi?"
+  domandaSabato="Il CAF di Vigne Nuove è aperto il sabato?"
   transportTitle="Come arrivare a Via Filoteo Alberini 25 e quando siamo aperti"
   transportIntro="Le linee che servono Via delle Vigne Nuove, secondo gli orari pubblicati online. Gli itinerari possono cambiare: controlla sempre il percorso aggiornato."
   transport={transport}

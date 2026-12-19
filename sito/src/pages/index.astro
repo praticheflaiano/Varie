@@ -5,6 +5,7 @@ import SearchBox from "~/components/search/SearchBox.astro";
 import GoogleReviews from "~/components/ui/GoogleReviews.astro";
 import BookingCTA from "~/components/home/BookingCTA.astro";
 import OpenNow from "~/components/home/OpenNow.astro";
+import OrariBreve from "~/components/home/OrariBreve.astro";
 import BannerPagamenti from "~/components/ui/BannerPagamenti.astro";
 import DomandeMomento from "~/components/home/DomandeMomento.astro";
 import ArticleCard from "~/components/blog/ArticleCard.astro";
@@ -103,6 +104,7 @@ const homeFaq = [
           <a class="btn btn-primary btn-lg" href="/prenota">Prenota un appuntamento</a>
           <a class="btn btn-ghost btn-lg" href={GHL.richiesta}>Richiesta online</a>
         </div>
+        <OrariBreve />
         <SearchBox id="home-q" label="Oppure cerca quello che ti serve" />
       </div>
       <div style="flex:1 1 320px;min-width:0;position:relative;padding:16px 8px">
