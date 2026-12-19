@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-16. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-19. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-244 file, 4 senza descrizione.
+246 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -30,6 +30,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/home/BookingCTA.astro` — Fascia finale "Prenota in 30 secondi" (calendario, WhatsApp, telefono): home, servizi, blog, FAQ.
 - `sito/src/components/home/DomandeMomento.astro` — "Le domande del momento" (28/11/2026): le domande più cercate del mese con la risposta in una riga e il link all'articolo.
 - `sito/src/components/home/OpenNow.astro` — Pill "aperti ora / chiusi" calcolata nel browser sull'ora di Roma (orari da consts).
+- `sito/src/components/home/OrariBreve.astro` — Orari in una riga (e prossime chiusure), letti da HOURS e CLOSURES di consts.ts.
 
 ## sito/src/components/illustrations/
 - `sito/src/components/illustrations/DocumentStack.astro` — Illustrazione SVG di una pila di documenti; nessun import al 28/11/2026 (codice morto).
@@ -271,6 +272,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/utils/categories.ts` — Mapping delle 13 categorie ufficiali -> metadati di presentazione.
 - `sito/src/utils/date.ts` — Helpers di formattazione date in italiano.
 - `sito/src/utils/estrattoInps.ts` — Lettura dell'estratto conto contributivo INPS (PDF) lato browser: pdf.js estrae i frammenti di testo con la loro posizione e estrattoModel.ts li ricompone in righe e colonne (lettura diretta).
+- `sito/src/utils/orari.ts` — Orari e chiusure in forma di frase, letti da HOURS e CLOSURES di consts.ts (mai scritti a mano).
 - `sito/src/utils/reading-time.ts` — Stima il tempo di lettura in minuti (200 parole/min, italiano medio).
 
 ## sito/api/_lib/

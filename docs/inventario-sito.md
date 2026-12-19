@@ -100,7 +100,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /stima-pensione/pratica — La tua stima della pensione
 - /stima-pensione/recupera — Ritrova la tua stima della pensione
 - /stima-pensione/ufficio — Stima pensione - ufficio
-- /successioni — Successione a Roma: dichiarazione di successione al CAF
+- /successioni — Successione a Roma al CAF: 600 € tutto compreso
 - /tesseramento — Tessera: 30 € l
 - /zone — CAF e patronato Roma Nord: zone servite nel Municipio III
 - /zone/caf-patronato-bufalotta-porta-di-roma — CAF Bufalotta e Porta di Roma: patronato, orari e percorso
@@ -159,7 +159,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/rottamazione-quinquies-2026 — Rottamazione quinquies 2026: come funziona, rate, scadenze e decadenza (agg. 2026-11-26)
 - /blog/rottamazione-quinquies-rate-2027-scadenze — Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa succede se ne salti una (agg. 2026-11-27)
 - /blog/rottamazione-quinquies-terza-rata-30-novembre-2026 — Rottamazione quinquies: terza rata entro il 30 novembre 2026, cosa succede se non paghi (agg. 2026-12-15)
-- /blog/tari-roma-esenzione-bonus-sociale-riduzioni — TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno (agg. 2026-12-18)
+- /blog/tari-roma-esenzione-bonus-sociale-riduzioni — TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno (agg. 2026-12-19)
 
 ### invalidita-civile
 - /blog/adhd-invalidita-civile-indennita-frequenza-104 — ADHD e invalidità civile: indennità di frequenza, legge 104 e cosa portare (agg. 2026-11-30)
@@ -247,7 +247,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/red-icric-iclav-accas-ps-2026-guida — Modello RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli e cosa rischi se li salti (agg. 2026-11-26)
 
 ### successioni-volture
-- /blog/dichiarazione-successione-roma-documenti-tempi-costi — Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti (agg. 2026-11-28)
+- /blog/dichiarazione-successione-roma-documenti-tempi-costi — Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti (agg. 2026-12-19)
 - /blog/successione-caf-o-notaio-quando-serve — Successione: serve il notaio o basta il CAF? Cosa fa ciascuno e quando il notaio è obbligatorio (agg. 2026-12-17)
 - /blog/successione-solo-conto-corrente-esonero-banca — Successione con solo un conto corrente: serve la dichiarazione? Esonero, banca e imposte (agg. 2026-11-28)
 - /blog/tasse-successione-parenti-coniuge-figli-fratelli-nipoti — Tasse di successione per parenti: quanto pagano coniuge, figli, fratelli, nipoti, zii e conviventi (agg. 2026-12-17)
