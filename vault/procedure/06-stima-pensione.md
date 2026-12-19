@@ -255,7 +255,11 @@ note e compiti, e manda al cliente l'email con il link della pratica. Fasi: rice
 Richiesta"; pagata e in calcolo -> "Inizio Elaborazione"; estratto da richiedere -> "In attesa
 certificazioni da istituto"; da rivedere e fallita -> "Da verificare in ufficio" (con compito);
 consegnata -> "calcolo effettuato" (vinta). Nel CRM non vanno documenti né risposte su salute e
-familiari. Se il CRM non risponde la pratica prosegue.
+familiari. Se il CRM non risponde la pratica prosegue e niente si perde (dal 19/12/2026): note, compiti
+ed email non riusciti restano in `pratica["crm"]["pendenti"]` (elenco `crm/attesa` nell'archivio) e ripartono
+al passaggio successivo, quando il cliente o l'ufficio apre la pratica (al massimo ogni 10 minuti) e col cron
+giornaliero. Stato senza dati personali: `GET https://praticheflaiano-sito.vercel.app/api/stima/pratica`
+(`ghl`: ok / rifiutato / irraggiungibile / manca; `crm_in_attesa`: pratiche con scritture in attesa).
 
 **Pagina dell'ufficio** `/stima-pensione/ufficio#c=<codice>` (link nelle note del CRM): con il
 segreto dell'ufficio (`STIMA_PENSIONE_TOKEN`) mostra stato, motivi della verifica, controlli,

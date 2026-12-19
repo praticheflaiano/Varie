@@ -3,8 +3,10 @@ Collegamento con il CRM GoHighLevel: ogni pratica della stima pensione diventa u
 opportunità nella pipeline "Calcolo Pensione", note con la storia della pratica e compiti per
 l'ufficio quando serve un intervento. Manda anche al cliente l'email con il link della pratica.
 
-Tutto è "best effort": se il CRM non risponde la pratica va avanti lo stesso e la sincronizzazione
-riprende all'evento successivo. Senza GHL_API_TOKEN il modulo non fa nulla.
+Tutto è "best effort": se il CRM non risponde la pratica va avanti lo stesso. Note, compiti ed email
+che non partono restano in pratica["crm"]["pendenti"] e vengono ripetuti da soli (prossimo evento,
+apertura della pratica, cron giornaliero: vedi `riprova`), così un token scaduto non fa perdere nulla.
+Senza GHL_API_TOKEN il modulo non fa nulla.
 
 Nel CRM NON finiscono i dati su salute e assistenza a familiari (invalidità, percentuale,
 caregiver) né i documenti: restano nell'archivio riservato in Europa. Le note rimandano alla
@@ -62,6 +64,22 @@ def _api(metodo, percorso, corpo=None):
                  "user-agent": "praticheflaiano-stima-pensione/1.0 (+https://praticheflaiano.it)"})
     with urllib.request.urlopen(richiesta, timeout=10) as r:
         return json.loads(r.read() or b"{}")
+
+
+MAX_PENDENTI = 30  # scritture in attesa per pratica: oltre si tengono le più recenti
+
+
+def stato():
+    """ok / rifiutato (token scaduto o cambiato) / irraggiungibile / manca: una lettura gratuita della sede."""
+    if not configurato():
+        return "manca"
+    try:
+        _api("GET", f"/locations/{LOCATION}")
+        return "ok"
+    except urllib.error.HTTPError as e:
+        return "rifiutato" if e.code in (401, 403) else "irraggiungibile"
+    except Exception:
+        return "irraggiungibile"
 
 
 def _prova(cosa, funzione):
@@ -152,14 +170,44 @@ CONSULENZA = ["Nel prezzo è compresa una consulenza con un nostro operatore, al
               f"Prenota l'appuntamento telefonico quando preferisci: <a href=\"{LINK_CONSULENZA}\">{LINK_CONSULENZA}</a>. In alternativa scrivici su WhatsApp al 371 623 0690."]
 
 
-def _email(contatto, oggetto, righe):
-    html = "".join(f"<p>{r}</p>" for r in righe)
-    _prova("email al cliente", lambda: _api("POST", "/conversations/messages", {"type": "Email", "contactId": contatto, "subject": oggetto, "html": html}))
+def _esegui(contatto, a):
+    """Una scrittura nel CRM (nota, compito o email al cliente). True se è andata a buon fine."""
+    if a["tipo"] == "nota":
+        cosa, metodo, percorso, corpo = "nota", "POST", f"/contacts/{contatto}/notes", {"body": a["testo"]}
+    elif a["tipo"] == "compito":
+        cosa, metodo, percorso, corpo = "compito", "POST", f"/contacts/{contatto}/tasks", {"title": a["titolo"], "body": a["testo"], "dueDate": a["scadenza"], "completed": False}
+    else:
+        cosa, metodo, percorso = "email al cliente", "POST", "/conversations/messages"
+        corpo = {"type": "Email", "contactId": contatto, "subject": a["oggetto"], "html": "".join(f"<p>{r}</p>" for r in a["righe"])}
+    try:
+        _api(metodo, percorso, corpo)
+        return True
+    except urllib.error.HTTPError as e:
+        print(f"crm: {cosa} non riuscito, HTTP {e.code}")
+    except Exception as e:
+        print(f"crm: {cosa} non riuscito, {type(e).__name__}")
+    return False
 
 
-def sincronizza(codice, pratica, evento):
+def _scrivi(crm, contatto, azioni):
+    """Prima le scritture rimaste in attesa, poi le nuove, nell'ordine. Alla prima che non riesce ci si ferma
+    (se GHL è giù ogni tentativo costa un'attesa): quella e le successive restano in crm["pendenti"]."""
+    coda = list(crm.get("pendenti") or []) + list(azioni)
+    rimaste = []
+    for i, a in enumerate(coda):
+        if not contatto or not _esegui(contatto, a):
+            rimaste = coda[i:]
+            break
+    if rimaste:
+        crm["pendenti"] = rimaste[-MAX_PENDENTI:]
+    else:
+        crm.pop("pendenti", None)
+
+
+def sincronizza(codice, pratica, evento=None):
     """Porta nel CRM lo stato attuale della pratica. `evento`: ricevuta, pagata, estratto, esito,
-    rilasciata. Aggiorna pratica["crm"]; restituisce True se va salvata."""
+    rilasciata; None = nessun evento nuovo, solo le scritture rimaste in attesa (vedi `riprova`).
+    Aggiorna pratica["crm"]; restituisce True se va salvata."""
     if not configurato():
         return False
     crm = dict(pratica.get("crm") or {})
@@ -175,20 +223,15 @@ def sincronizza(codice, pratica, evento):
             corpo["phone"] = r["telefono"]
         esito = _prova("contatto", lambda: _api("POST", "/contacts/upsert", corpo))
         crm["contatto"] = ((esito or {}).get("contact") or {}).get("id")
-        recupera = bool(crm.get("contatto")) and evento != "ricevuta"   # contatto nato in ritardo: mancano le note degli eventi precedenti
-    else:
-        recupera = False
-    if not crm.get("contatto"):
-        pratica["crm"] = crm
-        return crm != prima
-    contatto = crm["contatto"]
+    contatto = crm.get("contatto")
+    azioni = []
 
-    if not crm.get("pipeline"):
+    if contatto and not crm.get("pipeline"):
         trovata = _prova("pipeline", _fasi)
         if trovata and trovata[0]:
             crm["pipeline"], crm["fasi"] = trovata[0], trovata[1]
     fase = _fase(pratica["stato"], [tuple(f) for f in crm.get("fasi") or []])
-    if crm.get("pipeline") and fase:
+    if contatto and crm.get("pipeline") and fase and (evento or not crm.get("opportunita")):
         dati = {"pipelineId": crm["pipeline"], "pipelineStageId": fase, "name": f"Stima pensione - {nome}",
                 "status": "won" if pratica["stato"] == "consegnata" else "open", "monetaryValue": pratica["prezzo"]["totale"] / 100}
         if crm.get("opportunita"):
@@ -198,21 +241,18 @@ def sincronizza(codice, pratica, evento):
             crm["opportunita"] = ((esito or {}).get("opportunity") or {}).get("id")
 
     def nota(testo):
-        _prova("nota", lambda: _api("POST", f"/contacts/{contatto}/notes", {"body": testo}))
+        azioni.append({"tipo": "nota", "testo": testo})
 
     def compito(titolo, testo):
-        _prova("compito", lambda: _api("POST", f"/contacts/{contatto}/tasks", {"title": titolo, "body": testo, "dueDate": pratica.get("aggiornata") or pratica["creata"], "completed": False}))
+        azioni.append({"tipo": "compito", "titolo": titolo, "testo": testo, "scadenza": pratica.get("aggiornata") or pratica["creata"]})
+
+    def _email(_contatto, oggetto, righe):
+        azioni.append({"tipo": "email", "oggetto": oggetto, "righe": list(righe)})
 
     def nota_pagamento():
         p = pratica.get("pagamento") or {}
         nota(f"STIMA PENSIONE - pagamento registrato ({p.get('come', '')})\nCodice pratica: {codice}\nRiferimento: {p.get('riferimento') or 'n.d.'}"
              f"\nImporto incassato: {p.get('importo') or 'n.d.'}\nStato: {ETICHETTE[pratica['stato']]}\nPagina dell'ufficio: {ufficio}")
-
-    if recupera:
-        # Il CRM non era raggiungibile agli eventi precedenti: si scrivono ora le note perse (senza ripetere le email).
-        nota(_nota_questionario(codice, pratica))
-        if pratica.get("pagamento") and evento != "pagata":
-            nota_pagamento()
 
     if evento == "ricevuta":
         nota(_nota_questionario(codice, pratica))
@@ -261,5 +301,10 @@ def sincronizza(codice, pratica, evento):
             f"Ciao {r.get('nome', '')},", "il nostro operatore ha verificato la tua Stima e Calcolo della pensione: la stima è confermata.",
             f"Scaricalo dalla tua pratica: <a href=\"{cliente}\">{cliente}</a> (ti verrà chiesta la data di nascita).", *CONSULENZA, "Centro Pratiche Flaiano"])
 
+    _scrivi(crm, contatto, azioni)
     pratica["crm"] = crm
     return crm != prima
+
+
+def in_attesa(pratica):
+    return len((pratica.get("crm") or {}).get("pendenti") or [])

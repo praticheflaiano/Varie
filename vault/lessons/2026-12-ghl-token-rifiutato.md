@@ -24,6 +24,9 @@ validi vecchio e nuovo per 7 giorni). Se il nuovo valore non viene messo anche s
 - Documenti online: ogni scrittura nel CRM che non riesce resta nell'ordine (`o["crm"]["pendenti"]`) e viene ripetuta
   a ogni apertura della pagina dell'ordine e dal cron giornaliero (`riprova_crm` in `sito/api/_documenti/ordini.py`).
   L'email di consegna parte una volta sola (`email_preparata` / `email_inviata`).
+- Stima pensione (stesso metodo, 19/12/2026): scritture non riuscite in `pratica["crm"]["pendenti"]`, ripetute al
+  passaggio successivo, all'apertura della pratica e dal cron giornaliero di `GET /api/stima/pratica`, che dice anche
+  `ghl` e `crm_in_attesa` (`sito/api/_pensione/crm.py`, `sito/api/_pensione/pratiche.py`).
 - `GET https://praticheflaiano-sito.vercel.app/api/documenti/ordine` dice lo stato senza dati dei clienti: `ghl`
   (ok / rifiutato / irraggiungibile / manca), `openapi`, ordini da verificare o fermi, scritture CRM in attesa.
   Lo legge ogni mattina un'attività programmata di Claude, che avvisa Antonio solo se qualcosa non va.
