@@ -61,6 +61,8 @@
     if (!sigla) return;
     const { ok, dati } = await chiama({ azione: "territorio", provincia: sigla, tipo_catasto: tipoTerritorio });
     comuni = ok ? dati.voci : [];
+    // Elenco dei comuni non leggibile (Catasto che non risponde): campi liberi, il server ricontrolla comunque.
+    if (!ok || dati.disponibile === false || !comuni.length) elenchiDisponibili = false;
   }
 
   function scegli(v: Voce) {
