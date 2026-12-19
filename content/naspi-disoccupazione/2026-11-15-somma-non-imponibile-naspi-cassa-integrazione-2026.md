@@ -3,7 +3,7 @@ title: "Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quant
 seo_title: "Somma aggiuntiva NASpI 2026: quando arriva e quanto è"
 slug: "somma-non-imponibile-naspi-cassa-integrazione-2026"
 date: 2026-11-15
-last_updated: 2026-12-15
+last_updated: 2026-12-19
 category: "naspi-disoccupazione"
 tags: ["disoccupazione", "inps", "bonus", "novita", "lavoro", "pagamenti"]
 meta_description: "Somma aggiuntiva NASpI 2026: l'INPS la paga dopo il 9 dicembre con gli arretrati da gennaio. Il giorno lo vedi su MyINPS. Quanto è e aiuto a Roma."
@@ -12,7 +12,7 @@ sources:
   - "INPS, Messaggio n. 3649 del 10 novembre 2026 - Modalità di applicazione della somma non imponibile sulle prestazioni non pensionistiche - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3649-del-10-11-2026_16410.html"
   - "INPS, Somma non imponibile sulle prestazioni non pensionistiche: indicazioni (notizia del 10/11/2026) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.somma-non-imponibile-sulle-prestazioni-non-pensionistiche-indicazioni.html"
   - "INPS, avviso in home page \"Prestazioni non pensionistiche, somma aggiuntiva e servizio di rinuncia\" (termine per la rinuncia prorogato al 9 dicembre 2026, poi l'INPS paga la somma; letto il 7/12/2026: nessun giorno di pagamento indicato) - https://www.inps.it/it/it.html"
-  - "INPS, elenco dei messaggi (feed RSS), ricontrollato il 15/12/2026: i messaggi di dicembre 2026 (n. 4111 e 4115 del 9/12, n. 4123 del 10/12, n. 4153 e 4169 del 14/12) non riguardano la somma non imponibile; nessuna notizia o avviso INPS indica il giorno di pagamento - https://www.inps.it/it/it.rss.messaggi.xml"
+  - "INPS, elenco dei messaggi (feed RSS), ricontrollato il 19/12/2026: i messaggi di dicembre 2026 (n. 4111 e 4115 del 9/12, n. 4123 del 10/12, n. 4153 e 4169 del 14/12, n. 4258 del 18/12) non riguardano la somma non imponibile; nessuna notizia o avviso INPS indica il giorno di pagamento - https://www.inps.it/it/it.rss.messaggi.xml"
   - "INPS, scheda del servizio \"Rinuncia al riconoscimento del trattamento integrativo, della somma aggiuntiva non imponibile Bonus RPF e all'applicazione dell'ulteriore detrazione fiscale\" (aggiornata il 5/11/2026) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.trattamento-integrativo---rinuncia.html"
   - "INPS, Fascicolo previdenziale del cittadino (Home > Pensione e Previdenza; sezione Prestazioni: pagamenti ricevuti e domande presentate; CU; Cassetta postale online) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.fascicolo-previdenziale-del-cittadino-50865.fascicolo-previdenziale-del-cittadino.html"
   - "INPS, scheda 'Stato di un pagamento' (aggiornata il 13/11/2026: MyINPS, ultimi pagamenti, non oltre i due mesi precedenti) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.stato-di-un-pagamento.html"
@@ -27,9 +27,9 @@ image_alt: "Somma aggiuntiva su NASpI e cassa integrazione 2026: pagamento dopo 
 
 # Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quanto è e arretrati
 
-**Ultimo aggiornamento: 15 dicembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
-**Somma aggiuntiva NASpI 2026: quando arriva?** In automatico **dopo il 9 dicembre 2026**, con gli **arretrati dal 1° gennaio**. Al **15 dicembre** l'INPS non ha indicato il giorno: lo vedi su **MyINPS**, in "Stato di un pagamento" (messaggio INPS n. 3649/2026).
+**Somma aggiuntiva NASpI 2026: quando arriva?** In automatico **dopo il 9 dicembre 2026**, con gli **arretrati dal 1° gennaio**. Al **19 dicembre** l'INPS non ha indicato il giorno: lo vedi su **MyINPS**, in "Stato di un pagamento" (messaggio INPS n. 3649/2026).
 
 Se nel 2026 hai preso la **NASpI**, la **disoccupazione agricola** o la **cassa integrazione** pagata dall'INPS, puoi ricevere una **somma in più, senza tasse**. L'INPS la chiama "**somma non imponibile**", ma molti la cercano come **somma aggiuntiva NASpI** o "bonus NASpI": è la stessa cosa. Qui trovi quando arriva, quanto è e come vederla su MyINPS; se sei a Roma, possiamo controllarla insieme.
 
@@ -38,7 +38,7 @@ Se nel 2026 hai preso la **NASpI**, la **disoccupazione agricola** o la **cassa 
 | | |
 |---|---|
 | **Cos'è** | una somma esentasse in più rispetto alla NASpI o alla cassa integrazione (detta anche "somma aggiuntiva") |
-| **Quando arriva** | **dopo il 9 dicembre 2026**, con gli **arretrati dal 1° gennaio 2026**; al 15 dicembre l'INPS non ha indicato il giorno |
+| **Quando arriva** | **dopo il 9 dicembre 2026**, con gli **arretrati dal 1° gennaio 2026**; al 19 dicembre l'INPS non ha indicato il giorno |
 | **Quanto è** | il **7,1%**, il **5,3%** o il **4,8%** di quello che hai ricevuto, in base al reddito |
 | **Dove la vedi** | su **MyINPS**: "Stato di un pagamento" (ultimi due mesi) e **Fascicolo previdenziale**, sezione Prestazioni |
 | **Per chi** | NASpI, disoccupazione agricola, cassa integrazione e assegni dei fondi di solidarietà pagati dall'INPS, con reddito annuo **non oltre 20.000 €** |
@@ -55,9 +55,9 @@ Se nel 2026 hai preso la **NASpI**, la **disoccupazione agricola** o la **cassa 
 
 ## Quando arriva la somma aggiuntiva NASpI 2026?
 
-**L'INPS la paga dopo il 9 dicembre 2026, con gli arretrati dal 1° gennaio; al 15 dicembre non ha indicato il giorno.** Il messaggio n. 3649 prevedeva i pagamenti da novembre; poi l'INPS ha **prorogato al 9 dicembre 2026** il termine per rinunciare e ha scritto che, passato quel termine, pagherà la somma.
+**L'INPS la paga dopo il 9 dicembre 2026, con gli arretrati dal 1° gennaio; al 19 dicembre non ha indicato il giorno.** Il messaggio n. 3649 prevedeva i pagamenti da novembre; poi l'INPS ha **prorogato al 9 dicembre 2026** il termine per rinunciare e ha scritto che, passato quel termine, pagherà la somma.
 
-Al **15 dicembre 2026** né i messaggi INPS di dicembre né le notizie sul sito INPS indicano un giorno di pagamento: le date che leggi online sono **stime**.
+Al **19 dicembre 2026** né i messaggi INPS di dicembre né le notizie sul sito INPS indicano un giorno di pagamento: le date che leggi online sono **stime** o casi singoli, non un calendario dell'INPS. Il pagamento può arrivare in giorni diversi da persona a persona: l'unico modo per saperlo è guardare il tuo MyINPS.
 
 - Dal **2027** in poi, di regola, si paga in **11 rate mensili a partire da febbraio**.
 - Gli arretrati spettano **anche se la NASpI o la cassa integrazione sono già finite**.
@@ -125,7 +125,7 @@ Il messaggio INPS invece **esclude**:
 
 ## Spetta anche sulla disoccupazione agricola?
 
-**Sì: la disoccupazione agricola (DS AGR) è tra le prestazioni indicate dal messaggio INPS n. 3649/2026.** Valgono le stesse regole: reddito fino a 20.000 euro, pagamento automatico dopo il 9 dicembre 2026 con gli arretrati maturati dal 1° gennaio 2026. Il messaggio non indica date di pagamento diverse per la DS AGR, e al 15 dicembre l'INPS non ha indicato il giorno.
+**Sì: la disoccupazione agricola (DS AGR) è tra le prestazioni indicate dal messaggio INPS n. 3649/2026.** Valgono le stesse regole: reddito fino a 20.000 euro, pagamento automatico dopo il 9 dicembre 2026 con gli arretrati maturati dal 1° gennaio 2026. Il messaggio non indica date di pagamento diverse per la DS AGR, e al 19 dicembre l'INPS non ha indicato il giorno.
 
 ## Cosa sono gli arretrati NASpI del 2026?
 
@@ -169,7 +169,7 @@ Siamo **Patronato ENASC** e **CAF UNSIC** a **Roma Nord**, a **Vigne Nuove** (Mu
 Sì. "Bonus NASpI", "somma aggiuntiva" e "somma non imponibile" indicano lo stesso pagamento descritto dal messaggio INPS n. 3649/2026.
 
 ### La somma aggiuntiva arriva insieme alla NASpI di dicembre?
-No, è un pagamento separato dalla mensilità. L'INPS la paga dopo il 9 dicembre 2026, ma al 15 dicembre non ha indicato il giorno: controlla "Stato di un pagamento" su MyINPS.
+No, è un pagamento separato dalla mensilità. L'INPS la paga dopo il 9 dicembre 2026, ma al 19 dicembre non ha indicato il giorno: controlla "Stato di un pagamento" su MyINPS.
 
 ### Come vedo il prossimo pagamento della somma aggiuntiva su MyINPS?
 In "Stato di un pagamento" compare quando l'INPS lo ha disposto; prima non c'è un calendario da consultare. Lo storico è nel Fascicolo previdenziale del cittadino, sezione Prestazioni.
