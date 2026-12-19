@@ -209,7 +209,7 @@ def _esegui(ident, azione):
     if tipo == "nota":
         esito = crm._prova("nota", lambda: crm._api("POST", f"/contacts/{ident}/notes", {"body": azione["testo"]}))
     elif tipo == "compito":
-        esito = crm._prova("compito", lambda: crm._api("POST", f"/contacts/{ident}/tasks", {"title": azione["titolo"], "body": azione["testo"], "dueDate": iso(), "completed": False}))
+        esito = crm._prova("compito", lambda: crm._api("POST", f"/contacts/{ident}/tasks", crm.compito(azione["titolo"], azione["testo"], iso())))
     else:
         html = "".join(f"<p>{r}</p>" for r in azione["righe"])
         esito = crm._prova("email al cliente", lambda: crm._api("POST", "/conversations/messages", {"type": "Email", "contactId": ident, "subject": azione["oggetto"], "html": html}))

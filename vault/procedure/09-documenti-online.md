@@ -59,7 +59,7 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
    con il cron giornaliero di `avviso.py`) il PDF va nel campo "Documenti Openapi" del contatto e il cliente riceve
    l'email con il link `/visure-catastali/ordine#o=<codice>` (si apre con l'email dell'ordine).
 5. **Problemi dopo il pagamento** (Openapi rifiuta, credito finito, risultati da scegliere): stato `da_verificare`,
-   compito nel CRM per l'ufficio ("se non si può fare: rimborso dal pagamento GHL") ed email al cliente.
+   compito nel CRM per l'ufficio, assegnato come dice la procedura 06 (`GHL_ASSEGNA_COMPITI`) ("se non si può fare: rimborso dal pagamento GHL") ed email al cliente.
 
 ## Quando GHL non risponde (dal 19/12/2026)
 Le note, i compiti e le email che non partono restano nell'ordine e vengono ripetuti da soli (vedi
