@@ -10,9 +10,9 @@ meta_description: "Rateizzazione cartelle: 84 rate fino al 31 dicembre 2026, 96 
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Agenzia delle entrate-Riscossione, La rateizzazione dal 1° gennaio 2025 (rate per periodo, soglia di 120.000 euro, difficoltà dichiarata e documentata, ISEE, rata minima) - https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/la-rateizzazione/"
-  - "D.Lgs. 29 luglio 2024, n. 110, art. 13 (modifica dell'art. 19 del DPR 29 settembre 1973, n. 602)"
-  - "Decreto del Vice Ministro dell'economia e delle finanze del 27 dicembre 2024 (criteri per valutare la difficoltà economica documentata)"
-status: draft
+  - "D.Lgs. 29 luglio 2024, n. 110, art. 13 (modifica dell'art. 19 del DPR 29 settembre 1973, n. 602), GU Serie generale n. 184 del 7 agosto 2024 - https://www.gazzettaufficiale.it/eli/gu/2024/08/07/184/sg/pdf"
+  - "Decreto del Vice Ministro dell'economia e delle finanze del 27 dicembre 2024 (criteri per valutare la difficoltà economica documentata), GU Serie generale n. 305 del 31 dicembre 2024 - https://www.gazzettaufficiale.it/eli/gu/2024/12/31/305/sg/pdf"
+status: published
 type: novita
 image: "/og/rateizzazione-cartelle-2027-96-rate.jpg"
 image_alt: "Rateizzazione delle cartelle: fino a 96 rate dal 2027"
@@ -42,7 +42,7 @@ Hai una cartella dell'Agenzia delle entrate-Riscossione e vuoi pagarla a rate? *
 
 ## Quante rate posso avere per una cartella?
 
-**Dipende dall'anno in cui presenti la richiesta: 84 rate nel 2025 e nel 2026, 96 nel 2027 e nel 2028, 108 dal 2029.** Valgono per somme fino a 120.000 euro e per chi dichiara una temporanea situazione di obiettiva difficoltà economico-finanziaria. Fino al 31 dicembre 2024 il tetto era di 72 rate.
+**Dipende dall'anno in cui presenti la richiesta: 84 rate nel 2025 e nel 2026, 96 nel 2027 e nel 2028, 108 dal 2029.** Valgono per somme fino a 120.000 euro e per chi dichiara una temporanea situazione di obiettiva difficoltà economico-finanziaria. Fino al 31 dicembre 2024 il piano ordinario arrivava a 72 rate.
 
 | Richiesta presentata | Rate senza documentare la difficoltà | Rate documentando la difficoltà |
 |---|---|---|
@@ -65,14 +65,14 @@ Non ti diciamo però di dividere il debito in più richieste a caso: quali carte
 Come si valuta la difficoltà documentata, secondo l'Agenzia:
 
 - per **persone fisiche e ditte individuali in regime semplificato** si guarda l'**ISEE del nucleo familiare**;
-- per gli altri contribuenti si usano **indici di liquidità e di alfa**;
+- per gli altri contribuenti si usano **l'indice di liquidità e l'indice Alfa**;
 - per i **condomini** si usa un indice chiamato **beta**.
 
 I criteri sono nel decreto del Vice Ministro dell'economia del 27 dicembre 2024. Se pensi di dover documentare la difficoltà, l'ISEE è il primo documento da preparare.
 
 ## Conviene aspettare gennaio per chiedere le rate?
 
-**Chi può aspettare e rientra nei limiti ottiene 12 rate in più (96 invece di 84) senza documenti; se la cartella è già scaduta, chiedi consiglio prima di aspettare.** Questa è la conseguenza diretta delle nuove regole: stessa richiesta, rate mensili più basse.
+**Chi può aspettare e rientra nei limiti ottiene 12 rate in più (96 invece di 84) senza documenti; se la cartella è già scaduta, chiedi consiglio prima di aspettare.** Questa è la conseguenza diretta delle nuove regole: stessa richiesta, rate mensili più basse. Ricorda però che più rate vuol dire anche pagare gli interessi di dilazione per più tempo.
 
 Ci sono però due cose da tenere a mente:
 
@@ -109,7 +109,7 @@ Per le richieste presentate nel 2027 e nel 2028, fino a **96 rate mensili** dich
 No. Vale per la **singola richiesta**: l'Agenzia parla di somme comprese in ciascuna richiesta di dilazione.
 
 ### Come si dimostra la difficoltà economica?
-Per le persone fisiche e le ditte individuali in regime semplificato si guarda l'**ISEE** del nucleo familiare. Per gli altri contribuenti si usano indici di liquidità e di alfa, per i condomini l'indice beta.
+Per le persone fisiche e le ditte individuali in regime semplificato si guarda l'**ISEE** del nucleo familiare. Per gli altri contribuenti si usano l'indice di liquidità e l'indice Alfa, per i condomini l'indice Beta.
 
 ### Qual è la rata minima di una rateizzazione?
 **50 euro.**

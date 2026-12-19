@@ -432,7 +432,7 @@ export const SITUAZIONI: Situazione[] = [
     ],
     faq: [
       // /cartelle-rateizzazione
-      { question: "In quante rate posso pagare una cartella?", answer: "Per le richieste presentate entro il 31 dicembre 2026, con debiti fino a 120.000 € si ottengono <strong>fino a 84 rate mensili</strong> con una dichiarazione di temporanea difficoltà. Dal 1° gennaio 2027 si sale a 96 rate. Documentando la difficoltà si può arrivare a 120 rate (D.Lgs. 110/2024)." },
+      { question: "In quante rate posso pagare una cartella?", answer: "Per le richieste presentate entro il 31 dicembre 2026, con debiti fino a 120.000 € si ottengono <strong>fino a 84 rate mensili</strong> con una dichiarazione di temporanea difficoltà. Per le richieste presentate dal 1° gennaio 2027 si arriva fino a 96 rate. Documentando la difficoltà si può arrivare a 120 rate (D.Lgs. 110/2024)." },
       // articolo rottamazione quinquies rate 2027
       { question: "Ho saltato la rata del 30 novembre 2026: ho perso la rottamazione?", answer: "Non ancora: si decade con <strong>due rate</strong> non pagate o pagate in parte. Ma non hai più margine: chiedi subito come rimetterti in pari prima della scadenza successiva." },
       // articolo indebiti INPS e SEND
