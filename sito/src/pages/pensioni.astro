@@ -10,7 +10,7 @@ const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPa
 ---
 <BaseLayout title={"Pensioni: patronato a Vigne Nuove, Roma"} description={"Patronato ENASC a Roma Vigne Nuove: controllo dei contributi, calcolo e domanda di pensione, APE sociale, reversibilità, ricostituzioni. In ufficio o in video."}>
   <link slot="head" rel="stylesheet" href="/landing.css" />
-  <JsonLdService slot="head" slug="pensioni" area="italia" name={"Pensioni e consulenza previdenziale"} description={"Controllo dell'estratto contributivo, calcolo della pensione e domanda all'INPS tramite patronato."} serviceType={"Patronato - pensioni"} />
+  <JsonLdService slot="head" slug="pensioni" area="italia" name={"Pensioni e consulenza previdenziale"} description={"Controllo dell'estratto contributivo, calcolo della pensione e domanda all'INPS tramite patronato."} serviceType={"Patronato - pensioni"} offers={[{ name: "Domanda di pensione", price: 0 }]} />
   <script slot="head" type="application/ld+json" set:html={faqLd} />
   <ServiceLanding {...props} />
   <div class="lp"><p class="c4" style="max-width:1200px;margin:0 auto;padding:16px 24px 0"><b>Date dei pagamenti di questo mese:</b> <a href="/pagamenti-inps" style="font-weight:700">calendario dei pagamenti INPS</a>.</p></div>

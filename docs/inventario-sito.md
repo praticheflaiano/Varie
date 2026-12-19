@@ -27,8 +27,8 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
 - /adi-sfl — ADI e SFL: domanda a Roma Vigne Nuove
-- /anticipo-naspi — Anticipo NASpI 2026 per aprire partita IVA: calcolo e requisiti
-- /assegno-unico — Assegno Unico: domanda da 10 €
+- /anticipo-naspi — Anticipo NASpI 2026 per la partita IVA: calcolo e requisiti
+- /assegno-unico — Assegno Unico a Roma: domanda da 10 €
 - /assegno-vedovanza — Assegno di vedovanza 2026: calcolo e requisiti
 - /blog — Blog: guide, scadenze e novità fiscali
 - /blog/[slug]
@@ -57,7 +57,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /cookie — Cookie Policy
 - /cosa-portare — Documenti da portare per ogni pratica | Pratiche Flaiano
 - /cude — CUDE a Roma: contrassegno disabili, requisiti e domanda
-- /dimissioni-online — Dimissioni online senza SPID a Roma: preavviso e giusta causa
+- /dimissioni-online — Dimissioni online senza SPID a Roma: preavviso, giusta causa
 - /disability-card — Disability Card Roma: Carta europea disabilità, a chi spetta
 - /faq — CAF e patronato Roma: orari, prezzi e domande frequenti
 - /grazie — Richiesta ricevuta
@@ -93,7 +93,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /servizi/caf — CAF a Roma Vigne Nuove: 730, ISEE, IMU e successioni
 - /servizi/patronato — Patronato a Roma Vigne Nuove: pensioni, NASpI, invalidità
 - /servizi/servizi-vari — Servizi vari a Roma: PEC, utenze, certificati, assicurazioni
-- /siisl — SIISL NASpI: Patto di attivazione digitale, come si fa
+- /siisl — SIISL NASpI a Roma: Patto di attivazione digitale
 - /situazioni — Cosa ti è successo? Le pratiche giuste a Roma
 - /situazioni/[slug]
 - /stima-pensione — Calcolo pensione online da estratto conto INPS | Flaiano Roma
@@ -104,7 +104,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /tesseramento — Tessera: 30 € l
 - /zone — CAF e patronato Roma Nord: zone servite nel Municipio III
 - /zone/caf-patronato-bufalotta-porta-di-roma — CAF Bufalotta e Porta di Roma: patronato, orari e percorso
-- /zone/caf-patronato-fidene-serpentara-nuovo-salario — CAF Fidene, Nuovo Salario, Colle Salario e Serpentara
+- /zone/caf-patronato-fidene-serpentara-nuovo-salario — CAF Fidene, Nuovo Salario e Serpentara a Roma: patronato
 - /zone/caf-patronato-talenti-montesacro — CAF Talenti e Montesacro, Roma: patronato, orari e percorso
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo

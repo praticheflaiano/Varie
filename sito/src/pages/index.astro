@@ -12,6 +12,19 @@ import FaqList from "~/components/ui/FaqList.astro";
 import JsonLdFaq from "~/components/seo/JsonLdFaq.astro";
 import { getVisibleArticles } from "~/utils/articles";
 import { CONTACT, ZONE_SERVITE, TESSERAMENTO, GHL } from "~/consts";
+
+// Pagina zona di ogni zona servita (le zone senza pagina restano testo).
+const ZONA_PAGINA: Record<string, string> = {
+  "Vigne Nuove": "/zone/caf-patronato-vigne-nuove",
+  "Tufello": "/zone/caf-patronato-tufello-conca-oro",
+  "Conca d'Oro": "/zone/caf-patronato-tufello-conca-oro",
+  "Bufalotta": "/zone/caf-patronato-bufalotta-porta-di-roma",
+  "Porta di Roma": "/zone/caf-patronato-bufalotta-porta-di-roma",
+  "Fidene": "/zone/caf-patronato-fidene-serpentara-nuovo-salario",
+  "Serpentara": "/zone/caf-patronato-fidene-serpentara-nuovo-salario",
+  "Nuovo Salario": "/zone/caf-patronato-fidene-serpentara-nuovo-salario",
+  "Talenti": "/zone/caf-patronato-talenti-montesacro",
+};
 import { SITUAZIONI } from "~/data/situazioni";
 import { CALCOLATORI_HOME } from "~/data/calcolatori";
 
@@ -337,15 +350,20 @@ const homeFaq = [
         <h2>Il CAF sotto casa, a Roma Nord</h2>
         <p>{CONTACT.address.street} · {CONTACT.address.landmark} · {CONTACT.address.municipality}</p>
         <a href={CONTACT.mapsUrl} target="_blank" rel="noopener" style="font-weight:800">Apri in Google Maps e leggi le recensioni ↗</a>
+        <a href="/zone" style="font-weight:800">Come arrivare dal tuo quartiere</a>
       </div>
       <ul class="flex flex-wrap gap-2" style="max-width:520px">
-        {ZONE_SERVITE.map((z) => (
-          <li style={z.primary
+        {ZONE_SERVITE.map((z) => {
+          const href = ZONA_PAGINA[z.name];
+          const stile = z.primary
             ? "background:#14142B;color:#fff;padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px"
-            : "background:#fff;border:2px solid #14142B;color:#14142B;padding:6px 12px;border-radius:999px;font-weight:600;font-size:14px"}>
-            {z.name}
-          </li>
-        ))}
+            : "background:#fff;border:2px solid #14142B;color:#14142B;padding:6px 12px;border-radius:999px;font-weight:600;font-size:14px";
+          return (
+            <li style={stile}>
+              {href ? <a href={href} style="color:inherit;text-decoration:underline;display:inline-block;padding:2px 0">CAF {z.name}</a> : z.name}
+            </li>
+          );
+        })}
       </ul>
     </div>
   </section>
