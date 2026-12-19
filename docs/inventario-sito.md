@@ -22,7 +22,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (86)
+## Pagine (88)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -102,6 +102,8 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /stima-pensione/ufficio — Stima pensione - ufficio
 - /successioni — Successione a Roma al CAF: 600 € tutto compreso
 - /tesseramento — Tessera: 30 € l
+- /visure-catastali — Visure catastali e ispezioni ipotecarie online | Pratiche Flaiano Roma
+- /visure-catastali/ordine — Il tuo ordine di documenti
 - /zone — CAF e patronato Roma Nord: zone servite nel Municipio III
 - /zone/caf-patronato-bufalotta-porta-di-roma — CAF Bufalotta e Porta di Roma: patronato, orari e percorso
 - /zone/caf-patronato-fidene-serpentara-nuovo-salario — CAF Fidene, Nuovo Salario e Serpentara a Roma: patronato

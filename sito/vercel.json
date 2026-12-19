@@ -61,6 +61,31 @@
       ]
     },
     {
+      "source": "/api/documenti/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "https://praticheflaiano.it"
+        },
+        {
+          "key": "Access-Control-Allow-Methods",
+          "value": "POST, OPTIONS"
+        },
+        {
+          "key": "Access-Control-Allow-Headers",
+          "value": "content-type"
+        },
+        {
+          "key": "Access-Control-Max-Age",
+          "value": "600"
+        },
+        {
+          "key": "Vary",
+          "value": "Origin"
+        }
+      ]
+    },
+    {
       "source": "/riservata/(.*)",
       "headers": [
         {
@@ -177,6 +202,12 @@
       "maxDuration": 120
     },
     "api/report/avviso.py": {
+      "maxDuration": 120
+    },
+    "api/documenti/ordine.py": {
+      "maxDuration": 120
+    },
+    "api/documenti/pagamento.py": {
       "maxDuration": 120
     },
     "api/ginevra/cliente.py": {

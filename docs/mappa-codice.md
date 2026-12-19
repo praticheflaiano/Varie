@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-19. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-249 file, 4 senza descrizione.
+256 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -25,6 +25,9 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/src/components/contatti/
 - `sito/src/components/contatti/EmbedMap.astro` — Riquadro mappa di /contatti: indirizzo e link a Google Maps (nessuna mappa incorporata).
 - `sito/src/components/contatti/OpeningHours.astro` — Orari di apertura e prossime chiusure (HOURS, CLOSURES di consts.ts) nella pagina /contatti.
+
+## sito/src/components/documenti/
+- `sito/src/components/documenti/DocumentiOnline.svelte` — Documenti online (visure catastali, ispezioni ipotecarie): ordine e pagina dell'ordine.
 
 ## sito/src/components/home/
 - `sito/src/components/home/BookingCTA.astro` — Fascia finale "Prenota in 30 secondi" (calendario, WhatsApp, telefono): home, servizi, blog, FAQ.
@@ -212,6 +215,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/stima-pensione.astro` — Servizio a pagamento "Stima e Calcolo della pensione".
 - `sito/src/pages/successioni.astro` — Pagina servizio successioni (ServiceLanding, SuccessioniCalc, DaCasa).
 - `sito/src/pages/tesseramento.astro` — Pagina /tesseramento: tessera associativa, vantaggi pubblicati e domande frequenti.
+- `sito/src/pages/visure-catastali.astro` — Documenti online: visure catastali e ispezioni ipotecarie ordinate e pagate dal sito (checkout GHL), richieste in automatico a Openapi (API Catasto).
 
 ## sito/src/pages/blog/
 - `sito/src/pages/blog/[slug].astro` — Pagina di ogni articolo del blog: percorsi dagli articoli visibili, impaginazione ArticleLayout.
@@ -254,6 +258,9 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/stima-pensione/recupera.astro` — Recupero del prospetto di una stima tramite il codice del QR (nell'ancora dell'indirizzo, così non finisce nei log del server) e la data di nascita.
 - `sito/src/pages/stima-pensione/ufficio.astro` — Pagina riservata all'ufficio per una pratica della stima pensione: stato, motivi della verifica, prospetto, sblocco.
 
+## sito/src/pages/visure-catastali/
+- `sito/src/pages/visure-catastali/ordine.astro` — Pagina dell'ordine dei documenti online: stato, pagamento e download del PDF.
+
 ## sito/src/pages/zone/
 - `sito/src/pages/zone/caf-patronato-bufalotta-porta-di-roma.astro` — Pagina zona Bufalotta e Porta di Roma (ZonaPage): trasporti, uffici vicini, FAQ.
 - `sito/src/pages/zone/caf-patronato-fidene-serpentara-nuovo-salario.astro` — Pagina zona Fidene, Serpentara e Nuovo Salario (ZonaPage): trasporti, uffici vicini, FAQ.
@@ -278,6 +285,10 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/utils/orari.ts` — Orari e chiusure in forma di frase, letti da HOURS e CLOSURES di consts.ts (mai scritti a mano).
 - `sito/src/utils/reading-time.ts` — Stima il tempo di lettura in minuti (200 parole/min, italiano medio).
 
+## sito/api/_documenti/
+- `sito/api/_documenti/ordini.py` — Documenti online (visure catastali e ispezioni ipotecarie) venduti dal sito: pagina /visure-catastali.
+- `sito/api/_documenti/test_ordini.py` — Prove dei documenti online (/visure-catastali) con Openapi e GHL finti e archivio su cartella.
+
 ## sito/api/_lib/
 - `sito/api/_lib/estrattoModel.ts` — Modello dati e regole pure per l'estratto conto contributivo INPS.
 
@@ -300,6 +311,10 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/api/_report/
 - `sito/api/_report/report.py` — Documenti Openapi richiesti dall'ufficio dalla pagina riservata /riservata/report-persona.
 - `sito/api/_report/test_report.py` — Prove del Report Persona con Openapi e GHL finti (un piccolo server locale) e archivio su cartella.
+
+## sito/api/documenti/
+- `sito/api/documenti/ordine.py` — Documenti online - funzione pubblica della pagina /visure-catastali (vedi _documenti/ordini.py).
+- `sito/api/documenti/pagamento.py` — Documenti online - avviso di pagamento da GHL (azione "Webhook" del workflow che parte dall'ordine dei prodotti "Documenti online").
 
 ## sito/api/ginevra/
 - `sito/api/ginevra/cliente.py` — Ginevra (assistente AI di GHL, chat e voce): "è già nostro cliente?".

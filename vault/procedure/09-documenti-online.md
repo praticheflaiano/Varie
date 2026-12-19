@@ -1,0 +1,81 @@
+---
+title: "Procedura: documenti online (visure catastali e ispezioni ipotecarie vendute dal sito)"
+type: procedura
+tags: [openapi, documenti-online, catasto, ghl, servizio-a-pagamento]
+created: 2026-12-19
+updated: 2026-12-19
+---
+
+# Documenti online (`/visure-catastali`)
+
+Richiesta di Antonio del 19/12/2026: trasformare i documenti Openapi della pagina riservata in un servizio vendibile.
+Il cliente compila un modulo, firma le dichiarazioni, paga sullo **store di GHL** (carte gestite da GHL) e il
+documento arriva da solo, per email e dalla pagina dell'ordine.
+
+## Stato (19/12/2026): costruito, IN PROVA, non aperto al pubblico
+
+- In produzione gli ordini **non** si accettano finché sul progetto Vercel `praticheflaiano-sito` non c'è
+  `DOCUMENTI_ATTIVO=1`; la pagina resta `noindex`, fuori da sitemap e ricerca finché nel progetto
+  `info-praticheflaiano` non c'è `PUBLIC_DOCUMENTI_ATTIVO=1`. Nessun link dal menu.
+- Prima di accendere servono:
+  1. **autorizzazione scritta di Openapi** alla consegna dei documenti ai clienti (CGC v.3.0 del 29/11/2024, art. 7.3:
+     dati "ad uso esclusivo del Cliente", cessione a terzi solo con autorizzazione; violazione = risoluzione, art. 14.1).
+     Il programma "Reseller Partner" di openapi.com è un listino dedicato in cambio di volumi garantiti, non
+     l'autorizzazione. L'art. 11.4 dice anche che i documenti dei "Servizi Dati" non vanno prodotti in giudizio;
+  2. ok di Antonio sui prezzi (proposta in `PREZZI` di `sito/api/_documenti/ordini.py`), poi i prezzi anche in
+     `sito/src/pages/prezzi.astro`;
+  3. ok di Antonio sulle condizioni del servizio (in fondo a `/visure-catastali`): rimborso se il documento non arriva,
+     nessun rimborso se la ricerca non trova nulla, recesso escluso (Codice del consumo art. 59 c.1 lett. o);
+  4. token Openapi vero con credito in `OPENAPI_TOKEN` e `GHL_API_TOKEN` valido (vedi [[procedure/07-report-persona]]);
+  5. in GHL il workflow sull'ordine che chiama il webhook (sotto). Prodotto e link di pagamento ci sono già (19/12/2026):
+     prodotto "Documenti online - visure catastali e ispezioni ipotecarie" (nascosto dallo store) con 4 prezzi,
+     link di pagamento "Documenti online 10/25/29/49" (telefono obbligatorio, coupon ammessi, ritorno a
+     `/visure-catastali/ordine`), già in `DOCUMENTI_LINK_PAGAMENTO` (produzione e anteprime). Se cambiano i prezzi
+     cambiano anche prezzi e link in GHL e la variabile.
+
+## Come funziona
+
+1. **Ordine** (`crea`): documento scelto tra le voci Catasto di `report.VOCI_CATASTO`, dati controllati con la stessa
+   `report.prepara` della pagina riservata (provincia, comune e sezione dagli elenchi del Catasto), dati del cliente,
+   4 dichiarazioni (interesse lecito, esecuzione immediata e perdita del recesso, condizioni, privacy) e **firma** =
+   nome e cognome scritti uguali ai dati (firma elettronica semplice, con data, ora e impronta dell'IP).
+   Stato `attesa_pagamento`; contatto GHL creato o aggiornato (tag `documenti-online`) con una nota.
+2. **Pagamento**: link GHL del prezzo; il workflow GHL chiama `POST /api/documenti/pagamento` (progetto
+   `praticheflaiano-sito`) con intestazione `x-documenti-token` (= `DOCUMENTI_TOKEN`, se manca vale `STIMA_PENSIONE_TOKEN`)
+   e corpo con email e telefono del contatto. Abbinamento: stessa email, poi stesso telefono, poi l'unico ordine in
+   attesa da meno di 3 ore; altrimenti il pagamento resta "aperto" e il cliente lo collega dalla pagina dell'ordine.
+   Sulle anteprime e in locale, senza link di pagamento, c'è "Simula il pagamento".
+3. **Richiesta a Openapi**: parte subito dopo il pagamento, una volta sola (file di blocco), con `report.richiedi`
+   (finalità `cliente-sito`): la richiesta compare anche nella pagina riservata, collegata al contatto del cliente.
+4. **Consegna**: quando il documento è pronto (subito, all'avviso di Openapi, a ogni apertura della pagina dell'ordine o
+   con il cron giornaliero di `avviso.py`) il PDF va nel campo "Documenti Openapi" del contatto e il cliente riceve
+   l'email con il link `/visure-catastali/ordine#o=<codice>` (si apre con l'email dell'ordine).
+5. **Problemi dopo il pagamento** (Openapi rifiuta, credito finito, risultati da scegliere): stato `da_verificare`,
+   compito nel CRM per l'ufficio ("se non si può fare: rimborso dal pagamento GHL") ed email al cliente.
+
+## Dove sta il codice
+
+| Cosa | File |
+|---|---|
+| Logica, prezzi, stati | `sito/api/_documenti/ordini.py` |
+| Funzione pubblica della pagina | `sito/api/documenti/ordine.py` |
+| Avviso di pagamento GHL | `sito/api/documenti/pagamento.py` |
+| Avanzamento con l'avviso di Openapi e il cron | `sito/api/report/avviso.py` |
+| Pagine | `sito/src/pages/visure-catastali.astro`, `sito/src/pages/visure-catastali/ordine.astro` |
+| Modulo | `sito/src/components/documenti/DocumentiOnline.svelte` |
+| Prove | `python3 -m pytest sito/api/_documenti/test_ordini.py` (Openapi e GHL finti) |
+
+Archivio: `documenti/ordini/`, `documenti/attesa/`, `documenti/aperti/`, `documenti/blocchi/`; i PDF stanno con la
+richiesta (`report/file/<richiesta>/`), 12 mesi.
+
+## Prezzi
+
+Proposta del 19/12/2026 con la regola di Antonio (minimo 10 €, ricarico a scalare): costo Openapi con IVA fino a 3 €
+→ 10 €; 3-10 € ×3; 10-20 € ×2,2; 20-40 € ×1,7; oltre 40 € ×1,5, arrotondato all'euro (`prezzo_da_regola`, provata nei
+test contro `PREZZI`). Il 19/12/2026 il listino Catasto dava le ricerche immobili a 0,60 € + IVA (nel codice della pagina
+riservata 0,30 €): ricontrollare il listino prima di accendere.
+
+## Non ancora verificato
+
+- Avviso di pagamento da un workflow GHL vero (forma del corpo) e link di pagamento con email già compilata.
+- Richieste Catasto vere (solo Openapi finto). Il 19/12/2026 sull'anteprima della PR #200 il token in `OPENAPI_TOKEN` riceveva 401 dal Catasto di prova (`/territorio`): token di prova scaduto o senza i permessi Catasto. L'elenco delle province arrivava dalla copia in archivio; i comuni no, quindi il modulo passa al campo libero.

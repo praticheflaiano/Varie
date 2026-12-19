@@ -59,7 +59,7 @@ Le regole di `.claude/rules/` si caricano da sole quando apri un file che corris
 | Dati che scadono, controlli del mese, pulizie | `docs/aggiornamenti-programmati.md` |
 | Regole dettagliate degli articoli | `docs/regole-contenuto.md` |
 | Bonus che tornano ogni anno, radar novità | `docs/radar-bonus-ricorrenti.md` |
-| Stima pensione, area riservata Openapi | `vault/procedure/06-stima-pensione.md`, `vault/procedure/07-report-persona.md` |
+| Stima pensione, area riservata Openapi, documenti online | `vault/procedure/06-stima-pensione.md`, `vault/procedure/07-report-persona.md`, `vault/procedure/09-documenti-online.md` |
 | Errori già visti e come si sono risolti | `vault/lessons/` |
 | Configurazione di produzione, rimandi 301/308 | `vault/riferimenti/vercel-produzione/` |
 | Decisioni e stato dei lavori con Antonio | documenti del progetto claude.ai "AGENzIA SITO WEB PRATICHE FLAIANO" (fuori dal repo) |

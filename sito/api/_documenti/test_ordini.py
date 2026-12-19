@@ -1,0 +1,144 @@
+"""
+Prove dei documenti online (/visure-catastali) con Openapi e GHL finti e archivio su cartella.
+Esecuzione: python3 -m pytest sito/api/_documenti/test_ordini.py
+"""
+import json, os, sys, tempfile, threading
+from http.server import HTTPServer
+
+import pytest
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(QUI, "..", "_report"))
+import test_report as tr  # noqa: E402  (stesso Openapi finto della pagina riservata)
+
+CF = tr.CF_ROSSI
+VALORI = {"cf_piva": CF, "provincia": "RM", "tipo_catasto": "TF", "tipo_visura": "ordinaria"}
+CLIENTE = {"nome": "Mario", "cognome": "Rossi", "email": "Mario.Rossi@example.com", "telefono": "+39 333 1234567"}
+CONSENSI = {"condizioni": True, "privacy": True, "titolo": True, "esecuzione": True}
+
+
+class Finto(tr.Finto):
+    def do_POST(self):
+        p = self.path
+        if p == "/contacts/upsert":
+            d = json.loads(self._corpo())
+            tr.stato["upsert"].append(d)
+            return self._json(200, {"contact": {"id": "cli1"}})
+        if p.endswith("/tasks"):
+            tr.stato["compiti"].append(json.loads(self._corpo()))
+            return self._json(200, {})
+        if p == "/conversations/messages":
+            tr.stato["email"].append(json.loads(self._corpo()))
+            return self._json(200, {})
+        return super().do_POST()
+
+
+@pytest.fixture()
+def ordini(monkeypatch):
+    server = HTTPServer(("127.0.0.1", 0), Finto)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    base = f"http://127.0.0.1:{server.server_port}"
+    tr.stato.clear()
+    tr.stato.update(catasto_stato="evasa", richieste=[], allegati=[], note=[], contatti=[], campi=[], upsert=[], compiti=[], email=[])
+    for k, v in {"STIMA_ARCHIVIO_DIR": tempfile.mkdtemp(), "OPENAPI_TOKEN": "t", "OPENAPI_PROVA": "1", "OPENAPI_CATASTO_BASE": base, "OPENAPI_DOCUENGINE_BASE": base,
+                 "GHL_API_TOKEN": "g", "GHL_API_BASE": base, "DOCUMENTI_TOKEN": "segreto"}.items():
+        monkeypatch.setenv(k, v)
+    monkeypatch.delenv("VERCEL_ENV", raising=False)
+    sys.path.insert(0, QUI)
+    import ordini as modulo
+    yield modulo
+    server.shutdown()
+
+
+def nuovo(ordini, **altro):
+    dati = {"documento": "catasto-visura-soggetto", "valori": VALORI, "cliente": CLIENTE, "consensi": CONSENSI, "firma": "mario rossi", **altro}
+    return ordini.crea(dati, "https://praticheflaiano.it", "1.2.3.4")
+
+
+def test_prezzi_seguono_la_regola(ordini):
+    import report
+    for ident, prezzo in ordini.PREZZI.items():
+        assert ordini.prezzo_da_regola(report.voce(ident)["prezzo"]) == prezzo, ident
+    assert ordini.prezzo_da_regola(60) == 1000   # ricerche a 0,60 € + IVA: sempre il minimo
+
+
+def test_catalogo_pubblico(ordini):
+    c = ordini.catalogo()
+    assert [v["id"] for v in c] == ordini.ORDINE_VOCI and all(v["prezzo"] >= 1000 for v in c)
+    assert all("catasto" not in v and "percorso" not in json.dumps(v) for v in c)   # niente dettagli interni
+
+
+def test_controlli_prima_del_pagamento(ordini):
+    assert nuovo(ordini, firma="Giuseppe Verdi")[0] is None
+    assert nuovo(ordini, consensi={**CONSENSI, "esecuzione": False})[0] is None
+    assert nuovo(ordini, cliente={**CLIENTE, "email": "non-valida"})[0] is None
+    assert nuovo(ordini, documento="report-persona")[0] is None   # non in vendita
+    assert "codice fiscale" in nuovo(ordini, valori={**VALORI, "cf_piva": "RSSMRA80A01H501X"})[1]
+    assert nuovo(ordini, firma="Rossi Mario")[0] is not None     # cognome e nome vanno bene
+    assert tr.stato["richieste"] == []                            # nessuna chiamata a pagamento prima del pagamento
+
+
+def test_giro_completo_pagamento_ghl(ordini):
+    o, motivo = nuovo(ordini)
+    assert motivo is None and o["stato"] == "attesa_pagamento" and o["prezzo"] == 1000
+    assert tr.stato["upsert"][0]["email"] == "mario.rossi@example.com" and "documenti-online" in tr.stato["upsert"][0]["tags"]
+    assert ordini.vista(o)["simula"]   # niente link di pagamento sulle prove: si può simulare
+    # avviso di GHL con l'email scritta in modo diverso
+    assert ordini.paga_da_contatto("MARIO.ROSSI@example.com", "", "ord-1", "10.00") == o["codice"]
+    o = ordini.carica(o["codice"])
+    assert o["stato"] == "pronto" and o["file"] and o["file"][0]["nome"].endswith(".pdf")
+    assert tr.stato["richieste"][0]["entita"] == "soggetto"
+    assert len(tr.stato["allegati"]) == 1 and "contactId=cli1" in tr.stato["allegati"][0][0]
+    assert tr.stato["email"] and "pronto" in tr.stato["email"][-1]["subject"] and o["email_inviata"]
+    voce, dati = ordini.file(o, 0)
+    assert dati.startswith(b"%PDF")
+    # avviso ripetuto: nessuna seconda richiesta
+    assert ordini.paga_da_contatto("mario.rossi@example.com", "", "ord-1", "10.00") == o["codice"]
+    assert len(tr.stato["richieste"]) == 1
+
+
+def test_documento_in_attesa_poi_pronto(ordini):
+    tr.stato["catasto_stato"] = "in_erogazione"
+    o, _ = nuovo(ordini)
+    o = ordini.paga(o["codice"], "simulato")
+    assert o["stato"] == "in_lavorazione" and not tr.stato["email"][1:]
+    tr.stato["catasto_stato"] = "evasa"
+    o = ordini.aggiorna(ordini.carica(o["codice"]))
+    assert o["stato"] == "pronto" and o["email_inviata"]
+
+
+def test_abbinamento_per_telefono_e_pagamento_aperto(ordini):
+    o1, _ = nuovo(ordini)
+    o2, _ = nuovo(ordini, cliente={**CLIENTE, "email": "altra@example.com", "telefono": "3399999999"})
+    assert ordini.paga_da_contatto("diversa@example.com", "+39 339 9999999", "x", "") == o2["codice"]
+    # due ordini? ora ne resta uno solo in attesa: un pagamento sconosciuto si abbina a lui
+    assert ordini.paga_da_contatto("sconosciuto@example.com", "", "y", "") == o1["codice"]
+    o3, _ = nuovo(ordini, cliente={**CLIENTE, "email": "terzo@example.com", "telefono": ""})
+    nuovo(ordini, cliente={**CLIENTE, "email": "quarto@example.com", "telefono": ""})
+    assert ordini.paga_da_contatto("pagante@example.com", "", "z", "") is None   # due in attesa: resta aperto
+    assert ordini.reclama(ordini.carica(o3["codice"]), "pagante@example.com")["stato"] == "pronto"
+
+
+def test_openapi_rifiuta_dopo_il_pagamento(ordini, monkeypatch):
+    o, _ = nuovo(ordini, documento="catasto-ricerca-nazionale", valori={"cf_piva": CF, "tipo_catasto": "TF"})
+    monkeypatch.setenv("OPENAPI_TOKEN", "")
+    o = ordini.paga(o["codice"], "simulato")
+    assert o["stato"] == "da_verificare" and tr.stato["compiti"] and "rimborso" in tr.stato["compiti"][0]["body"]
+    assert "rimborsiamo" in tr.stato["email"][-1]["html"]
+
+
+def test_produzione_spenta_e_token(ordini, monkeypatch):
+    monkeypatch.setenv("VERCEL_ENV", "production")
+    assert not ordini.attivo()
+    monkeypatch.setenv("DOCUMENTI_ATTIVO", "1")
+    assert ordini.attivo()
+    o, _ = nuovo(ordini)
+    assert not ordini.vista(o)["simula"]   # in produzione niente pagamento simulato
+    assert ordini.token_ok({"x-documenti-token": "segreto"}) and not ordini.token_ok({"x-documenti-token": "no"})
+
+
+def test_vista_solo_con_email_giusta(ordini):
+    o, _ = nuovo(ordini)
+    assert ordini.stesso_cliente(o, " mario.rossi@EXAMPLE.com ") and not ordini.stesso_cliente(o, "altro@example.com")
+    v = ordini.vista(o)
+    assert "cliente" not in v and "ricerca" not in v and "firma" not in v

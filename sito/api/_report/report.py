@@ -59,6 +59,7 @@ FINALITA = {
     "successione": "Successione",
     "isee-redditi": "ISEE o dichiarazione dei redditi",
     "affitto": "Verifica dell'inquilino (contratto di affitto)",
+    "cliente-sito": "Documento ordinato da un cliente sul sito (/visure-catastali)",
     "altro": "Altro",
 }
 CAMPO_FILE = "Documenti Openapi"

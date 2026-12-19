@@ -3,10 +3,15 @@ paths:
   - "sito/api/_report/**"
   - "sito/api/report/**"
   - "sito/src/pages/riservata/**"
+  - "sito/api/_documenti/**"
+  - "sito/api/documenti/**"
+  - "sito/src/pages/visure-catastali.astro"
+  - "sito/src/pages/visure-catastali/**"
+  - "sito/src/components/documenti/**"
 ---
 # Area riservata: documenti Openapi (Report persona)
 
-Si carica quando lavori su: `/riservata/report-persona`, funzioni di `sito/api/report/`, logica di `sito/api/_report/`.
+Si carica quando lavori su: `/riservata/report-persona`, funzioni di `sito/api/report/`, logica di `sito/api/_report/`, documenti online (`/visure-catastali`, `sito/api/_documenti/`, `sito/api/documenti/`).
 
 - Procedura e decisioni di Antonio (12/11/2026): `vault/procedure/07-report-persona.md`.
 - Pagina a uso interno del titolare, non un servizio venduto: accesso solo con password, `noindex`, `data-pagefind-ignore`, fuori dalla sitemap.
@@ -15,4 +20,5 @@ Si carica quando lavori su: `/riservata/report-persona`, funzioni di `sito/api/r
 - Catalogo e prezzi dei documenti si leggono da Openapi (`GET /documents`): non scriverli nel codice.
 - Report standard senza loghi; archivio Vercel 12 mesi, poi cancellazione automatica; contatto CRM cercato per codice fiscale e per nome.
 - Prove: `python3 -m pytest sito/api/_report/test_report.py` (Openapi e GHL finti).
+- Documenti online venduti dal sito (`/visure-catastali`, 19/12/2026, richiesta di Antonio): `vault/procedure/09-documenti-online.md`. IN PROVA: niente ordini in produzione senza `DOCUMENTI_ATTIVO=1` (progetto `praticheflaiano-sito`) e pagina noindex senza `PUBLIC_DOCUMENTI_ATTIVO=1` (progetto `info-praticheflaiano`); si accendono solo dopo l'autorizzazione scritta di Openapi (CGC art. 7.3) e l'ok di Antonio su prezzi e condizioni. Prezzi proposti in `PREZZI` di `sito/api/_documenti/ordini.py`, da portare in `/prezzi` all'accensione. Prove: `python3 -m pytest sito/api/_documenti/test_ordini.py`.
 - Variabili (`OPENAPI_TOKEN`, `GHL_API_TOKEN`, `REPORT_PERSONA_PASSWORD`, `BLOB_READ_WRITE_TOKEN`): solo i nomi, mai i valori.
