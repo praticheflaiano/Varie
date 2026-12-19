@@ -3,7 +3,7 @@ title: "TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e 
 slug: "tari-roma-esenzione-bonus-sociale-riduzioni"
 seo_title: "TARI Roma 2026: scadenze rate, esenzione e bonus 25%"
 date: 2026-11-08
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 category: "imu-tributi-locali"
 tags: ["tari", "tributi-locali", "famiglie", "isee", "bonus"]
 meta_description: "TARI Roma 2026: rate 31 marzo, 31 maggio, 31 agosto e 30 novembre, ora scadute (rata saltata? ravvedimento). Esenzione con ISEE fino a 6.500 €."
@@ -27,7 +27,7 @@ image_alt: "TARI Roma: esenzione e bonus sociale rifiuti"
 
 # TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno
 
-**Ultimo aggiornamento: 18 dicembre 2026**
+**Ultimo aggiornamento: 19 dicembre 2026**
 
 La **TARI** è la tassa sui rifiuti. A **Roma** la decide Roma Capitale e la gestisce **AMA**, che manda gli avvisi di pagamento. Molte famiglie romane pagano più del dovuto perché non sanno di avere diritto all'**esenzione** o al **bonus sociale del 25%**, oppure perché l'avviso ha metri quadri o occupanti sbagliati.
 
@@ -47,7 +47,7 @@ La **TARI** è la tassa sui rifiuti. A **Roma** la decide Roma Capitale e la ges
 
 > [Prenota il controllo della TARI](/prenota): ISEE gratis, domanda di esenzione e verifica dell'avviso AMA.
 
-Qui sotto trovi le rate del 2026, chi può non pagare, come funziona lo sconto e cosa fare se l'avviso non torna.
+Qui sotto trovi le rate del 2026, chi può non pagare, come funziona lo sconto e cosa fare se l'avviso non torna. Vuoi che controlliamo noi l'avviso AMA? Guarda il servizio [IMU e TARI a Roma](/imu-tari).
 
 ## Scadenza TARI Roma 2026: quando si paga?
 
