@@ -27,7 +27,11 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
   3. ok di Antonio sulle condizioni del servizio (in fondo a `/visure-catastali`): rimborso se il documento non arriva,
      nessun rimborso se la ricerca non trova nulla, recesso escluso (Codice del consumo art. 59 c.1 lett. o);
   4. token Openapi vero con credito in `OPENAPI_TOKEN` e `GHL_API_TOKEN` valido (vedi [[procedure/07-report-persona]]);
-  5. in GHL il workflow sull'ordine che chiama il webhook (sotto). Prodotto e link di pagamento ci sono già (19/12/2026):
+  5. in GHL il workflow sull'ordine che chiama il webhook (sotto): creato da Claude il 19/12/2026 come BOZZA
+     "Documenti online - avviso pagamento al sito" (trigger Ordine inviato con il prodotto "Documenti online", webhook
+     POST a `/api/documenti/pagamento`). Antonio deve sostituire il valore dell'intestazione `x-stima-token` (ora
+     "INCOLLA-QUI-IL-CODICE-DELLA-STIMA") con quello dell'automazione "Stima pensione - avviso pagamento al sito" e
+     pubblicarla. Claude non scrive codici segreti. Prodotto e link di pagamento ci sono già (19/12/2026):
      prodotto "Documenti online - visure catastali e ispezioni ipotecarie" (nascosto dallo store) con 4 prezzi,
      link di pagamento "Documenti online 10/25/29/49" (telefono obbligatorio, coupon ammessi, ritorno a
      `/visure-catastali/ordine`), già in `DOCUMENTI_LINK_PAGAMENTO` (produzione e anteprime). Se cambiano i prezzi
@@ -52,6 +56,13 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
    l'email con il link `/visure-catastali/ordine#o=<codice>` (si apre con l'email dell'ordine).
 5. **Problemi dopo il pagamento** (Openapi rifiuta, credito finito, risultati da scegliere): stato `da_verificare`,
    compito nel CRM per l'ufficio ("se non si può fare: rimborso dal pagamento GHL") ed email al cliente.
+
+## Quando GHL non risponde (dal 19/12/2026)
+Le note, i compiti e le email che non partono restano nell'ordine e vengono ripetuti da soli (vedi
+[[lessons/2026-12-ghl-token-rifiutato]]). Stato del servizio: `GET /api/documenti/ordine` sul progetto
+`praticheflaiano-sito` (GHL ok/rifiutato/irraggiungibile, ordini da verificare o fermi, scritture CRM in attesa),
+controllato ogni mattina da un'attività programmata di Claude. In GHL l'API delle automazioni è attiva
+(Impostazioni > Laboratori > "Workflows API & MCP", accesa da Claude il 19/12/2026 con l'ok di Antonio).
 
 ## Dove sta il codice
 

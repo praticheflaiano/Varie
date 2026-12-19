@@ -142,3 +142,27 @@ def test_vista_solo_con_email_giusta(ordini):
     assert ordini.stesso_cliente(o, " mario.rossi@EXAMPLE.com ") and not ordini.stesso_cliente(o, "altro@example.com")
     v = ordini.vista(o)
     assert "cliente" not in v and "ricerca" not in v and "firma" not in v
+
+
+def test_ghl_giu_poi_su_nulla_si_perde(ordini, monkeypatch):
+    buono = os.environ["GHL_API_BASE"]
+    monkeypatch.setenv("GHL_API_BASE", "http://127.0.0.1:9")   # GHL non raggiungibile (o token rifiutato)
+    o, _ = nuovo(ordini)
+    o = ordini.paga(o["codice"], "simulato")
+    assert o["stato"] == "pronto" and not o.get("email_inviata")
+    assert len(o["crm"]["pendenti"]) >= 3 and not tr.stato["email"]   # nota ordine, nota pagamento, email di consegna
+    ordini._salute.clear()
+    assert ordini.salute()["ghl"] == "irraggiungibile" and ordini.salute()["crm_in_attesa"] >= 3
+    monkeypatch.setenv("GHL_API_BASE", buono)                       # GHL torna
+    ordini.aggiorna_tutti()
+    o = ordini.carica(o["codice"])
+    assert not o["crm"]["pendenti"] and o["email_inviata"] and len(tr.stato["email"]) == 1
+    assert len(tr.stato["note"]) >= 2
+    ordini.aggiorna_tutti()                                         # nessun doppione
+    assert len(tr.stato["email"]) == 1
+
+
+def test_salute_senza_dati_personali(ordini):
+    nuovo(ordini)
+    s = ordini.salute()
+    assert s["in_attesa_pagamento"] == 1 and "mario" not in json.dumps(s).lower()

@@ -24,6 +24,14 @@ class handler(BaseHTTPRequestHandler):
         self.send_header("content-length", "0")
         self.end_headers()
 
+    def do_GET(self):
+        """Stato del servizio per il controllo giornaliero: GHL raggiungibile, Openapi, conteggi. Nessun dato dei clienti."""
+        try:
+            corpo = ordini.salute() if report.archivio.configurato() else {"errore": "archivio"}
+        except Exception as e:
+            corpo = {"errore": type(e).__name__}
+        report.rispondi(self, 200, corpo)
+
     def do_POST(self):
         sito = report.origine(self.headers)
         if not sito:
