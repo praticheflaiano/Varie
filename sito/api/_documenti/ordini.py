@@ -310,7 +310,7 @@ def crea(dati, sito, ip=""):
          "firma": {"testo": firma, "quando": iso(), "ip": hashlib.sha256(("ip:" + ip).encode()).hexdigest()[:24] if ip else ""},
          "storia": [{"quando": iso(), "evento": "ordine registrato"}], "crm": {}}
     salva(o)
-    _scrivi(f"documenti/attesa/{codice}.json", {"creato": o["creato"], "email": impronta_email(cliente["email"]), "tel": impronta_telefono(cliente["telefono"])})
+    _scrivi(f"documenti/attesa/{codice}.json", {"creato": o["creato"], "email": impronta_email(cliente["email"]), "tel": impronta_telefono(cliente["telefono"]), "prova": o["prova"]})
     _nota(o, f"DOCUMENTI ONLINE - ordine registrato, in attesa di pagamento\n{o['titolo']} - {o['prezzo'] / 100:.2f} € IVA compresa\n{_riepilogo(o)}"
              f"\nFirma: {firma} ({o['firma']['quando']}), condizioni versione {VERSIONE_CONDIZIONI}\nPagina dell'ordine: {link_ordine(o)}")
     salva(o)
@@ -322,6 +322,8 @@ def _in_attesa():
     attese = []
     for codice in _elenco("documenti/attesa"):
         a = _leggi(f"documenti/attesa/{codice}.json") or {}
+        if not di_questo_ambiente(a):  # un pagamento vero non si abbina mai a un ordine di prova
+            continue
         if _secondi_da(a.get("creato")) <= ATTESA_ORE * 3600:
             attese.append((a.get("creato", ""), codice, a))
     return sorted(attese, reverse=True)
@@ -389,7 +391,7 @@ def reclama(o, contatto):
 
 def avvia(o):
     """Manda la richiesta a Openapi (una volta sola: file di blocco) e collega il cliente nel CRM."""
-    if o["stato"] != "pagato":
+    if o["stato"] != "pagato" or not di_questo_ambiente(o):
         return o
     blocco = f"documenti/blocchi/{o['codice']}.json"
     if not archivio._scrivi(blocco, json.dumps({"quando": iso()}).encode(), "application/json", False):
@@ -486,8 +488,14 @@ def aggiorna(o):
     return o
 
 
+def di_questo_ambiente(o):
+    """Anteprime e produzione usano lo stesso archivio: un ordine di prova (fatto su un'anteprima, con il pagamento
+    simulato) non deve mai essere lavorato né contato dalla produzione, e viceversa."""
+    return bool(o) and bool(o.get("prova")) == (not in_produzione())
+
+
 def _da_seguire(o):
-    return o and (o["stato"] in ("pagato", "in_lavorazione") or (o["stato"] == "pronto" and not o.get("email_preparata"))
+    return di_questo_ambiente(o) and (o["stato"] in ("pagato", "in_lavorazione") or (o["stato"] == "pronto" and not o.get("email_preparata"))
                   or (o.get("crm") or {}).get("pendenti"))
 
 
@@ -527,6 +535,8 @@ def salute():
     conti = {"in_attesa_pagamento": 0, "da_verificare": 0, "fermi": 0, "crm_in_attesa": 0}
     for codice in _elenco("documenti/ordini"):
         o = carica(codice) or {}
+        if not di_questo_ambiente(o):
+            continue
         if o.get("stato") == "da_verificare":
             conti["da_verificare"] += 1
         if o.get("stato") in ("pagato", "in_lavorazione") and _secondi_da((o.get("pagamento") or {}).get("quando")) > 6 * 3600:

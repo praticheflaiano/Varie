@@ -166,3 +166,23 @@ def test_salute_senza_dati_personali(ordini):
     nuovo(ordini)
     s = ordini.salute()
     assert s["in_attesa_pagamento"] == 1 and "mario" not in json.dumps(s).lower()
+
+
+def test_ordini_di_prova_separati_dalla_produzione(ordini, monkeypatch):
+    """Anteprime e produzione usano lo stesso archivio: un ordine di prova non va mai lavorato, contato o
+    abbinato a un pagamento vero dalla produzione (19/12/2026: un ordine di prova finiva tra i "da verificare")."""
+    prova, _ = nuovo(ordini)                                   # fatto su un'anteprima
+    assert prova["prova"]
+    monkeypatch.setenv("VERCEL_ENV", "production")
+    monkeypatch.setenv("DOCUMENTI_ATTIVO", "1")
+    s = ordini.salute()
+    assert s["in_attesa_pagamento"] == 0 and s["da_verificare"] == 0
+    # un pagamento vero con la stessa email non si abbina all'ordine di prova
+    assert ordini.paga_da_contatto("mario.rossi@example.com", "", "ord-vero", "10.00") is None
+    assert ordini.carica(prova["codice"])["stato"] == "attesa_pagamento"
+    # anche se pagato, la produzione non manda l'ordine di prova a Openapi
+    o = ordini.carica(prova["codice"])
+    o["stato"] = "pagato"
+    ordini.salva(o)
+    ordini.aggiorna_tutti()
+    assert ordini.carica(prova["codice"])["stato"] == "pagato" and not tr.stato["richieste"]
