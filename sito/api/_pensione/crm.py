@@ -17,6 +17,8 @@ Variabili d'ambiente:
                     conversazioni in scrittura). Obbligatoria per attivare il collegamento.
   GHL_LOCATION_ID   sub-account (predefinito: Centro Pratiche Flaiano)
   GHL_PIPELINE      nome della pipeline (predefinito "Calcolo Pensione")
+  GHL_ASSEGNA_COMPITI  id dell'utente GHL a cui assegnare i compiti per l'ufficio (stima pensione e documenti
+                    online), così GHL lo avvisa; vuota = compiti non assegnati (decisione di Antonio, 19/12/2026)
   GHL_API_BASE      solo per i test
 """
 import json, os, re, urllib.error, urllib.request
@@ -80,6 +82,14 @@ def stato():
         return "rifiutato" if e.code in (401, 403) else "irraggiungibile"
     except Exception:
         return "irraggiungibile"
+
+
+def compito(titolo, testo, scadenza):
+    """Corpo di un compito per l'ufficio, assegnato all'utente di GHL_ASSEGNA_COMPITI se c'è."""
+    corpo = {"title": titolo, "body": testo, "dueDate": scadenza, "completed": False}
+    if os.environ.get("GHL_ASSEGNA_COMPITI"):
+        corpo["assignedTo"] = os.environ["GHL_ASSEGNA_COMPITI"]
+    return corpo
 
 
 def _prova(cosa, funzione):
@@ -175,7 +185,7 @@ def _esegui(contatto, a):
     if a["tipo"] == "nota":
         cosa, metodo, percorso, corpo = "nota", "POST", f"/contacts/{contatto}/notes", {"body": a["testo"]}
     elif a["tipo"] == "compito":
-        cosa, metodo, percorso, corpo = "compito", "POST", f"/contacts/{contatto}/tasks", {"title": a["titolo"], "body": a["testo"], "dueDate": a["scadenza"], "completed": False}
+        cosa, metodo, percorso, corpo = "compito", "POST", f"/contacts/{contatto}/tasks", compito(a["titolo"], a["testo"], a["scadenza"])
     else:
         cosa, metodo, percorso = "email al cliente", "POST", "/conversations/messages"
         corpo = {"type": "Email", "contactId": contatto, "subject": a["oggetto"], "html": "".join(f"<p>{r}</p>" for r in a["righe"])}

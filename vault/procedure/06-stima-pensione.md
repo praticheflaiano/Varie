@@ -260,6 +260,8 @@ ed email non riusciti restano in `pratica["crm"]["pendenti"]` (elenco `crm/attes
 al passaggio successivo, quando il cliente o l'ufficio apre la pratica (al massimo ogni 10 minuti) e col cron
 giornaliero. Stato senza dati personali: `GET https://praticheflaiano-sito.vercel.app/api/stima/pratica`
 (`ghl`: ok / rifiutato / irraggiungibile / manca; `crm_in_attesa`: pratiche con scritture in attesa).
+I compiti per l'ufficio (stima e documenti online) sono assegnati all'utente GHL in `GHL_ASSEGNA_COMPITI`, così GHL
+lo avvisa: dal 19/12/2026 Antonio (decisione sua, "per adesso"); vuota = compiti non assegnati, che non avvisano nessuno.
 
 **Pagina dell'ufficio** `/stima-pensione/ufficio#c=<codice>` (link nelle note del CRM): con il
 segreto dell'ufficio (`STIMA_PENSIONE_TOKEN`) mostra stato, motivi della verifica, controlli,
