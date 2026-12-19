@@ -49,6 +49,10 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
    e corpo con email e telefono del contatto. Abbinamento: stessa email, poi stesso telefono, poi l'unico ordine in
    attesa da meno di 3 ore; altrimenti il pagamento resta "aperto" e il cliente lo collega dalla pagina dell'ordine.
    Sulle anteprime e in locale, senza link di pagamento, c'è "Simula il pagamento".
+   Copia di prova per Antonio (19/12/2026): ramo `claude/prova-documenti-2026-12-19` del progetto `praticheflaiano-sito`,
+   con `DOCUMENTI_LINK_PAGAMENTO={}` solo per quel ramo (pagamento simulato) e `OPENAPI_PROVA=1` sulle anteprime.
+   Anteprime e produzione usano lo stesso archivio: gli ordini di prova (`"prova": true`) la produzione non li lavora,
+   non li conta nello stato e non li abbina ai pagamenti veri (`di_questo_ambiente` in `ordini.py`), e viceversa.
 3. **Richiesta a Openapi**: parte subito dopo il pagamento, una volta sola (file di blocco), con `report.richiedi`
    (finalità `cliente-sito`): la richiesta compare anche nella pagina riservata, collegata al contatto del cliente.
 4. **Consegna**: quando il documento è pronto (subito, all'avviso di Openapi, a ogni apertura della pagina dell'ordine o
