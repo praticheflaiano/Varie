@@ -139,5 +139,40 @@ const ogAuto = ogSlug && fs.existsSync(`public/og/p-${ogSlug}.jpg`) ? `/og/p-${o
         });
       })();
     </script>
+    <!-- Provenienza delle prenotazioni, pagina d'ingresso (19/12/2026, richiesta di Antonio): la prima pagina della visita
+         e da dove arriva la persona (Google, Bing, scheda Google con utm_source, "diretto") restano in sessionStorage e vanno
+         nel parametro utm_term di ogni link ai calendari GHL (link.arcanis.it/widget). In GHL si leggono nel contatto,
+         "attributionSource.utmTerm"; utm_content resta la pagina da cui si clicca Prenota. Solo percorsi e nomi di siti,
+         nessun dato della persona. -->
+    <script is:inline>
+      (function () {
+        var ing = "";
+        try {
+          ing = sessionStorage.getItem("pf-ingresso") || "";
+          if (!ing) {
+            var da = "diretto";
+            var q = new URLSearchParams(location.search).get("utm_source");
+            if (q) da = q;
+            else if (document.referrer) {
+              var r = new URL(document.referrer);
+              if (r.hostname !== location.hostname) da = r.hostname.replace(/^www\./, "");
+            }
+            ing = location.pathname + " da " + da;
+            sessionStorage.setItem("pf-ingresso", ing);
+          }
+        } catch (e) {}
+        document.querySelectorAll('a[href*="link.arcanis.it/widget/"]').forEach(function (a) {
+          try {
+            var u = new URL(a.href);
+            if (!u.searchParams.get("utm_source")) u.searchParams.set("utm_source", "praticheflaiano.it");
+            if (!u.searchParams.get("utm_medium")) u.searchParams.set("utm_medium", "sito");
+            if (!u.searchParams.get("utm_campaign")) u.searchParams.set("utm_campaign", "prenota");
+            if (!u.searchParams.get("utm_content")) u.searchParams.set("utm_content", location.pathname);
+            if (ing) u.searchParams.set("utm_term", ing.slice(0, 150));
+            a.href = u.toString();
+          } catch (e) {}
+        });
+      })();
+    </script>
   </body>
 </html>
