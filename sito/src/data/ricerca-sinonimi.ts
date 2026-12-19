@@ -92,6 +92,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["tari", "imu", "rifiuti", "tassa rifiuti", "tassa sui rifiuti", "ama", "tasi", "seconda casa", "avviso ama", "f24 imu", "tassa casa"],
     ["IMU e TARI: calcolo, F24 ed esenzioni", "/imu-tari", "servizio", true],
   ),
+  ...gruppo(["rate cartelle 2027", "96 rate", "96 rate cartelle", "rateizzazione cartelle 2027", "rateizzare cartelle 2027", "quante rate cartelle", "rateizzazione 96 rate", "rate cartelle dal 2027"], ["Rateizzazione cartelle 2027: fino a 96 rate", "/blog/rateizzazione-cartelle-2027-96-rate", "guida"]),
   ...gruppo(
     ["cartelle", "cartella esattoriale", "cartelle esattoriali", "rottamazione", "rottamazione quinquies", "debiti", "debito", "agenzia riscossione", "agenzia delle entrate riscossione", "ader", "equitalia", "rateizzazione", "rateizzare", "rateizzare debiti"],
     ["Cartelle esattoriali e rateizzazione", "/cartelle-rateizzazione", "servizio", true],

@@ -47,7 +47,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-percentuale-invalidita — Calcolo percentuale invalidità civile con la tabella ufficiale
 - /calcolo-tfr-colf-badanti — Calcolo TFR colf e badanti: quanto spetta e come si gestisce
 - /caregiver — Caregiver familiare a Roma: permessi, pensione e contributi
-- /cartelle-rateizzazione — Cartelle esattoriali: rateizzazione fino a 84 rate a Roma
+- /cartelle-rateizzazione — Cartelle a rate a Roma: fino a 96 rate dal 2027
 - /cerca — Cerca nel sito
 - /certificazioni — Richiesta certificazioni INPS
 - /chi-siamo — Chi siamo: CAF e Patronato a Vigne Nuove | Pratiche Flaiano
