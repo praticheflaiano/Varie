@@ -3,7 +3,7 @@ title: "Procedura: documenti online (visure catastali e ispezioni ipotecarie ven
 type: procedura
 tags: [openapi, documenti-online, catasto, ghl, servizio-a-pagamento]
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Documenti online (`/visure-catastali`)
@@ -36,6 +36,25 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
      link di pagamento "Documenti online 10/25/29/49" (telefono obbligatorio, coupon ammessi, ritorno a
      `/visure-catastali/ordine`), già in `DOCUMENTI_LINK_PAGAMENTO` (produzione e anteprime). Se cambiano i prezzi
      cambiano anche prezzi e link in GHL e la variabile.
+
+## Catalogo completo `/documenti-online` (20/12/2026)
+
+Richiesta di Antonio del 20/12/2026: una pagina con tutti i documenti (`/documenti-online`) e una pagina per documento
+(`/documenti-online/<slug>`: cos'è, a cosa serve, esempio con dati INVENTATI, richiesta e pagamento, "puoi averlo da solo?",
+FAQ, condizioni). Testi in `sito/src/data/documenti-online.ts`; il modulo è lo stesso `DocumentiOnline.svelte` con la
+prop `documenti` (solo le voci della pagina). `/visure-catastali` resta (indirizzo intoccabile) con le sole voci "casa".
+Condizioni uniche in `sito/src/components/documenti/CondizioniDocumenti.astro` (versione `VERSIONE_CONDIZIONI`).
+- Documenti aggiunti (DocuEngine, catalogo letto da Openapi): planimetria catastale, visura PRA per targa, visura bolli,
+  visura camerale ordinaria e storica (ditta individuale, società di persone, società di capitali), certificato di
+  residenza e stato di famiglia (con e senza bollo). Identificativi in `PREZZI` presi dal listino pubblico DocuEngine
+  (`IT-...`): da verificare sul catalogo dell'account quando c'è il token vero (una voce assente non compare nel modulo).
+- Fuori per scelta: report sulle persone (privacy), pratiche CAF e Patronato che Openapi rivende (730, ISEE, NASpI...),
+  copia dell'atto di compravendita (non nel listino pubblico: cercarla nel catalogo dell'account).
+- Una voce non si vende se chiede allegati o se il prezzo non copre più 1,3 volte il costo Openapi con IVA
+  (`vendibile` in `ordini.py`: protegge da un aumento del listino).
+- Collegamenti che compaiono da soli con `PUBLIC_DOCUMENTI_ATTIVO=1`: voce in `/servizi/servizi-vari`, voci della ricerca interna (`VOCI_DOCUMENTI` in `sito/src/data/ricerca-sinonimi.ts`), sitemap. Copertine `public/og/p-documenti-online*.jpg`. Privacy aggiornata (tutti gli enti). Menu e home: da decidere con Antonio all'accensione.
+- Prima di accendere, oltre ai punti sopra: prezzi veri da Antonio (listino e proposta mandati il 20/12/2026), un link di
+  pagamento GHL per ogni prezzo nuovo in `DOCUMENTI_LINK_PAGAMENTO`, prezzi anche in `/prezzi`.
 
 ## Come funziona
 

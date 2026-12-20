@@ -22,7 +22,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (88)
+## Pagine (90)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -59,6 +59,8 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /cude — CUDE a Roma: contrassegno disabili, requisiti e domanda
 - /dimissioni-online — Dimissioni online senza SPID a Roma: preavviso, giusta causa
 - /disability-card — Disability Card Roma: Carta europea disabilità, a chi spetta
+- /documenti-online — Documenti online: visure e certificati in PDF | Pratiche Flaiano
+- /documenti-online/[slug] — ${d.seo} | Pratiche Flaiano
 - /faq — CAF e patronato Roma: orari, prezzi e domande frequenti
 - /grazie — Richiesta ricevuta
 - /imu-tari — IMU e TARI a Roma: calcolo, F24 ed esenzioni

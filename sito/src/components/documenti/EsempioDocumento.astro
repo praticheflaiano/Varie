@@ -1,0 +1,31 @@
+---
+// Esempio di documento con dati INVENTATI per le pagine /documenti-online/<slug>: non è un fac-simile ufficiale.
+// I testi arrivano da sito/src/data/documenti-online.ts (campo `esempio`).
+interface Props {
+  ente: string;
+  titolo: string;
+  righe: [string, string][];
+  nota?: string;
+}
+const { ente, titolo, righe, nota = "Esempio con dati inventati." } = Astro.props;
+---
+<figure class="esempio relative overflow-hidden rounded-[22px] border-2 border-[#E4E4EE] bg-white p-6 shadow-sm">
+  <p class="text-xs font-bold uppercase tracking-wide text-[#5B3DF5]">{ente}</p>
+  <p class="mt-1 text-xl font-extrabold text-[#14142B]">{titolo}</p>
+  <dl class="mt-4 grid gap-2 text-sm">
+    {righe.map(([etichetta, valore]) => (
+      <div class="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-3 border-b border-dashed border-[#E4E4EE] pb-2">
+        <dt class="text-[#3F3F5A]">{etichetta}</dt>
+        <dd class="m-0 font-bold text-[#14142B]">{valore}</dd>
+      </div>
+    ))}
+  </dl>
+  <figcaption class="mt-4 text-sm text-[#3F3F5A]">{nota}</figcaption>
+</figure>
+
+<style>
+  .esempio::after {
+    content: "ESEMPIO"; position: absolute; right: -12px; top: 18px; transform: rotate(-12deg);
+    font-weight: 800; font-size: 2.6rem; letter-spacing: .08em; color: #5B3DF5; opacity: .08; pointer-events: none;
+  }
+</style>

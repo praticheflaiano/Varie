@@ -1,5 +1,5 @@
 """
-Documenti online (visure catastali e ispezioni ipotecarie) venduti dal sito: pagina /visure-catastali.
+Documenti online venduti dal sito: pagine /documenti-online (tutti) e /visure-catastali (Catasto e Conservatoria).
 
 Il cliente sceglie il documento, scrive i dati, firma le dichiarazioni e paga sul checkout di GHL.
 Dopo il pagamento la richiesta parte da sola verso Openapi (API Catasto), con la stessa logica della
@@ -38,7 +38,10 @@ import archivio  # noqa: E402
 import crm  # noqa: E402
 import report  # noqa: E402
 
-VERSIONE_CONDIZIONI = "2026-12-19"
+VERSIONE_CONDIZIONI = "2026-12-20"   # testo in sito/src/components/documenti/CondizioniDocumenti.astro
+# Conferma su mezzo durevole del consenso all'esecuzione immediata (Codice del consumo, artt. 51 c.7 e 59 c.1 lett. a e o).
+RECESSO = ("Come hai chiesto firmando l'ordine, la richiesta è partita subito dopo il pagamento: per questo il diritto di recesso non si applica "
+           f"(Codice del consumo, art. 59, comma 1, lettere a e o). Condizioni del servizio, versione {VERSIONE_CONDIZIONI}: https://praticheflaiano.it/documenti-online.")
 EMAIL = re.compile(r"^[^\s@]+@[^\s@]+\.[^\s@]{2,}$")
 CODICE = re.compile(r"^[A-Za-z0-9_-]{16,40}$")
 ATTESA_ORE = 72                 # un ordine non pagato entro 3 giorni non si abbina più a un pagamento
@@ -61,8 +64,25 @@ PREZZI = {
     "catasto-ipoteche-soggetto": 2900,
     "catasto-ipoteche-immobile": 2900,
     "catasto-ipoteche-nazionale": 4900,
+    # Documenti DocuEngine (catalogo letto da Openapi). PROPOSTA del 20/12/2026 con la stessa regola, sul listino pubblico
+    # DocuEngine letto il 20/12/2026 (console.openapi.com/apis/docuengine/pricing, IVA esclusa); prezzi veri da Antonio.
+    # Una voce che il catalogo dell'account non ha (o che chiede allegati) non compare: vedi catalogo().
+    "IT-planimetria-catastale": 2500,              # 6,90 €
+    "IT-visura-targa-pra": 3500,                   # 16,70 €
+    "IT-visura-bolli": 4500,                       # 21,70 €
+    "IT-visura-ordinaria-impresa-individuale": 1100,   # 2,90 €
+    "IT-visura-ordinaria-societa-persone": 1200,       # 3,40 €
+    "IT-visura-ordinaria-societa-capitale": 1800,      # 4,90 €
+    "IT-visura-storica-impresa-individuale": 1400,     # 3,90 €
+    "IT-visura-storica-societa-persone": 1600,         # 4,40 €
+    "IT-visura-storica-societa-capitale": 2200,        # 5,90 €
+    "IT-certificato-residenza-anagrafica": 5000,       # 23,90 €
+    "IT-certificato-residenza-anagrafica-bollo": 7100, # 39,00 €
+    "IT-certificato-stato-famiglia": 5000,             # 23,90 €
+    "IT-certificato-stato-famiglia-bollo": 7100,       # 39,00 €
 }
 ORDINE_VOCI = list(PREZZI)
+MARGINE_MINIMO = 1.3   # sotto questo ricarico sul costo Openapi con IVA (listino cambiato) la voce non si vende: prezzo da aggiornare
 
 
 def prezzo_da_regola(costo_iva_esclusa):
@@ -165,12 +185,20 @@ def _togli_attesa(codice):
 
 # ---------- catalogo pubblico ----------
 
+def vendibile(ident, v):
+    """Una voce si vende se c'è nel catalogo, non chiede allegati e il prezzo copre ancora il costo Openapi."""
+    if ident not in PREZZI or not v or v.get("allegati") or any(c.get("tipo") == "file" for c in v.get("campi", [])):
+        return False
+    costo = int(v.get("prezzo") or 0) * 1.22
+    return not costo or PREZZI[ident] >= costo * MARGINE_MINIMO
+
+
 def catalogo():
     """Documenti in vendita, con campi e prezzo di vendita (IVA compresa)."""
     voci = []
     for ident in ORDINE_VOCI:
         v = report.voce(ident)
-        if not v:
+        if not vendibile(ident, v):
             continue
         voci.append({"id": ident, "nome": v["nome"], "descrizione": v["descrizione"], "tempi": v["tempi"], "prezzo": PREZZI[ident],
                      "campi": [{k: c[k] for k in ("chiave", "nome", "tipo", "obbligatorio", "aiuto", "scelte")} for c in v["campi"]]})
@@ -280,9 +308,9 @@ def _pulito(testo, n=80):
 def crea(dati, sito, ip=""):
     """Registra l'ordine prima del pagamento. Restituisce (ordine, None) oppure (None, motivo)."""
     ident = str(dati.get("documento") or "")
-    if ident not in PREZZI or not report.voce(ident):
+    v = report.voce(ident) if ident in PREZZI else None
+    if not vendibile(ident, v):
         return None, "Documento non disponibile."
-    v = report.voce(ident)
     c = dati.get("cliente") if isinstance(dati.get("cliente"), dict) else {}
     cliente = {"nome": _pulito(c.get("nome"), 60), "cognome": _pulito(c.get("cognome"), 60), "email": _pulito(c.get("email"), 120).lower(),
                "telefono": re.sub(r"[^\d+]", "", str(c.get("telefono") or ""))[:16]}
@@ -450,8 +478,8 @@ def _da_verificare(o, motivo):
              f"\nPagina dell'ordine: {link_ordine(o)}")
     _email(o, f"Il tuo ordine: {o['titolo']}", [
         f"Ciao {o['cliente']['nome']},", f"abbiamo ricevuto il pagamento per: {o['titolo']}.",
-        "Il servizio del Catasto non ci ha ancora consegnato il documento: lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. "
-        "Se il documento non si può avere, ti rimborsiamo.", f"Il tuo ordine: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a>", "Centro Pratiche Flaiano"])
+        "L'ente non ci ha ancora consegnato il documento: lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. "
+        "Se l'ente non rilascia il documento per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo per intero.", RECESSO, f"Il tuo ordine: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a>", "Centro Pratiche Flaiano"])
     return o
 
 
@@ -463,7 +491,7 @@ def consegna(o):
     _email(o, f"Il tuo documento è pronto: {o['titolo']}", [
         f"Ciao {o['cliente']['nome']},", f"il tuo documento è pronto: {o['titolo']}.",
         f"Scaricalo da qui: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a> (ti chiediamo l'email con cui hai fatto l'ordine).",
-        "Il PDF resta scaricabile per 12 mesi. Se hai bisogno di aiuto per leggerlo, rispondi a questa email.", "Centro Pratiche Flaiano"], consegna=True)
+        "Il PDF resta scaricabile per 12 mesi. Se hai bisogno di aiuto per leggerlo, rispondi a questa email.", RECESSO, "Centro Pratiche Flaiano"], consegna=True)
     salva(o)
     return o
 

@@ -41,6 +41,13 @@ const services = [
     icon: "heroicons:document-arrow-up",
     href: "/raccomandata-send",
   },
+  // Documenti online (20/12/2026): la voce compare solo quando il servizio è acceso (PUBLIC_DOCUMENTI_ATTIVO).
+  ...(import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1" ? [{
+    title: "Visure e certificati online",
+    desc: "Visure catastali, ispezioni ipotecarie, visura PRA, visura camerale e certificati: li chiedi online e ricevi il PDF per email.",
+    icon: "heroicons:document-magnifying-glass",
+    href: "/documenti-online",
+  }] : []),
 ];
 ---
 

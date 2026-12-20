@@ -7,8 +7,10 @@
     api?: string;
     /** "ordina" = scelta, dati, firma e pagamento; "ordine" = stato e download di un ordine. */
     modo?: "ordina" | "ordine";
+    /** Solo queste voci (pagine /documenti-online/<slug>); con una sola voce si parte dai dati. */
+    documenti?: string[];
   }
-  let { api = "", modo = "ordina" }: Props = $props();
+  let { api = "", modo = "ordina", documenti = [] }: Props = $props();
   const URL_FUNZIONE = `${api}/api/documenti/ordine`;
   const CHIAVE = "pf-documenti-ordine";
 
@@ -49,7 +51,11 @@
     const { ok, dati } = await chiama({ azione: "catalogo" });
     caricamento = false;
     if (!ok) { errore = "Il servizio non risponde in questo momento. Riprova tra poco o scrivici su WhatsApp."; return; }
-    voci = dati.voci || []; attivo = dati.attivo !== false; prova = !!dati.prova;
+    const tutte: Voce[] = dati.voci || [];
+    voci = documenti.length ? documenti.map((id) => tutte.find((v) => v.id === id)).filter((v): v is Voce => !!v) : tutte;
+    attivo = dati.attivo !== false; prova = !!dati.prova;
+    if (documenti.length && !voci.length) errore = "Questo documento oggi non è disponibile online. Scrivici su WhatsApp e lo chiediamo noi per te.";
+    else if (documenti.length === 1 && voci.length === 1 && attivo) scegli(voci[0], false);
   }
 
   async function caricaProvince() {
@@ -65,12 +71,12 @@
     if (!ok || dati.disponibile === false || !comuni.length) elenchiDisponibili = false;
   }
 
-  function scegli(v: Voce) {
+  function scegli(v: Voce, fuoco = true) {
     scelta = v; valori = {}; comuni = []; errore = "";
     for (const c of v.campi) if (c.scelte.length && c.obbligatorio) valori[c.chiave] = c.scelte[0].codice;
     if (v.campi.some((c) => c.tipo === "provincia")) caricaProvince();
     passo = 2;
-    queueMicrotask(() => document.getElementById("doc-passo")?.focus());
+    if (fuoco) queueMicrotask(() => document.getElementById("doc-passo")?.focus());
   }
 
   function cambiaProvincia(sigla: string) { valori.provincia = sigla; valori.comune = ""; valori.sezione = ""; caricaComuni(sigla); }
@@ -191,7 +197,7 @@
     {#if caricamento}
       <p class="text-[#3F3F5A]">Carico i documenti disponibili…</p>
     {:else if !attivo}
-      <p class="text-lg text-[#14142B]">Il servizio non è ancora attivo. Per un documento catastale scrivici su WhatsApp o vieni in ufficio.</p>
+      <p class="text-lg text-[#14142B]">Il servizio non è ancora attivo. Per un documento scrivici su WhatsApp o vieni in ufficio.</p>
     {:else}
       <ol class="mb-6 flex flex-wrap gap-2 text-sm font-bold" aria-label="Passi dell'ordine">
         {#each ["Documento", "Dati", "Firma e pagamento"] as nome, i}
@@ -283,7 +289,7 @@
           <fieldset class="mt-6 space-y-3 text-[#14142B]">
             <legend class="mb-2 text-lg font-extrabold">Dichiarazioni</legend>
             <label class="flex gap-3"><input type="checkbox" class="mt-1 h-5 w-5 shrink-0" bind:checked={consensi.titolo} /><span>Chiedo il documento per un interesse lecito (per esempio i miei immobili, una successione, una compravendita, un contratto) e userò i dati solo per questo, nel rispetto della legge e della riservatezza delle persone indicate.</span></label>
-            <label class="flex gap-3"><input type="checkbox" class="mt-1 h-5 w-5 shrink-0" bind:checked={consensi.esecuzione} /><span>Chiedo che la richiesta parta subito dopo il pagamento e so che, una volta partita, perdo il diritto di recesso (Codice del consumo, art. 59, comma 1, lettera o).</span></label>
+            <label class="flex gap-3"><input type="checkbox" class="mt-1 h-5 w-5 shrink-0" bind:checked={consensi.esecuzione} /><span>Chiedo che la richiesta parta subito dopo il pagamento e so che, una volta partita, perdo il diritto di recesso (Codice del consumo, art. 59, comma 1, lettere a e o).</span></label>
             <label class="flex gap-3"><input type="checkbox" class="mt-1 h-5 w-5 shrink-0" bind:checked={consensi.condizioni} /><span>Ho letto e accetto le <a href="#condizioni" class="font-bold text-[#4B2FE0] underline">condizioni del servizio</a>.</span></label>
             <label class="flex gap-3"><input type="checkbox" class="mt-1 h-5 w-5 shrink-0" bind:checked={consensi.privacy} /><span>Ho letto l'<a href="/privacy" class="font-bold text-[#4B2FE0] underline">informativa privacy</a>.</span></label>
           </fieldset>

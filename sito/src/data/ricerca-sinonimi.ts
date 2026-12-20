@@ -30,7 +30,25 @@ function gruppo(parole: string[], ...links: Link[]): VoceRicerca[] {
   return links.map(([titolo, url, tipo, prenota]) => ({ parole, titolo, url, tipo, ...(prenota ? { prenota } : {}) }));
 }
 
+// Documenti online (20/12/2026): nella ricerca solo quando il servizio è acceso (PUBLIC_DOCUMENTI_ATTIVO).
+const DOCUMENTI_ATTIVI = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
+const VOCI_DOCUMENTI: VoceRicerca[] = DOCUMENTI_ATTIVI ? [
+  ...gruppo(["visura catastale", "visure catastali", "visura catasto", "visura immobile", "visura storica"], ["Visura catastale online", "/documenti-online/visura-catastale", "servizio"]),
+  ...gruppo(["ricerca immobili", "immobili intestati", "immobili codice fiscale", "case intestate"], ["Ricerca immobili di una persona", "/documenti-online/ricerca-immobili", "servizio"]),
+  ...gruppo(["planimetria", "planimetria catastale"], ["Planimetria catastale online", "/documenti-online/planimetria-catastale", "servizio"]),
+  ...gruppo(["estratto di mappa", "mappa catastale"], ["Estratto di mappa catastale", "/documenti-online/estratto-di-mappa", "servizio"]),
+  ...gruppo(["elaborato planimetrico"], ["Elaborato planimetrico", "/documenti-online/elaborato-planimetrico", "servizio"]),
+  ...gruppo(["ispezione ipotecaria", "ipoteca", "ipoteche", "pignoramento casa", "conservatoria"], ["Ispezione ipotecaria online", "/documenti-online/ispezione-ipotecaria", "servizio"]),
+  ...gruppo(["visura pra", "visura targa", "proprietario auto", "fermo amministrativo auto"], ["Visura PRA per targa", "/documenti-online/visura-pra", "servizio"]),
+  ...gruppo(["visura bolli", "bolli pagati", "bollo arretrato"], ["Visura bolli auto", "/documenti-online/visura-bolli-auto", "servizio"]),
+  ...gruppo(["visura camerale", "camera di commercio", "registro imprese"], ["Visura camerale online", "/documenti-online/visura-camerale", "servizio"]),
+  ...gruppo(["certificato di residenza", "certificato residenza"], ["Certificato di residenza online", "/documenti-online/certificato-di-residenza", "servizio"]),
+  ...gruppo(["stato di famiglia", "certificato stato di famiglia"], ["Stato di famiglia online", "/documenti-online/stato-di-famiglia", "servizio"]),
+  ...gruppo(["documenti online", "visure online", "certificati online"], ["Documenti e visure online", "/documenti-online", "servizio"]),
+] : [];
+
 export const VOCI_RICERCA: VoceRicerca[] = [
+  ...VOCI_DOCUMENTI,
   // Lavoro e disoccupazione
   ...gruppo(
     ["naspi", "disoccupazione", "sussidio di disoccupazione", "sussidio", "indennita di disoccupazione", "ho perso il lavoro", "perso il lavoro", "licenziato", "licenziata", "fine contratto", "nasp", "naspy", "naspi domanda", "disocupazione", "disoccupazzione", "disoccupata", "disoccupato", "naspi online", "domanda naspi online", "naspi senza spid", "naspi gratis", "patronato naspi online"],

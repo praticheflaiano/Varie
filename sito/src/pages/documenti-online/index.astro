@@ -1,0 +1,77 @@
+---
+// /documenti-online: tutti i documenti che si chiedono online (richiesta di Antonio del 20/12/2026).
+// Catalogo e testi: sito/src/data/documenti-online.ts; ordine e pagamento: componente DocumentiOnline sulle pagine
+// /documenti-online/<slug>; logica: sito/api/_documenti/ordini.py. IN PROVA come /visure-catastali: noindex e fuori
+// da sitemap e ricerca finché PUBLIC_DOCUMENTI_ATTIVO non è "1". Procedura: vault/procedure/09-documenti-online.md.
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import PageAside from "~/components/layout/PageAside.astro";
+import FaqList from "~/components/ui/FaqList.astro";
+import { CATEGORIE, DOCUMENTI_ONLINE, type Categoria } from "~/data/documenti-online";
+import { CONTACT } from "~/consts";
+
+const attivo = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
+const gruppi = (Object.keys(CATEGORIE) as Categoria[])
+  .map((c) => ({ id: c, ...CATEGORIE[c], documenti: DOCUMENTI_ONLINE.filter((d) => d.categoria === c) }))
+  .filter((g) => g.documenti.length);
+const passi = [
+  "Scegli il documento e scrivi i dati che servono: codice fiscale, targa o dati dell'immobile.",
+  "Scrivi i tuoi dati, firma le dichiarazioni e paghi in modo sicuro. Prezzo unico, nessun abbonamento.",
+  "La richiesta parte da sola. Il PDF arriva per email e lo scarichi dalla pagina del tuo ordine.",
+];
+const faq = [
+  { question: "C'è un abbonamento o un rinnovo automatico?", answer: "No. Paghi una volta il prezzo scritto accanto al documento, IVA compresa, e basta." },
+  { question: "Posso averli gratis da solo?", answer: "Alcuni sì, se hai SPID o CIE e il documento riguarda te: per ognuno ti diciamo dove trovarlo. Da noi paghi la comodità: scegli, paghi e il PDF ti arriva per email." },
+  { question: "Quanto tempo ci vuole?", answer: "Molti documenti arrivano in pochi minuti, altri in qualche ora o qualche giorno: i tempi sono scritti nel modulo, documento per documento." },
+  { question: "E se il documento non arriva?", answer: "Se l'ente non rilascia il documento per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo per intero. Le condizioni complete sono in fondo a ogni pagina." },
+  { question: "Mi serve aiuto per capire quale documento chiedere?", answer: `Scrivici su <a href="${CONTACT.whatsapp.link}">WhatsApp</a> o vieni nel nostro ufficio a Roma Vigne Nuove: ti diciamo quale documento serve per la tua pratica.` },
+];
+---
+<BaseLayout
+  title="Documenti online: visure e certificati in PDF | Pratiche Flaiano"
+  description="Visure catastali, ispezioni ipotecarie, visura PRA, visura camerale e certificati: li chiedi online, paghi una volta e ricevi il PDF per email. Centro Pratiche Flaiano, Roma."
+  noindex={!attivo}
+  share={false}
+>
+  <div data-pagefind-ignore={attivo ? undefined : "all"} class="pl do-pl">
+  <div class="pl-main">
+  <section class="mx-auto max-w-5xl px-4 pt-10 pb-6 sm:pt-16">
+    <p class="mb-3 inline-block rounded-full bg-[#F1EEFF] px-4 py-1.5 text-sm font-bold text-[#4B2FE0]">Servizio online · da tutta Italia</p>
+    <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-[#14142B] sm:text-5xl">Documenti e visure <span class="text-[#5B3DF5]">online</span></h1>
+    <p class="mt-5 max-w-3xl text-lg text-[#3F3F5A] sm:text-xl">Visure catastali, ispezioni ipotecarie, visura PRA, visura camerale e certificati: scegli il documento, paghi una volta e ricevi il PDF per email. Senza venire in ufficio e senza abbonamenti.</p>
+    <ol class="mt-6 grid max-w-3xl gap-3">
+      {passi.map((p, i) => <li class="flex gap-3 text-[#14142B]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#5B3DF5] font-bold text-white">{i + 1}</span><span class="pt-1">{p}</span></li>)}
+    </ol>
+  </section>
+
+  {gruppi.map((g) => (
+    <section class="mx-auto max-w-5xl px-4 pb-10" id={g.id}>
+      <h2 class="text-3xl font-extrabold text-[#14142B]">{g.nome}</h2>
+      <p class="mt-2 text-[#3F3F5A]">{g.frase}</p>
+      <ul class="mt-5 grid gap-4 sm:grid-cols-2">
+        {g.documenti.map((d) => (
+          <li class="flex flex-col rounded-2xl border-2 border-[#E4E4EE] bg-white p-5">
+            <h3 class="text-lg font-extrabold text-[#14142B]">{d.nome}</h3>
+            <p class="mt-2 flex-1 text-[#3F3F5A]">{d.breve}</p>
+            <a href={`/documenti-online/${d.slug}`} class="mt-4 inline-flex min-h-11 items-center justify-center rounded-full bg-[#5B3DF5] px-5 py-2.5 font-bold text-white" style="text-decoration:none" aria-label={`${d.nome}: cos'è, esempio e richiesta`}>Vedi e richiedi</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <section class="mx-auto max-w-5xl px-4 pb-12">
+    <h2 class="mb-4 text-3xl font-extrabold text-[#14142B]">Domande frequenti</h2>
+    <FaqList items={faq} />
+    <p class="mt-6 text-[#3F3F5A]">Le condizioni del servizio (prezzo, rimborso, recesso, uso dei documenti) sono in fondo alla pagina di ogni documento.</p>
+  </section>
+  </div>
+  <PageAside />
+  </div>
+</BaseLayout>
+
+<style>
+  @media (min-width: 1200px) {
+    .do-pl > :global(.ps-aside) { margin-top: 64px; }
+    .do-pl > .pl-main > section { padding-inline: 0; }
+  }
+</style>

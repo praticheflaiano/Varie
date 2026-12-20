@@ -1,0 +1,19 @@
+---
+// Condizioni del servizio dei documenti online: uniche per /visure-catastali e /documenti-online/<slug>.
+// Se cambiano, cambia anche VERSIONE_CONDIZIONI in sito/api/_documenti/ordini.py (la versione firmata resta nell'ordine).
+import { CONTACT } from "~/consts";
+---
+<section class="mx-auto max-w-5xl px-4 pb-12 text-[#14142B]" id="condizioni">
+  <h2 class="mb-4 text-3xl font-extrabold">Condizioni del servizio</h2>
+  <div class="grid gap-3 text-[#3F3F5A]">
+    <p><b class="text-[#14142B]">Chi offre il servizio.</b> Centro Pratiche Flaiano, {CONTACT.address.street}, {CONTACT.address.postalCode} {CONTACT.address.locality}, email {CONTACT.email}. Chiediamo il documento per te attraverso un servizio collegato alle banche dati degli enti: Catasto e Conservatorie (Agenzia delle Entrate), Pubblico Registro Automobilistico, Registro delle imprese, anagrafi dei Comuni.</p>
+    <p><b class="text-[#14142B]">Prezzo e pagamento.</b> Il prezzo di ogni documento è scritto accanto al suo nome, IVA compresa. Paghi una volta sulla pagina di pagamento sicura: nessun abbonamento e nessun rinnovo automatico. La richiesta parte solo dopo il pagamento.</p>
+    <p><b class="text-[#14142B]">Cosa ricevi.</b> Il PDF del documento, per email e dalla pagina del tuo ordine, che resta disponibile per 12 mesi. Le ricerche arrivano come PDF con l'elenco dei risultati.</p>
+    <p><b class="text-[#14142B]">Se non risulta nulla.</b> Se la ricerca non trova niente (per esempio nessun immobile o nessuna formalità a quel nome) ricevi un PDF con l'esito: anche questa è una risposta dell'ente e il prezzo non si rimborsa.</p>
+    <p><b class="text-[#14142B]">Se il documento non arriva.</b> Se l'ente non rilascia il documento per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo per intero. Se i dati sono sbagliati (codice fiscale, targa, foglio o particella), controlla prima di pagare: la richiesta parte con i dati che scrivi.</p>
+    <p><b class="text-[#14142B]">Diritto di recesso.</b> La richiesta parte subito dopo il pagamento, su tua richiesta espressa: una volta partita non si può annullare e il diritto di recesso non si applica (Codice del consumo, art. 59, comma 1, lettere a e o). Lo confermiamo nell'email del documento.</p>
+    <p><b class="text-[#14142B]">Uso del documento.</b> Il documento serve a informarti. Puoi chiederlo per te o per un interesse lecito (successione, compravendita, contratto) e lo usi nel rispetto della legge e della riservatezza delle persone indicate.</p>
+    <p><b class="text-[#14142B]">Planimetria di un appartamento.</b> La può chiedere solo l'intestatario o chi ha la sua delega: firmando la richiesta dichiari di esserlo.</p>
+    <p><b class="text-[#14142B]">Firma.</b> Le dichiarazioni le firmi scrivendo nome e cognome (firma elettronica semplice): conserviamo testo, data e ora.</p>
+  </div>
+</section>

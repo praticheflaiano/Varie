@@ -20,6 +20,7 @@ Si carica quando lavori su: configurazione di `sito/`, script di `sito/scripts/`
 - `npm run type-check` oggi fallisce (2 errori TS7006 in `astro.config.mjs`, funzione `thinTaxonomy`): non usarlo come prova. Il sito non ha script `test` né `lint` (la CI con 4 controlli è del portale, altro repo).
 - Sitemap: quella vera è `sitemap-index.xml` (generata, citata da robots e `BaseLayout`); `sito/public/sitemap.xml` è scritto a mano e rimanda a `sitemap-0.xml`.
 - Script aggiunti o rinominati: `node sito/scripts/mappa-codice.mjs`; pagine aggiunte o tolte: `node sito/scripts/inventario.mjs`; poi `node sito/scripts/controllo-conoscenza.mjs`.
+- `genera-og-card.py` rigenera anche le copertine di pagina `p-*` che conosce (zone, /prezzi, /stima-pensione...) quando gli passi file con slug `p-...`: dopo, `git status sito/public/og` e `git checkout` di quelle che non volevi cambiare (20/12/2026).
 - `genera-og-card.py` vuole Pillow (non è in `requirements.txt`). `generate-og-via-openrouter.py` e `generate-team-hero.py` sono di aprile e non si usano: le copertine si fanno con `genera-og-card.py`, senza chiavi.
 - `rehype-a11y.mjs` importa `unist-util-visit`, non dichiarato in `package.json` (arriva con Astro).
 - IndexNow: la chiave è pubblica per natura (file `.txt` in `sito/public/`); come si usa lo dice la skill `pubblica-sito`.
