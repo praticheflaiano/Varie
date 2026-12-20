@@ -83,7 +83,6 @@ Gran parte dei redditi l'INPS li riceve già dall'Agenzia delle Entrate, attrave
 
 Deve fare il RED 2026 chi ha una **prestazione INPS legata al reddito** (integrazione al minimo, maggiorazioni, quattordicesima, assegno sociale, alcune reversibilità) e ha **meno di 76 anni**, se ha redditi che l'INPS non conosce già. Dai 76 anni in su serve solo in alcuni casi (guida INPS alla campagna RED 2026, vedi sotto).
 
-
 Secondo la convenzione allegata al messaggio (art. 3), devi dichiarare i redditi all'INPS se ti trovi in uno di questi casi, per te o per i familiari il cui reddito conta per la tua prestazione:
 
 1. **Hai redditi che non hai dichiarato all'Agenzia delle Entrate**, oppure che hai dichiarato in un modo diverso da quello che serve all'INPS. Succede spesso con interessi di conti, libretti, titoli e buoni postali, con redditi esteri e con alcuni redditi esenti. Vale sia se la situazione è cambiata, sia se è uguale all'anno prima.
@@ -207,40 +206,38 @@ Siamo **CAF convenzionato con l'INPS** per il RED e l'ACC.AS/PS. Guardiamo insie
 
 ## Non aspettare l'ultimo giorno: portaci la lettera INPS
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Richiesta online:** [mandaci la lettera INPS](/richiesta)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**Entro quando va presentato il RED 2026?**
+### Entro quando va presentato il RED 2026?
 Entro il 1° marzo 2027: la campagna ordinaria sui redditi 2025 va dal 1° settembre 2026 al 1° marzo 2027 (messaggio INPS 3697/2026). Meglio non aspettare l'ultimo giorno: il CAF ha poi fino a 30 giorni per trasmetterlo.
 
-**Quando inizia la campagna RED 2027?**
+### Quando inizia la campagna RED 2027?
 Il 1° settembre 2027 e finisce il 2 marzo 2028 (messaggio INPS 3568/2026). Riguarda i redditi del 2026.
 
-**Quando si fa il RED 2027?**
+### Quando si fa il RED 2027?
 Dal 1° settembre 2027. Se invece ti serve il RED da fare adesso, nei primi mesi del 2027, è il RED 2026 sui redditi 2025: scade il 1° marzo 2027.
 
-**Qual è la scadenza dell'ACC.AS/PS 2026?**
+### Qual è la scadenza dell'ACC.AS/PS 2026?
 Il 1° marzo 2027, come il RED (messaggio INPS 3697/2026). Riguarda chi prende pensione sociale, assegno sociale o assegno sociale sostitutivo dell'invalidità civile.
 
-**Ho fatto il 730: devo fare anche il RED?**
+### Ho fatto il 730: devo fare anche il RED?
 No, se tu e i familiari che contano avete dichiarato nel 730 tutti i redditi che servono all'INPS. Se però hai interessi su conti, titoli o buoni postali, redditi esteri o redditi esenti non presenti nel 730, il RED serve.
 
-**Posso fare il RED precompilato da solo?**
+### Posso fare il RED precompilato da solo?
 Sì, sul sito INPS con SPID, CIE o CNS: l'INPS ti mostra i redditi che conosce, tu confermi o correggi. Se preferisci, lo facciamo insieme in ufficio con le tue credenziali.
 
-**Sono stato ricoverato: devo dichiararlo?**
+### Sono stato ricoverato: devo dichiararlo?
 Dipende dalla prestazione. Per l'accompagnamento contano i ricoveri gratuiti di 30 giorni o più, da dichiarare con l'ICRIC. Per l'assegno sociale i ricoveri gratuiti si possono dichiarare online con l'ACC.AS/PS; se passi dal CAF, l'INPS li acquisisce dal Ministero della Salute. In ogni caso porta la lettera di dimissione con le date.
 
-**Prendo l'assegno sociale: cosa devo presentare?**
+### Prendo l'assegno sociale: cosa devo presentare?
 La dichiarazione ACC.AS/PS, che conferma che vivi stabilmente in Italia. Se hai anche redditi da comunicare, pure il RED.
 
-**Mi è arrivato un sollecito: cosa faccio?**
+### Mi è arrivato un sollecito: cosa faccio?
 Il sollecito riguarda la verifica dell'anno prima (redditi 2024 per i solleciti 2025). Vanno dichiarati tutti i redditi tuoi e dei familiari richiesti, entro la data indicata nella lettera (il messaggio 3568 parlava del 28 febbraio 2027). Portaci la lettera e lo facciamo subito.
 
-**La mia famiglia ha tutti i redditi a zero: posso farlo al CAF?**
+### La mia famiglia ha tutti i redditi a zero: posso farlo al CAF?
 Se l'INPS ti ha inserito tra i nuclei con tutti i redditi a zero nell'ultima verifica, no: la dichiarazione si fa solo online o in una sede INPS. Ti aiutiamo comunque a farla online.
 
 ## Articoli correlati

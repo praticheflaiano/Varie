@@ -123,29 +123,27 @@ Nel nostro ufficio di Vigne Nuove, a Roma (Municipio III Montesacro), ti aiutiam
 
 Con il servizio **[Stima e Calcolo della pensione](/stima-pensione)** carichi il tuo estratto INPS e ricevi un prospetto con **data di uscita e importo stimato** per ogni canale. La consulenza con un operatore è compresa.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Pensioni:** [come lavoriamo](/pensioni)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**Quanti anni di contributi servono per la pensione anticipata nel 2027?**
+### Quanti anni di contributi servono per la pensione anticipata nel 2027?
 42 anni e 11 mesi per gli uomini e 41 anni e 11 mesi per le donne, a qualsiasi età.
 
-**Ho raggiunto i requisiti a dicembre 2026: valgono le vecchie regole?**
+### Ho raggiunto i requisiti a dicembre 2026: valgono le vecchie regole?
 Sì. Conta la data in cui hai maturato il requisito. Chi lo raggiunge entro il 31 dicembre 2026 usa i requisiti del 2026.
 
-**Sono precoce: cosa mi serve nel 2027?**
+### Sono precoce: cosa mi serve nel 2027?
 41 anni e 1 mese di contributi, 12 mesi di lavoro prima dei 19 anni e una delle situazioni previste: disoccupazione, caregiver, invalidità dal 74%. Se fai lavori gravosi o usuranti bastano 41 anni.
 
-**Nel 2028 aumentano ancora?**
+### Nel 2028 aumentano ancora?
 Sì, di tre mesi rispetto al 2026: vecchiaia a 67 anni e 3 mesi, anticipata a 43 anni e 1 mese (uomini) e 42 anni e 1 mese (donne).
 
-**Posso ancora andare con Quota 103?**
+### Posso ancora andare con Quota 103?
 Solo se avevi i requisiti entro il 31 dicembre 2025.
 
-**Quanto costa il controllo dei requisiti al patronato?**
-Se stai per andare in pensione, il controllo dei requisiti e la domanda di pensione con il nostro patronato sono gratuiti. Si pagano solo il calcolo approfondito con tutte le possibilità di uscita e la stima per chi andrà in pensione più avanti (online da 60 €): vedi [Stima e Calcolo della pensione](/stima-pensione).
+### Quanto costa il controllo dei requisiti al patronato?
+La domanda di pensione con il nostro patronato è gratuita, anche la reversibilità. Si pagano solo il calcolo approfondito con tutte le possibilità di uscita e la stima per chi andrà in pensione più avanti (online da 60 €): vedi [Stima e Calcolo della pensione](/stima-pensione).
 
 ## Articoli correlati
 

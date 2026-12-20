@@ -140,14 +140,7 @@ Disponibile anche in **modalita remota**: invio documenti via email o WhatsApp, 
 
 ## Prenoti il 730 a Roma: orari e contatti del CAF Vigne Nuove
 
-**Orari:** Lun-Gio 9:30-13:00 / 15:30-18:00 | Ven 9:30-14:00
-
-**Modalita di prenotazione:**
-
-- **Online:** [link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1](https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1)
-- **Telefono:** 06 9784 5429
-- **WhatsApp:** 371 6230 690
-- **Sede:** Via Filoteo Alberini 25 int 10, 00139 Roma (Centro Acquisti Flaiano - Vigne Nuove)
+> [Prenota il tuo 730](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza da tutta Italia.
 
 > **Consiglio:** Non aspettare settembre. La maggior parte dei rimborsi (luglio-agosto) arriva a chi invia il 730 nei mesi di maggio e giugno. Inviare a fine settembre significa spesso ricevere il rimborso a novembre o dicembre.
 
@@ -175,7 +168,7 @@ Il 730 ha un costo **a partire da 30 €** per situazioni semplici. Per i soci t
 
 ### Posso fare il 730 anche da remoto?
 
-Si. Offriamo consulenza **video o telefonica**, invio documenti via email/WhatsApp, **firma elettronica**. Prenoti la consulenza remota su [link.arcanis.it/widget/bookings/consulenza_da_remoto](https://link.arcanis.it/widget/bookings/consulenza_da_remoto).
+Si. Offriamo consulenza **video o telefonica**, invio documenti via email/WhatsApp, **firma elettronica**. Quando prenoti, scegli la consulenza da remoto.
 
 ## Articoli correlati
 

@@ -106,27 +106,25 @@ In un solo appuntamento facciamo **ISEE ordinario e corrente gratis**, ti diciam
 ## Hai perso il lavoro o guadagni meno? Controlliamo il tuo ISEE
 
 - **ISEE gratis:** [tutte le informazioni](/isee)
-- **Prenota:** [in ufficio a Vigne Nuove](/prenota) (se per un motivo particolare non puoi venire, scrivici)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**Quanto dura l'ISEE corrente?**
+### Quanto dura l'ISEE corrente?
 6 mesi dalla presentazione se aggiorni solo i redditi; fino al 31 dicembre dello stesso anno se aggiorni il patrimonio. Se nel frattempo trovi lavoro, va aggiornato entro 2 mesi.
 
-**Cos'è l'ISEE corrente?**
+### Cos'è l'ISEE corrente?
 È un aggiornamento dell'ISEE ordinario con i redditi o il patrimonio più recenti. Si usa quando la situazione della famiglia è peggiorata rispetto a quella di due anni prima.
 
-**Se trovo un nuovo lavoro devo aggiornare l'ISEE corrente?**
+### Se trovo un nuovo lavoro devo aggiornare l'ISEE corrente?
 Sì, entro due mesi dalla variazione, se nel frattempo trovi lavoro o inizia o finisce un trattamento.
 
-**Posso fare l'ISEE corrente senza l'ISEE ordinario?**
+### Posso fare l'ISEE corrente senza l'ISEE ordinario?
 No. Serve prima un ISEE ordinario valido: se non ce l'hai, lo facciamo nello stesso appuntamento.
 
-**L'ISEE corrente costa?**
+### L'ISEE corrente costa?
 Al nostro CAF è gratis, come l'ISEE ordinario.
 
-**Serve l'ISEE per la NASpI?**
+### Serve l'ISEE per la NASpI?
 No. La NASpI non dipende dall'ISEE e si chiede a parte, entro 68 giorni dalla fine del lavoro.
 
 ## Articoli correlati

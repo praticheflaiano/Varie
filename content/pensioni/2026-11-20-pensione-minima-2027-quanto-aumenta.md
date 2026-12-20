@@ -76,21 +76,18 @@ Aggiorneremo questa pagina con gli importi ufficiali appena escono. Fino alla ci
 
 Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, Roma (Municipio III). Controlliamo il tuo cedolino, verifichiamo se ti spettano integrazione al minimo, maggiorazioni e quattordicesima e facciamo il RED.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
-
 ## Domande frequenti
 
-**Quanto è la pensione minima nel 2026?**
+### Quanto è la pensione minima nel 2026?
 611,85 euro al mese (valore provvisorio, circolare INPS 153/2025). Chi ha una pensione pari o sotto il minimo arriva fino a 619,80 euro con l'aumento extra dell'1,3%.
 
-**Quanto sarà la pensione minima nel 2027?**
+### Quanto sarà la pensione minima nel 2027?
 631,43 euro al mese, valore provvisorio: è il minimo 2026 (611,85 euro) più la rivalutazione provvisoria del 3,2% (decreto MEF del 13 novembre 2026), ed è la cifra che l'INPS ha usato nell'allegato al messaggio n. 4111 del 9 dicembre 2026. La conferma arriva con la circolare INPS sul rinnovo delle pensioni.
 
-**Le pensioni minime aumentano anche con l'aumento extra nel 2027?**
+### Le pensioni minime aumentano anche con l'aumento extra nel 2027?
 Dipende dalla legge di bilancio 2027: senza proroga, l'aumento extra dell'1,3% finisce con il 2026 e resta solo la rivalutazione del 3,2%.
 
-**Da quando arriva l'aumento?**
+### Da quando arriva l'aumento?
 Dalla rata di gennaio 2027, per tutti i pensionati (INPS, notizia dell'11 novembre 2026).
 
 ## Articoli correlati

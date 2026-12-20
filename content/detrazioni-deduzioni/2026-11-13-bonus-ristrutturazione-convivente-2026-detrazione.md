@@ -88,28 +88,26 @@ Siamo **CAF UNSIC** a **Roma Nord**, nel Centro Acquisti Flaiano di **Vigne Nuov
 
 ## Vuoi capire quanto puoi detrarre?
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **730 e detrazioni:** [cosa facciamo](/servizi/caf)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**Il convivente può avere il bonus ristrutturazione?**
+### Il convivente può avere il bonus ristrutturazione?
 Sì, se convive con il proprietario dall'inizio dei lavori e paga lui le spese. Nel 2026 la detrazione è del 36%.
 
-**Il coniuge non proprietario può detrarre la ristrutturazione nel 2026?**
+### Il coniuge non proprietario può detrarre la ristrutturazione nel 2026?
 Sì, se convive dall'inizio dei lavori e paga lui. La detrazione è del 36%; il 50% spetta solo se è anche proprietario (o ha un diritto reale) e la casa è la sua abitazione principale.
 
-**E il figlio che vive con i genitori proprietari?**
+### E il figlio che vive con i genitori proprietari?
 È un familiare convivente: se paga i lavori detrae il 36% nel 2026.
 
-**Quanto si può spendere al massimo?**
+### Quanto si può spendere al massimo?
 96.000 euro per unità immobiliare, da dividere tra chi paga.
 
-**Quanto spetterà nel 2027?**
+### Quanto spetterà nel 2027?
 36% al proprietario sulla prima casa, 30% negli altri casi.
 
-**Come deve essere fatto il bonifico?**
+### Come deve essere fatto il bonifico?
 Bonifico per ristrutturazioni con causale, codice fiscale di chi detrae e partita IVA o codice fiscale dell'impresa.
 
 ## Articoli correlati

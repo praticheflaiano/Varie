@@ -116,27 +116,25 @@ Con il servizio **Unsicolf** mettiamo per iscritto orario, riposi e vitto e allo
 ## Hai una badante convivente?
 
 - **Servizio colf e badanti:** [cosa facciamo](/colf-badanti)
-- **WhatsApp:** 371 623 0690 · **Telefono:** 06 9784 5429
-- **Appuntamento:** [in ufficio o in videochiamata](/prenota)
 
 ## Domande frequenti
 
-**Quante ore lavora una badante convivente?**
+### Quante ore lavora una badante convivente?
 Al massimo 10 ore al giorno non di fila e 54 a settimana, con almeno 11 ore di riposo di fila ogni giorno e 36 ore di riposo a settimana.
 
-**La badante convivente può lavorare 24 ore su 24?**
+### La badante convivente può lavorare 24 ore su 24?
 No. Il contratto prevede al massimo 10 ore di lavoro al giorno e il riposo notturno. Se serve assistenza continua giorno e notte, di solito servono due persone o un contratto di assistenza notturna a parte.
 
-**Quanto si paga la domenica lavorata?**
+### Quanto si paga la domenica lavorata?
 Il riposo domenicale non si rinuncia. Se per un'urgenza la badante lavora di domenica, ha diritto allo stesso numero di ore di riposo il giorno dopo e le ore lavorate si pagano il 60% in più.
 
-**A Natale la badante deve lavorare?**
+### A Natale la badante deve lavorare?
 Il 25 e il 26 dicembre sono festivi: la badante riposa ed è pagata. Se lavora, le ore si pagano il 60% in più oltre alla paga normale.
 
-**Vitto e alloggio si tolgono dallo stipendio?**
+### Vitto e alloggio si tolgono dallo stipendio?
 No. Vitto e alloggio si aggiungono allo stipendio minimo, non si scalano. Il loro valore conta solo per tredicesima, TFR e contributi.
 
-**Quanto costa in tutto una badante convivente?**
+### Quanto costa in tutto una badante convivente?
 Con la paga minima 2026 una badante convivente di persona non autosufficiente costa circa 19.800 € l'anno, cioè circa 1.650 € al mese in media, tra stipendio, tredicesima, contributi e TFR.
 
 ## Articoli correlati

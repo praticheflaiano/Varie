@@ -325,21 +325,19 @@ Affidarsi a un intermediario qualificato e particolarmente consigliabile per evi
 
 Presso il nostro Centro, i nostri operatori si occupano della **compilazione, verifica e trasmissione telematica** della dichiarazione annuale IVA. Controlliamo la coerenza dei dati con le fatture elettroniche presenti nel cassetto fiscale, verifichiamo la corretta applicazione delle aliquote e ci assicuriamo che ogni quadro sia compilato in conformita alle istruzioni dell'Agenzia delle Entrate. In questo modo, Lei non rischia di commettere errori o di incorrere in sanzioni per invio tardivo.
 
-**Prenoti un appuntamento prima della scadenza del 30 aprile:**
-- Telefono: **0697845429**
-- WhatsApp: **3716230690**
+> [Prenota la dichiarazione IVA](/prenota): nel nostro ufficio a Roma Vigne Nuove.
 
 > **Consiglio:** non aspetti l'ultimo giorno. Prenoti con almeno 10 giorni di anticipo per avere il tempo di raccogliere tutta la documentazione necessaria e consentire ai nostri operatori di effettuare i dovuti controlli.
 
 ## Domande frequenti
 
-**Posso presentare la dichiarazione IVA insieme al modello 730?**
+### Posso presentare la dichiarazione IVA insieme al modello 730?
 No. La dichiarazione IVA e un adempimento distinto, riservato ai titolari di partita IVA. Il modello 730 riguarda i redditi delle persone fisiche dipendenti o pensionate. Chi ha la partita IVA presenta il modello Redditi PF (o SP, SC a seconda della forma giuridica) oltre alla dichiarazione IVA.
 
-**Sono un contribuente forfettario. Devo presentare la dichiarazione IVA?**
+### Sono un contribuente forfettario. Devo presentare la dichiarazione IVA?
 No. I contribuenti che adottano il regime forfettario sono esonerati dalla dichiarazione annuale IVA, dalle liquidazioni periodiche e dai relativi versamenti IVA.
 
-**Ho chiuso la partita IVA nel 2025. Devo comunque presentare la dichiarazione?**
+### Ho chiuso la partita IVA nel 2025. Devo comunque presentare la dichiarazione?
 Si. Se nel corso del 2025 sono state effettuate operazioni rilevanti ai fini IVA prima della chiusura, la dichiarazione annuale deve essere presentata.
 
 **Articoli correlati:**

@@ -223,42 +223,42 @@ Facciamo **tutti i tipi di ISEE gratis**. Prima di inviare la DSU controlliamo q
 ## Non sai quale ISEE fare? Te lo diciamo noi
 
 - **Strumento online:** [Quale ISEE ti serve](/quale-isee)
-- **ISEE gratis:** [tutte le informazioni](/isee) · [prenota in ufficio](/prenota)
+- **ISEE gratis:** [tutte le informazioni](/isee)
 - **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**Quanti tipi di ISEE ci sono?**
+### Quanti tipi di ISEE ci sono?
 Sei: ordinario, minorenni, università, sociosanitario (anche ristretto), sociosanitario per le residenze e corrente. Dal 2026 c'è in più il calcolo per le prestazioni familiari e l'inclusione, che l'INPS fa dalla stessa DSU.
 
-**Quando non conviene fare l'ISEE?**
+### Quando non conviene fare l'ISEE?
 L'ISEE non è obbligatorio: serve solo per chiedere aiuti e sconti legati all'ISEE. Senza ISEE l'Assegno unico si paga all'importo minimo e il bonus nido vale 1.500 €: se il tuo ISEE supererebbe comunque le soglie (per l'Assegno unico 2026 oltre 46.582,71 €, per il bonus nido oltre 40.000 €), il risultato non cambia. Nel dubbio facciamo i conti insieme, gratis.
 
-**Devo fare una DSU diversa per ogni tipo di ISEE?**
+### Devo fare una DSU diversa per ogni tipo di ISEE?
 No. Con una sola DSU l'INPS calcola più valori. Devi però compilare i quadri in più che servono, ad esempio quelli sul genitore non convivente o sui figli che vivono fuori casa.
 
-**Qual è la differenza tra ISEE ordinario e ISEE minorenni?**
+### Qual è la differenza tra ISEE ordinario e ISEE minorenni?
 Se i genitori sono sposati o vivono insieme, nessuna: il valore è lo stesso. Cambia solo quando i genitori non sono sposati e non vivono insieme, perché conta anche il genitore che vive altrove.
 
-**Cos'è l'ISEE ristretto?**
+### Cos'è l'ISEE ristretto?
 È l'ISEE sociosanitario con il nucleo ristretto: comprende solo la persona con disabilità maggiorenne, il coniuge e i figli. Genitori e altri parenti conviventi restano fuori, e il valore di solito è più basso.
 
-**Che ISEE serve per la RSA?**
+### Che ISEE serve per la RSA?
 L'ISEE sociosanitario per le residenze. Conta anche la situazione economica dei figli che non vivono con il genitore, salvo disabilità o estraneità accertata.
 
-**Uno studente universitario fuori sede deve fare l'ISEE con i genitori?**
+### Uno studente universitario fuori sede deve fare l'ISEE con i genitori?
 Sì, salvo che viva fuori casa da almeno due anni in un alloggio non della famiglia e abbia un reddito proprio adeguato. Solo in quel caso è studente autonomo.
 
-**Il nuovo ISEE 2026 va chiesto a parte?**
+### Il nuovo ISEE 2026 va chiesto a parte?
 No. L'INPS lo calcola dalla stessa DSU e lo usa da solo per Assegno unico, ADI, SFL, bonus nido e bonus nuovi nati.
 
-**Se non presento l'ISEE perdo l'Assegno unico?**
+### Se non presento l'ISEE perdo l'Assegno unico?
 No, ma prendi l'importo minimo. Con l'ISEE l'importo può essere molto più alto.
 
-**Per la NASpI serve l'ISEE?**
+### Per la NASpI serve l'ISEE?
 No. La NASpI dipende dai contributi e dalla retribuzione, non dall'ISEE.
 
-**Quanto costa fare l'ISEE?**
+### Quanto costa fare l'ISEE?
 Al nostro CAF tutti i tipi di ISEE sono gratis.
 
 ## Articoli correlati

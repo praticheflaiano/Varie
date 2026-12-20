@@ -135,9 +135,6 @@ Siamo **Patronato ENASC** e **CAF UNSIC** nel Centro Acquisti Flaiano di **Vigne
 
 **Cosa portare:** documento e codice fiscale, ultime buste paga, contratto o CCNL, e tutto quello che prova la giusta causa (diffide, PEC, denunce, email, messaggi, certificati). Prezzi e modulo online nella pagina [dimissioni online](/dimissioni-online).
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
-
 ## Domande frequenti
 
 ### Posso dare le dimissioni immediate?

@@ -262,9 +262,7 @@ Se prendi la reversibilità e sei **invalido al 100%** o hai l'**accompagnamento
 
 Vuoi sapere prima quanto ti spetterà? Con il servizio **[Stima e Calcolo della pensione](/stima-pensione)** ti diamo un prospetto con l'importo stimato.
 
-- **Prenota la domanda di reversibilità:** [in ufficio o in videochiamata](/prenota)
 - **Pensioni:** [come lavoriamo](/pensioni)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 

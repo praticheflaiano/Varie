@@ -129,28 +129,28 @@ Intanto conviene:
 
 ## Domande frequenti
 
-**La legge di bilancio 2027 è già approvata?**
+### La legge di bilancio 2027 è già approvata?
 No. È all'esame della Camera, che poi la passa al Senato: va approvata entro il 31 dicembre 2026.
 
-**Cos'è Quota 64?**
+### Cos'è Quota 64?
 Una pensione anticipata sperimentale per chi ha 64 anni e 39 anni di contributi (38 le donne) entro il 31 dicembre 2026, con domanda entro il 30 aprile 2027. L'ha proposta il Governo con l'emendamento 34.03 (Bollettino della Commissione Bilancio del 16 dicembre 2026).
 
-**Il bonus mamme da 100 euro sostituisce quello del 2025-2026?**
+### Il bonus mamme da 100 euro sostituisce quello del 2025-2026?
 Il nuovo bonus partirebbe dal 2027. Il testo sopprime anche i commi 219 e 220 della legge di bilancio 2025 (L. 207/2024), che prevedevano un esonero contributivo parziale per le madri lavoratrici con due o più figli.
 
-**Ho 76 anni e una pensione di 1.500 euro al mese: avrò la Carta da 300 euro?**
+### Ho 76 anni e una pensione di 1.500 euro al mese: avrò la Carta da 300 euro?
 Se il totale delle tue pensioni nel 2025 non ha superato 28.000 euro, il testo attuale te la riconosce. Bisogna aspettare il decreto con le modalità.
 
-**Devo fare domanda per la carta o per il bonus?**
+### Devo fare domanda per la carta o per il bonus?
 Il bonus lavoratrici madri è a domanda. Per la carta le modalità le stabilirà un decreto. Ti avviseremo quando sarà possibile.
 
-**Quando si potrà chiedere la carta da 300 euro per gli over 75?**
+### Quando si potrà chiedere la carta da 300 euro per gli over 75?
 Non ancora. Prima la legge va approvata entro il 31 dicembre 2026, poi il decreto (entro 30 giorni) dirà se la carta arriva in automatico dall'INPS o se serve una domanda. Ti avviseremo appena esce.
 
-**Quali bonus 2027 sono già legge?**
+### Quali bonus 2027 sono già legge?
 L'esenzione dal bollo auto 2027 per un solo veicolo fino a 80 kW (legge 209/2026). Le altre misure di questa pagina sono ancora proposte.
 
-**Cambia qualcosa per l'Assegno Unico con la legge di bilancio 2027?**
+### Cambia qualcosa per l'Assegno Unico con la legge di bilancio 2027?
 Il bonus madri, i voucher per autonomi e la carta non contano per l'ISEE. Per il rinnovo dell'[Assegno Unico](/assegno-unico) vale come sempre l'ISEE 2027.
 
 ## Articoli correlati

@@ -123,31 +123,29 @@ Controlliamo quali dichiarazioni ti riguardano davvero, le inviamo all'INPS e ve
 
 ## Non rischiare la pensione: inviamo noi RED e dichiarazioni INPS
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Richiesta online:** [mandaci la lettera INPS](/richiesta)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**Ho fatto il 730: devo fare anche il RED?**
+### Ho fatto il 730: devo fare anche il RED?
 No, se tu e i familiari che contano avete dichiarato nel 730 tutti i redditi richiesti. Se però hai interessi su conti, titoli o buoni postali o redditi esteri non dichiarati nel 730, il RED serve.
 
-**Prendo solo l'accompagnamento: cosa devo presentare?**
+### Prendo solo l'accompagnamento: cosa devo presentare?
 L'ICRIC, se l'INPS te lo chiede, anche se non sei mai stato ricoverato. Non serve il RED, perché l'accompagnamento non ha limiti di reddito.
 
-**Chi deve fare il modello ICLAV 2026?**
+### Chi deve fare il modello ICLAV 2026?
 Chi prende l'assegno mensile di invalidità civile (invalidità parziale): dichiara se ha lavorato e quanto. Si fa online o con il Contact Center, non al CAF.
 
-**Quando scade il modello ACC.AS/PS 2026?**
+### Quando scade il modello ACC.AS/PS 2026?
 Il 1° marzo 2027, insieme al RED 2026 (messaggio INPS 3697/2026).
 
-**Cosa succede se non presento il RED?**
+### Cosa succede se non presento il RED?
 L'INPS sollecita, poi applica una trattenuta e sospende la prestazione; alla fine la revoca e chiede indietro le somme non dovute.
 
-**Ho più di 76 anni: devo farlo?**
+### Ho più di 76 anni: devo farlo?
 Dipende: se nell'ultima dichiarazione avevi almeno un reddito, o in famiglia c'è qualcuno sotto i 76 anni con redditi, sì.
 
-**Posso presentarli da solo?**
+### Posso presentarli da solo?
 Sì, online sul sito INPS con SPID, CIE o CNS. Se preferisci, RED e ACC.AS/PS li trasmettiamo noi come CAF; ICRIC e ICLAV li facciamo insieme in ufficio con le tue credenziali.
 
 ## Articoli correlati

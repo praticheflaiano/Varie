@@ -190,12 +190,7 @@ Per chi possiede **piu immobili in piu Comuni** o ha situazioni particolari (imm
 
 ## Prenoti prima della scadenza
 
-**Modalita di prenotazione:**
-
-- **Online:** [link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1](https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1)
-- **Telefono:** 06 9784 5429
-- **WhatsApp:** 371 6230 690
-- **Sede:** Via Filoteo Alberini 25 int 10, 00139 Roma (Centro Acquisti Flaiano - Vigne Nuove)
+> [Prenota il calcolo dell'IMU](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza.
 
 > **Consiglio:** Non aspettare il 15 giugno. Le banche e gli sportelli postali sono affollati nelle ultime 48 ore. Prenota un appuntamento entro fine maggio per poter pagare con calma.
 

@@ -141,9 +141,6 @@ Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne
 
 **Prezzi:** la dichiarazione di successione completa costa **600 € tutto compreso**: dichiarazione, volture e documenti per la banca; imposte e bolli a parte (pagina [Successioni](/successioni)). Per il solo esonero e le pratiche per sbloccare il conto **ti diciamo il costo prima**, anche con un preventivo su WhatsApp.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
-
 ## Domande frequenti
 
 ### Se il conto ha meno di 100.000 euro serve la successione?

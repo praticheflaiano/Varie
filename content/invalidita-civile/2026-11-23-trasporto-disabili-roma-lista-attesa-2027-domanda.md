@@ -128,30 +128,27 @@ Il servizio dal 2026 passa quasi tutto dai taxi: nelle zone periferiche i mezzi 
 
 Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, Roma (Municipio III). Controlliamo verbale, 104 e CUDE, facciamo l'**ISEE gratis** e presentiamo con te la domanda online, così non rischi di perdere punti per un documento mancante.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
-
 ## Domande frequenti
 
-**Entro quando si fa la domanda per il trasporto disabili di Roma?**
+### Entro quando si fa la domanda per il trasporto disabili di Roma?
 Online entro il 15 gennaio 2027, allo sportello di via Silvio D'Amico 38 entro il 13 gennaio 2027 (solo il mercoledì, su prenotazione).
 
-**Basta la 104 per avere il servizio?**
+### Basta la 104 per avere il servizio?
 Serve la 104 grave (art. 3, comma 3) insieme al contrassegno CUDE, oppure la cecità o l'ipovisione grave. Bisogna essere maggiorenni e residenti a Roma.
 
-**Se entro in lista d'attesa ho subito il taxi?**
+### Se entro in lista d'attesa ho subito il taxi?
 No. Entrare in lista d'attesa non dà accesso automatico al servizio: Roma Mobilità comunica solo agli ammessi quando possono iniziare.
 
-**Serve l'ISEE?**
+### Serve l'ISEE?
 Non è obbligatorio, ma senza ISEE prendi solo 1 punto su 10 nella voce economica. Conviene presentarlo.
 
-**Quanto si paga?**
+### Quanto si paga?
 Il servizio è pagato da Roma Capitale fino al budget mensile del tuo motivo. Se lo superi, la differenza è a tuo carico.
 
-**Posso portare un accompagnatore?**
+### Posso portare un accompagnatore?
 Sì, una persona di fiducia può viaggiare con te: in taxi fino ai posti disponibili, sul pulmino una sola salvo certificato medico. L'accompagnamento è a carico dell'utente.
 
-**Come prenoto le corse una volta ammesso?**
+### Come prenoto le corse una volta ammesso?
 Scegli un operatore dall'elenco di Roma Mobilità e prenoti per telefono o app indicando il tuo codice utente. Per le auto con pedana conviene prenotare almeno 24 ore prima.
 
 ## Articoli correlati

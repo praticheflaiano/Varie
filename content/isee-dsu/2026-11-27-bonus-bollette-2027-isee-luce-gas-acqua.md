@@ -143,7 +143,7 @@ Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne
 - Ti diciamo se ti conviene una **voltura** e come farla.
 - Guardiamo insieme le bollette se lo sconto non è arrivato.
 
-**Cosa portare per l'ISEE**: documenti e codici fiscali del nucleo, redditi 2025 (730 o Redditi, CU), saldi e giacenza media 2025 di conti e carte, dati di casa e affitto. Più un'ultima bolletta di luce, gas e acqua. L'elenco completo è su [cosa portare](/cosa-portare). Puoi farlo anche **a distanza**, in videochiamata. Per i contratti di luce e gas c'è anche la pagina [luce e gas](/luce-gas).
+**Cosa portare per l'ISEE**: documenti e codici fiscali del nucleo, redditi 2025 (730 o Redditi, CU), saldi e giacenza media 2025 di conti e carte, dati di casa e affitto. Più un'ultima bolletta di luce, gas e acqua. L'elenco completo è su [cosa portare](/cosa-portare). L'ISEE si fa nel nostro ufficio a Roma Vigne Nuove: se non puoi venire, scrivici e vediamo insieme come fare. Per i contratti di luce e gas c'è anche la pagina [luce e gas](/luce-gas).
 
 ## Domande frequenti
 

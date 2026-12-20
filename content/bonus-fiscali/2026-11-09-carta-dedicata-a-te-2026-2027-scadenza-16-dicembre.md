@@ -113,34 +113,32 @@ Controlliamo che il tuo **ISEE** sia corretto e aggiornato, ti diciamo a quali a
 
 ## Non perdere gli aiuti: controlliamo il tuo ISEE
 
-- **ISEE gratis:** [prenota in ufficio](/prenota)
 - **Richiesta online:** [scrivici](/richiesta)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**Devo fare domanda per la Carta Dedicata a te?**
+### Devo fare domanda per la Carta Dedicata a te?
 No. Le liste le fa il Comune con i dati INPS. Se ti spetta, il Comune ti avvisa.
 
-**Cosa succede se non faccio il primo acquisto entro il 16 dicembre?**
+### Cosa succede se non faccio il primo acquisto entro il 16 dicembre?
 Perdi i 500 euro del 2026, ma resti nella lista per la quota del 2027.
 
-**Ho già la carta degli anni scorsi: devo ritirarne una nuova?**
+### Ho già la carta degli anni scorsi: devo ritirarne una nuova?
 No. Se sei di nuovo in lista, la ricarica arriva sulla carta che hai già.
 
-**Prendo la NASpI: posso averla?**
+### Prendo la NASpI: posso averla?
 No. Se un componente della famiglia prende NASpI, DIS-COLL, cassa integrazione o l'Assegno di inclusione, la carta non spetta.
 
-**Come vedo quanti soldi ci sono sulla carta?**
+### Come vedo quanti soldi ci sono sulla carta?
 A un ATM Postamat di Poste Italiane: lì vedi saldo e movimenti.
 
-**Il numero verde 800 210 170 serve per il saldo?**
+### Il numero verde 800 210 170 serve per il saldo?
 Poste lo indica per bloccare la carta in caso di furto o smarrimento. Per il saldo indica gli ATM Postamat.
 
-**C'è uno sconto nei negozi?**
+### C'è uno sconto nei negozi?
 Sì, del 15% nei negozi che aderiscono alle convenzioni del Ministero dell'Agricoltura (MASAF). L'elenco è sul sito del Ministero.
 
-**Non sono in lista: posso chiederla?**
+### Non sono in lista: posso chiederla?
 Per il 2026-2027 c'è una sola lista e le liste sono già chiuse. Conviene comunque tenere l'ISEE aggiornato per gli altri aiuti.
 
 ## Articoli correlati

@@ -165,7 +165,6 @@ Il bonus di 100 euro in tredicesima era previsto dall'art. 2-bis del D.L. 113/20
 Al **Centro Pratiche Flaiano** di Vigne Nuove (Municipio III), vicino a Tufello, Conca d'Oro e Porta di Roma, il Patronato ENASC controlla il cedolino, verifica se ti spettano importo aggiuntivo e quattordicesima e presenta gratis le domande all'INPS.
 
 - Pagina servizio: [Pensioni](/pensioni)
-- [Prenota un appuntamento](/prenota)
 - [Calendario dei pagamenti INPS](/pagamenti-inps)
 - [Rivalutazione pensioni 2027: aumento da gennaio](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce)
 

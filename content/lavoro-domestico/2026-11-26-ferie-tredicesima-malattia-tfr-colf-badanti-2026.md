@@ -120,30 +120,28 @@ Con il servizio **Unsicolf** calcoliamo ogni mese ferie, festività e malattia, 
 ## Ti serve il calcolo della tredicesima o del TFR?
 
 - **Servizio colf e badanti:** [cosa facciamo](/colf-badanti)
-- **WhatsApp:** 371 623 0690 · **Telefono:** 06 9784 5429
-- **Appuntamento:** [in ufficio o in videochiamata](/prenota)
 
 ## Domande frequenti
 
-**Quando si paga la tredicesima a colf e badanti?**
+### Quando si paga la tredicesima a colf e badanti?
 Entro il mese di dicembre. Se il rapporto è iniziato durante l'anno, spettano tanti dodicesimi quanti sono i mesi lavorati.
 
-**La tredicesima comprende vitto e alloggio?**
+### La tredicesima comprende vitto e alloggio?
 Sì, per chi vive in casa la tredicesima comprende anche il valore di vitto e alloggio: nel 2026 sono 199,80 € in più.
 
-**Quanti giorni di ferie ha una colf che lavora poche ore?**
+### Quanti giorni di ferie ha una colf che lavora poche ore?
 Sempre 26 giorni lavorativi l'anno. Per ogni giorno di ferie si paga 1/6 delle ore settimanali.
 
-**La malattia della colf la paga l'INPS?**
+### La malattia della colf la paga l'INPS?
 No. Per il lavoro domestico la malattia la paga la famiglia, fino a 8, 10 o 15 giorni l'anno secondo l'anzianità: al 50% i primi tre giorni e al 100% dal quarto.
 
-**Il TFR spetta anche a chi lavora poche ore?**
+### Il TFR spetta anche a chi lavora poche ore?
 Sì, sempre, anche per rapporti brevi o di poche ore a settimana. Secondo l'INPS spetta anche se il rapporto finisce durante la prova, se è durata almeno 15 giorni.
 
-**Il TFR della colf si può pagare ogni anno?**
+### Il TFR della colf si può pagare ogni anno?
 Sì, se una delle due parti lo chiede e l'altra è d'accordo. Altrimenti si paga alla fine del rapporto, rivalutato.
 
-**La badante può chiedere un anticipo del TFR?**
+### La badante può chiedere un anticipo del TFR?
 Sì. Il contratto prevede che la famiglia anticipi, su richiesta, fino al 70% del TFR maturato, non più di una volta l'anno.
 
 ## Articoli correlati

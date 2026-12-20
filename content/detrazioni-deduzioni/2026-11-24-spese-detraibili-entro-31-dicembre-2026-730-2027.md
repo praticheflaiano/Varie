@@ -131,9 +131,7 @@ Molte spese arrivano già nella **dichiarazione precompilata**, ma non è detto 
 
 Siamo **CAF UNSIC** a **Vigne Nuove**, Roma (Municipio III), vicino a Tufello, Conca d'Oro e Porta di Roma. Facciamo il 730 in ufficio oppure **online da 35 €**, controlliamo ricevute e familiari a carico e ti diciamo prima di fine anno se una spesa conviene pagarla adesso.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Servizio:** [730 a Roma](/730)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 

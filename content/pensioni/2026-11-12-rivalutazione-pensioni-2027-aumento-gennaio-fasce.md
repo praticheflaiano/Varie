@@ -124,30 +124,27 @@ Il cedolino si scarica dal sito INPS con SPID o CIE. Se non riesci, lo scarichia
 
 Se sei già in pensione e vivi a Roma nord (Vigne Nuove, Tufello, Montesacro), ti aiutiamo a leggere il cedolino e a controllare l'aumento. Se non ci sei ancora, con il servizio **[Stima e Calcolo della pensione](/stima-pensione)** carichi l'estratto contributivo e ricevi un prospetto in PDF con data di uscita e importo stimato. La consulenza con un operatore è compresa.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
-
 ## Domande frequenti
 
-**Devo fare domanda per avere l'aumento della pensione a gennaio 2027?**
+### Devo fare domanda per avere l'aumento della pensione a gennaio 2027?
 No. L'INPS applica la rivalutazione in automatico dalla rata di gennaio.
 
-**Di quanto aumenta la pensione nel 2027?**
+### Di quanto aumenta la pensione nel 2027?
 Del 3,2% (valore provvisorio, decreto MEF del 13 novembre 2026), pieno fino a 2.447,40 euro lordi al mese. Su 1.000 euro lordi sono 32 euro lordi in più al mese.
 
-**Il 3,2% è definitivo?**
+### Il 3,2% è definitivo?
 No, è provvisorio. Il dato definitivo arriva con il decreto del prossimo anno; se cambia, l'INPS fa un conguaglio.
 
-**La mia pensione è di 1.800 euro lordi: cambia qualcosa con la manovra?**
+### La mia pensione è di 1.800 euro lordi: cambia qualcosa con la manovra?
 No. Fino a 2.447,40 euro lordi al mese la rivalutazione resta al 100%.
 
-**Ho due pensioni: come si calcola la fascia?**
+### Ho due pensioni: come si calcola la fascia?
 Si sommano gli importi lordi di tutte le pensioni. La fascia dipende dal totale.
 
-**Cosa vuol dire conguaglio?**
+### Cosa vuol dire conguaglio?
 Vuol dire che, se a gennaio l'INPS paga un aumento diverso da quello previsto dalla legge definitiva, la differenza viene recuperata o pagata nei mesi successivi.
 
-**Le nuove fasce sono già legge?**
+### Le nuove fasce sono già legge?
 Non ancora. Sono nel disegno di legge di bilancio 2027: il Governo ha proposto di correggere le prime due (90% e 60%); poi servono il voto finale di Camera e Senato e la pubblicazione in Gazzetta Ufficiale.
 
 ## Articoli correlati

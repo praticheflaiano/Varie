@@ -115,7 +115,6 @@ La Regione precisa che lo stop dell'addebito **non è un riconoscimento dell'ese
 
 Se l'addebito è stato fermato ma il tuo veicolo **non ha i requisiti** (per esempio è l'auto più potente quando ne hai due agevolabili), il bollo lo devi pagare tu: controlla il tuo conto per vedere se l'addebito è partito o no.
 
-
 ## E chi ha già un'esenzione per disabilità?
 
 L'esenzione 2027 è una misura diversa e temporanea. Chi ha già ottenuto dalla Regione Lazio l'esenzione dal bollo per **disabilità** la mantiene finché restano i requisiti, e chi non l'ha ancora chiesta deve fare domanda alla Regione. Come si combinano le due esenzioni per chi ha più veicoli è **in corso di definizione**. Le regole sono nella nostra guida [esenzione bollo auto per disabili nel Lazio](/blog/esenzione-bollo-auto-disabili-lazio-requisiti-domanda).
@@ -126,9 +125,7 @@ Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano, a **Vigne
 
 Portaci la **carta di circolazione** dei tuoi veicoli: ti diciamo quale sarà esente nel 2027 e quale bollo dovrai ancora pagare.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Altre pratiche:** [servizi vari](/servizi/servizi-vari)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 

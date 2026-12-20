@@ -170,9 +170,6 @@ Siamo un **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquist
 
 Controlliamo le visure, applichiamo le aliquote giuste di Roma, verifichiamo se hai diritto a riduzioni e ti consegniamo l'**F24 pronto da pagare**. Se la scadenza è già passata, calcoliamo noi il ravvedimento. Tutti i servizi sono nella pagina [IMU e TARI a Roma](/imu-tari).
 
-- **Prenota online:** [scegli giorno e ora](/prenota)
-- **Telefono:** 06 9784 5429
-- **WhatsApp:** 371 623 0690
 - **Sede:** Via Filoteo Alberini 25, int. 10, 00139 Roma
 
 > **Consiglio:** se ti mancano visure o l'F24 dell'acconto, dillo quando prenoti: li recuperiamo noi.

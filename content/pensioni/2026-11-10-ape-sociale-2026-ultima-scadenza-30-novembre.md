@@ -144,9 +144,7 @@ Prima di presentare la domanda **controlliamo i tuoi contributi**: capita che ma
 
 ## Vuoi capire se potrai chiederla nel 2027? Facciamo il controllo insieme
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Pensioni:** [come lavoriamo](/pensioni)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 Vuoi sapere quando puoi andare in pensione e con quale importo? C'è la nostra [stima della pensione](/stima-pensione).
 

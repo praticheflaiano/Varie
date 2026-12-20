@@ -226,16 +226,9 @@ Operiamo a **Roma**, zona **Vigne Nuove** (Municipio III Montesacro), come CAF a
 
 Per la DSU controlliamo: **giacenze medie reali** (a volte la precompilata sbaglia), **maggiorazioni AUU** spesso dimenticate (figlio sotto un anno, terzo figlio, madre under 21), **patrimonio mobiliare** corretto compresi i nuovi titoli di Stato esclusi, **simulazione AUU** prima e dopo l'ISEE per mostrarti quanto recuperi.
 
-Disponibile anche in **modalita remota**: invio documenti via email/WhatsApp, **consulenza video o telefonica**.
-
 ## Prenota la DSU prima del 30 giugno
 
-**Modalita di prenotazione:**
-
-- **Online:** [link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1](https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1)
-- **Telefono:** 06 9784 5429
-- **WhatsApp:** 371 6230 690
-- **Sede:** Via Filoteo Alberini 25 int 10, 00139 Roma (Centro Acquisti Flaiano - Vigne Nuove)
+> [Prenota il tuo ISEE](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico): nel nostro ufficio a Roma Vigne Nuove.
 
 > **Consiglio:** Non aspettare l'ultima settimana di giugno. Tra documenti da raccogliere (giacenze medie da banca, visure catastali) e tempi INPS di rilascio (10-15 giorni), conviene partire entro **fine maggio** per essere sereni.
 

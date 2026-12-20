@@ -125,27 +125,25 @@ Con il servizio **Unsicolf** prepariamo la lettera, calcoliamo preavviso, ferie,
 ## Devi chiudere un rapporto di lavoro domestico?
 
 - **Servizio colf e badanti:** [cosa facciamo](/colf-badanti)
-- **WhatsApp:** 371 623 0690 · **Telefono:** 06 9784 5429
-- **Appuntamento:** [in ufficio o in videochiamata](/prenota)
 
 ## Domande frequenti
 
-**Posso licenziare la badante senza motivo?**
+### Posso licenziare la badante senza motivo?
 Sì, nel lavoro domestico non serve un motivo, ma bisogna dare il preavviso o pagare l'indennità. Non si può licenziare durante la gravidanza e il congedo di maternità, salvo giusta causa.
 
-**Quanti giorni di preavviso spettano alla colf?**
+### Quanti giorni di preavviso spettano alla colf?
 Per 25 ore o più a settimana: 15 giorni fino a 5 anni di anzianità, 30 oltre. Sotto le 25 ore: 8 giorni fino a 2 anni, 15 oltre.
 
-**Quanti giorni di preavviso deve dare la badante che si dimette?**
+### Quanti giorni di preavviso deve dare la badante che si dimette?
 La metà di quelli del licenziamento. Da 25 ore in su: 7,5 giorni fino a 5 anni di anzianità e 15 giorni oltre. Sotto le 25 ore: 4 giorni fino a 2 anni e 7,5 giorni oltre.
 
-**Le dimissioni della colf si fanno online?**
+### Le dimissioni della colf si fanno online?
 No. Per il lavoro domestico la procedura online non si applica: basta una lettera firmata con la data.
 
-**Entro quando va comunicata la cessazione all'INPS?**
+### Entro quando va comunicata la cessazione all'INPS?
 Entro 5 giorni dalla fine del rapporto, online, al Contact center o tramite un intermediario.
 
-**Cosa succede se muore la persona assistita?**
+### Cosa succede se muore la persona assistita?
 Il rapporto si chiude con il normale preavviso. I familiari conviventi rispondono insieme di stipendi e TFR. Se è morto il datore di lavoro, la cessazione all'INPS la comunica un erede o l'intermediario già delegato, entro 60 giorni dal decesso.
 
 ## Articoli correlati

@@ -159,39 +159,37 @@ Prima di inviare la domanda controlliamo con te **quali mesi ti spettano**: tipo
 
 ## Hai due o più figli e lavori? Facciamo noi la domanda
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Bonus per la famiglia:** [cosa seguiamo](/bonus-famiglia)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 Ricorda: dal **23 dicembre 2026 al 10 gennaio 2027** l'ufficio è chiuso. Per rispettare la scadenza del 31 dicembre prenota **entro metà dicembre**.
 
 ## Domande frequenti
 
-**Quanto vale il bonus mamme 2026?**
+### Quanto vale il bonus mamme 2026?
 60 euro per ogni mese o parte di mese di lavoro nel 2026, fino a 12 mesi: al massimo 720 euro.
 
-**Entro quando devo fare domanda?**
+### Entro quando devo fare domanda?
 Entro il 31 dicembre 2026. Solo se il requisito matura a dicembre 2026 c'è tempo fino al 31 gennaio 2027.
 
-**Il bonus mamme ci sarà anche nel 2027?**
+### Il bonus mamme ci sarà anche nel 2027?
 Per il 2027 il disegno di legge di bilancio (art. 57) propone un nuovo bonus per le lavoratrici madri da 100 euro al mese, ma è ancora una proposta. I dettagli sono in [Legge di bilancio 2027: le novità](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati).
 
-**Lavoro come colf o badante: mi spetta?**
+### Lavoro come colf o badante: mi spetta?
 No, il lavoro domestico è escluso.
 
-**Ho tre figli e un contratto a tempo indeterminato: mi spetta?**
+### Ho tre figli e un contratto a tempo indeterminato: mi spetta?
 No, per i mesi a tempo indeterminato. In quei mesi hai l'esonero totale dei contributi a tuo carico in busta paga, fino al 31 dicembre 2026.
 
-**Ho due figli e un contratto a tempo indeterminato: mi spetta?**
+### Ho due figli e un contratto a tempo indeterminato: mi spetta?
 Sì, se il figlio più piccolo ha meno di 10 anni e il tuo reddito da lavoro non supera 40.000 euro.
 
-**Conta l'ISEE?**
+### Conta l'ISEE?
 No. Conta solo il tuo reddito da lavoro del 2026, fino a 40.000 euro.
 
-**Il bonus fa aumentare l'ISEE o le tasse?**
+### Il bonus fa aumentare l'ISEE o le tasse?
 No, non è tassato e non conta per l'ISEE.
 
-**Sono in NASpI: mi spetta?**
+### Sono in NASpI: mi spetta?
 Il bonus vale solo per i mesi in cui lavori. I mesi di sola NASpI non danno diritto al bonus.
 
 ## Articoli correlati

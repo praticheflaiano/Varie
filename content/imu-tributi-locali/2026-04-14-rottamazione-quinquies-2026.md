@@ -380,22 +380,22 @@ In caso di pagamento rateale, si applicano **interessi del 3% annuo** a decorrer
 
 ## Domande frequenti
 
-**Si puo ancora aderire alla rottamazione quinquies?**
+### Si puo ancora aderire alla rottamazione quinquies?
 Per le cartelle dello Stato no: la domanda andava presentata entro il 30 aprile 2026. C'e pero una finestra separata per le cartelle di Comuni e Regioni che hanno aderito (come Roma Capitale) affidate all'Agenzia delle Entrate-Riscossione dal 2000 al 2023: domanda dal 16 ottobre al 15 dicembre 2026. Per il resto resta la rateizzazione ordinaria.
 
-**Quando scade la prossima rata della rottamazione quinquies?**
+### Quando scade la prossima rata della rottamazione quinquies?
 La terza rata scade lunedi 30 novembre 2026, senza giorni di tolleranza. La rata successiva scade il 31 gennaio 2027.
 
-**Posso aderire se sono gia decaduto dalla Rottamazione quater?**
+### Posso aderire se sono gia decaduto dalla Rottamazione quater?
 Si, a condizione che alla data del 30 settembre 2025 risultasse gia decaduto dal precedente piano di pagamento. In tal caso puo reinserire gli stessi carichi nella Rottamazione Quinquies.
 
-**Ho un contenzioso tributario in corso: posso comunque aderire?**
+### Ho un contenzioso tributario in corso: posso comunque aderire?
 Si, le cartelle ammissibili possono essere incluse nella definizione agevolata anche se il debito e oggetto di contenzioso. Tuttavia, con l'adesione il contribuente si impegna a rinunciare al ricorso.
 
-**Le cartelle dell'INPS sono incluse?**
+### Le cartelle dell'INPS sono incluse?
 Si, i contributi previdenziali dovuti all'INPS rientrano nella Rottamazione Quinquies, purche non derivino da un atto di accertamento. In questo caso, oltre al capitale, non si pagano le sanzioni civili.
 
-**Quanto risparmio effettivamente?**
+### Quanto risparmio effettivamente?
 Il risparmio dipende dalla composizione della cartella. In generale, sanzioni, interessi di mora e aggio possono rappresentare una quota significativa dell'importo totale. L'AdER, nell'area riservata, consente di visualizzare un prospetto con il confronto tra importo originario e importo agevolato.
 
 ## Serve aiuto? Ci pensiamo noi
@@ -408,12 +408,6 @@ Possiamo aiutarLa a:
 - **Valutare la convenienza** dell'adesione rispetto alla Sua situazione specifica
 - **Controllare la Comunicazione delle somme dovute** e quali rate risultano pagate
 - **Recuperare i moduli di pagamento** delle rate e organizzare le prossime scadenze
-
-**Prenota un appuntamento:** [in ufficio o in videochiamata](/prenota)
-- Telefono: **0697845429**
-- WhatsApp: **3716230690**
-- Sede: Via Filoteo Alberini 25 int 10, 00139 Roma (Centro Acquisti Flaiano, zona Vigne Nuove)
-- Orari: Lun-Gio 9:30-13:00 / 15:30-18:00 | Ven 9:30-14:00
 
 **Articoli correlati:**
 - [Rottamazione quinquies: terza rata entro il 30 novembre 2026](/blog/rottamazione-quinquies-terza-rata-30-novembre-2026)

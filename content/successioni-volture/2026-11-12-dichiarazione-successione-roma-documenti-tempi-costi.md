@@ -242,30 +242,28 @@ Nel nostro ufficio di Vigne Nuove, a Roma (Municipio III Montesacro), seguiamo l
 Sappiamo che è un momento delicato. Ti spieghiamo con calma ogni passaggio, raccogliamo i documenti, calcoliamo le imposte, inviamo la dichiarazione e controlliamo la voltura. Il nostro servizio costa **600 euro tutto compreso**; le imposte te le mostriamo prima della firma. Si può fare anche a distanza, con eredi in città diverse.
 
 - **Successioni:** [come lavoriamo](/successioni)
-- **Prenota una consulenza per la successione:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**Quanto costa la successione al CAF?**
+### Quanto costa la successione al CAF?
 Da noi **600 € tutto compreso** (dichiarazione, volture e documenti per la banca). Le imposte dello Stato sono a parte: per coniuge e figli l'imposta di successione è spesso zero; con una casa si pagano ipotecaria e catastale (2% e 1%, oppure 200 + 200 euro con la prima casa), più 120 euro di tasse e 85 euro di bollo.
 
-**C'è un programma gratis per calcolare le imposte di successione?**
+### C'è un programma gratis per calcolare le imposte di successione?
 Sì, il nostro calcolatore delle imposte di successione è gratuito: lo trovi più sopra in questa pagina. Calcola imposta di successione per ogni erede, ipotecaria, catastale, tasse e bollo.
 
-**Dichiarazione di successione sostitutiva: quali imposte si pagano?**
+### Dichiarazione di successione sostitutiva: quali imposte si pagano?
 Dipende dal tipo. Se la modifica richiede una nuova trascrizione o voltura (codice 1, per esempio cambia un erede, un dato catastale o il valore), si pagano di nuovo tassa ipotecaria e bollo per gli uffici interessati. Se la modifica non riguarda gli immobili (codice 2) o integra solo gli allegati (codice 3), queste somme non sono dovute. La sostitutiva sostituisce per intero la precedente.
 
-**Se ereditiamo solo un conto corrente devo fare la successione?**
+### Se ereditiamo solo un conto corrente devo fare la successione?
 Se gli eredi sono coniuge e figli e l'eredità non supera 100.000 euro senza immobili, no. Basta una dichiarazione scritta alla banca. Tutti i casi nella guida [successione con solo il conto corrente](/blog/successione-solo-conto-corrente-esonero-banca).
 
-**Quanto si paga di successione su una casa lasciata ai figli?**
+### Quanto si paga di successione su una casa lasciata ai figli?
 L'imposta di successione no, se ogni figlio resta sotto 1 milione di euro. Si pagano ipotecaria e catastale: 2% e 1%, oppure 200 + 200 euro con la prima casa.
 
-**Quando si paga l'imposta di successione e si può rateizzare?**
+### Quando si paga l'imposta di successione e si può rateizzare?
 Per i decessi dal 2025, entro 90 giorni dalla scadenza dei 12 mesi. Si può rateizzare se, tolto l'acconto del 20%, restano almeno 1.000 euro.
 
-**Posso presentare la successione dopo i 12 mesi?**
+### Posso presentare la successione dopo i 12 mesi?
 Sì, ed è meglio farlo prima possibile. Paghi una sanzione, ridotta con il ravvedimento operoso.
 
 ## Articoli correlati

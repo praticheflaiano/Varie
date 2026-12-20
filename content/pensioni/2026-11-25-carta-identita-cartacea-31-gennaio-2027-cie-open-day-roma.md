@@ -112,8 +112,6 @@ Siamo un **CAF UNSIC e Patronato ENASC** a **Vigne Nuove**, nel Centro Acquisti 
 - controlliamo con te se le **pratiche INPS** che hai in corso (pensione, invalidità, NASpI, ISEE) richiedono un documento valido;
 - se hai ricevuto **lettere o notifiche** da ritirare, ti spieghiamo cosa fare.
 
-> [Prenota un appuntamento](/prenota): passa a Vigne Nuove con la tua carta d'identità e i documenti delle tue pratiche.
-
 ## Domande frequenti
 
 ### La carta d'identità cartacea è ancora valida?

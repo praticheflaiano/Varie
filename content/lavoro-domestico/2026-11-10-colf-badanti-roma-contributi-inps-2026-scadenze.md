@@ -126,25 +126,25 @@ Con il servizio **Unsicolf** gestiamo tutto il rapporto per l'intero anno: assun
 
 ## Domande frequenti
 
-**Entro quando devo comunicare l'assunzione di una colf?**
+### Entro quando devo comunicare l'assunzione di una colf?
 Entro le ore 24 del giorno prima dell'inizio del lavoro, anche se è un festivo. Si fa solo online o tramite un intermediario.
 
-**Quando si pagano i contributi di colf e badanti?**
+### Quando si pagano i contributi di colf e badanti?
 Ogni trimestre, dal 1° al 10 di aprile, luglio, ottobre e gennaio. I contributi di ottobre-dicembre 2026 si pagano a inizio gennaio 2027.
 
-**Non mi è arrivato il bollettino dei contributi della badante: cosa faccio?**
+### Non mi è arrivato il bollettino dei contributi della badante: cosa faccio?
 Se hai meno di 76 anni e in passato avevi chiesto l'invio per posta, da gennaio 2026 l'INPS non lo spedisce più (messaggio INPS n. 3691 del 12 novembre 2026). Lo scarichi e lo paghi dal Portale dei Pagamenti INPS, sezione Lavoratori Domestici, oppure paghi con home banking (CBILL), negli sportelli bancari e negli uffici postali aderenti a pagoPA, con l'app INPS Mobile o l'app IO. Se preferisci, lo prepariamo noi.
 
-**Quanto costano i contributi INPS di una colf nel 2026?**
+### Quanto costano i contributi INPS di una colf nel 2026?
 Da 1,70 a 2,34 euro per ogni ora lavorata, in base alla paga oraria. Oltre le 24 ore settimanali con lo stesso datore, 1,24 euro l'ora.
 
-**Posso detrarre la badante nel 730?**
+### Posso detrarre la badante nel 730?
 Sì: il 19% della spesa fino a 2.100 euro l'anno, se il tuo reddito non supera 40.000 euro e la persona assistita non è autosufficiente, con certificato medico.
 
-**Cosa succede se non regolarizzo la colf?**
+### Cosa succede se non regolarizzo la colf?
 Rischi sanzioni e, a fine rapporto, una vertenza per stipendi e contributi non pagati. Regolarizzare conviene anche per le detrazioni.
 
-**Quanto costa il vostro servizio?**
+### Quanto costa il vostro servizio?
 Un prezzo all'anno tutto compreso, che dipende dal tipo di rapporto. Scrivici su WhatsApp al 371 623 0690 e te lo diciamo subito.
 
 ## Articoli correlati

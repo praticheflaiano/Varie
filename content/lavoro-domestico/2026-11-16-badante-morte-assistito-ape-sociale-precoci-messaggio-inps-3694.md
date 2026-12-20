@@ -80,9 +80,7 @@ Siamo **Patronato ENASC** e **CAF UNSIC** nel Centro Acquisti Flaiano, a **Vigne
 
 Controlliamo i tuoi contributi, ti diciamo se hai i requisiti e inviamo noi le domande all'INPS. Per le famiglie che hanno una badante o una colf ci occupiamo anche di [assunzioni, contributi e cessazioni](/colf-badanti).
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Pensioni e APE sociale:** [come lavoriamo](/pensioni)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 Vuoi sapere quando puoi andare in pensione e con quale importo? C'è la nostra [stima della pensione](/stima-pensione).
 

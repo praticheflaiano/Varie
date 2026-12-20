@@ -139,9 +139,6 @@ Al **Centro Pratiche Flaiano** di **Vigne Nuove**, nel Municipio III di **Roma**
 
 Per i costi **ti diciamo il prezzo prima**, anche con un preventivo su WhatsApp. Tutti i servizi sulle cartelle sono nella pagina [cartelle e rateizzazioni](/cartelle-rateizzazione).
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
-
 ## Domande frequenti
 
 ### Quando scade la prossima rata della rottamazione quinquies?
