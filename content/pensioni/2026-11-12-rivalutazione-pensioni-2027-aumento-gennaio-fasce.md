@@ -3,7 +3,7 @@ title: "Rivalutazione pensioni 2027: aumento del 3,2% da gennaio e nuove fasce i
 seo_title: "Rivalutazione pensioni 2027: +3,2% da gennaio e fasce"
 slug: "rivalutazione-pensioni-2027-aumento-gennaio-fasce"
 date: 2026-11-12
-last_updated: 2026-11-26
+last_updated: 2026-12-20
 category: "pensioni"
 tags: ["pensione", "rivalutazione", "perequazione", "inps", "legge-di-bilancio-2027", "cedolino"]
 meta_description: "Rivalutazione (perequazione) pensioni 2027: +3,2% provvisorio da gennaio, decreto MEF del 13 novembre 2026. Fasce, esempi e aiuto a Roma."
@@ -13,6 +13,7 @@ sources:
   - "Riscontro sul contenuto del decreto (3,2% provvisorio; 1,4% confermato per il 2026): Informazione Fiscale, 25 novembre 2026 - https://www.informazionefiscale.it/rivalutazione-pensioni-2027-decreto-mef-aumento-ufficiale; Portale Normativo, 25 novembre 2026 - https://portalenormativo.it/notizie/2026-11-25/perequazione-pensioni-2027-decreto-mef-13-novembre"
   - "INPS, notizia dell'11 novembre 2026 'Pensioni: perequazione da gennaio, aumento subito nel cedolino' - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.pensioni-perequazione-da-gennaio-aumento-subito-nel-cedolino.html"
   - "Disegno di legge di bilancio 2027, A.C. 3174 (ora A.C. 3174-bis dopo lo stralcio), art. 55 (Modifiche alla disciplina in materia di rivalutazione automatica dei trattamenti pensionistici) - https://www.camera.it/leg19/126?idDocumento=3174"
+  - "Emendamento del Governo 34.03 al disegno di legge di bilancio 2027 (A.C. 3174-bis), lettera f): fasce dell'art. 55 portate al 90% e al 60%, V Commissione Bilancio della Camera, seduta del 16 dicembre 2026 - https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&tipoSeduta=1&sedeEsame=referente&urnTestoRiferimento=urn:leg:19:3174:bis:null:com:05:referente&dataSeduta=20261216&idPropostaEmendativa=34.03.&position=20261216"
   - "INPS, Circolare n. 153 del 19 dicembre 2025 - Rinnovo delle pensioni per l'anno 2026"
   - "Legge 23 dicembre 1998, n. 448, art. 34, comma 1"
 status: published
@@ -23,7 +24,7 @@ image_alt: "Rivalutazione pensioni 2027: aumento da gennaio e nuove fasce"
 
 # Rivalutazione pensioni 2027: aumento del 3,2% da gennaio e nuove fasce in manovra
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 20 dicembre 2026**
 
 **Ultime notizie:** il **decreto del Ministero dell'Economia del 13 novembre 2026**, pubblicato nella **Gazzetta Ufficiale n. 274 del 24 novembre 2026**, fissa la **rivalutazione provvisoria delle pensioni 2027 al 3,2%**, dal 1° gennaio 2027.
 
@@ -82,24 +83,24 @@ L'articolo 55 del disegno di legge di bilancio 2027 (le altre misure sono nella 
 | Pensione lorda mensile (tutte le pensioni sommate) | Rivalutazione |
 |---|---|
 | fino a 4 volte il minimo (**2.447,40 €**) | 100% |
-| da 2.447,41 € a 5 volte il minimo (**3.059,25 €**) | 85% |
-| fino a 6 volte il minimo (**3.671,10 €**) | 53% |
+| da 2.447,41 € a 5 volte il minimo (**3.059,25 €**) | 90% (era 85% nel testo presentato) |
+| fino a 6 volte il minimo (**3.671,10 €**) | 60% (era 53% nel testo presentato) |
 | fino a 8 volte il minimo (**4.894,80 €**) | 47% |
 | fino a 10 volte il minimo (**6.118,50 €**) | 37% |
 | oltre 10 volte il minimo | 32% |
 
 Le soglie in euro sono calcolate sul trattamento minimo 2026 di **611,85 euro** (valore provvisorio, Circolare INPS 153/2025). Il testo prevede anche una **clausola di salvaguardia**: chi supera di poco una soglia riceve comunque un aumento che lo porta almeno all'importo che avrebbe chi sta esattamente sul limite della fascia sotto. Così non finisce per prendere meno di chi sta appena sotto.
 
-**Attenzione**: questa è una **proposta**. Il testo può ancora cambiare durante l'esame in Parlamento.
+**Novità di dicembre**: con l'emendamento del Governo 34.03 (Bollettino della Commissione Bilancio della Camera del 16 dicembre 2026), le prime due fasce sopra il 100% salgono dall'85% al **90%** e dal 53% al **60%**. Le altre restano uguali. **Attenzione**: diventa legge solo con il voto finale del Parlamento entro il 31 dicembre 2026.
 
 ## Un esempio con il 3,2%: scaglioni attuali o fasce della manovra?
 
 Calcolo nostro con l'aumento provvisorio del **3,2%**, aumento lordo al mese:
 
-| Pensione lorda | Con gli scaglioni attuali (100/90/75%) | Con le fasce della manovra |
+| Pensione lorda | Con gli scaglioni attuali (100/90/75%) | Con le fasce della manovra (emendamento di dicembre) |
 |---|---|---|
 | 2.000 € | +64,00 € | +64,00 € |
-| 2.800 € | +88,47 € | +76,16 € |
+| 2.800 € | +88,47 € | +80,64 € |
 | 4.000 € | +118,52 € | +60,16 € |
 
 Nella colonna degli scaglioni attuali usiamo le soglie aggiornate al minimo 2026 (2.447,40 e 3.059,25 euro), cioè quelle che varrebbero nel 2027 senza la manovra. Per chi prende meno di 2.447,40 euro lordi non cambia nulla. Sopra questa soglia l'aumento si riduce, tanto più quanto la pensione è alta. Sono stime: le cifre ufficiali le vedrai nel cedolino di gennaio 2027.
@@ -147,7 +148,7 @@ Si sommano gli importi lordi di tutte le pensioni. La fascia dipende dal totale.
 Vuol dire che, se a gennaio l'INPS paga un aumento diverso da quello previsto dalla legge definitiva, la differenza viene recuperata o pagata nei mesi successivi.
 
 **Le nuove fasce sono già legge?**
-No. Sono nel disegno di legge di bilancio 2027, all'esame del Parlamento.
+Non ancora. Sono nel disegno di legge di bilancio 2027: il Governo ha proposto di correggere le prime due (90% e 60%); poi servono il voto finale di Camera e Senato e la pubblicazione in Gazzetta Ufficiale.
 
 ## Articoli correlati
 
