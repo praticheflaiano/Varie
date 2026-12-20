@@ -39,6 +39,9 @@ import crm  # noqa: E402
 import report  # noqa: E402
 
 VERSIONE_CONDIZIONI = "2026-12-20"   # testo in sito/src/components/documenti/CondizioniDocumenti.astro
+# Conferma su mezzo durevole del consenso all'esecuzione immediata (Codice del consumo, artt. 51 c.7 e 59 c.1 lett. a e o).
+RECESSO = ("Come hai chiesto firmando l'ordine, la richiesta è partita subito dopo il pagamento: per questo il diritto di recesso non si applica "
+           f"(Codice del consumo, art. 59, comma 1, lettere a e o). Condizioni del servizio, versione {VERSIONE_CONDIZIONI}: https://praticheflaiano.it/documenti-online.")
 EMAIL = re.compile(r"^[^\s@]+@[^\s@]+\.[^\s@]{2,}$")
 CODICE = re.compile(r"^[A-Za-z0-9_-]{16,40}$")
 ATTESA_ORE = 72                 # un ordine non pagato entro 3 giorni non si abbina più a un pagamento
@@ -475,8 +478,8 @@ def _da_verificare(o, motivo):
              f"\nPagina dell'ordine: {link_ordine(o)}")
     _email(o, f"Il tuo ordine: {o['titolo']}", [
         f"Ciao {o['cliente']['nome']},", f"abbiamo ricevuto il pagamento per: {o['titolo']}.",
-        "Il servizio del Catasto non ci ha ancora consegnato il documento: lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. "
-        "Se il documento non si può avere, ti rimborsiamo.", f"Il tuo ordine: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a>", "Centro Pratiche Flaiano"])
+        "L'ente non ci ha ancora consegnato il documento: lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. "
+        "Se l'ente non rilascia il documento per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo per intero.", RECESSO, f"Il tuo ordine: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a>", "Centro Pratiche Flaiano"])
     return o
 
 
@@ -488,7 +491,7 @@ def consegna(o):
     _email(o, f"Il tuo documento è pronto: {o['titolo']}", [
         f"Ciao {o['cliente']['nome']},", f"il tuo documento è pronto: {o['titolo']}.",
         f"Scaricalo da qui: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a> (ti chiediamo l'email con cui hai fatto l'ordine).",
-        "Il PDF resta scaricabile per 12 mesi. Se hai bisogno di aiuto per leggerlo, rispondi a questa email.", "Centro Pratiche Flaiano"], consegna=True)
+        "Il PDF resta scaricabile per 12 mesi. Se hai bisogno di aiuto per leggerlo, rispondi a questa email.", RECESSO, "Centro Pratiche Flaiano"], consegna=True)
     salva(o)
     return o
 

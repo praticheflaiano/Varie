@@ -289,7 +289,7 @@
           <fieldset class="mt-6 space-y-3 text-[#14142B]">
             <legend class="mb-2 text-lg font-extrabold">Dichiarazioni</legend>
             <label class="flex gap-3"><input type="checkbox" class="mt-1 h-5 w-5 shrink-0" bind:checked={consensi.titolo} /><span>Chiedo il documento per un interesse lecito (per esempio i miei immobili, una successione, una compravendita, un contratto) e userò i dati solo per questo, nel rispetto della legge e della riservatezza delle persone indicate.</span></label>
-            <label class="flex gap-3"><input type="checkbox" class="mt-1 h-5 w-5 shrink-0" bind:checked={consensi.esecuzione} /><span>Chiedo che la richiesta parta subito dopo il pagamento e so che, una volta partita, perdo il diritto di recesso (Codice del consumo, art. 59, comma 1, lettera o).</span></label>
+            <label class="flex gap-3"><input type="checkbox" class="mt-1 h-5 w-5 shrink-0" bind:checked={consensi.esecuzione} /><span>Chiedo che la richiesta parta subito dopo il pagamento e so che, una volta partita, perdo il diritto di recesso (Codice del consumo, art. 59, comma 1, lettere a e o).</span></label>
             <label class="flex gap-3"><input type="checkbox" class="mt-1 h-5 w-5 shrink-0" bind:checked={consensi.condizioni} /><span>Ho letto e accetto le <a href="#condizioni" class="font-bold text-[#4B2FE0] underline">condizioni del servizio</a>.</span></label>
             <label class="flex gap-3"><input type="checkbox" class="mt-1 h-5 w-5 shrink-0" bind:checked={consensi.privacy} /><span>Ho letto l'<a href="/privacy" class="font-bold text-[#4B2FE0] underline">informativa privacy</a>.</span></label>
           </fieldset>

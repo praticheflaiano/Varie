@@ -52,7 +52,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     serve: ["successione", "compravendita o donazione", "calcolo dell'IMU", "contratto d'affitto", "ISEE e pratiche con i dati della casa"],
     dati: "Per immobile: provincia, comune, foglio, particella (e subalterno). Per persona: codice fiscale e provincia.",
     chi: "Chiunque abbia un interesse lecito, per esempio un erede, chi compra o chi affitta.",
-    daSolo: "Per gli immobili intestati a te puoi consultarla gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE.",
+    daSolo: "Per gli immobili intestati a te puoi consultarla gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE. Per immobili di altri c'è la visura catastale telematica sul sito dell'Agenzia, a pagamento con pagoPA.",
     ids: ["catasto-visura-immobile", "catasto-visura-soggetto"],
     esempio: {
       ente: "Agenzia delle Entrate · Catasto fabbricati",
@@ -63,7 +63,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     faq: [
       { question: "Che differenza c'è tra visura attuale e storica?", answer: "L'attuale mostra la situazione di oggi. La storica mostra anche tutti i passaggi precedenti: cambi di intestatari, variazioni di categoria e rendita." },
       { question: "Non conosco foglio e particella: cosa faccio?", answer: "Scegli la visura per persona: basta il codice fiscale dell'intestatario e la provincia. Se non sai nemmeno la provincia, parti dalla <a href=\"/documenti-online/ricerca-immobili\">ricerca immobili</a>." },
-      { question: "Se all'indirizzo non risulta nulla?", answer: "Ricevi comunque un PDF con l'esito della ricerca. È una risposta del Catasto e il prezzo non si rimborsa: controlla bene i dati prima di pagare." },
+      { question: "Se non risulta nulla?", answer: "Ricevi comunque un PDF con l'esito della ricerca. È una risposta del Catasto e il prezzo non si rimborsa: controlla bene i dati prima di pagare." },
     ],
   },
   {
@@ -100,10 +100,10 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     descrizione: "Planimetria catastale dell'appartamento o del locale, in PDF: per compravendita, affitto e lavori. Solo per intestatari o con delega. Centro Pratiche Flaiano, Roma.",
     breve: "La planimetria catastale è il disegno dell'appartamento, del box o del negozio depositato al Catasto. La può chiedere solo chi ne è intestatario o chi ha la sua delega.",
     contiene: ["disegno dell'unità con stanze, balconi e accessori", "scala, piano e dati catastali dell'immobile"],
-    serve: ["compravendita: il notaio controlla che la casa corrisponda", "affitto e attestato di prestazione energetica", "lavori e pratiche edilizie"],
+    serve: ["compravendita: nel rogito si dichiara che la planimetria corrisponde alla casa", "affitto e attestato di prestazione energetica", "lavori e pratiche edilizie"],
     dati: "Dati catastali dell'immobile e codice fiscale dell'intestatario.",
-    chi: "Solo l'intestatario o chi ha la sua delega: lo dichiari quando firmi la richiesta.",
-    daSolo: "L'intestatario può consultarla gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE.",
+    chi: "Solo l'intestatario o chi ha la sua delega scritta: lo dichiari quando firmi la richiesta.",
+    daSolo: "L'intestatario può consultarla gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE, se la planimetria è in formato digitale; altrimenti si chiede all'Ufficio provinciale-Territorio.",
     ids: ["IT-planimetria-catastale"],
     esempio: {
       ente: "Catasto fabbricati",
@@ -128,7 +128,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     serve: ["frazionamenti e accatastamenti", "pratiche edilizie", "compravendita di terreni"],
     dati: "Provincia, comune, foglio e particella.",
     chi: "Chi ha un interesse lecito.",
-    daSolo: "Si chiede anche agli uffici provinciali del Territorio dell'Agenzia delle Entrate.",
+    daSolo: "Per i tuoi terreni puoi vederla gratis nell'area riservata dell'Agenzia delle Entrate, con SPID o CIE; per gli altri c'è la visura telematica a pagamento sul sito dell'Agenzia.",
     ids: ["catasto-estratto-mappa"],
     esempio: {
       ente: "Catasto terreni",
@@ -152,7 +152,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     serve: ["capire il subalterno giusto di un appartamento o di un box", "condominio e parti comuni", "successioni e compravendite"],
     dati: "Provincia, comune, foglio e particella dell'edificio.",
     chi: "Chi ha un interesse lecito.",
-    daSolo: "Si chiede anche agli uffici provinciali del Territorio dell'Agenzia delle Entrate.",
+    daSolo: "Di solito lo chiede al Catasto un tecnico di fiducia (geometra, architetto o ingegnere) con i servizi riservati ai professionisti.",
     ids: ["catasto-elaborato-planimetrico"],
     esempio: {
       ente: "Catasto fabbricati",
@@ -172,11 +172,11 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     seo: "Ispezione ipotecaria online: ipoteche e pignoramenti",
     descrizione: "Ispezione ipotecaria per persona o per immobile: ipoteche, pignoramenti, compravendite e successioni registrate in Conservatoria. Centro Pratiche Flaiano, Roma.",
     breve: "L'ispezione ipotecaria dice quali atti sono registrati in Conservatoria su una persona o su un immobile: compravendite, successioni, donazioni, ipoteche e pignoramenti.",
-    contiene: ["elenco delle formalità: trascrizioni, iscrizioni e annotazioni", "notaio, data e repertorio di ogni atto", "con il dettaglio della nota: il testo completo di un atto"],
+    contiene: ["elenco delle formalità: trascrizioni, iscrizioni e annotazioni", "notaio, data e repertorio di ogni atto", "con il dettaglio della nota: i dati principali di un atto (tipo, parti, immobili, notaio)"],
     serve: ["prima di comprare casa: ipoteche o pignoramenti", "successione: trovare l'atto di provenienza", "controllare la situazione di un immobile"],
     dati: "Codice fiscale o dati catastali dell'immobile, e la conservatoria. Con l'ispezione nazionale scopri in quali conservatorie cercare.",
     chi: "Chi ha un interesse lecito.",
-    daSolo: "Si chiede anche agli uffici provinciali del Territorio dell'Agenzia delle Entrate (Servizio di pubblicità immobiliare).",
+    daSolo: "Per gli immobili di cui sei titolare puoi farla gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE. Altrimenti si chiede all'Agenzia delle Entrate (servizio di pubblicità immobiliare).",
     ids: ["catasto-ipoteche-soggetto", "catasto-ipoteche-immobile", "catasto-ipoteche-nazionale", "catasto-nota"],
     esempio: {
       ente: "Agenzia delle Entrate · Servizio di pubblicità immobiliare",
@@ -185,7 +185,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
       nota: "Esempio con dati inventati.",
     },
     faq: [
-      { question: "Quale ispezione scelgo?", answer: "Se non sai in quale conservatoria cercare, parti dalla nazionale. Poi l'ispezione per persona o per immobile dà l'elenco degli atti. Il dettaglio della nota dà il testo di un singolo atto." },
+      { question: "Quale ispezione scelgo?", answer: "Se non sai in quale conservatoria cercare, parti dalla nazionale. Poi l'ispezione per persona o per immobile dà l'elenco degli atti. Il dettaglio della nota dà i dati principali di un singolo atto." },
       { question: "Mi dà la copia dell'atto del notaio?", answer: "No: dà gli estremi dell'atto (notaio, data, repertorio). Con quelli si chiede la copia al notaio o all'archivio notarile." },
     ],
   },
@@ -201,7 +201,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     serve: ["prima di comprare un'auto usata", "controllare un fermo amministrativo", "pratiche con un veicolo ereditato"],
     dati: "Targa del veicolo.",
     chi: "Chi ha un interesse lecito, per esempio chi sta comprando il veicolo.",
-    daSolo: "Si chiede anche agli sportelli dell'ACI-PRA, a pagamento.",
+    daSolo: "Puoi chiederla anche da solo sul sito dell'ACI (servizio Visurenet), con SPID o CIE, pagando con pagoPA. Per sapere solo se c'è un fermo o un vincolo, l'ACI ha anche una verifica gratuita.",
     ids: ["IT-visura-targa-pra"],
     esempio: {
       ente: "Pubblico Registro Automobilistico",
@@ -222,11 +222,11 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     seo: "Visura bolli auto online: pagamenti e arretrati",
     descrizione: "Visura dei bolli di un veicolo: quali anni risultano pagati e quali no. Utile per auto usate e veicoli ereditati. Centro Pratiche Flaiano, Roma.",
     breve: "La visura bolli dice quali tasse automobilistiche risultano pagate per un veicolo e quali no.",
-    contiene: ["anni di bollo pagati", "eventuali anni non pagati"],
+    contiene: ["anni di bollo pagati", "anni per cui non risulta un pagamento (può dipendere anche da un'esenzione)"],
     serve: ["prima di comprare un'auto usata", "veicolo ereditato", "controllare un avviso di pagamento"],
     dati: "Targa del veicolo.",
     chi: "Chi ha un interesse lecito.",
-    daSolo: "Puoi controllare i pagamenti anche sul portale del bollo della tua Regione o dell'ACI.",
+    daSolo: "Puoi controllare i pagamenti anche da solo con l'app ACI Space, con SPID o CIE.",
     ids: ["IT-visura-bolli"],
     esempio: {
       ente: "Tassa automobilistica",
@@ -235,7 +235,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
       nota: "Esempio con dati inventati.",
     },
     faq: [
-      { question: "Il bollo 2027 è gratis per la mia auto?", answer: "Dipende: la legge 209/2026 prevede l'esenzione per un solo veicolo fino a 80 kW. Leggi la nostra <a href=\"/blog/bollo-auto-2027-esenzione-80-kw-legge-209-2026\">guida al bollo auto 2027</a>." },
+      { question: "Il bollo 2027 è gratis per la mia auto?", answer: "Dipende: per il 2027 è esente un solo veicolo per persona fisica, a benzina o gasolio (anche ibrido), fino a 80 kW e assicurato (art. 2 del decreto-legge 162/2026, convertito dalla legge 209/2026). Leggi la nostra <a href=\"/blog/bollo-auto-2027-esenzione-80-kw-legge-209-2026\">guida al bollo auto 2027</a>." },
     ],
   },
   {
@@ -275,7 +275,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     serve: ["pratiche private: banche, assicurazioni, contratti", "documentazione da allegare a una domanda"],
     dati: "Dati della persona e Comune di residenza.",
     chi: "L'interessato, o chi lo chiede per lui.",
-    daSolo: "Con SPID o CIE puoi scaricarlo da solo dal portale dell'Anagrafe nazionale (ANPR) del Ministero dell'Interno. Per alcuni usi serve la marca da bollo.",
+    daSolo: "Con SPID o CIE puoi scaricarlo da solo dal portale dell'Anagrafe nazionale (ANPR) del Ministero dell'Interno. Senza SPID ti rivolgi allo sportello anagrafe del Comune (a Roma, del tuo Municipio). Per alcuni usi serve la marca da bollo.",
     ids: ["IT-certificato-residenza-anagrafica", "IT-certificato-residenza-anagrafica-bollo"],
     esempio: {
       ente: "Comune · Anagrafe",
@@ -299,7 +299,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     serve: ["pratiche private: banche, assicurazioni", "documentazione da allegare a una domanda"],
     dati: "Dati della persona e Comune di residenza.",
     chi: "L'interessato, o chi lo chiede per lui.",
-    daSolo: "Con SPID o CIE puoi scaricarlo da solo dal portale dell'Anagrafe nazionale (ANPR) del Ministero dell'Interno. Per alcuni usi serve la marca da bollo.",
+    daSolo: "Con SPID o CIE puoi scaricarlo da solo dal portale dell'Anagrafe nazionale (ANPR) del Ministero dell'Interno. Senza SPID ti rivolgi allo sportello anagrafe del Comune (a Roma, del tuo Municipio). Per alcuni usi serve la marca da bollo.",
     ids: ["IT-certificato-stato-famiglia", "IT-certificato-stato-famiglia-bollo"],
     esempio: {
       ente: "Comune · Anagrafe",

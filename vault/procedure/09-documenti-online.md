@@ -52,6 +52,7 @@ Condizioni uniche in `sito/src/components/documenti/CondizioniDocumenti.astro` (
   copia dell'atto di compravendita (non nel listino pubblico: cercarla nel catalogo dell'account).
 - Una voce non si vende se chiede allegati o se il prezzo non copre più 1,3 volte il costo Openapi con IVA
   (`vendibile` in `ordini.py`: protegge da un aumento del listino).
+- Collegamenti che compaiono da soli con `PUBLIC_DOCUMENTI_ATTIVO=1`: voce in `/servizi/servizi-vari`, voci della ricerca interna (`VOCI_DOCUMENTI` in `sito/src/data/ricerca-sinonimi.ts`), sitemap. Copertine `public/og/p-documenti-online*.jpg`. Privacy aggiornata (tutti gli enti). Menu e home: da decidere con Antonio all'accensione.
 - Prima di accendere, oltre ai punti sopra: prezzi veri da Antonio (listino e proposta mandati il 20/12/2026), un link di
   pagamento GHL per ogni prezzo nuovo in `DOCUMENTI_LINK_PAGAMENTO`, prezzi anche in `/prezzi`.
 

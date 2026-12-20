@@ -43,6 +43,7 @@ CATEGORIE = {
     "red-invciv-accas": "RED e INVCIV",
     "detrazioni-deduzioni": "Detrazioni",
     "lavoro-domestico": "Colf e badanti",
+    "documenti-online": "Documenti online",   # solo copertine delle pagine /documenti-online (20/12/2026)
 }
 TIPI = {"informativo": "Info", "scadenza": "Scadenza", "guida": "Guida", "novita": "Novità"}
 
