@@ -1,0 +1,87 @@
+---
+// /documenti-online/<slug>: pagina di un documento (cos'è, a cosa serve, esempio con dati inventati, richiesta e
+// pagamento). Testi: sito/src/data/documenti-online.ts; prezzi e campi dal server (sito/api/_documenti/ordini.py).
+// IN PROVA come /documenti-online: noindex e fuori da sitemap e ricerca finché PUBLIC_DOCUMENTI_ATTIVO non è "1".
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import PageAside from "~/components/layout/PageAside.astro";
+import FaqList from "~/components/ui/FaqList.astro";
+import DocumentiOnline from "~/components/documenti/DocumentiOnline.svelte";
+import EsempioDocumento from "~/components/documenti/EsempioDocumento.astro";
+import CondizioniDocumenti from "~/components/documenti/CondizioniDocumenti.astro";
+import { CATEGORIE, DOCUMENTI_ONLINE, type DocumentoOnline } from "~/data/documenti-online";
+
+export function getStaticPaths() {
+  return DOCUMENTI_ONLINE.map((d) => ({ params: { slug: d.slug }, props: { d } }));
+}
+const { d } = Astro.props as { d: DocumentoOnline };
+const attivo = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
+const API = (import.meta.env.PUBLIC_STIMA_PENSIONE_API ?? "").replace(/\/api\/stima\/invia$/, "");
+const altri = DOCUMENTI_ONLINE.filter((x) => x.categoria === d.categoria && x.slug !== d.slug);
+const schede: [string, string][] = [["Cosa contiene", d.contiene.join("; ") + "."], ["A cosa serve", d.serve.join("; ") + "."], ["Dati che servono", d.dati], ["Chi può chiederlo", d.chi]];
+---
+<BaseLayout title={`${d.seo} | Pratiche Flaiano`} description={d.descrizione} noindex={!attivo} share={false}>
+  <div data-pagefind-ignore={attivo ? undefined : "all"} class="pl do-pl">
+  <div class="pl-main">
+  <section class="mx-auto max-w-5xl px-4 pt-10 pb-6 sm:pt-16">
+    <p class="mb-3 text-sm font-bold text-[#3F3F5A]"><a href="/documenti-online">Documenti online</a> · {CATEGORIE[d.categoria].nome}</p>
+    <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-[#14142B] sm:text-5xl">{d.titolo}</h1>
+    <p class="mt-5 max-w-3xl text-lg text-[#3F3F5A] sm:text-xl">{d.breve}</p>
+    <p class="mt-4 max-w-3xl font-bold text-[#14142B]">Prezzo unico, nessun abbonamento: il PDF arriva per email.</p>
+  </section>
+
+  <section class="mx-auto grid max-w-5xl gap-6 px-4 pb-10 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+    <div>
+      <h2 class="text-3xl font-extrabold text-[#14142B]">In breve</h2>
+      <dl class="mt-4 grid gap-4">
+        {schede.map(([t, v]) => (
+          <div class="rounded-2xl bg-[#F7F7FB] p-4">
+            <dt class="font-extrabold text-[#14142B]">{t}</dt>
+            <dd class="m-0 mt-1 text-[#3F3F5A]">{v}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+    <div>
+      <h2 class="text-3xl font-extrabold text-[#14142B]">Com'è fatto</h2>
+      <div class="mt-4"><EsempioDocumento {...d.esempio} /></div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-5xl px-4 pb-10" id="richiedi">
+    <DocumentiOnline client:load api={API} modo="ordina" documenti={d.ids} />
+  </section>
+
+  <section class="mx-auto max-w-5xl px-4 pb-10">
+    <h2 class="text-3xl font-extrabold text-[#14142B]">Puoi averlo anche da solo?</h2>
+    <p class="mt-3 max-w-3xl text-[#3F3F5A]">{d.daSolo} Da noi paghi la comodità: scegli, paghi una volta e il documento ti arriva per email, senza SPID e senza code.</p>
+  </section>
+
+  {d.faq.length > 0 && (
+    <section class="mx-auto max-w-5xl px-4 pb-10">
+      <h2 class="mb-4 text-3xl font-extrabold text-[#14142B]">Domande frequenti</h2>
+      <FaqList items={d.faq} />
+    </section>
+  )}
+
+  {altri.length > 0 && (
+    <section class="mx-auto max-w-5xl px-4 pb-10">
+      <h2 class="text-3xl font-extrabold text-[#14142B]">Altri documenti: {CATEGORIE[d.categoria].nome.toLowerCase()}</h2>
+      <ul class="mt-4 flex flex-wrap gap-3">
+        {altri.map((x) => <li><a href={`/documenti-online/${x.slug}`} class="inline-block rounded-full border-2 border-[#E4E4EE] px-4 py-2 font-bold text-[#14142B]" style="text-decoration:underline">{x.nome}</a></li>)}
+      </ul>
+      <p class="mt-4"><a href="/documenti-online" class="font-bold" style="display:inline-block;padding:4px 0;text-decoration:underline">Tutti i documenti online</a></p>
+    </section>
+  )}
+
+  <CondizioniDocumenti />
+  </div>
+  <PageAside />
+  </div>
+</BaseLayout>
+
+<style>
+  @media (min-width: 1200px) {
+    .do-pl > :global(.ps-aside) { margin-top: 64px; }
+    .do-pl > .pl-main > section { padding-inline: 0; }
+  }
+</style>

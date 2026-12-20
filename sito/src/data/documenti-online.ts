@@ -1,0 +1,318 @@
+// Catalogo dei documenti online venduti dal sito (pagine /documenti-online e /documenti-online/<slug>).
+// Richiesta di Antonio del 20/12/2026: una pagina con tutti i documenti e una pagina per ognuno, con spiegazione,
+// esempio con dati inventati, prezzo e richiesta. Procedura e stato: vault/procedure/09-documenti-online.md.
+// Qui solo i testi delle pagine: prezzi e campi del modulo arrivano dal server (sito/api/_documenti/ordini.py, PREZZI),
+// gli identificativi in `ids` sono le voci di PREZZI. Una voce che il catalogo Openapi dell'account non ha non compare
+// nel modulo; se nessuna voce della pagina è disponibile, il modulo lo dice.
+// Esempi: SEMPRE dati inventati (nomi, codici, indirizzi), mai documenti veri di clienti.
+
+export type Categoria = "casa" | "auto" | "imprese" | "comune";
+
+export const CATEGORIE: Record<Categoria, { nome: string; frase: string }> = {
+  casa: { nome: "Case e terreni", frase: "Catasto e Conservatoria: per successioni, compravendite, IMU e affitti." },
+  auto: { nome: "Auto e moto", frase: "Pubblico Registro Automobilistico e bollo." },
+  imprese: { nome: "Imprese", frase: "Registro delle imprese della Camera di Commercio." },
+  comune: { nome: "Certificati del Comune", frase: "Per chi non ha SPID o CIE e non può scaricarli da solo." },
+};
+
+export type DocumentoOnline = {
+  slug: string;
+  categoria: Categoria;
+  /** Nome breve per card e titoli. */
+  nome: string;
+  /** h1 della pagina. */
+  titolo: string;
+  /** Titolo per Google (fino a 60 caratteri). */
+  seo: string;
+  descrizione: string;
+  /** Prima frase della pagina: cos'è e a cosa serve. */
+  breve: string;
+  contiene: string[];
+  serve: string[];
+  dati: string;
+  chi: string;
+  /** Come averlo da solo, gratis o allo sportello: lo diciamo sempre (niente abbonamenti, niente sorprese). */
+  daSolo: string;
+  /** Voci di PREZZI in sito/api/_documenti/ordini.py. */
+  ids: string[];
+  esempio: { ente: string; titolo: string; righe: [string, string][]; nota?: string };
+  faq: { question: string; answer: string }[];
+};
+
+export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
+  {
+    slug: "visura-catastale",
+    categoria: "casa",
+    nome: "Visura catastale",
+    titolo: "Visura catastale online",
+    seo: "Visura catastale online: per immobile o per persona",
+    descrizione: "Visura catastale attuale o storica, per immobile o per codice fiscale: la chiedi online e ricevi il PDF del Catasto per email. Centro Pratiche Flaiano, Roma.",
+    breve: "La visura catastale è il documento del Catasto con i dati di un immobile: categoria, classe, rendita e intestatari con le quote. Puoi chiederla per un singolo immobile o per tutti gli immobili di una persona in una provincia.",
+    contiene: ["dati catastali: comune, foglio, particella e subalterno", "categoria, classe, consistenza, superficie e rendita", "intestatari con il codice fiscale e le quote", "con la storica: tutti i passaggi nel tempo"],
+    serve: ["successione", "compravendita o donazione", "calcolo dell'IMU", "contratto d'affitto", "ISEE e pratiche con i dati della casa"],
+    dati: "Per immobile: provincia, comune, foglio, particella (e subalterno). Per persona: codice fiscale e provincia.",
+    chi: "Chiunque abbia un interesse lecito, per esempio un erede, chi compra o chi affitta.",
+    daSolo: "Per gli immobili intestati a te puoi consultarla gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE.",
+    ids: ["catasto-visura-immobile", "catasto-visura-soggetto"],
+    esempio: {
+      ente: "Agenzia delle Entrate · Catasto fabbricati",
+      titolo: "Visura per immobile",
+      righe: [["Comune", "ROMA"], ["Foglio · Particella · Sub", "123 · 456 · 7"], ["Categoria · Classe", "A/2 · 3"], ["Consistenza", "5 vani"], ["Rendita", "€ 774,69"], ["Intestato a", "ROSSI MARIO (proprietà 1/1)"]],
+      nota: "Esempio con dati inventati.",
+    },
+    faq: [
+      { question: "Che differenza c'è tra visura attuale e storica?", answer: "L'attuale mostra la situazione di oggi. La storica mostra anche tutti i passaggi precedenti: cambi di intestatari, variazioni di categoria e rendita." },
+      { question: "Non conosco foglio e particella: cosa faccio?", answer: "Scegli la visura per persona: basta il codice fiscale dell'intestatario e la provincia. Se non sai nemmeno la provincia, parti dalla <a href=\"/documenti-online/ricerca-immobili\">ricerca immobili</a>." },
+      { question: "Se all'indirizzo non risulta nulla?", answer: "Ricevi comunque un PDF con l'esito della ricerca. È una risposta del Catasto e il prezzo non si rimborsa: controlla bene i dati prima di pagare." },
+    ],
+  },
+  {
+    slug: "ricerca-immobili",
+    categoria: "casa",
+    nome: "Ricerca immobili di una persona",
+    titolo: "Ricerca immobili intestati a una persona",
+    seo: "Ricerca immobili per codice fiscale: dove e quanti",
+    descrizione: "Scopri quali immobili risultano a un codice fiscale, in una provincia o in tutta Italia: utile per successioni e controlli. Centro Pratiche Flaiano, Roma.",
+    breve: "La ricerca dice quali fabbricati e terreni risultano intestati a un codice fiscale. Quella nazionale dice in quali province e comuni d'Italia, quella provinciale dà l'elenco degli immobili in una provincia.",
+    contiene: ["nazionale: province e comuni dove la persona ha immobili, e quanti", "provinciale: elenco di fabbricati e terreni con categoria, rendita e quota"],
+    serve: ["successione: sapere cosa c'è da dichiarare", "controllare a chi è intestato cosa", "preparare la visura catastale giusta"],
+    dati: "Codice fiscale (o partita IVA) e, per la provinciale, la provincia.",
+    chi: "Chi ha un interesse lecito, per esempio gli eredi per la successione.",
+    daSolo: "Per i tuoi immobili lo trovi gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE.",
+    ids: ["catasto-ricerca-nazionale", "catasto-ricerca-persona"],
+    esempio: {
+      ente: "Catasto · ricerca nazionale",
+      titolo: "Immobili per soggetto",
+      righe: [["Codice fiscale", "RSSMRA50A01H501U"], ["ROMA (RM)", "2 fabbricati"], ["FROSINONE (FR)", "1 terreno"], ["Totale", "3 immobili"]],
+      nota: "Esempio con dati inventati.",
+    },
+    faq: [
+      { question: "Quale scelgo, nazionale o provinciale?", answer: "Se non sai dove sono gli immobili, parti dalla nazionale. Se sai la provincia, la provinciale dà subito l'elenco con i dati." },
+      { question: "La ricerca dà il documento ufficiale?", answer: "Dà un PDF con l'elenco dei risultati. Il documento ufficiale di ogni immobile è la <a href=\"/documenti-online/visura-catastale\">visura catastale</a>." },
+    ],
+  },
+  {
+    slug: "planimetria-catastale",
+    categoria: "casa",
+    nome: "Planimetria catastale",
+    titolo: "Planimetria catastale online",
+    seo: "Planimetria catastale online: chi può chiederla",
+    descrizione: "Planimetria catastale dell'appartamento o del locale, in PDF: per compravendita, affitto e lavori. Solo per intestatari o con delega. Centro Pratiche Flaiano, Roma.",
+    breve: "La planimetria catastale è il disegno dell'appartamento, del box o del negozio depositato al Catasto. La può chiedere solo chi ne è intestatario o chi ha la sua delega.",
+    contiene: ["disegno dell'unità con stanze, balconi e accessori", "scala, piano e dati catastali dell'immobile"],
+    serve: ["compravendita: il notaio controlla che la casa corrisponda", "affitto e attestato di prestazione energetica", "lavori e pratiche edilizie"],
+    dati: "Dati catastali dell'immobile e codice fiscale dell'intestatario.",
+    chi: "Solo l'intestatario o chi ha la sua delega: lo dichiari quando firmi la richiesta.",
+    daSolo: "L'intestatario può consultarla gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE.",
+    ids: ["IT-planimetria-catastale"],
+    esempio: {
+      ente: "Catasto fabbricati",
+      titolo: "Planimetria di unità immobiliare",
+      righe: [["Comune", "ROMA"], ["Foglio · Particella · Sub", "123 · 456 · 7"], ["Piano", "3"], ["Scala", "1:200"]],
+      nota: "Esempio con dati inventati: il documento vero contiene il disegno.",
+    },
+    faq: [
+      { question: "Posso chiedere la planimetria della casa di un'altra persona?", answer: "No, senza la sua delega no. Se ti serve per una <a href=\"/successioni\">successione</a>, ne parliamo in ufficio." },
+      { question: "Planimetria ed elaborato planimetrico sono la stessa cosa?", answer: "No. La planimetria è il disegno di una singola unità. L'<a href=\"/documenti-online/elaborato-planimetrico\">elaborato planimetrico</a> mostra come è diviso l'intero edificio." },
+    ],
+  },
+  {
+    slug: "estratto-di-mappa",
+    categoria: "casa",
+    nome: "Estratto di mappa",
+    titolo: "Estratto di mappa catastale online",
+    seo: "Estratto di mappa catastale online in PDF",
+    descrizione: "Estratto di mappa catastale di un terreno o di un fabbricato, in PDF: per frazionamenti, lavori e compravendite. Centro Pratiche Flaiano, Roma.",
+    breve: "L'estratto di mappa è un pezzo della mappa del Catasto con la particella che ti interessa e quelle intorno: mostra forma e confini del terreno o del lotto.",
+    contiene: ["la porzione di mappa con la particella", "foglio e numeri delle particelle confinanti"],
+    serve: ["frazionamenti e accatastamenti", "pratiche edilizie", "compravendita di terreni"],
+    dati: "Provincia, comune, foglio e particella.",
+    chi: "Chi ha un interesse lecito.",
+    daSolo: "Si chiede anche agli uffici provinciali del Territorio dell'Agenzia delle Entrate.",
+    ids: ["catasto-estratto-mappa"],
+    esempio: {
+      ente: "Catasto terreni",
+      titolo: "Estratto di mappa",
+      righe: [["Comune", "ROMA"], ["Foglio", "123"], ["Particella", "456"], ["Confinanti", "455 · 457 · 512"]],
+      nota: "Esempio con dati inventati: il documento vero contiene la mappa.",
+    },
+    faq: [
+      { question: "Serve per un tecnico?", answer: "Spesso sì: geometri e architetti lo usano per frazionamenti e pratiche edilizie. Chiedigli se gli serve proprio l'estratto di mappa." },
+    ],
+  },
+  {
+    slug: "elaborato-planimetrico",
+    categoria: "casa",
+    nome: "Elaborato planimetrico",
+    titolo: "Elaborato planimetrico online",
+    seo: "Elaborato planimetrico online: parti comuni e subalterni",
+    descrizione: "Elaborato planimetrico dell'edificio con subalterni e parti comuni, in PDF: utile per condominio, successioni e compravendite. Centro Pratiche Flaiano, Roma.",
+    breve: "L'elaborato planimetrico mostra come è diviso un edificio: quali sono gli appartamenti, i box, le cantine e le parti comuni, ognuno con il suo subalterno.",
+    contiene: ["piante dei piani con la divisione in subalterni", "elenco dei subalterni e delle parti comuni"],
+    serve: ["capire il subalterno giusto di un appartamento o di un box", "condominio e parti comuni", "successioni e compravendite"],
+    dati: "Provincia, comune, foglio e particella dell'edificio.",
+    chi: "Chi ha un interesse lecito.",
+    daSolo: "Si chiede anche agli uffici provinciali del Territorio dell'Agenzia delle Entrate.",
+    ids: ["catasto-elaborato-planimetrico"],
+    esempio: {
+      ente: "Catasto fabbricati",
+      titolo: "Elaborato planimetrico",
+      righe: [["Comune", "ROMA"], ["Foglio · Particella", "123 · 456"], ["Sub 1", "Androne e scale (comune)"], ["Sub 7", "Abitazione, piano 3"], ["Sub 15", "Box, piano S1"]],
+      nota: "Esempio con dati inventati.",
+    },
+    faq: [
+      { question: "Non tutti gli edifici ce l'hanno?", answer: "Esatto: c'è solo se è stato depositato al Catasto. Se non c'è, ricevi l'esito della ricerca." },
+    ],
+  },
+  {
+    slug: "ispezione-ipotecaria",
+    categoria: "casa",
+    nome: "Ispezione ipotecaria",
+    titolo: "Ispezione ipotecaria online",
+    seo: "Ispezione ipotecaria online: ipoteche e pignoramenti",
+    descrizione: "Ispezione ipotecaria per persona o per immobile: ipoteche, pignoramenti, compravendite e successioni registrate in Conservatoria. Centro Pratiche Flaiano, Roma.",
+    breve: "L'ispezione ipotecaria dice quali atti sono registrati in Conservatoria su una persona o su un immobile: compravendite, successioni, donazioni, ipoteche e pignoramenti.",
+    contiene: ["elenco delle formalità: trascrizioni, iscrizioni e annotazioni", "notaio, data e repertorio di ogni atto", "con il dettaglio della nota: il testo completo di un atto"],
+    serve: ["prima di comprare casa: ipoteche o pignoramenti", "successione: trovare l'atto di provenienza", "controllare la situazione di un immobile"],
+    dati: "Codice fiscale o dati catastali dell'immobile, e la conservatoria. Con l'ispezione nazionale scopri in quali conservatorie cercare.",
+    chi: "Chi ha un interesse lecito.",
+    daSolo: "Si chiede anche agli uffici provinciali del Territorio dell'Agenzia delle Entrate (Servizio di pubblicità immobiliare).",
+    ids: ["catasto-ipoteche-soggetto", "catasto-ipoteche-immobile", "catasto-ipoteche-nazionale", "catasto-nota"],
+    esempio: {
+      ente: "Agenzia delle Entrate · Servizio di pubblicità immobiliare",
+      titolo: "Elenco sintetico delle formalità",
+      righe: [["Conservatoria", "ROMA 1"], ["2008 · Trascrizione", "Compravendita · Notaio Bianchi"], ["2008 · Iscrizione", "Ipoteca volontaria (mutuo)"], ["2023 · Annotazione", "Cancellazione dell'ipoteca"]],
+      nota: "Esempio con dati inventati.",
+    },
+    faq: [
+      { question: "Quale ispezione scelgo?", answer: "Se non sai in quale conservatoria cercare, parti dalla nazionale. Poi l'ispezione per persona o per immobile dà l'elenco degli atti. Il dettaglio della nota dà il testo di un singolo atto." },
+      { question: "Mi dà la copia dell'atto del notaio?", answer: "No: dà gli estremi dell'atto (notaio, data, repertorio). Con quelli si chiede la copia al notaio o all'archivio notarile." },
+    ],
+  },
+  {
+    slug: "visura-pra",
+    categoria: "auto",
+    nome: "Visura PRA per targa",
+    titolo: "Visura PRA per targa online",
+    seo: "Visura PRA per targa online: proprietario e gravami",
+    descrizione: "Visura PRA per targa: dati del veicolo, intestatario, fermi amministrativi e ipoteche. Utile prima di comprare un'auto usata. Centro Pratiche Flaiano, Roma.",
+    breve: "La visura PRA dice cosa risulta al Pubblico Registro Automobilistico su un'auto o una moto: dati del veicolo, intestatario ed eventuali fermi amministrativi o ipoteche.",
+    contiene: ["dati del veicolo", "intestatario attuale", "fermi amministrativi, ipoteche e altri gravami"],
+    serve: ["prima di comprare un'auto usata", "controllare un fermo amministrativo", "pratiche con un veicolo ereditato"],
+    dati: "Targa del veicolo.",
+    chi: "Chi ha un interesse lecito, per esempio chi sta comprando il veicolo.",
+    daSolo: "Si chiede anche agli sportelli dell'ACI-PRA, a pagamento.",
+    ids: ["IT-visura-targa-pra"],
+    esempio: {
+      ente: "Pubblico Registro Automobilistico",
+      titolo: "Visura per targa",
+      righe: [["Targa", "AB123CD"], ["Veicolo", "Autovettura, benzina"], ["Intestatario", "ROSSI MARIO"], ["Gravami", "Nessuno"]],
+      nota: "Esempio con dati inventati.",
+    },
+    faq: [
+      { question: "Mi dice se l'auto ha un fermo?", answer: "Sì: i fermi amministrativi iscritti al PRA compaiono tra i gravami." },
+      { question: "Mi dice se il bollo è pagato?", answer: "No: per il bollo c'è la <a href=\"/documenti-online/visura-bolli-auto\">visura bolli</a>." },
+    ],
+  },
+  {
+    slug: "visura-bolli-auto",
+    categoria: "auto",
+    nome: "Visura bolli auto",
+    titolo: "Visura bolli auto online",
+    seo: "Visura bolli auto online: pagamenti e arretrati",
+    descrizione: "Visura dei bolli di un veicolo: quali anni risultano pagati e quali no. Utile per auto usate e veicoli ereditati. Centro Pratiche Flaiano, Roma.",
+    breve: "La visura bolli dice quali tasse automobilistiche risultano pagate per un veicolo e quali no.",
+    contiene: ["anni di bollo pagati", "eventuali anni non pagati"],
+    serve: ["prima di comprare un'auto usata", "veicolo ereditato", "controllare un avviso di pagamento"],
+    dati: "Targa del veicolo.",
+    chi: "Chi ha un interesse lecito.",
+    daSolo: "Puoi controllare i pagamenti anche sul portale del bollo della tua Regione o dell'ACI.",
+    ids: ["IT-visura-bolli"],
+    esempio: {
+      ente: "Tassa automobilistica",
+      titolo: "Situazione dei pagamenti",
+      righe: [["Targa", "AB123CD"], ["2024", "Pagato"], ["2025", "Pagato"], ["2026", "Non risulta"]],
+      nota: "Esempio con dati inventati.",
+    },
+    faq: [
+      { question: "Il bollo 2027 è gratis per la mia auto?", answer: "Dipende: la legge 209/2026 prevede l'esenzione per un solo veicolo fino a 80 kW. Leggi la nostra <a href=\"/blog/bollo-auto-2027-esenzione-80-kw-legge-209-2026\">guida al bollo auto 2027</a>." },
+    ],
+  },
+  {
+    slug: "visura-camerale",
+    categoria: "imprese",
+    nome: "Visura camerale",
+    titolo: "Visura camerale online",
+    seo: "Visura camerale online: ordinaria e storica",
+    descrizione: "Visura camerale ordinaria o storica di ditte individuali e società, in PDF dal Registro delle imprese. Centro Pratiche Flaiano, Roma.",
+    breve: "La visura camerale riassume i dati di un'impresa iscritta al Registro delle imprese: sede, attività, titolare o soci, amministratori e stato dell'impresa. La storica riporta anche le modifiche nel tempo.",
+    contiene: ["denominazione, sede e partita IVA", "attività e codice ATECO", "titolare, soci e cariche", "stato: attiva, cessata, in liquidazione"],
+    serve: ["contratti, bandi e gare", "verificare un fornitore o un cliente", "pratiche bancarie e finanziamenti"],
+    dati: "Codice fiscale o partita IVA dell'impresa.",
+    chi: "Chiunque: i dati del Registro delle imprese sono pubblici.",
+    daSolo: "L'imprenditore può scaricare gratis quella della sua impresa dal cassetto digitale delle Camere di Commercio, con SPID o CIE.",
+    ids: ["IT-visura-ordinaria-impresa-individuale", "IT-visura-ordinaria-societa-persone", "IT-visura-ordinaria-societa-capitale", "IT-visura-storica-impresa-individuale", "IT-visura-storica-societa-persone", "IT-visura-storica-societa-capitale"],
+    esempio: {
+      ente: "Registro delle imprese",
+      titolo: "Visura ordinaria",
+      righe: [["Denominazione", "ROSSI MARIO"], ["Forma", "Impresa individuale"], ["Sede", "ROMA"], ["Attività", "Commercio al dettaglio"], ["Stato", "Attiva"]],
+      nota: "Esempio con dati inventati.",
+    },
+    faq: [
+      { question: "Ordinaria o storica?", answer: "L'ordinaria mostra la situazione di oggi. La storica aggiunge le modifiche nel tempo: cambi di sede, di soci, di amministratori." },
+      { question: "Come scelgo il tipo di impresa?", answer: "Ditta individuale, società di persone (snc, sas) o società di capitali (srl, spa): il prezzo cambia secondo il tipo." },
+    ],
+  },
+  {
+    slug: "certificato-di-residenza",
+    categoria: "comune",
+    nome: "Certificato di residenza",
+    titolo: "Certificato di residenza online",
+    seo: "Certificato di residenza online senza SPID",
+    descrizione: "Certificato di residenza anagrafica in PDF, con o senza marca da bollo, anche se non hai SPID. Centro Pratiche Flaiano, Roma.",
+    breve: "Il certificato di residenza attesta dove risulta residente una persona all'anagrafe del Comune. Lo chiediamo per te se non hai SPID o CIE per scaricarlo da solo.",
+    contiene: ["nome, cognome, data e luogo di nascita", "indirizzo di residenza"],
+    serve: ["pratiche private: banche, assicurazioni, contratti", "documentazione da allegare a una domanda"],
+    dati: "Dati della persona e Comune di residenza.",
+    chi: "L'interessato, o chi lo chiede per lui.",
+    daSolo: "Con SPID o CIE puoi scaricarlo da solo dal portale dell'Anagrafe nazionale (ANPR) del Ministero dell'Interno. Per alcuni usi serve la marca da bollo.",
+    ids: ["IT-certificato-residenza-anagrafica", "IT-certificato-residenza-anagrafica-bollo"],
+    esempio: {
+      ente: "Comune · Anagrafe",
+      titolo: "Certificato di residenza",
+      righe: [["Nome e cognome", "MARIO ROSSI"], ["Nato a", "ROMA, 01/01/1950"], ["Residente in", "ROMA, VIA DEGLI ESEMPI 1"]],
+      nota: "Esempio con dati inventati.",
+    },
+    faq: [
+      { question: "Con bollo o senza?", answer: "Dipende da a cosa ti serve: chi te lo chiede sa dirti se serve la marca da bollo. Senza bollo vale solo per gli usi esenti per legge." },
+    ],
+  },
+  {
+    slug: "stato-di-famiglia",
+    categoria: "comune",
+    nome: "Stato di famiglia",
+    titolo: "Certificato di stato di famiglia online",
+    seo: "Stato di famiglia online senza SPID",
+    descrizione: "Certificato di stato di famiglia in PDF, con o senza marca da bollo, anche se non hai SPID. Centro Pratiche Flaiano, Roma.",
+    breve: "Lo stato di famiglia elenca le persone che risultano nello stesso nucleo all'anagrafe del Comune. Lo chiediamo per te se non hai SPID o CIE per scaricarlo da solo.",
+    contiene: ["componenti del nucleo familiare anagrafico", "dati anagrafici di ognuno"],
+    serve: ["pratiche private: banche, assicurazioni", "documentazione da allegare a una domanda"],
+    dati: "Dati della persona e Comune di residenza.",
+    chi: "L'interessato, o chi lo chiede per lui.",
+    daSolo: "Con SPID o CIE puoi scaricarlo da solo dal portale dell'Anagrafe nazionale (ANPR) del Ministero dell'Interno. Per alcuni usi serve la marca da bollo.",
+    ids: ["IT-certificato-stato-famiglia", "IT-certificato-stato-famiglia-bollo"],
+    esempio: {
+      ente: "Comune · Anagrafe",
+      titolo: "Certificato di stato di famiglia",
+      righe: [["Intestatario", "MARIO ROSSI"], ["Componente", "ANNA BIANCHI (coniuge)"], ["Componente", "LUCA ROSSI (figlio)"]],
+      nota: "Esempio con dati inventati.",
+    },
+    faq: [
+      { question: "Lo stato di famiglia è lo stesso del nucleo ISEE?", answer: "Non sempre: il nucleo ISEE ha regole sue. Per l'ISEE non serve il certificato: lo facciamo in ufficio, vedi la pagina <a href=\"/isee\">ISEE</a>." },
+    ],
+  },
+];
+
+export function documentoDaSlug(slug: string) {
+  return DOCUMENTI_ONLINE.find((d) => d.slug === slug);
+}

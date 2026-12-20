@@ -58,13 +58,17 @@ def nuovo(ordini, **altro):
 def test_prezzi_seguono_la_regola(ordini):
     import report
     for ident, prezzo in ordini.PREZZI.items():
-        assert ordini.prezzo_da_regola(report.voce(ident)["prezzo"]) == prezzo, ident
+        v = report.voce(ident)
+        if ident.startswith("catasto-"):
+            assert ordini.prezzo_da_regola(v["prezzo"]) == prezzo, ident
     assert ordini.prezzo_da_regola(60) == 1000   # ricerche a 0,60 € + IVA: sempre il minimo
 
 
 def test_catalogo_pubblico(ordini):
     c = ordini.catalogo()
-    assert [v["id"] for v in c] == ordini.ORDINE_VOCI and all(v["prezzo"] >= 1000 for v in c)
+    ids = [v["id"] for v in c]
+    assert ids == [i for i in ordini.ORDINE_VOCI if i in ids] and all(v["prezzo"] >= 1000 for v in c)
+    assert [i for i in ordini.ORDINE_VOCI if i.startswith("catasto-")] == [i for i in ids if i.startswith("catasto-")]
     assert all("catasto" not in v and "percorso" not in json.dumps(v) for v in c)   # niente dettagli interni
 
 
@@ -186,3 +190,12 @@ def test_ordini_di_prova_separati_dalla_produzione(ordini, monkeypatch):
     ordini.salva(o)
     ordini.aggiorna_tutti()
     assert ordini.carica(prova["codice"])["stato"] == "pagato" and not tr.stato["richieste"]
+
+
+def test_docuengine_solo_se_vendibile(ordini):
+    # voce DocuEngine finta: si vende solo se è in PREZZI, senza allegati e con un prezzo che copre il costo
+    v = {"id": "IT-visura-targa-pra", "prezzo": 1670, "campi": [{"chiave": "targa", "tipo": "string"}], "allegati": False}
+    assert ordini.vendibile("IT-visura-targa-pra", v)
+    assert not ordini.vendibile("IT-visura-targa-pra", {**v, "prezzo": 3000})          # listino salito: non si vende in perdita
+    assert not ordini.vendibile("IT-visura-targa-pra", {**v, "allegati": True})        # allegati non gestiti dal modulo pubblico
+    assert not ordini.vendibile("doc-protesti", {**v, "id": "doc-protesti"})           # non in vendita

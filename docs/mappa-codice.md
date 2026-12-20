@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-19. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-20. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-256 file, 4 senza descrizione.
+261 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -27,7 +27,9 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/contatti/OpeningHours.astro` — Orari di apertura e prossime chiusure (HOURS, CLOSURES di consts.ts) nella pagina /contatti.
 
 ## sito/src/components/documenti/
+- `sito/src/components/documenti/CondizioniDocumenti.astro` — Condizioni del servizio dei documenti online: uniche per /visure-catastali e /documenti-online/<slug>.
 - `sito/src/components/documenti/DocumentiOnline.svelte` — Documenti online (visure catastali, ispezioni ipotecarie): ordine e pagina dell'ordine.
+- `sito/src/components/documenti/EsempioDocumento.astro` — Esempio di documento con dati INVENTATI per le pagine /documenti-online/<slug>: non è un fac-simile ufficiale.
 
 ## sito/src/components/home/
 - `sito/src/components/home/BookingCTA.astro` — Fascia finale "Prenota in 30 secondi" (calendario, WhatsApp, telefono): home, servizi, blog, FAQ.
@@ -103,6 +105,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/bonus.json` — Scopri cosa ti spetta - catalogo misure (Roma e Lazio)
 - `sito/src/data/calcolatori.ts` — Calcolatori e test gratuiti del sito (27/11/2026).
 - `sito/src/data/dacasa.ts` — Dati del blocco "Fallo da casa" (componente ui/DaCasa.astro), 14/11/2026.
+- `sito/src/data/documenti-online.ts` — Catalogo dei documenti online venduti dal sito (pagine /documenti-online e /documenti-online/<slug>).
 - `sito/src/data/domande-momento.ts` — "Le domande del momento" (28/11/2026): riquadro in home e in fondo a /pagamenti-inps (componente src/components/home/DomandeMomento.astro).
 - `sito/src/data/invalidita-dm-1992.json` — (senza descrizione)
 - `sito/src/data/invalidita-guida-dati.ts` — Percorso guidato di /calcolo-percentuale-invalidita (29/11/2026, richiesta di Antonio): parti del corpo (aree), condizioni con una domanda facile sulla gravità, nome semplice di ognuna delle 428 voci del DM 5/2/1992.
@@ -230,6 +233,10 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/src/pages/data/
 - `sito/src/pages/data/invalidita-voci.json.ts` — Elenco delle voci del DM 5/2/1992 con nome semplice e parole comuni, senza percentuali (29/11/2026).
 
+## sito/src/pages/documenti-online/
+- `sito/src/pages/documenti-online/[slug].astro` — /documenti-online/<slug>: pagina di un documento (cos'è, a cosa serve, esempio con dati inventati, richiesta e pagamento).
+- `sito/src/pages/documenti-online/index.astro` — /documenti-online: tutti i documenti che si chiedono online (richiesta di Antonio del 20/12/2026).
+
 ## sito/src/pages/naspi/
 - `sito/src/pages/naspi/did.astro` — DID online e NASpI (26/11/2026).
 - `sito/src/pages/naspi/dis-coll.astro` — DIS-COLL, disoccupazione dei collaboratori (8/12/2026, chiesta da Antonio insieme al lavoro SEO su NASpI e anticipo).
@@ -286,7 +293,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/utils/reading-time.ts` — Stima il tempo di lettura in minuti (200 parole/min, italiano medio).
 
 ## sito/api/_documenti/
-- `sito/api/_documenti/ordini.py` — Documenti online (visure catastali e ispezioni ipotecarie) venduti dal sito: pagina /visure-catastali.
+- `sito/api/_documenti/ordini.py` — Documenti online venduti dal sito: pagine /documenti-online (tutti) e /visure-catastali (Catasto e Conservatoria).
 - `sito/api/_documenti/test_ordini.py` — Prove dei documenti online (/visure-catastali) con Openapi e GHL finti e archivio su cartella.
 
 ## sito/api/_lib/
