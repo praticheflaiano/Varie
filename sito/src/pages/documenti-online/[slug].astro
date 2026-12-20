@@ -2,12 +2,20 @@
 // /documenti-online/<slug>: pagina di un documento (cos'è, a cosa serve, esempio con dati inventati, richiesta e
 // pagamento). Testi: sito/src/data/documenti-online.ts; prezzi e campi dal server (sito/api/_documenti/ordini.py).
 // IN PROVA come /documenti-online: noindex e fuori da sitemap e ricerca finché PUBLIC_DOCUMENTI_ATTIVO non è "1".
+// Grafica (20/12/2026, richiesta di Antonio): testata a tutta larghezza come le landing (titolo con evidenziatore
+// lime, illustrazione del documento), fascia scura dei vantaggi, schede colorate con icone, poi la colonna con PageAside.
+import { Icon } from "astro-icon/components";
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import PageAside from "~/components/layout/PageAside.astro";
 import FaqList from "~/components/ui/FaqList.astro";
 import DocumentiOnline from "~/components/documenti/DocumentiOnline.svelte";
 import EsempioDocumento from "~/components/documenti/EsempioDocumento.astro";
 import CondizioniDocumenti from "~/components/documenti/CondizioniDocumenti.astro";
+import ComeFunziona from "~/components/documenti/ComeFunziona.astro";
+import TempiDocumento from "~/components/documenti/TempiDocumento.astro";
+import CopertinaDocumento from "~/components/documenti/CopertinaDocumento.astro";
+import IconaDocumento from "~/components/documenti/IconaDocumento.astro";
+import { CONTACT } from "~/consts";
 import { CATEGORIE, DOCUMENTI_ONLINE, type DocumentoOnline } from "~/data/documenti-online";
 
 export function getStaticPaths() {
@@ -16,35 +24,98 @@ export function getStaticPaths() {
 const { d } = Astro.props as { d: DocumentoOnline };
 const attivo = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
 const API = (import.meta.env.PUBLIC_STIMA_PENSIONE_API ?? "").replace(/\/api\/stima\/invia$/, "");
+const cat = CATEGORIE[d.categoria];
 const altri = DOCUMENTI_ONLINE.filter((x) => x.categoria === d.categoria && x.slug !== d.slug);
-const schede: [string, string][] = [["Cosa contiene", d.contiene.join("; ") + "."], ["A cosa serve", d.serve.join("; ") + "."], ["Dati che servono", d.dati], ["Chi può chiederlo", d.chi]];
+// Titolo con l'evidenziatore lime sull'ultima parte, come le altre landing del sito.
+const parole = d.titolo.split(" ");
+const quante = d.titolo.endsWith(" online") ? 1 : Math.min(3, parole.length - 1);
+const [titoloInizio, titoloEvidenza] = [parole.slice(0, -quante).join(" "), parole.slice(-quante).join(" ")];
+const fascia = [
+  { icona: "lucide:file-check", t: "Dati ufficiali dell'ente", d: "Il PDF arriva dalla banca dati pubblica, non da noi." },
+  { icona: d.tempi.tipo === "subito" || d.tempi.tipo === "minuti" ? "lucide:zap" : "lucide:clock", t: d.tempi.breve, d: "Sabato, domenica e festivi non contano." },
+  { icona: "lucide:badge-euro", t: "Paghi una volta", d: "Prezzo unico IVA compresa, niente abbonamenti." },
+  { icona: "lucide:shield-check", t: "Senza SPID e senza code", d: "Fai tutto dal telefono o dal computer." },
+];
+const schede = [
+  { t: "Cosa contiene", icona: "lucide:scroll-text", voci: d.contiene, classe: "do-s1" },
+  { t: "A cosa serve", icona: "lucide:circle-check", voci: d.serve, classe: "do-s2" },
+  { t: "Chi può chiederlo", icona: "lucide:id-card", voci: [d.chi], classe: "do-s3" },
+];
 ---
 <BaseLayout title={`${d.seo} | Pratiche Flaiano`} description={d.descrizione} noindex={!attivo} share={false}>
-  <div data-pagefind-ignore={attivo ? undefined : "all"} class="pl do-pl">
-  <div class="pl-main">
-  <section class="mx-auto max-w-5xl px-4 pt-10 pb-6 sm:pt-16">
-    <p class="mb-3 text-sm font-bold text-[#3F3F5A]"><a href="/documenti-online">Documenti online</a> · {CATEGORIE[d.categoria].nome}</p>
-    <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-[#14142B] sm:text-5xl">{d.titolo}</h1>
-    <p class="mt-5 max-w-3xl text-lg text-[#3F3F5A] sm:text-xl">{d.breve}</p>
-    <p class="mt-4 max-w-3xl font-bold text-[#14142B]">Prezzo unico, nessun abbonamento: il PDF arriva per email.</p>
+  <div data-pagefind-ignore={attivo ? undefined : "all"}>
+  <section class="do-hero">
+    <div class="do-hero-in">
+      <div class="min-w-0">
+        <a href="/documenti-online" class="do-occhiello"><Icon name={cat.tema.icona} aria-hidden="true" />Documenti online · {cat.nome}</a>
+        <h1 class="do-h1">{titoloInizio} <span class="hl-lime">{titoloEvidenza}</span></h1>
+        <p class="do-lead">{d.breve}</p>
+        <div class="mt-5 flex flex-wrap items-center gap-2">
+          <TempiDocumento tempi={d.tempi} />
+          <span class="do-chip"><Icon name="lucide:mail" aria-hidden="true" />PDF per email</span>
+          <span class="do-chip"><Icon name="lucide:badge-euro" aria-hidden="true" />Prezzo unico</span>
+        </div>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#richiedi" class="btn btn-primary btn-lg">Richiedi il documento</a>
+          <a href="#esempio" class="btn btn-ghost btn-lg">Guarda com'è fatto</a>
+        </div>
+      </div>
+      <CopertinaDocumento tema={cat.tema} icona={d.icona} ente={d.esempio.ente} titolo={d.esempio.titolo} righe={d.esempio.righe} adesivo={d.tempi.breve} />
+    </div>
   </section>
 
-  <section class="mx-auto grid max-w-5xl gap-6 px-4 pb-10 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-    <div>
-      <h2 class="text-3xl font-extrabold text-[#14142B]">In breve</h2>
-      <dl class="mt-4 grid gap-4">
-        {schede.map(([t, v]) => (
-          <div class="rounded-2xl bg-[#F7F7FB] p-4">
-            <dt class="font-extrabold text-[#14142B]">{t}</dt>
-            <dd class="m-0 mt-1 text-[#3F3F5A]">{v}</dd>
-          </div>
-        ))}
-      </dl>
+  <section class="do-fascia" aria-label="In sintesi">
+    <ul class="do-fascia-in">
+      {fascia.map((f) => (
+        <li><Icon name={f.icona} aria-hidden="true" class="do-fascia-icona" /><span><strong>{f.t}</strong><span>{f.d}</span></span></li>
+      ))}
+    </ul>
+  </section>
+
+  <div class="pl do-pl">
+  <div class="pl-main">
+  <section class="mx-auto max-w-5xl px-4 pt-12 pb-10">
+    <h2 class="text-3xl font-extrabold text-[#14142B] sm:text-4xl">In breve</h2>
+    <ul class="do-schede mt-6">
+      {schede.map((s) => (
+        <li class:list={["do-scheda", s.classe]}>
+          <span class="do-scheda-icona"><Icon name={s.icona} aria-hidden="true" /></span>
+          <h3 class="mt-3 text-xl font-extrabold text-[#14142B]">{s.t}</h3>
+          {s.voci.length > 1
+            ? <ul class="mt-2 grid gap-1.5 p-0 text-[#3F3F5A]" style="list-style:none">{s.voci.map((v) => <li class="do-punto">{v}</li>)}</ul>
+            : <p class="mt-2 text-[#3F3F5A]">{s.voci[0]}</p>}
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="mx-auto max-w-5xl px-4 pb-10" id="esempio">
+    <div class="do-esempio">
+      <div class="min-w-0">
+        <IconaDocumento icona={d.icona} tema={cat.tema} grande />
+        <h2 class="mt-4 text-3xl font-extrabold text-[#14142B]">Com'è fatto</h2>
+        <p class="mt-3 text-[#3F3F5A]">Ecco le informazioni principali che trovi nel documento. I dati sono inventati: il tuo PDF avrà quelli veri, così come li rilascia l'ente.</p>
+      </div>
+      <EsempioDocumento {...d.esempio} />
     </div>
-    <div>
-      <h2 class="text-3xl font-extrabold text-[#14142B]">Com'è fatto</h2>
-      <div class="mt-4"><EsempioDocumento {...d.esempio} /></div>
-    </div>
+  </section>
+
+  <ComeFunziona tempi={d.tempi} />
+
+  <section class="mx-auto max-w-5xl px-4 pb-10" aria-labelledby="do-dati">
+    <h2 id="do-dati" class="text-3xl font-extrabold text-[#14142B]">Cosa ti serve per ordinarlo</h2>
+    <p class="mt-2 text-[#3F3F5A]">Tienilo pronto prima di compilare il modulo: con dati sbagliati l'ente risponde comunque e il prezzo non si rimborsa.</p>
+    <ul class="mt-4 grid max-w-3xl gap-2 p-0" style="list-style:none">
+      {d.dati.map((x) => (
+        <li class="flex gap-3 rounded-xl bg-[#F7F7FB] p-3 text-[#14142B]">
+          <span class="do-spunta" aria-hidden="true"><Icon name="lucide:check" /></span>
+          <span class="pt-0.5">{x}</span>
+        </li>
+      ))}
+    </ul>
+    {d.allegati && (
+      <p class="mt-4 max-w-3xl rounded-xl border-2 border-[#8A4B00] bg-[#FFF4E5] p-4 text-[#14142B]"><strong>Questo documento chiede gli allegati</strong> (documento d'identità e delega) e il modulo online per ora non li raccoglie: scrivici su <a href={CONTACT.whatsapp.link}>WhatsApp</a> e lo chiediamo noi per te.</p>
+    )}
   </section>
 
   <section class="mx-auto max-w-5xl px-4 pb-10" id="richiedi">
@@ -52,8 +123,13 @@ const schede: [string, string][] = [["Cosa contiene", d.contiene.join("; ") + ".
   </section>
 
   <section class="mx-auto max-w-5xl px-4 pb-10">
-    <h2 class="text-3xl font-extrabold text-[#14142B]">Puoi averlo anche da solo?</h2>
-    <p class="mt-3 max-w-3xl text-[#3F3F5A]">{d.daSolo} Da noi paghi la comodità: scegli, paghi una volta e il documento ti arriva per email, senza SPID e senza code.</p>
+    <div class="do-dasolo">
+      <span class="do-scheda-icona"><Icon name="lucide:fingerprint" aria-hidden="true" /></span>
+      <div class="min-w-0">
+        <h2 class="text-2xl font-extrabold text-[#14142B] sm:text-3xl">Puoi averlo anche da solo?</h2>
+        <p class="mt-3 text-[#3F3F5A]">{d.daSolo} Da noi paghi la comodità: scegli, paghi una volta e il documento ti arriva per email, senza SPID e senza code.</p>
+      </div>
+    </div>
   </section>
 
   {d.faq.length > 0 && (
@@ -65,9 +141,16 @@ const schede: [string, string][] = [["Cosa contiene", d.contiene.join("; ") + ".
 
   {altri.length > 0 && (
     <section class="mx-auto max-w-5xl px-4 pb-10">
-      <h2 class="text-3xl font-extrabold text-[#14142B]">Altri documenti: {CATEGORIE[d.categoria].nome.toLowerCase()}</h2>
-      <ul class="mt-4 flex flex-wrap gap-3">
-        {altri.map((x) => <li><a href={`/documenti-online/${x.slug}`} class="inline-block rounded-full border-2 border-[#E4E4EE] px-4 py-2 font-bold text-[#14142B]" style="text-decoration:underline">{x.nome}</a></li>)}
+      <h2 class="text-3xl font-extrabold text-[#14142B]">Altri documenti: {cat.nome.toLowerCase()}</h2>
+      <ul class="mt-5 grid gap-3 p-0 sm:grid-cols-2" style="list-style:none">
+        {altri.map((x) => (
+          <li>
+            <a href={`/documenti-online/${x.slug}`} class="do-altro">
+              <IconaDocumento icona={x.icona} tema={cat.tema} />
+              <span class="min-w-0"><span class="block font-extrabold text-[#14142B]" style="text-decoration:underline">{x.nome}</span><span class="mt-1 block"><TempiDocumento tempi={x.tempi} piccola /></span></span>
+            </a>
+          </li>
+        ))}
       </ul>
       <p class="mt-4"><a href="/documenti-online" class="font-bold" style="display:inline-block;padding:4px 0;text-decoration:underline">Tutti i documenti online</a></p>
     </section>
@@ -77,11 +160,54 @@ const schede: [string, string][] = [["Cosa contiene", d.contiene.join("; ") + ".
   </div>
   <PageAside />
   </div>
+  </div>
 </BaseLayout>
 
 <style>
+  .do-hero { padding: 36px 16px 44px; overflow: hidden; }
+  .do-hero-in { display: grid; gap: 28px; max-width: var(--container-base, 1240px); margin-inline: auto; align-items: center; }
+  @media (min-width: 900px) { .do-hero { padding: 56px 32px 64px; } .do-hero-in { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; } }
+  .do-occhiello { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 6px 14px; border-radius: 999px; background: #F1EEFF; color: #4B2FE0; font-weight: 700; font-size: 14px; text-decoration: none; }
+  .do-occhiello :global(svg) { width: 18px; height: 18px; }
+  .do-occhiello:hover { text-decoration: underline; }
+  .do-h1 { margin-top: 18px; font-family: var(--font-display); font-weight: 800; font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.02; letter-spacing: -.03em; color: #14142B; }
+  .do-lead { margin-top: 18px; max-width: 40rem; font-size: 1.2rem; color: #3F3F5A; }
+  .do-chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #F7F7FB; color: #14142B; font-weight: 700; }
+  .do-chip :global(svg) { width: 18px; height: 18px; color: #4B2FE0; }
+
+  .do-fascia { background: #14142B; padding: 22px 16px; }
+  .do-fascia-in { display: grid; gap: 16px; max-width: var(--container-base, 1240px); margin: 0 auto; padding: 0; list-style: none; }
+  @media (min-width: 640px) { .do-fascia-in { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1100px) { .do-fascia { padding-inline: 32px; } .do-fascia-in { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .do-fascia-in li { display: flex; gap: 12px; align-items: flex-start; color: #fff; }
+  .do-fascia-in strong { display: block; color: #D4FF4F; font-size: 1.05rem; }
+  .do-fascia-in li span span { display: block; font-size: .95rem; color: #fff; }
+  .do-fascia-icona { flex: none; width: 28px; height: 28px; color: #D4FF4F; }
+
+  .do-schede { display: grid; gap: 16px; padding: 0; list-style: none; }
+  @media (min-width: 760px) { .do-schede { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .do-scheda { border-radius: 26px; padding: 22px; }
+  .do-s1 { background: #F1EEFF; transform: rotate(-1deg); }
+  .do-s2 { background: #D4FF4F; transform: rotate(.8deg); }
+  .do-s3 { background: #FFE3EC; transform: rotate(-.6deg); }
+  .do-scheda-icona { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 14px; background: #14142B; color: #D4FF4F; }
+  .do-scheda-icona :global(svg) { width: 24px; height: 24px; }
+  .do-punto { position: relative; padding-left: 18px; }
+  .do-punto::before { content: ""; position: absolute; left: 2px; top: .6em; width: 8px; height: 8px; border-radius: 3px; background: #14142B; transform: rotate(45deg); }
+
+  .do-esempio { display: grid; gap: 24px; align-items: center; border-radius: 30px; background: #F7F7FB; padding: 24px; }
+  @media (min-width: 760px) { .do-esempio { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); padding: 32px; } }
+
+  .do-spunta { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: #D4FF4F; color: #14142B; }
+  .do-spunta :global(svg) { width: 18px; height: 18px; stroke-width: 3; }
+
+  .do-dasolo { display: flex; gap: 16px; align-items: flex-start; border: 2px solid #14142B; border-radius: 26px; padding: 22px; }
+  .do-altro { display: flex; gap: 14px; align-items: center; min-height: 72px; border: 2px solid #E4E4EE; border-radius: 20px; background: #fff; padding: 14px 16px; text-decoration: none; transition: border-color .15s, transform .15s; }
+  .do-altro:hover { border-color: #14142B; transform: translateY(-2px); }
+
   @media (min-width: 1200px) {
-    .do-pl > :global(.ps-aside) { margin-top: 64px; }
-    .do-pl > .pl-main > section { padding-inline: 0; }
+    .do-pl > :global(.ps-aside) { margin-top: 48px; }
+    .do-pl > .pl-main > :global(section) { padding-inline: 0; }
   }
+  @media (prefers-reduced-motion: reduce) { .do-altro { transition: none; } .do-altro:hover { transform: none; } }
 </style>

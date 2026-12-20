@@ -1,0 +1,71 @@
+---
+// Illustrazione della testata di /documenti-online/<slug> e /documenti-online: un foglio con i dati INVENTATI
+// dell'esempio, appoggiato su una tessera del colore del gruppo, con il timbro "PDF" e l'adesivo dei tempi.
+// Solo decorativa (aria-hidden): l'esempio leggibile è nella sezione "Com'è fatto". Animazioni ferme con
+// prefers-reduced-motion. Richiesta di Antonio del 20/12/2026 ("una grafica che fa capire il documento").
+import { Icon } from "astro-icon/components";
+import type { Tema } from "~/data/documenti-online";
+
+interface Props {
+  tema: Tema;
+  icona: string;
+  ente: string;
+  titolo: string;
+  righe: [string, string][];
+  adesivo?: string;
+  piccola?: boolean;
+  class?: string;
+}
+const { tema, icona, ente, titolo, righe, adesivo, piccola = false, class: classe = "" } = Astro.props;
+---
+<div class:list={["cd", piccola && "cd-p", classe]} style={`--t:${tema.tessera};--s:${tema.simbolo};--f:${tema.sfondo}`} aria-hidden="true">
+  <div class="cd-retro"><Icon name={icona} class="cd-retro-icona" /></div>
+  <div class="cd-foglio">
+    <div class="cd-testa">
+      <span class="cd-icona"><Icon name={icona} /></span>
+      <span class="min-w-0">
+        <span class="cd-ente">{ente}</span>
+        <span class="cd-titolo">{titolo}</span>
+      </span>
+    </div>
+    <dl class="cd-righe">
+      {righe.slice(0, piccola ? 2 : 4).map(([e, v], i) => (
+        <div class="cd-riga" style={`--i:${i}`}><dt>{e}</dt><dd>{v}</dd></div>
+      ))}
+    </dl>
+    <span class="cd-linee"><i></i><i></i><i></i></span>
+    <span class="cd-timbro">PDF</span>
+  </div>
+  {adesivo && <span class="cd-adesivo">{adesivo}</span>}
+</div>
+
+<style>
+  .cd { position: relative; width: 100%; max-width: 420px; margin-inline: auto; padding: 22px 18px 34px; }
+  .cd-retro { position: absolute; inset: 0 0 14px 14px; border-radius: 34px; background: var(--t); transform: rotate(3deg); overflow: hidden; }
+  .cd-retro-icona { position: absolute; right: -18px; bottom: -22px; width: 170px; height: 170px; color: var(--s); opacity: .16; }
+  .cd-foglio { position: relative; border: 2px solid #14142B; border-radius: 22px; background: #fff; padding: 20px; box-shadow: 0 8px 0 #14142B; transform: rotate(-2deg); animation: cd-entra .7s cubic-bezier(.2,.8,.2,1.2) both; }
+  .cd-testa { display: flex; gap: 12px; align-items: center; padding-bottom: 12px; border-bottom: 2px dashed #E4E4EE; }
+  .cd-icona { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; background: var(--t); color: var(--s); }
+  .cd-icona :global(svg) { width: 24px; height: 24px; }
+  .cd-ente { display: block; font-size: 11px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: #4B2FE0; }
+  .cd-titolo { display: block; font-family: var(--font-display); font-size: 20px; font-weight: 800; line-height: 1.15; color: #14142B; }
+  .cd-righe { display: grid; gap: 6px; margin: 12px 0 0; font-size: 13px; }
+  .cd-riga { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 8px; padding: 6px 10px; border-radius: 10px; background: var(--f); animation: cd-riga .5s ease-out both; animation-delay: calc(.45s + var(--i) * .18s); }
+  .cd-riga dt { color: #3F3F5A; }
+  .cd-riga dd { margin: 0; font-weight: 800; color: #14142B; overflow-wrap: anywhere; }
+  .cd-linee { display: grid; gap: 7px; margin-top: 14px; }
+  .cd-linee i { display: block; height: 6px; border-radius: 6px; background: #E4E4EE; }
+  .cd-linee i:nth-child(2) { width: 82%; }
+  .cd-linee i:nth-child(3) { width: 58%; }
+  .cd-timbro { position: absolute; right: 14px; bottom: 12px; display: flex; align-items: center; justify-content: center; width: 58px; height: 58px; border: 3px solid #128C45; border-radius: 999px; background: #fff; color: #0E7038; font-weight: 900; font-size: 15px; letter-spacing: .06em; transform: rotate(-14deg); animation: cd-timbro .45s ease-out both; animation-delay: 1.3s; }
+  .cd-adesivo { position: absolute; left: 0; bottom: 0; z-index: 1; padding: 8px 16px; border-radius: 12px; background: #DB2E6B; color: #fff; font-weight: 800; font-size: 15px; transform: rotate(-4deg); box-shadow: 0 4px 0 #14142B; }
+  .cd-p { max-width: 300px; padding: 16px 12px 26px; }
+  .cd-p .cd-foglio { padding: 14px; }
+  .cd-p .cd-titolo { font-size: 16px; }
+  .cd-p .cd-righe { font-size: 12px; }
+  .cd-p .cd-timbro { width: 46px; height: 46px; font-size: 12px; }
+  @keyframes cd-entra { from { opacity: 0; transform: translateY(24px) rotate(-6deg); } to { opacity: 1; transform: rotate(-2deg); } }
+  @keyframes cd-riga { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
+  @keyframes cd-timbro { 0% { opacity: 0; transform: scale(2.2) rotate(-14deg); } 70% { opacity: 1; transform: scale(.92) rotate(-14deg); } 100% { opacity: 1; transform: scale(1) rotate(-14deg); } }
+  @media (prefers-reduced-motion: reduce) { .cd-foglio, .cd-riga, .cd-timbro { animation: none; } }
+</style>

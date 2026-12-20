@@ -17,7 +17,7 @@
   type Campo = { chiave: string; nome: string; tipo: string; obbligatorio: boolean; aiuto: string; scelte: { codice: string; nome: string }[] };
   type Voce = { id: string; nome: string; descrizione: string; tempi: string; prezzo: number; campi: Campo[] };
   type Territorio = { codice: string; nome: string; sezioni?: { codice: string; nome: string }[] };
-  type Ordine = { codice: string; stato: string; titolo: string; campi: { nome: string; valore: string }[]; prezzo: number; creato: string;
+  type Ordine = { codice: string; stato: string; titolo: string; tempi?: string; campi: { nome: string; valore: string }[]; prezzo: number; creato: string;
     pagamento: string; simula: boolean; prova: boolean; avviso?: string; file: { n: number; nome: string; scaricabile: boolean }[]; scade: string };
 
   async function chiama(corpo: Record<string, unknown>) {
@@ -177,10 +177,10 @@
 
   const STATI: Record<string, { titolo: string; testo: string }> = {
     attesa_pagamento: { titolo: "In attesa del pagamento", testo: "Il tuo ordine è registrato. Appena il pagamento è confermato, la richiesta parte da sola." },
-    pagato: { titolo: "Pagamento ricevuto", testo: "Stiamo inviando la richiesta al Catasto." },
-    in_lavorazione: { titolo: "Richiesta in corso", testo: "Il Catasto sta preparando il documento. Puoi chiudere questa pagina: quando è pronto ti mandiamo un'email con il link." },
+    pagato: { titolo: "Pagamento ricevuto", testo: "Stiamo inviando la richiesta all'ente." },
+    in_lavorazione: { titolo: "Richiesta in corso", testo: "L'ente sta preparando il documento. Puoi chiudere questa pagina: quando è pronto ti mandiamo un'email con il link." },
     pronto: { titolo: "Il tuo documento è pronto", testo: "Scaricalo qui sotto. Lo ritrovi da questo link per 12 mesi." },
-    da_verificare: { titolo: "Lo stiamo verificando", testo: "Il Catasto non ci ha ancora consegnato il documento. Lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. Se il documento non si può avere, ti rimborsiamo." },
+    da_verificare: { titolo: "Lo stiamo verificando", testo: "L'ente non ci ha ancora consegnato il documento. Lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. Se il documento non si può avere, ti rimborsiamo." },
   };
 
   const input = "w-full rounded-2xl border-2 border-[#C9C9D9] bg-white px-4 py-3 text-base text-[#14142B] focus:border-[#5B3DF5] focus:outline-none";
@@ -212,7 +212,7 @@
             <li class="flex flex-col rounded-2xl border-2 border-[#E4E4EE] bg-white p-5">
               <h3 class="text-lg font-extrabold text-[#14142B]">{v.nome}</h3>
               <p class="mt-2 flex-1 text-[#3F3F5A]">{v.descrizione}</p>
-              <p class="mt-3 text-sm text-[#3F3F5A]">Tempi: {v.tempi}</p>
+              <p class="mt-3 text-sm font-bold text-[#14142B]">Tempi di consegna: {v.tempi}</p>
               <div class="mt-4 flex items-center justify-between gap-3">
                 <span class="text-xl font-extrabold text-[#14142B]">{euro(v.prezzo)}</span>
                 <button type="button" class="rounded-full bg-[#5B3DF5] px-5 py-2.5 font-bold text-white" onclick={() => scegli(v)} aria-label={`Scegli: ${v.nome}`}>Scegli</button>
@@ -324,6 +324,7 @@
       {#if ordine.prova}<p class="mb-4 rounded-2xl bg-[#FFF4D6] p-3 text-sm text-[#14142B]"><b>Versione di prova:</b> documento finto, pagamento simulato.</p>{/if}
       <h2 class="text-2xl font-extrabold text-[#14142B]">{s.titolo}</h2>
       <p class="mt-2 text-lg text-[#3F3F5A]">{s.testo}</p>
+      {#if ordine.tempi && ["attesa_pagamento", "pagato", "in_lavorazione"].includes(ordine.stato)}<p class="mt-2 font-bold text-[#14142B]">Tempi di consegna di questo documento: {ordine.tempi}.</p>{/if}
       <div class="mt-4 rounded-2xl bg-white p-4 text-[#14142B]">
         <p class="font-extrabold">{ordine.titolo} · {euro(ordine.prezzo)}</p>
         <ul class="mt-2 text-sm text-[#3F3F5A]">{#each ordine.campi as c}<li>{c.nome}: <b>{c.valore}</b></li>{/each}</ul>

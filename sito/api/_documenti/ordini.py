@@ -25,7 +25,9 @@ Archivio (Vercel Blob privato, come la stima pensione):
 
 Variabili d'ambiente (progetto Vercel praticheflaiano-sito), oltre a quelle di report.py:
   DOCUMENTI_ATTIVO          "1" = accetta ordini in produzione (sulle anteprime è sempre acceso)
-  DOCUMENTI_LINK_PAGAMENTO  JSON {"1000": "https://...", "2500": "https://...", ...}: prezzo in centesimi -> link GHL
+  DOCUMENTI_LINK_PAGAMENTO  JSON {"catasto-visura-immobile": "https://...", ..., "1000": "https://..."}: un link GHL per
+                            documento (voce di PREZZI), così la ricevuta GHL porta il nome del documento (20/12/2026,
+                            richiesta di Antonio); il prezzo in centesimi resta come riserva
   DOCUMENTI_TOKEN           segreto dell'avviso di pagamento (intestazione x-documenti-token); se manca vale STIMA_PENSIONE_TOKEN
 """
 import hashlib, json, os, re, secrets, sys, time
@@ -82,6 +84,15 @@ PREZZI = {
     "IT-certificato-stato-famiglia-bollo": 7100,       # 39,00 €
 }
 ORDINE_VOCI = list(PREZZI)
+# Tempi di consegna mostrati nel modulo per le voci DocuEngine (il catalogo Openapi dice solo "subito" o "in differita").
+# Dalle pagine prodotto di openapi.it lette il 20/12/2026; gli stessi testi sono in sito/src/data/documenti-online.ts (tempi).
+TEMPI = {
+    "IT-planimetria-catastale": "entro 24 ore lavorative",
+    "IT-visura-targa-pra": "entro 24 ore lavorative",
+    "IT-visura-bolli": "entro 3 giorni lavorativi",
+    **{k: "in pochi secondi" for k in PREZZI if k.startswith(("IT-visura-ordinaria-", "IT-visura-storica-"))},
+    **{k: "da 2 giorni lavorativi (lo chiede a mano un operatore)" for k in PREZZI if k.startswith("IT-certificato-")},
+}
 MARGINE_MINIMO = 1.3   # sotto questo ricarico sul costo Openapi con IVA (listino cambiato) la voce non si vende: prezzo da aggiornare
 
 
@@ -134,12 +145,17 @@ def impronta_telefono(telefono):
     return hashlib.sha256(("tel:" + cifre[-9:]).encode()).hexdigest()[:40] if len(cifre) >= 9 else ""
 
 
-def link_pagamento(centesimi):
+def link_pagamento(centesimi, ident=None):
+    """Link di pagamento GHL del documento `ident` (prezzo con il nome del documento); se manca, quello del prezzo."""
     try:
-        link = (json.loads(os.environ.get("DOCUMENTI_LINK_PAGAMENTO") or "{}") or {}).get(str(centesimi), "")
+        tabella = json.loads(os.environ.get("DOCUMENTI_LINK_PAGAMENTO") or "{}") or {}
     except ValueError:
-        link = ""
-    return link if isinstance(link, str) and link.startswith("https://") else ""
+        tabella = {}
+    for chiave in ([ident] if ident else []) + [str(centesimi)]:
+        link = tabella.get(chiave, "") if isinstance(tabella, dict) else ""
+        if isinstance(link, str) and link.startswith("https://"):
+            return link
+    return ""
 
 
 # ---------- archivio ----------
@@ -200,7 +216,7 @@ def catalogo():
         v = report.voce(ident)
         if not vendibile(ident, v):
             continue
-        voci.append({"id": ident, "nome": v["nome"], "descrizione": v["descrizione"], "tempi": v["tempi"], "prezzo": PREZZI[ident],
+        voci.append({"id": ident, "nome": v["nome"], "descrizione": v["descrizione"], "tempi": TEMPI.get(ident, v["tempi"]), "prezzo": PREZZI[ident],
                      "campi": [{k: c[k] for k in ("chiave", "nome", "tipo", "obbligatorio", "aiuto", "scelte")} for c in v["campi"]]})
     return voci
 
@@ -573,7 +589,7 @@ def salute():
     conti["in_attesa_pagamento"] = len(_in_attesa())
     return {"quando": iso(), "attivo": attivo(), "ghl": _ghl_stato(),
             "openapi": "manca" if not report._token() else ("prova" if report.in_prova() else "vero"),
-            "link_pagamento": all(link_pagamento(p) for p in set(PREZZI.values())), **conti}
+            "link_pagamento": all(link_pagamento(p, i) for i, p in PREZZI.items()), **conti}
 
 
 # ---------- cliente ----------
@@ -587,20 +603,24 @@ def file(o, n):
     return (voce, report.file(o["richiesta"], voce["n"])) if voce and o.get("richiesta") else (None, None)
 
 
+def tempi_di(ident):
+    """Tempi di consegna di una voce, senza leggere il catalogo Openapi (le voci del Catasto sono fisse in report.py)."""
+    return TEMPI.get(ident) or next((v["tempi"] for v in report.VOCI_CATASTO if v["id"] == ident), "")
+
+
 def vista(o):
     stato = o["stato"]
-    return {"codice": o["codice"], "stato": stato, "titolo": o["titolo"], "campi": o["campi"], "prezzo": o["prezzo"], "creato": o["creato"],
-            "pagamento": link_pagamento(o["prezzo"]) if stato == "attesa_pagamento" else "",
-            "simula": stato == "attesa_pagamento" and not in_produzione() and not link_pagamento(o["prezzo"]),
+    return {"codice": o["codice"], "stato": stato, "titolo": o["titolo"], "tempi": tempi_di(o.get("documento")), "campi": o["campi"], "prezzo": o["prezzo"], "creato": o["creato"],
+            "pagamento": link_pagamento(o["prezzo"], o.get("documento")) if stato == "attesa_pagamento" else "",
+            "simula": stato == "attesa_pagamento" and not in_produzione() and not link_pagamento(o["prezzo"], o.get("documento")),
             "prova": bool(o.get("prova")) or report.in_prova(), "avviso": o.get("avviso"),
             "file": [{"n": f["n"], "nome": f["nome"], "scaricabile": f["dimensione"] <= report.MAX_PDF_RISPOSTA} for f in o.get("file") or []] if stato == "pronto" else [],
             "scade": iso(datetime.strptime(o["creato"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(days=report.CONSERVAZIONE_GIORNI))[:10]}
 
 
 def configurazione():
-    prezzi = sorted(set(PREZZI.values()))
     return {"attivo": attivo(), "openapi": bool(report._token()), "prova_openapi": report.in_prova(), "ghl": crm.configurato(),
-            "archivio": archivio.configurato(), "link_pagamento": {str(p): bool(link_pagamento(p)) for p in prezzi},
+            "archivio": archivio.configurato(), "link_pagamento": {i: bool(link_pagamento(p, i)) for i, p in PREZZI.items()},
             "avviso_pagamento": bool(os.environ.get("DOCUMENTI_TOKEN") or os.environ.get("STIMA_PENSIONE_TOKEN"))}
 
 

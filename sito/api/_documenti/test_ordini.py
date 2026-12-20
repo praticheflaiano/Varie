@@ -199,3 +199,22 @@ def test_docuengine_solo_se_vendibile(ordini):
     assert not ordini.vendibile("IT-visura-targa-pra", {**v, "prezzo": 3000})          # listino salito: non si vende in perdita
     assert not ordini.vendibile("IT-visura-targa-pra", {**v, "allegati": True})        # allegati non gestiti dal modulo pubblico
     assert not ordini.vendibile("doc-protesti", {**v, "id": "doc-protesti"})           # non in vendita
+
+
+def test_tempi_di_consegna(ordini):
+    """Ogni voce in vendita ha i tempi di consegna; quelli DocuEngine vengono da TEMPI (il catalogo dice solo subito/differita)."""
+    for ident in ordini.PREZZI:
+        assert ordini.tempi_di(ident), ident
+    assert ordini.tempi_di("IT-visura-bolli") == "entro 3 giorni lavorativi"
+    assert ordini.tempi_di("catasto-visura-immobile") == "in pochi minuti"
+    assert all(v["tempi"] for v in ordini.catalogo())
+
+
+def test_link_di_pagamento_per_documento(ordini, monkeypatch):
+    """Un link per documento (ricevuta GHL con il nome del documento); il prezzo in centesimi resta come riserva."""
+    monkeypatch.setenv("DOCUMENTI_LINK_PAGAMENTO", json.dumps({"catasto-ricerca-persona": "https://link.test/ricerca", "1000": "https://link.test/dieci"}))
+    assert ordini.link_pagamento(1000, "catasto-ricerca-persona") == "https://link.test/ricerca"
+    assert ordini.link_pagamento(1000, "catasto-visura-immobile") == "https://link.test/dieci"
+    assert ordini.link_pagamento(2500, "catasto-estratto-mappa") == ""
+    monkeypatch.setenv("DOCUMENTI_LINK_PAGAMENTO", "non è json")
+    assert ordini.link_pagamento(1000, "catasto-visura-immobile") == ""

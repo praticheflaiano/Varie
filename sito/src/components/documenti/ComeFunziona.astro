@@ -1,0 +1,61 @@
+---
+// Come funziona l'ordine di un documento online, in 4 passi con una barra che avanza (richiesta di Antonio del
+// 20/12/2026: "chiaro, a scanso di equivoci, con qualche animazione"). Il passo 3 dice i tempi del documento.
+// Animazione solo CSS, ferma con prefers-reduced-motion. Testi: sito/src/data/documenti-online.ts (campo tempi).
+import type { Tempi } from "~/data/documenti-online";
+import TempiDocumento from "./TempiDocumento.astro";
+
+interface Props { tempi: Tempi; titolo?: string }
+const { tempi, titolo = "Come funziona" } = Astro.props;
+const passi = [
+  { t: "Scegli e scrivi i dati", d: "Compili il modulo qui sotto con i dati del documento e i tuoi.", icona: "M9 12h6M9 16h6M9 8h2M6 3h9l4 4v14H6z" },
+  { t: "Paghi una volta", d: "Pagamento sicuro con carta, prezzo unico IVA compresa. Nessun abbonamento.", icona: "M3 7h18v10H3zM3 11h18M7 15h3" },
+  { t: "L'ente prepara il documento", d: tempi.spiegazione, icona: "M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" },
+  { t: "Ricevi il PDF per email", d: "Ti scriviamo appena è pronto. Lo scarichi anche dalla pagina del tuo ordine, per 12 mesi.", icona: "M3 6h18v12H3zM3 7l9 6 9-6" },
+];
+---
+<section class="cf mx-auto max-w-5xl px-4 pb-10" aria-labelledby="cf-titolo">
+  <div class="flex flex-wrap items-center gap-3">
+    <h2 id="cf-titolo" class="text-3xl font-extrabold text-[#14142B]">{titolo}</h2>
+    <TempiDocumento tempi={tempi} />
+  </div>
+  <ol class="cf-passi mt-6">
+    {passi.map((p, i) => (
+      <li class:list={["cf-passo", i === 2 && "cf-tempo"]} style={`--i:${i}`}>
+        <span class="cf-icona" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d={p.icona} /></svg>
+        </span>
+        <span class="cf-testo">
+          <strong class="block text-lg text-[#14142B]"><span class="sr-only">Passo {i + 1}: </span>{p.t}</strong>
+          {i === 2 && <strong class="mt-1 block text-[#14142B]">{tempi.breve}</strong>}
+          <span class="mt-1 block text-[#3F3F5A]">{p.d}</span>
+        </span>
+      </li>
+    ))}
+  </ol>
+</section>
+
+<style>
+  .cf-passi { position: relative; display: grid; gap: 1rem; padding: 0; margin: 0; list-style: none; }
+  .cf-passo { position: relative; display: flex; gap: 1rem; align-items: flex-start; padding: 1rem; border-radius: 1rem; background: #F7F7FB; }
+  .cf-tempo { background: #F1EEFF; }
+  .cf-icona { position: relative; z-index: 1; display: flex; flex: none; width: 3rem; height: 3rem; align-items: center; justify-content: center; border-radius: 999px; background: #fff; color: #5B3DF5; border: 2px solid #5B3DF5; }
+  .cf-testo { min-width: 0; }
+  /* Barra che avanza: verticale su telefono, orizzontale da 900 px. */
+  .cf-passi::before, .cf-passi::after { content: ""; position: absolute; left: calc(1rem + 1.5rem - 2px); top: 2.5rem; bottom: 2.5rem; width: 4px; border-radius: 4px; background: #E4E4EE; }
+  .cf-passi::after { background: #5B3DF5; transform-origin: top; animation: cf-barra-v 8s ease-in-out infinite; }
+  .cf-icona { animation: cf-acceso 8s ease-in-out infinite; animation-delay: calc(var(--i) * 1.4s); }
+  @keyframes cf-barra-v { 0% { transform: scaleY(0); } 70%, 100% { transform: scaleY(1); } }
+  @keyframes cf-barra-o { 0% { transform: scaleX(0); } 70%, 100% { transform: scaleX(1); } }
+  @keyframes cf-acceso { 0%, 8% { background: #fff; color: #5B3DF5; transform: scale(1); } 14% { transform: scale(1.12); } 20%, 80% { background: #5B3DF5; color: #fff; transform: scale(1); } 100% { background: #fff; color: #5B3DF5; } }
+  @media (min-width: 900px) {
+    .cf-passi { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .cf-passo { flex-direction: column; }
+    .cf-passi::before, .cf-passi::after { left: 2.5rem; right: 2.5rem; top: calc(1rem + 1.5rem - 2px); bottom: auto; width: auto; height: 4px; }
+    .cf-passi::after { transform-origin: left; animation-name: cf-barra-o; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cf-passi::after { animation: none; transform: none; }
+    .cf-icona { animation: none; background: #5B3DF5; color: #fff; }
+  }
+</style>

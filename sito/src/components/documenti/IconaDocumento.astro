@@ -1,0 +1,18 @@
+---
+// Tessera quadrata con l'icona di un documento o di un gruppo (colori del gruppo in CATEGORIE[...].tema).
+import { Icon } from "astro-icon/components";
+import type { Tema } from "~/data/documenti-online";
+
+interface Props { icona: string; tema: Tema; grande?: boolean; class?: string }
+const { icona, tema, grande = false, class: classe = "" } = Astro.props;
+---
+<span class:list={["idoc", grande && "idoc-g", classe]} style={`--t:${tema.tessera};--s:${tema.simbolo}`} aria-hidden="true">
+  <Icon name={icona} />
+</span>
+
+<style>
+  .idoc { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 3rem; height: 3rem; border-radius: 14px; background: var(--t); color: var(--s); box-shadow: 0 4px 0 #14142B; transform: rotate(-3deg); }
+  .idoc :global(svg) { width: 1.6rem; height: 1.6rem; }
+  .idoc-g { width: 4rem; height: 4rem; border-radius: 18px; }
+  .idoc-g :global(svg) { width: 2.2rem; height: 2.2rem; }
+</style>
