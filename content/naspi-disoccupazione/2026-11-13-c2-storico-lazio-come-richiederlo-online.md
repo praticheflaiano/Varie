@@ -109,9 +109,7 @@ Ti aiutiamo a fare la richiesta sul Portale Lazio Lavoro e a scaricare l'**estra
 
 ## Ti serve il C2 o l'estratto INPS?
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **NASpI e disoccupazione:** [cosa facciamo](/naspi)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 

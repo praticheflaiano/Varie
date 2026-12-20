@@ -125,34 +125,32 @@ Vieni da noi e pensiamo a tutto: raccogliamo con te la documentazione, ti spiegh
 
 ## Vuoi capire cosa chiedere?
 
-- **Primo incontro gratuito:** [prenota](/prenota)
 - **Invalidità e legge 104:** [come lavoriamo](/invalidita-104)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**A Roma serve ancora la domanda di invalidità dopo il certificato?**
+### A Roma serve ancora la domanda di invalidità dopo il certificato?
 No. Dal 1° marzo 2026 l'invio del certificato medico introduttivo avvia da solo la pratica.
 
-**Ho più di 70 anni: basta il certificato anche per me?**
+### Ho più di 70 anni: basta il certificato anche per me?
 Non sempre. Se il medico certifica una malattia cronica e una perdita progressiva di autonomia, dal 1° giugno 2026 serve ancora la domanda all'INPS entro 90 giorni dal certificato.
 
-**Chi può fare il certificato?**
+### Chi può fare il certificato?
 Un medico certificatore abilitato sulla piattaforma dell'INPS.
 
-**Vivo fuori Roma: vale anche per me?**
+### Vivo fuori Roma: vale anche per me?
 Dipende dalla provincia. Oggi la riforma si applica in 60 province; dal 1° gennaio 2027 vale in tutta Italia. Nelle province che entrano dal 2027 (nel Lazio Latina, Rieti e Viterbo) un certificato fatto con il vecchio sistema va completato con la domanda entro il 31 dicembre 2026.
 
-**Chi fa la visita?**
+### Chi fa la visita?
 L'Unità di valutazione di base dell'INPS.
 
-**Cosa si intende per disabilità grave?**
+### Cosa si intende per disabilità grave?
 È l'handicap grave della legge 104 (art. 3, comma 3): la condizione ha ridotto l'autonomia personale, rispetto all'età, al punto da richiedere un intervento assistenziale permanente, continuativo e globale. Con la riforma la legge parla di "sostegno intensivo".
 
-**Quanto costa la pratica di invalidità o 104 al patronato?**
+### Quanto costa la pratica di invalidità o 104 al patronato?
 Da noi il primo incontro è gratuito e i costi del certificato e della pratica te li diciamo prima di iniziare. Chiedi il preventivo su WhatsApp al 371 623 0690.
 
-**Ci sono aumenti per l'invalidità civile nel 2027?**
+### Ci sono aumenti per l'invalidità civile nel 2027?
 Gli importi 2027 di pensione di invalidità, assegno mensile e accompagnamento l'INPS non li ha ancora comunicati: arrivano con la circolare annuale sul rinnovo delle pensioni e delle prestazioni assistenziali, e aggiorneremo la pagina. Per le pensioni in generale leggi la guida sulla [rivalutazione delle pensioni 2027](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce).
 
 ## Articoli correlati

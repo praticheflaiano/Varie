@@ -158,22 +158,22 @@ Verifichi di avere a disposizione:
 
 ## Domande frequenti
 
-**Posso cumulare borsa DiSCo, no tax area, Carta del Merito e detrazione affitto?**
+### Posso cumulare borsa DiSCo, no tax area, Carta del Merito e detrazione affitto?
 Si, sono misure indipendenti. La borsa DiSCo viene erogata cash, la no tax area e un'esenzione contributiva, la Carta del Merito e un bonus consumi cultura, la detrazione 730 e un risparmio IRPEF per il genitore. Le quattro misure si sommano legittimamente.
 
-**Mio figlio si e diplomato con 99/100. Ha diritto a qualche bonus specifico per il merito?**
+### Mio figlio si e diplomato con 99/100. Ha diritto a qualche bonus specifico per il merito?
 La Carta del Merito statale richiede esattamente 100/100. Alcuni Comuni e fondazioni private (es. Camera di Commercio, banche locali) erogano premi anche per voti tra 90 e 99: verifichi gli avvisi pubblicati dal Comune di Roma e dal Municipio III.
 
-**L'ISEE per il bando DiSCo e lo stesso del 730?**
+### L'ISEE per il bando DiSCo e lo stesso del 730?
 No. Per le prestazioni universitarie serve l'**ISEE per prestazioni agevolate per il diritto allo studio universitario** (ISEE-U), che considera anche il nucleo dello studente fuori sede in modo differente. Il CAF lo redige nella stessa DSU spuntando la sezione dedicata.
 
-**Posso fare ISEE-U gratis al CAF?**
+### Posso fare ISEE-U gratis al CAF?
 Si. La prima presentazione della DSU e **gratuita per legge** (D.M. 164/1999, convenzione INPS-CAF). Le presentazioni successive nello stesso anno per modifiche o nuove prestazioni possono essere a pagamento secondo il tariffario del singolo CAF.
 
-**Carta Dedicata a Te 2026: come faccio a sapere se siamo tra i beneficiari?**
+### Carta Dedicata a Te 2026: come faccio a sapere se siamo tra i beneficiari?
 Non si fa domanda. Il Comune trasmette all'INPS gli elenchi sulla base delle DSU. Se siete beneficiari ricevete una comunicazione dal Comune e ritirate la card a Poste Italiane con il codice ricevuto. Per essere candidabili: 3+ componenti, ISEE valido < 15.000 euro, residenti nello stesso Comune.
 
-**Mio figlio fa l'ITS a Roma. Puo chiedere borse e alloggio DiSCo?**
+### Mio figlio fa l'ITS a Roma. Puo chiedere borse e alloggio DiSCo?
 DiSCo Lazio finanzia prevalentemente l'universita; per gli ITS esistono **borse e voucher dedicati** della Regione Lazio (assessorato lavoro e formazione) che variano per indirizzo. Verifichi il bando del singolo ITS.
 
 ## Perche rivolgersi al Centro Pratiche Flaiano

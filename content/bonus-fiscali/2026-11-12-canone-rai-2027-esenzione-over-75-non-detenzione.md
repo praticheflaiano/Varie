@@ -162,34 +162,32 @@ Sono **dichiarazioni sostitutive** (si firmano sotto la propria responsabilità)
 
 Nel nostro ufficio di **Via Filoteo Alberini 25 int. 10**, a **Vigne Nuove**, controlliamo se hai diritto all'esenzione e ci occupiamo della pratica. Inviamo noi la dichiarazione di non detenzione come CAF, ti aiutiamo con il modulo over 75 e con la richiesta di rimborso. Vengono da noi anche da Tufello, Conca d'Oro, Bufalotta, Porta di Roma e da tutto il Municipio III di Roma.
 
-- **Prenota:** [la dichiarazione per il canone RAI](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 - **Orari:** lunedì-giovedì 9:30-13:00 e 15:30-18:00, venerdì 9:30-14:00
 
 ## Domande frequenti
 
-**Quanto costa il canone RAI nel 2027?**
+### Quanto costa il canone RAI nel 2027?
 L'importo per il 2027 è in corso di definizione. Oggi è di 90 euro all'anno, in 10 rate da 9 euro.
 
-**Gli over 75 non pagano il canone RAI?**
+### Gli over 75 non pagano il canone RAI?
 Non lo pagano solo se hanno un reddito, sommato a quello del coniuge, fino a 8.000 euro l'anno, non vivono con altre persone con reddito (a parte colf e badanti) e presentano la dichiarazione. Per tutto il 2027 il termine è il 30 aprile 2027.
 
-**Come si chiede l'esenzione dal canone RAI 2027 all'Agenzia delle Entrate?**
+### Come si chiede l'esenzione dal canone RAI 2027 all'Agenzia delle Entrate?
 Con il modello di dichiarazione sostitutiva dell'Agenzia delle Entrate: online o tramite un CAF per la non detenzione, con raccomandata, PEC o in ufficio per l'esenzione over 75. Possiamo prepararla e inviarla noi.
 
-**Entro quando si presenta la dichiarazione di non detenzione per non pagare il canone RAI 2027?**
+### Entro quando si presenta la dichiarazione di non detenzione per non pagare il canone RAI 2027?
 Entro il 31 gennaio 2027, che cade di domenica: meglio inviarla entro venerdì 29 gennaio. Puoi già inviarla adesso, perché la finestra è aperta dal 1 luglio 2026.
 
-**Ho mandato la dichiarazione di non detenzione l'anno scorso: vale anche per il 2027?**
+### Ho mandato la dichiarazione di non detenzione l'anno scorso: vale anche per il 2027?
 No. Vale un anno solo e va ripresentata ogni anno.
 
-**Canone RAI over 75: ho l'esenzione se vivo con un figlio che lavora?**
+### Canone RAI over 75: ho l'esenzione se vivo con un figlio che lavora?
 No. Non devi vivere con persone che hanno un reddito proprio, a parte il coniuge o colf e badanti.
 
-**Ho già l'esenzione over 75: devo rifare la domanda nel 2027?**
+### Ho già l'esenzione over 75: devo rifare la domanda nel 2027?
 No, continua a valere. Va comunicato solo se perdi i requisiti.
 
-**Ho perso la scadenza del 31 gennaio per la non detenzione: cosa succede?**
+### Ho perso la scadenza del 31 gennaio per la non detenzione: cosa succede?
 Puoi presentarla entro il 30 giugno 2027. In questo caso eviti solo le rate di luglio-dicembre.
 
 ## Articoli correlati

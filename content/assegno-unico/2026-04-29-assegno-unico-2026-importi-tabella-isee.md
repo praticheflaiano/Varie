@@ -181,12 +181,7 @@ La domanda di Assegno Unico con noi costa **15 € in ufficio** (**10 €** con 
 
 ## Prenoti la domanda AUU
 
-**Modalita di prenotazione:**
-
-- **Online:** [link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1](https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1)
-- **Telefono:** 06 9784 5429
-- **WhatsApp:** 371 6230 690
-- **Sede:** Via Filoteo Alberini 25 int 10, 00139 Roma (Centro Acquisti Flaiano - Vigne Nuove)
+> [Prenota la domanda di Assegno Unico](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza.
 
 > **Consiglio:** Se non hai ancora rinnovato l'ISEE 2026, fallo **entro il 30 giugno** per non perdere gli arretrati AUU da marzo. Vedi la nostra [guida ISEE 2026](https://praticheflaiano.it/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico).
 

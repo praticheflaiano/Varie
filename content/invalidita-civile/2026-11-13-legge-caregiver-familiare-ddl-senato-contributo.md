@@ -149,28 +149,26 @@ Siamo **Patronato ENASC** e **CAF UNSIC** a **Roma Nord**, nel Centro Acquisti F
 
 ## Vuoi capire cosa ti spetta?
 
-- **Primo incontro gratuito:** [prenota](/prenota)
 - **Aiuti per chi assiste un familiare:** [Caregiver familiare a Roma](/caregiver)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**La legge sul caregiver familiare è già in vigore?**
+### La legge sul caregiver familiare è già in vigore?
 No. Al 1° dicembre 2026 è stata approvata dalla Camera ed è all'esame della 10ª Commissione del Senato. Entrerà in vigore solo dopo l'approvazione definitiva e la pubblicazione in Gazzetta Ufficiale.
 
-**Quando sarà approvata la legge sul caregiver?**
+### Quando sarà approvata la legge sul caregiver?
 Non c'è ancora una data. Il termine per gli emendamenti al Senato è scaduto il 12 novembre 2026: se il Senato non cambia il testo, il voto finale chiude l'iter; se lo cambia, il testo torna alla Camera.
 
-**Posso già fare domanda all'INPS?**
+### Posso già fare domanda all'INPS?
 No. La piattaforma deve ancora essere attivata: il testo prevede entro il 2 gennaio 2027.
 
-**Se lavoro posso essere caregiver?**
+### Se lavoro posso essere caregiver?
 Sì. Il riconoscimento e le tutele sul lavoro valgono anche per chi lavora. Il contributo invece spetta solo a chi non lavora o guadagna al massimo 3.000 € lordi l'anno.
 
-**Perdo i permessi della legge 104?**
+### Perdo i permessi della legge 104?
 No. Il testo non toglie i permessi già previsti: aggiunge nuove tutele.
 
-**Come si ottiene oggi il riconoscimento di caregiver familiare a Roma?**
+### Come si ottiene oggi il riconoscimento di caregiver familiare a Roma?
 Con la legge della Regione Lazio n. 5 del 2024: si chiede al Punto Unico di Accesso (PUA) del proprio distretto e dà diritto al tesserino "Card Giver". Il Comune di Roma ha poi il contributo di cura per le disabilità gravissime. Trovi tutto nella pagina [Caregiver familiare a Roma](/caregiver).
 
 ## Articoli correlati

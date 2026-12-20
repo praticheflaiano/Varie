@@ -140,9 +140,6 @@ Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, nel Municipio III d
 
 **Cosa portare:** documento e codice fiscale di tutti i componenti, lettera di fine NASpI o ultimi pagamenti, ultime buste paga, saldi e giacenze dei conti, contratto d'affitto, eventuali verbali di invalidità, SPID o CIE e IBAN. Leggi anche la pagina [NASpI](/naspi) e quella su [ADI e SFL](/adi-sfl).
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
-
 ## Domande frequenti
 
 ### Finita la NASpI posso chiederne un'altra?

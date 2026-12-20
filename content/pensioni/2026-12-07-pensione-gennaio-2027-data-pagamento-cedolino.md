@@ -136,8 +136,6 @@ Tutto quello che seguiamo è nella pagina [pensioni](/pensioni).
 ## Non ti torna l'importo di gennaio?
 
 - **Pensioni:** [cosa seguiamo](/pensioni)
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 

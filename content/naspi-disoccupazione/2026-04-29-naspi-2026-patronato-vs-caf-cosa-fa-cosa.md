@@ -29,7 +29,7 @@ fact_check_result: "PUBBLICABILE - articolo procedurale su convenzioni INPS-CAF 
 
 C'e un'enorme confusione tra **Patronato** e **CAF**. Se hai perso il lavoro e vai a un "ufficio Centro Pratiche Flaiano" pensi che dovrai pagare qualcosa. La realtà è che **la domanda NASpI con il Patronato è gratis** (Legge 152/2001) e che anche **l'ISEE al CAF è gratis** (convenzione INPS-CAF). Si pagano solo alcuni servizi, e il prezzo te lo diciamo sempre prima. Questo articolo chiarisce esattamente chi fa cosa al Centro Pratiche Flaiano (Roma Vigne Nuove), per il caso NASpI 2026.
 
-Per il dettaglio operativo (calcolatore importi, anticipo NASpI in due rate, OCR documenti INPS) vai al nostro portale dedicato: [domandedisoccupazione.it](https://domandedisoccupazione.it).
+Per il dettaglio operativo (calcolatore importi, anticipo NASpI in due rate, OCR documenti INPS) vai alla nostra pagina [NASpI](/naspi) e al [calcolo della NASpI](/calcolo-naspi).
 
 ## La regola in due righe
 
@@ -140,14 +140,9 @@ Il **Centro Pratiche Flaiano** opera dal Centro Acquisti Flaiano in **Via Filote
 
 In alternativa, **consulenza da remoto** (video o telefonica) per chi non puo raggiungere la sede.
 
-**Modalita di prenotazione:**
+> [Prenota la domanda NASpI](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza da tutta Italia.
 
-- **Online:** [link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1](https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1)
-- **Telefono:** 06 9784 5429
-- **WhatsApp:** 371 6230 690
-- **Sede:** Via Filoteo Alberini 25 int 10, 00139 Roma
-
-Per i contenuti tecnici del portale NASpI (calcolatore importi, anticipo NASpI in due rate, OCR documenti INPS, 30+ guide su dimissioni e obblighi): [domandedisoccupazione.it](https://domandedisoccupazione.it).
+Calcolo dell'importo, anticipo NASpI e guide su dimissioni e obblighi sono nella nostra pagina [NASpI](/naspi).
 
 ## Domande frequenti
 
@@ -182,4 +177,4 @@ Per i contenuti tecnici del portale NASpI (calcolatore importi, anticipo NASpI i
 - [ISEE 2026 e DSU 30 giugno per arretrati AUU](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico)
 - [Assegno Unico 2026: importi e fasce ISEE](/blog/assegno-unico-2026-importi-tabella-isee)
 - [Categoria: NASpI e Disoccupazione](/blog/categoria/naspi-disoccupazione)
-- **Portale NASpI dedicato** (calcolatore, OCR, 30+ guide): [domandedisoccupazione.it](https://domandedisoccupazione.it)
+- **Tutto sulla NASpI** (calcolo, anticipo, guide): [NASpI](/naspi)

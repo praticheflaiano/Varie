@@ -99,24 +99,21 @@ Anche questo testo **non è ancora legge**: deve avere i pareri delle commission
 
 Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, Roma (Municipio III). Leggiamo il tuo verbale, ti diciamo a quali agevolazioni hai diritto e prepariamo con te la domanda di CUDE, Disability Card ed esenzione bollo. Quando la riforma sarà definitiva, aggiorneremo questa pagina.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
-
 ## Domande frequenti
 
-**Il CUDE dura già 10 anni?**
+### Il CUDE dura già 10 anni?
 No. Oggi il contrassegno per disabilità permanente dura 5 anni. I 10 anni sono previsti da uno schema di decreto legislativo (Atto del Governo n. 444) non ancora in vigore.
 
-**Il nuovo contrassegno sarà gratis?**
+### Il nuovo contrassegno sarà gratis?
 Secondo lo schema sì, se lo chiedi online sulla piattaforma del Poligrafico dello Stato. Allo sportello il Comune può chiedere i diritti di segreteria.
 
-**Quando entrano in vigore le novità?**
+### Quando entrano in vigore le novità?
 Non c'è ancora una data. I due decreti devono ricevere i pareri del Parlamento e l'approvazione definitiva del Governo, poi essere pubblicati in Gazzetta Ufficiale. Per il contrassegno europeo il Governo deve adottare il decreto entro il 5 febbraio 2027.
 
-**Con il contrassegno disabili a Roma si parcheggia gratis sulle strisce blu?**
+### Con il contrassegno disabili a Roma si parcheggia gratis sulle strisce blu?
 Sì, se i posti riservati sono occupati o non disponibili: lo prevede l'articolo 188, comma 3-bis, del Codice della strada. Il CUDE va esposto in originale e la persona con disabilità deve essere a bordo o accompagnata.
 
-**Quanto costa fare la domanda di CUDE con voi?**
+### Quanto costa fare la domanda di CUDE con voi?
 I costi del Comune di Roma (6,16 € oppure 22,16 € più 16 € di bollo) li trovi nella pagina sul [contrassegno CUDE](/cude). Il costo del nostro servizio te lo diciamo prima di iniziare: chiedi il preventivo su WhatsApp al 371 623 0690.
 
 ## Articoli correlati

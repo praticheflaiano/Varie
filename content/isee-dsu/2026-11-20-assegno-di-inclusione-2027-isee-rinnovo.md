@@ -105,30 +105,27 @@ Non confondere l'ADI con il vecchio **Reddito di inclusione (REI)** né con il *
 
 Siamo **CAF UNSIC** e **Patronato ENASC** a **Vigne Nuove**, Roma (Municipio III). Facciamo l'**ISEE gratis**, la domanda e il rinnovo dell'ADI e ti seguiamo sulla piattaforma SIISL per il Patto di attivazione digitale. Leggi anche la pagina [ADI e SFL](/adi-sfl).
 
-- **Prenota:** [in ufficio a Vigne Nuove](/prenota) (se per un motivo particolare non puoi venire, scrivici)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
-
 ## Domande frequenti
 
-**Devo rifare l'ISEE per l'Assegno di inclusione nel 2027?**
+### Devo rifare l'ISEE per l'Assegno di inclusione nel 2027?
 Sì. L'ISEE del 2026 scade il 31 dicembre 2026 e l'ADI chiede un ISEE valido per tutta la durata. Conviene presentare la nuova DSU a inizio gennaio 2027.
 
-**Dopo 18 mesi l'ADI si ferma per un mese?**
+### Dopo 18 mesi l'ADI si ferma per un mese?
 Non più: dal 1° gennaio 2026 il mese di stop è stato eliminato. La prima rata del rinnovo però è pagata al 50%.
 
-**Quanto dura il rinnovo?**
+### Quanto dura il rinnovo?
 12 mesi, con una nuova domanda e un nuovo Patto di attivazione digitale.
 
-**L'Assegno di inclusione verrà abolito nel 2027?**
+### L'Assegno di inclusione verrà abolito nel 2027?
 No. È in vigore (D.L. 48/2023) e il disegno di legge di bilancio 2027 non lo abolisce: riduce di 100 milioni l'anno i fondi stanziati (articolo 135). Requisiti e soglie di oggi restano quelli della scheda INPS.
 
-**L'Assegno di inclusione aumenta nel 2027?**
+### L'Assegno di inclusione aumenta nel 2027?
 Al 28 novembre 2026 non c'è nessun aumento ufficiale. La legge di bilancio 2027 è ancora in discussione: aggiorneremo la pagina se cambia qualcosa.
 
-**Quanto costa farsi aiutare per l'ADI?**
+### Quanto costa farsi aiutare per l'ADI?
 L'ISEE da noi è gratis. Per domanda e rinnovo dell'ADI chiedi il preventivo su WhatsApp al 371 623 0690. Tutto il servizio è nella pagina [ADI e SFL a Roma](/adi-sfl).
 
-**Qual è la soglia ISEE per l'ADI?**
+### Qual è la soglia ISEE per l'ADI?
 10.140 euro, secondo la scheda INPS. Contano anche il reddito familiare e i patrimoni.
 
 ## Articoli correlati

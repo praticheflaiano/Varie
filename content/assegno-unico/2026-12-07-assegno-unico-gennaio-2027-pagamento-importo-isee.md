@@ -124,8 +124,6 @@ Tutti i dettagli sono nella pagina [Assegno unico](/assegno-unico).
 ## Vuoi l'importo giusto da marzo?
 
 - **ISEE e Assegno unico:** [come funziona e prezzi](/assegno-unico)
-- **Prenota:** [in ufficio a Vigne Nuove](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 

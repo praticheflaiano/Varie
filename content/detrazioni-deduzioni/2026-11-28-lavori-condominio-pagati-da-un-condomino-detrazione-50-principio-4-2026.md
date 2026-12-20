@@ -90,7 +90,7 @@ Siamo **CAF UNSIC** a **Roma**, nel Centro Acquisti Flaiano di **Vigne Nuove** (
 - verifichiamo se hai diritto al **50%** o al **36%** e se rientri nel limite di 96.000 euro;
 - inseriamo le rate nel **730** e le seguiamo negli anni successivi.
 
-Pagina servizio: [730](/730) · [Prenota un appuntamento](/prenota) · Telefono 06 9784 5429 · WhatsApp 371 623 0690
+Pagina servizio: [730](/730).
 
 ## Domande frequenti
 

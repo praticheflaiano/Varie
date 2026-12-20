@@ -162,27 +162,25 @@ Siamo **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquisti F
 ## Vuoi controllare se ti spetta?
 
 - **ISEE:** [prenota l'ISEE gratis](/isee)
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**Chi può chiedere i rimborsi EBIT Lazio?**
+### Chi può chiedere i rimborsi EBIT Lazio?
 I dipendenti che lavorano nel Lazio in aziende che applicano il CCNL Terziario, Distribuzione e Servizi e versano i contributi a EBIT Lazio, con almeno 12 mesi di iscrizione (o 12 mesi di lavoro negli ultimi due anni se a tempo determinato).
 
-**Quanto rimborsa EBIT Lazio per le tasse universitarie?**
+### Quanto rimborsa EBIT Lazio per le tasse universitarie?
 Fino a 500 euro per anno accademico, per il lavoratore o per i figli fino a 30 anni.
 
-**In quanto tempo arrivano i rimborsi EBIT Lazio?**
+### In quanto tempo arrivano i rimborsi EBIT Lazio?
 Di norma entro 40 giorni dalla scadenza della finestra di domanda (60 giorni per cultura, spese funerarie e malattia), secondo il regolamento 2026.
 
-**Il regolamento EBIT Lazio 2027 è già uscito?**
+### Il regolamento EBIT Lazio 2027 è già uscito?
 Al 26 novembre 2026 no: sul sito dell'ente c'è solo il regolamento 2026. Aggiorneremo la guida appena viene pubblicato.
 
-**Serve l'ISEE?**
+### Serve l'ISEE?
 Non è obbligatorio, ma se i fondi non bastano viene pagato prima chi ha l'ISEE più basso. Senza ISEE si passa in fondo.
 
-**Il rimborso è tassato?**
+### Il rimborso è tassato?
 Per libri e tasse universitarie sì: è soggetto a IRPEF, ed EBIT Lazio aggiunge al rimborso la ritenuta calcolata con l'aliquota del primo scaglione. Per le altre prestazioni controlla il regolamento.
 
 ## Articoli correlati

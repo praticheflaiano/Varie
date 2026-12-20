@@ -173,10 +173,8 @@ Siamo un **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquist
 
 Facciamo l'**ISEE gratis** (in ufficio), presentiamo la **domanda di esenzione** come intermediari, controlliamo **metri quadri e occupanti** dell'avviso AMA, prepariamo le comunicazioni di variazione e calcoliamo il **ravvedimento** se una rata è scaduta. Il controllo degli avvisi AMA lo facciamo anche **a distanza**: mandaci l'avviso.
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Servizio:** [IMU e TARI a Roma](/imu-tari)
 - **Richiesta online:** [mandaci l'avviso](/richiesta)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 > **Consiglio:** se il tuo ISEE è basso, prenota a gennaio. ISEE e domanda di esenzione si fanno nello stesso appuntamento, prima della scadenza del 28 febbraio.
 

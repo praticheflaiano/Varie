@@ -159,7 +159,6 @@ Per le cartelle dello Stato no: la dichiarazione di adesione andava presentata e
 Al **Centro Pratiche Flaiano** di Vigne Nuove, nel Municipio III, controlliamo la tua Comunicazione delle somme dovute, verifichiamo quali rate risultano pagate e ti aiutiamo a recuperare i moduli della 4ª rata del 1° febbraio 2027. Siamo vicini a Tufello, Conca d'Oro, Bufalotta e Porta di Roma.
 
 - Pagina servizio: [Cartelle e rateizzazioni](/cartelle-rateizzazione)
-- [Prenota un appuntamento](/prenota)
 - Guida generale: [Rottamazione quinquies 2026: come funziona](/blog/rottamazione-quinquies-2026)
 - Le date del 2027: [Rottamazione quinquies, rate 2027: tutte le scadenze](/blog/rottamazione-quinquies-rate-2027-scadenze)
 - La quater nel 2027: [Rottamazione quater, rate 2027: le ultime 4 scadenze](/blog/rottamazione-quater-rate-2027-scadenze)

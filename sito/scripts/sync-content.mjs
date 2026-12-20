@@ -106,6 +106,14 @@ async function main() {
     // un solo H1 per pagina: il titolo lo stampa il layout, quindi si toglie il "# Titolo" iniziale
     out = out.replace(/^(---\n[\s\S]*?\n---\n\s*)# [^\n]*\n/, "$1");
     const slug = (out.match(/^slug:\s*"?([^"\n]+)"?/m) || [])[1]?.trim();
+    // controlli di forma (20/12/2026): un solo Prenota nel testo, FAQ con "### Domanda?"
+    if (!/^status:\s*"?draft/m.test(out)) {
+      const corpo = out.replace(/^---\n[\s\S]*?\n---\n/, "");
+      const prenota = (corpo.match(/\]\(\/prenota[)?#]|link\.arcanis\.it\/widget\/(?:booking|group)/g) || []).length;
+      if (prenota !== 1) console.warn(`[sync-content] AVVISO: "${slug}" ha ${prenota} pulsanti Prenota (deve essere 1, subito dopo "In breve")`);
+      const faq = corpo.match(/^## (?:Domande frequenti|FAQ)[^\n]*\n([\s\S]*?)(?=^## |(?![\s\S]))/m);
+      if (faq && /^\*\*[^*\n]+\?\*\*\s*$/m.test(faq[1])) console.warn(`[sync-content] AVVISO: "${slug}" ha domande frequenti in grassetto: usa "### Domanda?"`);
+    }
     // riquadro "servizio collegato" (src/data/servizio-collegato.mjs) subito dopo la sezione "In breve"
     const servizio = slug ? servizioHtml(slug, { waLink: WA_LINK, canale: WA_CANALE }) : null;
     if (servizio) {

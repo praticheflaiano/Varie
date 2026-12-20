@@ -149,8 +149,6 @@ Tutti i dettagli, i prezzi e il modulo online sono nella pagina [dimissioni onli
 ## Devi dare le dimissioni?
 
 - **Online da tutta Italia:** [compila il mandato](/dimissioni-online)
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 

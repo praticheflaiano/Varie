@@ -137,27 +137,25 @@ Con il servizio **Unsicolf** scegliamo con te il livello, prepariamo la lettera 
 ## Vuoi assumere una colf o una badante?
 
 - **Servizio colf e badanti:** [cosa facciamo](/colf-badanti)
-- **WhatsApp:** 371 623 0690 · **Telefono:** 06 9784 5429
-- **Appuntamento:** [in ufficio o in videochiamata](/prenota)
 
 ## Domande frequenti
 
-**Entro quando va comunicata l'assunzione di una badante?**
+### Entro quando va comunicata l'assunzione di una badante?
 Entro le ore 24 del giorno prima dell'inizio del lavoro, anche se è domenica o un giorno festivo. Vale anche per il periodo di prova.
 
-**Il contratto scritto è obbligatorio?**
+### Il contratto scritto è obbligatorio?
 Il contratto nazionale prevede la lettera di assunzione firmata dalle due parti; per il contratto a termine la forma scritta è obbligatoria. Mettere tutto per iscritto evita discussioni su orario, livello e paga.
 
-**Che livello ha una badante che assiste un anziano non autosufficiente?**
+### Che livello ha una badante che assiste un anziano non autosufficiente?
 C super se non ha un diploma specifico, D super se ha un diploma o un corso di almeno 500 ore. Se l'anziano è autosufficiente, il livello è B super.
 
-**Posso assumere un mio parente come badante?**
+### Posso assumere un mio parente come badante?
 Tra coniugi no, salvo che il coniuge datore di lavoro abbia l'indennità di accompagnamento. Tra parenti e affini fino al terzo grado l'INPS fa prima dei controlli: ti aiutiamo a capire se il rapporto è possibile.
 
-**Quanto costa assumere una badante convivente?**
+### Quanto costa assumere una badante convivente?
 Con la paga minima 2026, una badante convivente di persona non autosufficiente costa circa 19.800 € l'anno tra stipendio, tredicesima, contributi e TFR, vitto e alloggio esclusi. Puoi fare il conto per il tuo caso con il nostro calcolatore.
 
-**La lavoratrice ha il permesso di soggiorno in rinnovo: posso assumerla?**
+### La lavoratrice ha il permesso di soggiorno in rinnovo: posso assumerla?
 Dipende dal tipo di permesso e dalla ricevuta di rinnovo. Portaci i documenti e verifichiamo prima dell'assunzione.
 
 ## Articoli correlati

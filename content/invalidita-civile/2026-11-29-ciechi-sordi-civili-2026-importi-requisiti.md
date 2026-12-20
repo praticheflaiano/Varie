@@ -141,8 +141,7 @@ Dettagli nella pagina [invalidità civile e 104](/invalidita-104).
 
 ## Vuoi sapere cosa ti spetta?
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
+Nel nostro patronato a Roma Vigne Nuove, o a distanza da tutta Italia, controlliamo il tuo verbale e ti diciamo quali benefici puoi chiedere: pensione, indennità, 104 e agevolazioni. Poi facciamo noi le domande all'INPS.
 
 ## Domande frequenti
 

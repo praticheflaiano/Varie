@@ -174,9 +174,7 @@ Se sul cedolino trovi una trattenuta che non capisci, manca il bonus di dicembre
 
 ## Non ti torna l'importo? Guardiamolo insieme
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Pensioni:** [cosa seguiamo](/pensioni)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 

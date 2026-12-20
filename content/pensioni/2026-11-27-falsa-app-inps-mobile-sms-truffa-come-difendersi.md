@@ -109,9 +109,6 @@ Serviamo Vigne Nuove, Tufello, Conca d'Oro, Bufalotta, Porta di Roma e tutto il 
 
 - **Dove:** Via Filoteo Alberini 25 int. 10, 00139 Roma (Centro Acquisti Flaiano)
 - **Orari:** lunedì-giovedì 9:30-13:00 e 15:30-18:00, venerdì 9:30-14:00
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
-
-> [Prenota un controllo della tua posizione INPS](/prenota): in ufficio a Vigne Nuove o in videochiamata.
 
 ## Domande frequenti
 

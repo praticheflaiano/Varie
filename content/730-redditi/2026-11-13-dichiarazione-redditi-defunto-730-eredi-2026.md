@@ -133,31 +133,29 @@ Seguiamo in un unico posto le pratiche che arrivano dopo un lutto: **ultima dich
 
 ## Ti serve aiuto con la dichiarazione del tuo familiare?
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Successioni:** [cosa seguiamo](/successioni)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 
-**Chi presenta la dichiarazione dei redditi di una persona morta?**
+### Chi presenta la dichiarazione dei redditi di una persona morta?
 Un solo erede, a nome del defunto, indicando il proprio codice fiscale e quello della persona deceduta.
 
-**L'erede può usare il 730?**
+### L'erede può usare il 730?
 Sì, per i redditi 2025, se il decesso è avvenuto nel 2025 o entro il 30 settembre 2026 e il defunto aveva i requisiti (lavoro dipendente, pensione o redditi assimilati). Dopo il 30 settembre 2026 serve il modello Redditi.
 
-**Qual è la scadenza della dichiarazione dei redditi del defunto 2026?**
+### Qual è la scadenza della dichiarazione dei redditi del defunto 2026?
 Per i decessi dal 1° luglio al 31 ottobre 2026 l'invio online va fatto entro il 30 aprile 2027. Per i decessi precedenti valeva il termine ordinario del 2 novembre 2026.
 
-**C'è più tempo per gli eredi?**
+### C'è più tempo per gli eredi?
 Sì. I termini in corso alla data della morte o che scadono entro quattro mesi sono prorogati di sei mesi (art. 65 del D.P.R. 600/1973).
 
-**A chi va il rimborso del 730 del defunto?**
+### A chi va il rimborso del 730 del defunto?
 Agli eredi. Lo paga l'Agenzia delle Entrate, non il datore di lavoro o l'ente pensionistico.
 
-**Si può consegnare il 730 al datore di lavoro del defunto?**
+### Si può consegnare il 730 al datore di lavoro del defunto?
 No. Va presentato all'Agenzia delle Entrate, a un CAF o a un professionista abilitato.
 
-**Se ci sono imposte da pagare?**
+### Se ci sono imposte da pagare?
 Si versano con F24 intestato al defunto.
 
 ## Articoli correlati

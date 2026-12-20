@@ -164,9 +164,7 @@ Leggiamo il verbale con te, verifichiamo se rientri in una delle quattro categor
 
 ## Hai un verbale e paghi ancora il bollo?
 
-- **Prenota:** [in ufficio o in videochiamata](/prenota)
 - **Invalidità e 104:** [come lavoriamo](/invalidita-104)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 ## Domande frequenti
 

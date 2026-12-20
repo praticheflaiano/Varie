@@ -122,35 +122,33 @@ Facciamo **ISEE e domanda nello stesso appuntamento**, controlliamo che le nuove
 ## Non prendere il minimo: rinnova l'ISEE con noi
 
 - **Pagina Assegno unico:** [prezzi e come funziona](/assegno-unico)
-- **Prenota:** [in ufficio a Vigne Nuove](/prenota) (la domanda di Assegno Unico anche online)
-- **Telefono:** 06 9784 5429 · **WhatsApp:** 371 623 0690
 
 > **Consiglio:** prenota a dicembre per un appuntamento nelle prime settimane di gennaio. A febbraio i CAF di Roma sono pieni.
 
 ## Domande frequenti
 
-**Assegno unico 2027 senza ISEE: quanto prendo?**
+### Assegno unico 2027 senza ISEE: quanto prendo?
 Da marzo 2027 l'importo minimo. Nel 2026 il minimo è 58,30 € al mese per figlio minorenne e 29,10 € per i figli da 18 a 21 anni; gli importi 2027 arrivano con la circolare INPS di inizio anno.
 
-**Devo rifare la domanda di Assegno unico nel 2027?**
+### Devo rifare la domanda di Assegno unico nel 2027?
 No, se la domanda è ancora attiva continua da sola. Va solo modificata se cambia qualcosa nella famiglia.
 
-**Cosa succede se non rinnovo l'ISEE?**
+### Cosa succede se non rinnovo l'ISEE?
 Da marzo 2027 ricevi l'importo minimo. Se presenti l'ISEE entro il 30 giugno 2027 recuperi gli arretrati da marzo.
 
-**Quanto sarà l'Assegno unico nel 2027?**
+### Quanto sarà l'Assegno unico nel 2027?
 Gli importi 2027 vengono aggiornati con l'inflazione e pubblicati dall'INPS a inizio anno. Appena escono li aggiungiamo qui.
 
-**Per l'Assegno unico 2027 vale ancora l'ISEE 2026?**
+### Per l'Assegno unico 2027 vale ancora l'ISEE 2026?
 Solo per gennaio e febbraio 2027, che l'INPS paga con i dati precedenti. Da marzo serve l'ISEE 2027, con i redditi del 2025.
 
-**Quando arriva l'Assegno unico a gennaio 2027?**
+### Quando arriva l'Assegno unico a gennaio 2027?
 L'INPS non ha ancora pubblicato il calendario 2027. Le date di dicembre 2026 e gli aggiornamenti sono in [Assegno Unico dicembre 2026: date di pagamento](/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento).
 
-**Ho una casa di proprietà a Roma: il mio ISEE cambia?**
+### Ho una casa di proprietà a Roma: il mio ISEE cambia?
 Per l'Assegno unico il valore della casa escluso dal calcolo arriva fino a 120.000 euro, più 2.500 euro per ogni figlio convivente dopo il primo. In molti casi l'ISEE si abbassa.
 
-**Quanto costa l'ISEE al CAF?**
+### Quanto costa l'ISEE al CAF?
 Da noi è gratis. La domanda di Assegno unico costa 15 euro in ufficio o 19 euro online (10 e 15 euro con la tessera).
 
 ## Articoli correlati

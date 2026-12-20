@@ -219,25 +219,25 @@ Errore comune: pensare che ogni spesa "di salute" sia detraibile. Ecco le **prin
 
 ## Domande frequenti
 
-**Qual è la franchigia per le spese mediche nel 2026?**
+### Qual è la franchigia per le spese mediche nel 2026?
 129,11 euro l'anno per ogni contribuente: si detrae il 19% solo della parte di spesa che supera questa cifra. Le spese pagate nel 2026 vanno nel 730/2027.
 
-**Posso detrarre le spese mediche pagate per i miei genitori anziani?**
+### Posso detrarre le spese mediche pagate per i miei genitori anziani?
 Solo se sono **fiscalmente a carico**, cioe con reddito non superiore a 2.840,51 euro nel 2025. Se hanno una pensione superiore (anche minima INPS oltre soglia), non sono a carico e le loro spese mediche le detraggono loro stessi nel proprio 730 o REDDITI PF.
 
-**Lo scontrino della farmacia senza il mio codice fiscale e detraibile?**
+### Lo scontrino della farmacia senza il mio codice fiscale e detraibile?
 No. Senza codice fiscale dell'intestatario lo scontrino e **non parlante** e la spesa non si detrae. Il farmacista deve registrare il CF al momento del pagamento.
 
-**Le visite mediche pagate con bonifico ma senza fattura sono detraibili?**
+### Le visite mediche pagate con bonifico ma senza fattura sono detraibili?
 Per detrarre serve la **prova della spesa** (ricevuta o fattura) **e** il **pagamento tracciabile**. Solo il bonifico non basta: serve anche il documento del medico che certifica la prestazione (data, importo, codice fiscale del paziente, prestazione resa).
 
-**Posso scaricare le spese mediche del 2024 nel 730/2026?**
+### Posso scaricare le spese mediche del 2024 nel 730/2026?
 No. Le spese vanno detratte **nell'anno in cui sono state sostenute**. Per spese del 2024 si fa il 730/2025 (gia chiuso) o un'integrativa. Se non e stata fatta la dichiarazione, si puo presentare un'**integrativa entro 5 anni** dal termine ordinario.
 
-**La psicoterapia online e detraibile?**
+### La psicoterapia online e detraibile?
 Si, dal 2022 anche le **prestazioni di psicoterapia rese in modalita telematica** da psicologo iscritto all'albo sono detraibili al 19%, con pagamento tracciabile e fattura.
 
-**Le spese del fisioterapista privato si scaricano?**
+### Le spese del fisioterapista privato si scaricano?
 Si, ma serve obbligatoriamente:
 - **Pagamento tracciabile** (no contanti)
 - **Fattura/ricevuta** del fisioterapista iscritto all'albo
@@ -260,11 +260,7 @@ Per le detrazioni mediche il nostro lavoro tipico include:
 
 Porti la **busta delle ricevute mediche del 2025** e la verifichiamo insieme. In una sola seduta scarichiamo tutto il detraibile, scartiamo le spese non valide e Le restituiamo il calcolo netto del rimborso.
 
-**Prenoti online:** https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1
-**Telefono:** 0697845429
-**WhatsApp:** 3716230690
-**Sede:** Via Filoteo Alberini 25 int 10, 00139 Roma (Centro Acquisti Flaiano)
-**Orari:** Lun-Gio 9:30-13:00 / 15:30-18:00 - Ven 9:30-14:00
+Il servizio completo è nella pagina [Modello 730 a Roma](/730).
 
 **Articoli correlati:**
 - [Guida 730/2026: documenti e scadenze](https://praticheflaiano.it/blog/guida-730-2026-documenti-scadenze)
