@@ -9,16 +9,21 @@ import FaqList from "~/components/ui/FaqList.astro";
 import { CATEGORIE, DOCUMENTI_ONLINE, type Categoria } from "~/data/documenti-online";
 import { CONTACT } from "~/consts";
 import TempiDocumento from "~/components/documenti/TempiDocumento.astro";
+import CopertinaDocumento from "~/components/documenti/CopertinaDocumento.astro";
+import IconaDocumento from "~/components/documenti/IconaDocumento.astro";
+import { Icon } from "astro-icon/components";
 
 const attivo = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
 const gruppi = (Object.keys(CATEGORIE) as Categoria[])
   .map((c) => ({ id: c, ...CATEGORIE[c], documenti: DOCUMENTI_ONLINE.filter((d) => d.categoria === c) }))
   .filter((g) => g.documenti.length);
 const passi = [
-  "Scegli il documento e scrivi i dati che servono: codice fiscale, targa o dati dell'immobile.",
-  "Scrivi i tuoi dati, firma le dichiarazioni e paghi in modo sicuro. Prezzo unico, nessun abbonamento.",
-  "La richiesta parte da sola. Il PDF arriva per email nei tempi scritti su ogni documento: alcuni in pochi secondi, altri in qualche giorno lavorativo.",
+  { t: "Scegli il documento", d: "Scrivi i dati che servono: codice fiscale, targa o dati dell'immobile." },
+  { t: "Paghi una volta", d: "Pagamento sicuro con carta. Prezzo unico IVA compresa, nessun abbonamento." },
+  { t: "Ricevi il PDF", d: "La richiesta parte da sola e il PDF arriva per email: alcuni in pochi secondi, altri in qualche giorno lavorativo." },
 ];
+// Tre fogli di esempio nella testata, uno per gruppo (dati inventati dei campi `esempio`).
+const vetrina = ["visura-catastale", "visura-pra", "visura-camerale"].map((s) => DOCUMENTI_ONLINE.find((d) => d.slug === s)!).filter(Boolean);
 // Tempi raggruppati per la risposta "Quanto tempo ci vuole?" (dai dati di ogni documento, così non vanno fuori sincrono).
 const GRUPPI_TEMPI = [["subito", "In pochi secondi"], ["minuti", "In pochi minuti"], ["ore", "Entro 24 ore lavorative"], ["giorni", "In qualche giorno lavorativo"]] as const;
 const tempiTesto = "<ul>" + GRUPPI_TEMPI.map(([tipo, etichetta]) => {
@@ -41,35 +46,68 @@ const faq = [
   noindex={!attivo}
   share={false}
 >
-  <div data-pagefind-ignore={attivo ? undefined : "all"} class="pl do-pl">
-  <div class="pl-main">
-  <section class="mx-auto max-w-5xl px-4 pt-10 pb-6 sm:pt-16">
-    <p class="mb-3 inline-block rounded-full bg-[#F1EEFF] px-4 py-1.5 text-sm font-bold text-[#4B2FE0]">Servizio online · da tutta Italia</p>
-    <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-[#14142B] sm:text-5xl">Documenti e visure <span class="text-[#5B3DF5]">online</span></h1>
-    <p class="mt-5 max-w-3xl text-lg text-[#3F3F5A] sm:text-xl">Visure catastali, ispezioni ipotecarie, visura PRA, visura camerale e certificati: scegli il documento, paghi una volta e ricevi il PDF per email. Senza venire in ufficio e senza abbonamenti.</p>
-    <ol class="mt-6 grid max-w-3xl gap-3">
-      {passi.map((p, i) => <li class="flex gap-3 text-[#14142B]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#5B3DF5] font-bold text-white">{i + 1}</span><span class="pt-1">{p}</span></li>)}
-    </ol>
+  <div data-pagefind-ignore={attivo ? undefined : "all"}>
+  <section class="di-hero">
+    <div class="di-hero-in">
+      <div class="min-w-0">
+        <p class="di-occhiello"><Icon name="lucide:globe" aria-hidden="true" />Servizio online · da tutta Italia</p>
+        <h1 class="di-h1">Documenti e visure <span class="hl-lime">online</span></h1>
+        <p class="di-lead">Visure catastali, ispezioni ipotecarie, visura PRA, visura camerale e certificati: scegli il documento, paghi una volta e ricevi il PDF per email. Senza venire in ufficio e senza abbonamenti.</p>
+        <nav aria-label="Gruppi di documenti" class="mt-6">
+          <ul class="di-gruppi">
+            {gruppi.map((g) => (
+              <li><a href={`#${g.id}`} class="di-gruppo" style={`--t:${g.tema.tessera};--s:${g.tema.simbolo}`}><span class="di-gruppo-icona" aria-hidden="true"><Icon name={g.tema.icona} /></span>{g.nome}</a></li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+      <div class="di-pila" aria-hidden="true">
+        {vetrina.map((d, i) => (
+          <CopertinaDocumento class={`di-pila-${i}`} piccola tema={CATEGORIE[d.categoria].tema} icona={d.icona} ente={d.esempio.ente} titolo={d.esempio.titolo} righe={d.esempio.righe} adesivo={i === 2 ? d.tempi.breve : undefined} />
+        ))}
+      </div>
+    </div>
   </section>
 
+  <section class="di-fascia" aria-labelledby="di-come">
+    <div class="di-fascia-in">
+      <h2 id="di-come" class="di-fascia-titolo">Come funziona</h2>
+      <ol class="di-passi">
+        {passi.map((p, i) => <li><span class="di-num">{i + 1}</span><span><strong>{p.t}</strong><span>{p.d}</span></span></li>)}
+      </ol>
+    </div>
+  </section>
+
+  <div class="pl do-pl">
+  <div class="pl-main">
   {gruppi.map((g) => (
-    <section class="mx-auto max-w-5xl px-4 pb-10" id={g.id}>
-      <h2 class="text-3xl font-extrabold text-[#14142B]">{g.nome}</h2>
-      <p class="mt-2 text-[#3F3F5A]">{g.frase}</p>
-      <ul class="mt-5 grid gap-4 sm:grid-cols-2">
+    <section class="mx-auto max-w-5xl px-4 pt-12" id={g.id}>
+      <div class="flex items-center gap-4">
+        <IconaDocumento icona={g.tema.icona} tema={g.tema} grande />
+        <div class="min-w-0">
+          <h2 class="text-3xl font-extrabold text-[#14142B]">{g.nome}</h2>
+          <p class="mt-1 text-[#3F3F5A]">{g.frase}</p>
+        </div>
+      </div>
+      <ul class="mt-6 grid gap-4 p-0 sm:grid-cols-2" style="list-style:none">
         {g.documenti.map((d) => (
-          <li class="flex flex-col rounded-2xl border-2 border-[#E4E4EE] bg-white p-5">
-            <h3 class="text-lg font-extrabold text-[#14142B]">{d.nome}</h3>
-            <p class="mt-2"><TempiDocumento tempi={d.tempi} piccola /></p>
-            <p class="mt-2 flex-1 text-[#3F3F5A]">{d.breve}</p>
-            <a href={`/documenti-online/${d.slug}`} class="mt-4 inline-flex min-h-11 items-center justify-center rounded-full bg-[#5B3DF5] px-5 py-2.5 font-bold text-white" style="text-decoration:none" aria-label={`${d.nome}: cos'è, esempio e richiesta`}>Vedi e richiedi</a>
+          <li class="di-card" style={`--f:${g.tema.sfondo}`}>
+            <div class="flex items-start gap-3">
+              <IconaDocumento icona={d.icona} tema={g.tema} />
+              <div class="min-w-0">
+                <h3 class="text-lg font-extrabold leading-snug text-[#14142B]">{d.nome}</h3>
+                <p class="mt-1"><TempiDocumento tempi={d.tempi} piccola /></p>
+              </div>
+            </div>
+            <p class="mt-3 flex-1 text-[#3F3F5A]">{d.breve}</p>
+            <a href={`/documenti-online/${d.slug}`} class="btn btn-primary mt-5 self-start" aria-label={`${d.nome}: cos'è, esempio e richiesta`}>Vedi e richiedi</a>
           </li>
         ))}
       </ul>
     </section>
   ))}
 
-  <section class="mx-auto max-w-5xl px-4 pb-12">
+  <section class="mx-auto max-w-5xl px-4 pt-12 pb-12">
     <h2 class="mb-4 text-3xl font-extrabold text-[#14142B]">Domande frequenti</h2>
     <FaqList items={faq} />
     <p class="mt-6 text-[#3F3F5A]">Le condizioni del servizio (prezzo, rimborso, recesso, uso dei documenti) sono in fondo alla pagina di ogni documento.</p>
@@ -77,11 +115,47 @@ const faq = [
   </div>
   <PageAside />
   </div>
+  </div>
 </BaseLayout>
 
 <style>
+  .di-hero { padding: 36px 16px 40px; overflow: hidden; }
+  .di-hero-in { display: grid; gap: 28px; max-width: var(--container-base, 1240px); margin-inline: auto; align-items: center; }
+  @media (min-width: 900px) { .di-hero { padding: 56px 32px 64px; } .di-hero-in { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px; } }
+  .di-occhiello { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #F1EEFF; color: #4B2FE0; font-weight: 700; font-size: 14px; }
+  .di-occhiello :global(svg) { width: 18px; height: 18px; }
+  .di-h1 { margin-top: 18px; font-family: var(--font-display); font-weight: 800; font-size: clamp(2.5rem, 6.4vw, 4.6rem); line-height: 1.02; letter-spacing: -.03em; color: #14142B; }
+  .di-lead { margin-top: 18px; max-width: 40rem; font-size: 1.2rem; color: #3F3F5A; }
+  .di-gruppi { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+  .di-gruppo { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 6px 16px 6px 6px; border: 2px solid #14142B; border-radius: 999px; background: #fff; color: #14142B; font-weight: 700; text-decoration: none; transition: transform .15s, box-shadow .15s; }
+  .di-gruppo:hover { transform: translateY(-2px); box-shadow: 0 4px 0 #14142B; color: #14142B; }
+  .di-gruppo-icona { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 999px; background: var(--t); color: var(--s); }
+  .di-gruppo-icona :global(svg) { width: 18px; height: 18px; }
+
+  .di-pila { position: relative; min-height: 330px; }
+  .di-pila :global(.cd) { position: absolute; width: 74%; }
+  .di-pila :global(.di-pila-0) { left: 0; top: 0; transform: rotate(-6deg); }
+  .di-pila :global(.di-pila-1) { right: 0; top: 40px; transform: rotate(5deg); }
+  .di-pila :global(.di-pila-2) { left: 13%; top: 110px; }
+  @media (min-width: 900px) { .di-pila { min-height: 420px; } .di-pila :global(.di-pila-2) { top: 150px; } }
+
+  .di-fascia { background: #14142B; padding: 32px 16px; }
+  .di-fascia-in { max-width: var(--container-base, 1240px); margin: 0 auto; }
+  @media (min-width: 900px) { .di-fascia { padding-inline: 32px; } }
+  .di-fascia-titolo { font-family: var(--font-display); font-size: 1.9rem; font-weight: 800; color: #fff; }
+  .di-passi { display: grid; gap: 18px; margin: 16px 0 0; padding: 0; list-style: none; }
+  @media (min-width: 760px) { .di-passi { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .di-passi li { display: flex; gap: 14px; color: #fff; }
+  .di-passi strong { display: block; font-size: 1.15rem; color: #D4FF4F; }
+  .di-passi li > span > span { display: block; margin-top: 2px; }
+  .di-num { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; background: #D4FF4F; color: #14142B; font-weight: 900; font-size: 1.1rem; transform: rotate(-4deg); }
+
+  .di-card { display: flex; flex-direction: column; border-radius: 24px; background: var(--f); border: 2px solid transparent; padding: 20px; transition: border-color .15s, transform .15s; }
+  .di-card:hover { border-color: #14142B; transform: translateY(-3px); }
+
   @media (min-width: 1200px) {
-    .do-pl > :global(.ps-aside) { margin-top: 64px; }
-    .do-pl > .pl-main > section { padding-inline: 0; }
+    .do-pl > :global(.ps-aside) { margin-top: 48px; }
+    .do-pl > .pl-main > :global(section) { padding-inline: 0; }
   }
+  @media (prefers-reduced-motion: reduce) { .di-gruppo, .di-card { transition: none; } .di-gruppo:hover, .di-card:hover { transform: none; } }
 </style>

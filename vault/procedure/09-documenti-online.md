@@ -63,6 +63,10 @@ Condizioni uniche in `sito/src/components/documenti/CondizioniDocumenti.astro` (
   subito/differita). Ogni pagina mostra l'etichetta dei tempi (`TempiDocumento.astro`), i 4 passi animati
   (`ComeFunziona.astro`, ferma con prefers-reduced-motion) e "Cosa ti serve per ordinarlo" (campo `dati`, lista).
   Ricontrollare i tempi quando cambia il listino.
+- Grafica (20/12/2026, Antonio: "la pagina è basica, servono grafiche e icone come il resto del sito"): testata a tutta
+  larghezza con evidenziatore lime e illustrazione del documento (`CopertinaDocumento.astro`, dati inventati
+  dell'`esempio`, decorativa), fascia scura dei vantaggi, schede colorate con icone; icone lucide per documento
+  (campo `icona`) e per gruppo (`CATEGORIE[...].tema`, con i colori), tessere in `IconaDocumento.astro`.
 - Planimetria: Openapi chiede documento d'identità dell'intestatario e delega come allegati; il modulo non li raccoglie
   (`vendibile` esclude le voci con file), quindi la pagina manda a WhatsApp (`allegati: true`). Certificati del Comune:
   li lavora a mano un CAF o Patronato scelto da Openapi; lo schema API segna come obbligatori anche motivo e documento

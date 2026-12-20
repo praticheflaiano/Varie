@@ -8,11 +8,18 @@
 
 export type Categoria = "casa" | "auto" | "imprese" | "comune";
 
-export const CATEGORIE: Record<Categoria, { nome: string; frase: string }> = {
-  casa: { nome: "Case e terreni", frase: "Catasto e Conservatoria: per successioni, compravendite, IMU e affitti." },
-  auto: { nome: "Auto e moto", frase: "Pubblico Registro Automobilistico e bollo." },
-  imprese: { nome: "Imprese", frase: "Registro delle imprese della Camera di Commercio." },
-  comune: { nome: "Certificati del Comune", frase: "Per chi non ha SPID o CIE e non può scaricarli da solo." },
+/** Grafica di ogni gruppo: icona lucide (astro-icon) e colori della palette del sito (contrasti verificati con axe). */
+export type Tema = { icona: string; sfondo: string; inchiostro: string; tessera: string; simbolo: string };
+
+export const CATEGORIE: Record<Categoria, { nome: string; frase: string; tema: Tema }> = {
+  casa: { nome: "Case e terreni", frase: "Catasto e Conservatoria: per successioni, compravendite, IMU e affitti.",
+    tema: { icona: "lucide:house", sfondo: "#F1EEFF", inchiostro: "#14142B", tessera: "#5B3DF5", simbolo: "#FFFFFF" } },
+  auto: { nome: "Auto e moto", frase: "Pubblico Registro Automobilistico e bollo.",
+    tema: { icona: "lucide:car-front", sfondo: "#FFE3EC", inchiostro: "#14142B", tessera: "#DB2E6B", simbolo: "#FFFFFF" } },
+  imprese: { nome: "Imprese", frase: "Registro delle imprese della Camera di Commercio.",
+    tema: { icona: "lucide:briefcase", sfondo: "#F8FFE3", inchiostro: "#14142B", tessera: "#D4FF4F", simbolo: "#14142B" } },
+  comune: { nome: "Certificati del Comune", frase: "Per chi non ha SPID o CIE e non può scaricarli da solo.",
+    tema: { icona: "lucide:landmark", sfondo: "#F7F7FB", inchiostro: "#14142B", tessera: "#14142B", simbolo: "#D4FF4F" } },
 };
 
 export type Tempi = { tipo: "subito" | "minuti" | "ore" | "giorni"; breve: string; spiegazione: string; fonte: string };
@@ -22,6 +29,8 @@ export type DocumentoOnline = {
   categoria: Categoria;
   /** Nome breve per card e titoli. */
   nome: string;
+  /** Icona lucide del documento (astro-icon), es. "lucide:map". */
+  icona: string;
   /** h1 della pagina. */
   titolo: string;
   /** Titolo per Google (fino a 60 caratteri). */
@@ -52,6 +61,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "visura-catastale",
     categoria: "casa",
     nome: "Visura catastale",
+    icona: "lucide:file-search",
     titolo: "Visura catastale online",
     seo: "Visura catastale online: per immobile o per persona",
     descrizione: "Visura catastale attuale o storica, per immobile o per codice fiscale: la chiedi online e ricevi il PDF del Catasto per email. Centro Pratiche Flaiano, Roma.",
@@ -79,6 +89,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "ricerca-immobili",
     categoria: "casa",
     nome: "Ricerca immobili di una persona",
+    icona: "lucide:map-pin-house",
     titolo: "Ricerca immobili intestati a una persona",
     seo: "Ricerca immobili per codice fiscale: dove e quanti",
     descrizione: "Scopri quali immobili risultano a un codice fiscale, in una provincia o in tutta Italia: utile per successioni e controlli. Centro Pratiche Flaiano, Roma.",
@@ -105,6 +116,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "planimetria-catastale",
     categoria: "casa",
     nome: "Planimetria catastale",
+    icona: "lucide:layout-dashboard",
     titolo: "Planimetria catastale online",
     seo: "Planimetria catastale online: chi può chiederla",
     descrizione: "Planimetria catastale dell'appartamento o del locale, in PDF: per compravendita, affitto e lavori. Solo per intestatari o con delega. Centro Pratiche Flaiano, Roma.",
@@ -132,6 +144,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "estratto-di-mappa",
     categoria: "casa",
     nome: "Estratto di mappa",
+    icona: "lucide:land-plot",
     titolo: "Estratto di mappa catastale online",
     seo: "Estratto di mappa catastale online in PDF",
     descrizione: "Estratto di mappa catastale di un terreno o di un fabbricato, in PDF: per frazionamenti, lavori e compravendite. Centro Pratiche Flaiano, Roma.",
@@ -157,6 +170,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "elaborato-planimetrico",
     categoria: "casa",
     nome: "Elaborato planimetrico",
+    icona: "lucide:building-2",
     titolo: "Elaborato planimetrico online",
     seo: "Elaborato planimetrico online: parti comuni e subalterni",
     descrizione: "Elaborato planimetrico dell'edificio con subalterni e parti comuni, in PDF: utile per condominio, successioni e compravendite. Centro Pratiche Flaiano, Roma.",
@@ -182,6 +196,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "ispezione-ipotecaria",
     categoria: "casa",
     nome: "Ispezione ipotecaria",
+    icona: "lucide:scale",
     titolo: "Ispezione ipotecaria online",
     seo: "Ispezione ipotecaria online: ipoteche e pignoramenti",
     descrizione: "Ispezione ipotecaria per persona o per immobile: ipoteche, pignoramenti, compravendite e successioni registrate in Conservatoria. Centro Pratiche Flaiano, Roma.",
@@ -208,6 +223,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "visura-pra",
     categoria: "auto",
     nome: "Visura PRA per targa",
+    icona: "lucide:car-front",
     titolo: "Visura PRA per targa online",
     seo: "Visura PRA per targa online: proprietario e gravami",
     descrizione: "Visura PRA per targa: dati del veicolo, intestatario, fermi amministrativi e ipoteche. Utile prima di comprare un'auto usata. Centro Pratiche Flaiano, Roma.",
@@ -234,6 +250,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "visura-bolli-auto",
     categoria: "auto",
     nome: "Visura bolli auto",
+    icona: "lucide:receipt",
     titolo: "Visura bolli auto online",
     seo: "Visura bolli auto online: pagamenti e arretrati",
     descrizione: "Visura dei bolli di un veicolo: quali anni risultano pagati e quali no. Utile per auto usate e veicoli ereditati. Centro Pratiche Flaiano, Roma.",
@@ -259,6 +276,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "visura-camerale",
     categoria: "imprese",
     nome: "Visura camerale",
+    icona: "lucide:store",
     titolo: "Visura camerale online",
     seo: "Visura camerale online: ordinaria e storica",
     descrizione: "Visura camerale ordinaria o storica di ditte individuali e società, in PDF dal Registro delle imprese. Centro Pratiche Flaiano, Roma.",
@@ -285,6 +303,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "certificato-di-residenza",
     categoria: "comune",
     nome: "Certificato di residenza",
+    icona: "lucide:home",
     titolo: "Certificato di residenza online",
     seo: "Certificato di residenza online senza SPID",
     descrizione: "Certificato di residenza anagrafica in PDF, con o senza marca da bollo, anche se non hai SPID. Centro Pratiche Flaiano, Roma.",
@@ -310,6 +329,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     slug: "stato-di-famiglia",
     categoria: "comune",
     nome: "Stato di famiglia",
+    icona: "lucide:users",
     titolo: "Certificato di stato di famiglia online",
     seo: "Stato di famiglia online senza SPID",
     descrizione: "Certificato di stato di famiglia in PDF, con o senza marca da bollo, anche se non hai SPID. Centro Pratiche Flaiano, Roma.",
