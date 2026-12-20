@@ -199,3 +199,12 @@ def test_docuengine_solo_se_vendibile(ordini):
     assert not ordini.vendibile("IT-visura-targa-pra", {**v, "prezzo": 3000})          # listino salito: non si vende in perdita
     assert not ordini.vendibile("IT-visura-targa-pra", {**v, "allegati": True})        # allegati non gestiti dal modulo pubblico
     assert not ordini.vendibile("doc-protesti", {**v, "id": "doc-protesti"})           # non in vendita
+
+
+def test_tempi_di_consegna(ordini):
+    """Ogni voce in vendita ha i tempi di consegna; quelli DocuEngine vengono da TEMPI (il catalogo dice solo subito/differita)."""
+    for ident in ordini.PREZZI:
+        assert ordini.tempi_di(ident), ident
+    assert ordini.tempi_di("IT-visura-bolli") == "entro 3 giorni lavorativi"
+    assert ordini.tempi_di("catasto-visura-immobile") == "in pochi minuti"
+    assert all(v["tempi"] for v in ordini.catalogo())

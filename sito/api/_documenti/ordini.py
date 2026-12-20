@@ -82,6 +82,15 @@ PREZZI = {
     "IT-certificato-stato-famiglia-bollo": 7100,       # 39,00 €
 }
 ORDINE_VOCI = list(PREZZI)
+# Tempi di consegna mostrati nel modulo per le voci DocuEngine (il catalogo Openapi dice solo "subito" o "in differita").
+# Dalle pagine prodotto di openapi.it lette il 20/12/2026; gli stessi testi sono in sito/src/data/documenti-online.ts (tempi).
+TEMPI = {
+    "IT-planimetria-catastale": "entro 24 ore lavorative",
+    "IT-visura-targa-pra": "entro 24 ore lavorative",
+    "IT-visura-bolli": "entro 3 giorni lavorativi",
+    **{k: "in pochi secondi" for k in PREZZI if k.startswith(("IT-visura-ordinaria-", "IT-visura-storica-"))},
+    **{k: "da 2 giorni lavorativi (lo chiede a mano un operatore)" for k in PREZZI if k.startswith("IT-certificato-")},
+}
 MARGINE_MINIMO = 1.3   # sotto questo ricarico sul costo Openapi con IVA (listino cambiato) la voce non si vende: prezzo da aggiornare
 
 
@@ -200,7 +209,7 @@ def catalogo():
         v = report.voce(ident)
         if not vendibile(ident, v):
             continue
-        voci.append({"id": ident, "nome": v["nome"], "descrizione": v["descrizione"], "tempi": v["tempi"], "prezzo": PREZZI[ident],
+        voci.append({"id": ident, "nome": v["nome"], "descrizione": v["descrizione"], "tempi": TEMPI.get(ident, v["tempi"]), "prezzo": PREZZI[ident],
                      "campi": [{k: c[k] for k in ("chiave", "nome", "tipo", "obbligatorio", "aiuto", "scelte")} for c in v["campi"]]})
     return voci
 
@@ -587,9 +596,14 @@ def file(o, n):
     return (voce, report.file(o["richiesta"], voce["n"])) if voce and o.get("richiesta") else (None, None)
 
 
+def tempi_di(ident):
+    """Tempi di consegna di una voce, senza leggere il catalogo Openapi (le voci del Catasto sono fisse in report.py)."""
+    return TEMPI.get(ident) or next((v["tempi"] for v in report.VOCI_CATASTO if v["id"] == ident), "")
+
+
 def vista(o):
     stato = o["stato"]
-    return {"codice": o["codice"], "stato": stato, "titolo": o["titolo"], "campi": o["campi"], "prezzo": o["prezzo"], "creato": o["creato"],
+    return {"codice": o["codice"], "stato": stato, "titolo": o["titolo"], "tempi": tempi_di(o.get("documento")), "campi": o["campi"], "prezzo": o["prezzo"], "creato": o["creato"],
             "pagamento": link_pagamento(o["prezzo"]) if stato == "attesa_pagamento" else "",
             "simula": stato == "attesa_pagamento" and not in_produzione() and not link_pagamento(o["prezzo"]),
             "prova": bool(o.get("prova")) or report.in_prova(), "avviso": o.get("avviso"),

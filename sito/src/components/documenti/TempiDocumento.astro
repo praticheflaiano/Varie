@@ -1,0 +1,29 @@
+---
+// Etichetta con i tempi di consegna di un documento online (verde: subito o pochi minuti; arancio: ore; viola: giorni).
+// Usata nella pagina del documento, in "Come funziona" e nelle schede di /documenti-online.
+import type { Tempi } from "~/data/documenti-online";
+
+interface Props { tempi: Tempi; piccola?: boolean }
+const { tempi, piccola = false } = Astro.props;
+const colori = {
+  subito: "bg-[#E7F6EC] text-[#0E7038]",
+  minuti: "bg-[#E7F6EC] text-[#0E7038]",
+  ore: "bg-[#FFF4E5] text-[#8A4B00]",
+  giorni: "bg-[#F1EEFF] text-[#4B2FE0]",
+}[tempi.tipo];
+const veloce = tempi.tipo === "subito" || tempi.tipo === "minuti";
+---
+<span class:list={["td inline-flex items-center gap-2 rounded-full font-bold", colori, piccola ? "px-3 py-1 text-sm" : "px-4 py-1.5"]}>
+  <svg class:list={["td-icona", veloce && "td-veloce"]} viewBox="0 0 24 24" width={piccola ? 16 : 20} height={piccola ? 16 : 20} fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    {veloce ? <path d="M13 2 4 14h7l-1 8 9-12h-7z" /> : <><circle cx="12" cy="12" r="9" /><path class="td-lancetta" d="M12 7v5l3 2" /></>}
+  </svg>
+  <span><span class="sr-only">Tempi di consegna: </span>{tempi.breve}</span>
+</span>
+
+<style>
+  .td-veloce { animation: td-lampo 2.4s ease-in-out infinite; }
+  .td-lancetta { transform-origin: 12px 12px; animation: td-giro 6s linear infinite; }
+  @keyframes td-lampo { 0%, 70%, 100% { opacity: 1; } 80% { opacity: .35; } 90% { opacity: 1; } }
+  @keyframes td-giro { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .td-veloce, .td-lancetta { animation: none; } }
+</style>

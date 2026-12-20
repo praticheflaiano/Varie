@@ -32,7 +32,7 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
      POST a `/api/documenti/pagamento`). Antonio deve sostituire il valore dell'intestazione `x-stima-token` (ora
      "INCOLLA-QUI-IL-CODICE-DELLA-STIMA") con quello dell'automazione "Stima pensione - avviso pagamento al sito" e
      pubblicarla. Claude non scrive codici segreti. Prodotto e link di pagamento ci sono già (19/12/2026):
-     prodotto "Documenti online - visure catastali e ispezioni ipotecarie" (nascosto dallo store) con 4 prezzi,
+     prodotto "Documenti online - Centro Pratiche Flaiano" (nascosto dallo store; 14 prezzi dal 20/12/2026),
      link di pagamento "Documenti online 10/25/29/49" (telefono obbligatorio, coupon ammessi, ritorno a
      `/visure-catastali/ordine`), già in `DOCUMENTI_LINK_PAGAMENTO` (produzione e anteprime). Se cambiano i prezzi
      cambiano anche prezzi e link in GHL e la variabile.
@@ -53,8 +53,20 @@ Condizioni uniche in `sito/src/components/documenti/CondizioniDocumenti.astro` (
 - Una voce non si vende se chiede allegati o se il prezzo non copre più 1,3 volte il costo Openapi con IVA
   (`vendibile` in `ordini.py`: protegge da un aumento del listino).
 - Collegamenti che compaiono da soli con `PUBLIC_DOCUMENTI_ATTIVO=1`: voce in `/servizi/servizi-vari`, voci della ricerca interna (`VOCI_DOCUMENTI` in `sito/src/data/ricerca-sinonimi.ts`), sitemap. Copertine `public/og/p-documenti-online*.jpg`. Privacy aggiornata (tutti gli enti). Menu e home: da decidere con Antonio all'accensione.
-- Prima di accendere, oltre ai punti sopra: prezzi veri da Antonio (listino e proposta mandati il 20/12/2026), un link di
-  pagamento GHL per ogni prezzo nuovo in `DOCUMENTI_LINK_PAGAMENTO`, prezzi anche in `/prezzi`.
+- Prezzi approvati da Antonio il 20/12/2026 (quelli di `PREZZI`). Lo stesso giorno Claude ha creato in GHL i 10 prezzi
+  nuovi sul prodotto (rinominato "Documenti online - Centro Pratiche Flaiano") e i link "Documenti online 11/12/14/16/18/
+  22/35/45/50/71" con le stesse impostazioni dei primi quattro, e li ha messi in `DOCUMENTI_LINK_PAGAMENTO`. All'accensione
+  restano: prezzi anche in `/prezzi`, autorizzazione Openapi, condizioni.
+- Tempi di consegna (richiesta di Antonio del 20/12/2026: "deve essere chiaro quanto ci vuole"): campo `tempi` di ogni
+  documento in `documenti-online.ts`, presi dalla pagina prodotto di openapi.it (link in `fonte`, letta il 20/12/2026);
+  per il modulo e la pagina dell'ordine gli stessi testi sono in `TEMPI` di `ordini.py` (il catalogo DocuEngine dice solo
+  subito/differita). Ogni pagina mostra l'etichetta dei tempi (`TempiDocumento.astro`), i 4 passi animati
+  (`ComeFunziona.astro`, ferma con prefers-reduced-motion) e "Cosa ti serve per ordinarlo" (campo `dati`, lista).
+  Ricontrollare i tempi quando cambia il listino.
+- Planimetria: Openapi chiede documento d'identità dell'intestatario e delega come allegati; il modulo non li raccoglie
+  (`vendibile` esclude le voci con file), quindi la pagina manda a WhatsApp (`allegati: true`). Certificati del Comune:
+  li lavora a mano un CAF o Patronato scelto da Openapi; lo schema API segna come obbligatori anche motivo e documento
+  di esenzione (allegato): se nel catalogo dell'account restano obbligatori, le voci non compaiono nel modulo.
 
 ## Come funziona
 
@@ -97,6 +109,7 @@ controllato ogni mattina da un'attività programmata di Claude. In GHL l'API del
 | Avanzamento con l'avviso di Openapi e il cron | `sito/api/report/avviso.py` |
 | Pagine | `sito/src/pages/visure-catastali.astro`, `sito/src/pages/visure-catastali/ordine.astro` |
 | Modulo | `sito/src/components/documenti/DocumentiOnline.svelte` |
+| Catalogo, tempi, dati che servono | `sito/src/data/documenti-online.ts`, `sito/src/components/documenti/` |
 | Prove | `python3 -m pytest sito/api/_documenti/test_ordini.py` (Openapi e GHL finti) |
 
 Archivio: `documenti/ordini/`, `documenti/attesa/`, `documenti/aperti/`, `documenti/blocchi/`; i PDF stanno con la

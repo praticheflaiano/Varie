@@ -8,6 +8,7 @@ import PageAside from "~/components/layout/PageAside.astro";
 import FaqList from "~/components/ui/FaqList.astro";
 import { CATEGORIE, DOCUMENTI_ONLINE, type Categoria } from "~/data/documenti-online";
 import { CONTACT } from "~/consts";
+import TempiDocumento from "~/components/documenti/TempiDocumento.astro";
 
 const attivo = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
 const gruppi = (Object.keys(CATEGORIE) as Categoria[])
@@ -16,12 +17,20 @@ const gruppi = (Object.keys(CATEGORIE) as Categoria[])
 const passi = [
   "Scegli il documento e scrivi i dati che servono: codice fiscale, targa o dati dell'immobile.",
   "Scrivi i tuoi dati, firma le dichiarazioni e paghi in modo sicuro. Prezzo unico, nessun abbonamento.",
-  "La richiesta parte da sola. Il PDF arriva per email e lo scarichi dalla pagina del tuo ordine.",
+  "La richiesta parte da sola. Il PDF arriva per email nei tempi scritti su ogni documento: alcuni in pochi secondi, altri in qualche giorno lavorativo.",
 ];
+// Tempi raggruppati per la risposta "Quanto tempo ci vuole?" (dai dati di ogni documento, così non vanno fuori sincrono).
+const GRUPPI_TEMPI = [["subito", "In pochi secondi"], ["minuti", "In pochi minuti"], ["ore", "Entro 24 ore lavorative"], ["giorni", "In qualche giorno lavorativo"]] as const;
+const tempiTesto = "<ul>" + GRUPPI_TEMPI.map(([tipo, etichetta]) => {
+  const docs = DOCUMENTI_ONLINE.filter((d) => d.tempi.tipo === tipo);
+  if (!docs.length) return "";
+  const nomi = docs.map((d) => tipo === "giorni" ? `${d.nome} (${d.tempi.breve.toLowerCase()})` : d.nome).join(", ");
+  return `<li><strong>${etichetta}:</strong> ${nomi}.</li>`;
+}).join("") + "</ul>";
 const faq = [
   { question: "C'è un abbonamento o un rinnovo automatico?", answer: "No. Paghi una volta il prezzo scritto accanto al documento, IVA compresa, e basta." },
   { question: "Posso averli gratis da solo?", answer: "Alcuni sì, se hai SPID o CIE e il documento riguarda te: per ognuno ti diciamo dove trovarlo. Da noi paghi la comodità: scegli, paghi e il PDF ti arriva per email." },
-  { question: "Quanto tempo ci vuole?", answer: "Molti documenti arrivano in pochi minuti, altri in qualche ora o qualche giorno: i tempi sono scritti nel modulo, documento per documento." },
+  { question: "Quanto tempo ci vuole?", answer: `Dipende dal documento. ${tempiTesto}Le ore e i giorni sono lavorativi: sabato, domenica e festivi non contano. Il tempo di ogni documento è scritto sulla sua scheda e nella sua pagina.` },
   { question: "E se il documento non arriva?", answer: "Se l'ente non rilascia il documento per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo per intero. Le condizioni complete sono in fondo a ogni pagina." },
   { question: "Mi serve aiuto per capire quale documento chiedere?", answer: `Scrivici su <a href="${CONTACT.whatsapp.link}">WhatsApp</a> o vieni nel nostro ufficio a Roma Vigne Nuove: ti diciamo quale documento serve per la tua pratica.` },
 ];
@@ -51,6 +60,7 @@ const faq = [
         {g.documenti.map((d) => (
           <li class="flex flex-col rounded-2xl border-2 border-[#E4E4EE] bg-white p-5">
             <h3 class="text-lg font-extrabold text-[#14142B]">{d.nome}</h3>
+            <p class="mt-2"><TempiDocumento tempi={d.tempi} piccola /></p>
             <p class="mt-2 flex-1 text-[#3F3F5A]">{d.breve}</p>
             <a href={`/documenti-online/${d.slug}`} class="mt-4 inline-flex min-h-11 items-center justify-center rounded-full bg-[#5B3DF5] px-5 py-2.5 font-bold text-white" style="text-decoration:none" aria-label={`${d.nome}: cos'è, esempio e richiesta`}>Vedi e richiedi</a>
           </li>
