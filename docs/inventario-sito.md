@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-19. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-20. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -112,7 +112,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (116, status published o ready)
+## Articoli online (117, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -132,7 +132,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/bonus-figli-2027-aiuti-nascita-cosa-spetta — Bonus figli 2027: gli aiuti per chi ha un bambino, cosa c'è già e cosa arriva (agg. 2026-12-07)
 - /blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni — Bonus nuovi nati: 1.000 euro per ogni figlio, domanda entro 120 giorni (agg. 2026-12-15)
 - /blog/congedo-parentale-guida-mesi-80-per-cento-domanda — Congedo parentale: quanti mesi spettano, quanto è pagato e come si chiede (agg. 2026-11-24)
-- /blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps — Fondo Valore nuovi nati 2027: il \"salvadanaio\" INPS da 100 euro l'anno per i bambini, cosa sappiamo (agg. 2026-12-03)
+- /blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps — Fondo Valore nuovi nati 2027: il \"salvadanaio\" INPS da 100 euro l'anno per i bambini, cosa sappiamo (agg. 2026-12-20)
 - /blog/maternita-obbligatoria-5-mesi-gravidanza-a-rischio-lavori-pericolosi — Maternità obbligatoria: i 5 mesi, la gravidanza a rischio e i lavori pericolosi (agg. 2026-11-24)
 - /blog/nuovo-bonus-mamme-2026-domanda-inps-31-dicembre — Nuovo bonus mamme 2026: fino a 720 euro, domanda INPS entro il 31 dicembre (agg. 2026-11-26)
 
@@ -144,7 +144,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/carta-acquisti-2026-80-euro-differenza-carta-dedicata-a-te — Carta Acquisti 2026: 80 euro ogni due mesi, chi la prende e differenza con Carta Dedicata a te e Carta di inclusione (agg. 2026-11-27)
 - /blog/carta-dedicata-a-te-2026-2027-scadenza-16-dicembre — Carta Dedicata a te 2026-2027: 500 euro, primo acquisto entro il 16 dicembre (agg. 2026-11-26)
 - /blog/ebit-lazio-welfare-2026-rimborsi-libri-tasse-universitarie-trasporti — EBIT Lazio 2026: rimborsi per libri, tasse universitarie, trasporti e sport (agg. 2026-11-26)
-- /blog/legge-di-bilancio-2027-novita-famiglie-pensionati — Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati (agg. 2026-11-26)
+- /blog/legge-di-bilancio-2027-novita-famiglie-pensionati — Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati (agg. 2026-12-20)
 - /blog/treni-bus-gratis-giovani-lazio-natale-2026-carta-bella-x-noi — Treni e bus gratis per i giovani nel Lazio a Natale 2026: dall'8 dicembre al 6 gennaio con la Carta Bella X Noi (agg. 2026-12-03)
 - /blog/voucher-sport-lazio-2026-scorrimento-graduatoria-come-controllare — Voucher Sport Lazio 2026: scorrimento della graduatoria a oltre 77mila posizioni. Come controllare i 500 € (agg. 2026-12-03)
 
@@ -242,9 +242,10 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/pensione-gennaio-2027-data-pagamento-cedolino — Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel cedolino (agg. 2026-12-15)
 - /blog/pensione-minima-2027-quanto-aumenta — Pensione minima 2027: importo, quanto aumenta con il 3,2% e l'aumento extra dell'1,3% (agg. 2026-12-10)
 - /blog/pensione-reversibilita-quanto-spetta-domanda — Pensione di reversibilità: quanto spetta, a chi e come fare domanda (agg. 2026-12-07)
+- /blog/quota-64-pensione-anticipata-2027-requisiti — Quota 64 nel 2027: pensione anticipata a 64 anni con 38 o 39 anni di contributi (agg. 2026-12-20)
 - /blog/ratei-pensione-non-riscossi-eredi-domanda-inps — Ratei di pensione non riscossi: come li chiedono gli eredi all'INPS, a chi spettano e quali documenti servono (agg. 2026-12-15)
-- /blog/requisiti-pensione-2027-vecchiaia-anticipata — Requisiti pensione 2027: vecchiaia a 67 anni e 1 mese, anticipata e precoci (agg. 2026-11-26)
-- /blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce — Rivalutazione pensioni 2027: aumento del 3,2% da gennaio e nuove fasce in manovra (agg. 2026-11-26)
+- /blog/requisiti-pensione-2027-vecchiaia-anticipata — Requisiti pensione 2027: vecchiaia a 67 anni e 1 mese, anticipata e precoci (agg. 2026-12-20)
+- /blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce — Rivalutazione pensioni 2027: aumento del 3,2% da gennaio e nuove fasce in manovra (agg. 2026-12-20)
 
 ### red-invciv-accas
 - /blog/red-2026-scadenza-28-febbraio-2027-messaggio-inps-3568 — Modello RED 2026: scadenza 1° marzo 2027, chi deve farlo e quando si fa il RED 2027 (agg. 2026-12-19)

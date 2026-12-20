@@ -3,7 +3,7 @@ title: "Requisiti pensione 2027: vecchiaia a 67 anni e 1 mese, anticipata e prec
 seo_title: "Requisiti pensione 2027: a che età e con quanti contributi"
 slug: "requisiti-pensione-2027-vecchiaia-anticipata"
 date: 2026-11-12
-last_updated: 2026-11-26
+last_updated: 2026-12-20
 category: "pensioni"
 tags: ["pensione", "requisiti", "vecchiaia", "pensione-anticipata", "precoci", "inps"]
 meta_description: "Requisiti pensione 2027: vecchiaia a 67 anni e 1 mese, anticipata con 42 anni e 11 mesi (41 e 11 le donne). Tabelle INPS e consulenza a Roma, Vigne Nuove."
@@ -16,6 +16,7 @@ sources:
   - "Legge 30 dicembre 2025, n. 199, art. 1, commi 185-190 (adeguamento speranza di vita 2027-2028 ed esclusioni)"
   - "Decreto-legge 6 dicembre 2011, n. 201, art. 24, comma 11 (importo soglia anticipata contributiva) - scheda INPS Pensione anticipata: https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.pensione-anticipata-50308.pensione-anticipata.html"
   - "Disegno di legge di bilancio 2027, A.C. 3174, artt. 51 e 54 - https://www.camera.it/leg19/126?idDocumento=3174"
+  - "Emendamento del Governo 34.03 al disegno di legge di bilancio 2027 (A.C. 3174-bis), nuovo art. 51-bis (pensione anticipata a 64 anni), seduta del 16 dicembre 2026 - https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&tipoSeduta=1&sedeEsame=referente&urnTestoRiferimento=urn:leg:19:3174:bis:null:com:05:referente&dataSeduta=20261216&idPropostaEmendativa=34.03.&position=20261216"
 status: published
 type: guida
 image: "/og/requisiti-pensione-2027-vecchiaia-anticipata.jpg"
@@ -24,7 +25,7 @@ image_alt: "Requisiti pensione 2027: vecchiaia, anticipata e precoci"
 
 # Requisiti pensione 2027: vecchiaia a 67 anni e 1 mese, anticipata e precoci
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 20 dicembre 2026**
 
 I **requisiti pensione 2027** cambiano: dal **1° gennaio 2027** per andare in pensione serve **un mese in più**, sia di età sia di contributi. È l'adeguamento alla speranza di vita. Nel 2028 l'aumento sale a tre mesi. Le tabelle ufficiali sono nella **Circolare INPS n. 28 del 16 marzo 2026**.
 
@@ -114,7 +115,7 @@ Chi ha maturato questi requisiti può ancora fare domanda anche nel 2027. Chi no
 
 ## Le novità ancora in discussione
 
-La legge di bilancio 2027 è in Parlamento. Tra le misure proposte ci sono la proroga dell'**APE sociale** per tutto il 2027 a **63 anni e 6 mesi** e il **bonus per i lavoratori dipendenti che restano al lavoro** pur avendo maturato entro il 2027 i requisiti dell'anticipata (A.C. 3174, artt. 51 e 54). Sono proposte: le confermeremo quando la legge sarà approvata. Le altre misure sono nella nostra [guida alla legge di bilancio 2027](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati). Per l'aumento di gennaio, leggi la [rivalutazione delle pensioni 2027](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce).
+La legge di bilancio 2027 è in Parlamento. Con un emendamento pubblicato nel Bollettino della Commissione Bilancio della Camera del 16 dicembre 2026 il Governo propone anche **Quota 64**: pensione a **64 anni** con **39 anni di contributi** (38 le donne) maturati entro il **31 dicembre 2026**, domanda entro il **30 aprile 2027** e calcolo tutto contributivo. Tutti i dettagli in [Quota 64 nel 2027](/blog/quota-64-pensione-anticipata-2027-requisiti). Tra le altre misure proposte ci sono la proroga dell'**APE sociale** per tutto il 2027 a **63 anni e 6 mesi** e il **bonus per i lavoratori dipendenti che restano al lavoro** pur avendo maturato entro il 2027 i requisiti dell'anticipata (A.C. 3174, artt. 51 e 54). Sono proposte: le confermeremo quando la legge sarà approvata. Le altre misure sono nella nostra [guida alla legge di bilancio 2027](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati). Per l'aumento di gennaio, leggi la [rivalutazione delle pensioni 2027](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce).
 
 ## Quando vai in pensione tu? La stima a Roma
 
@@ -152,3 +153,4 @@ Se stai per andare in pensione, il controllo dei requisiti e la domanda di pensi
 - [Rivalutazione pensioni 2027: +3,2% da gennaio e nuove fasce](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce)
 - [APE sociale 2026: ultima scadenza il 30 novembre](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)
 - [Legge di bilancio 2027: le novità per famiglie e pensionati](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati)
+- [Quota 64 nel 2027: requisiti e domanda](/blog/quota-64-pensione-anticipata-2027-requisiti)
