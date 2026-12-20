@@ -55,9 +55,9 @@ Condizioni uniche in `sito/src/components/documenti/CondizioniDocumenti.astro` (
 - Collegamenti che compaiono da soli con `PUBLIC_DOCUMENTI_ATTIVO=1`: voce in `/servizi/servizi-vari`, voci della ricerca interna (`VOCI_DOCUMENTI` in `sito/src/data/ricerca-sinonimi.ts`), sitemap. Copertine `public/og/p-documenti-online*.jpg`. Privacy aggiornata (tutti gli enti). Menu e home: da decidere con Antonio all'accensione.
 - Prezzi approvati da Antonio il 20/12/2026 (quelli di `PREZZI`). Ricevuta con il nome del documento (richiesta di
   Antonio, 20/12/2026): in GHL la riga dell'ordine è "<prodotto> - <prezzo>", quindi il prodotto si chiama "Documento
-  online" e c'è UN prezzo e UN link di pagamento per documento, con il nome del documento (20 link: visure camerali per
-  tipo, residenza e stato di famiglia con e senza bollo, ecc.; ispezione per persona e per immobile insieme, visura
-  catastale per immobile e per persona insieme). `DOCUMENTI_LINK_PAGAMENTO` ha come chiavi le voci di `PREZZI`
+  online" e c'è UN prezzo e UN link di pagamento per ogni voce di `PREZZI`, con il nome del documento (23 link: anche
+  visura catastale, ispezione ipotecaria e ricerca immobili separate per persona e per immobile/provincia, su richiesta
+  di Antonio del 20/12/2026). `DOCUMENTI_LINK_PAGAMENTO` ha come chiavi le voci di `PREZZI`
   (`link_pagamento(centesimi, ident)`), più i centesimi come riserva. Un documento nuovo = prezzo + link in GHL + voce nella
   variabile. All'accensione restano: prezzi anche in `/prezzi`, autorizzazione Openapi, condizioni.
 - Tempi di consegna (richiesta di Antonio del 20/12/2026: "deve essere chiaro quanto ci vuole"): campo `tempi` di ogni
