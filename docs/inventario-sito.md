@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-20. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-21. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -123,7 +123,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/guida-730-2026-documenti-scadenze — Dichiarazione dei Redditi 730/2026: Guida Completa con Documenti e Scadenze (agg. 2026-11-28)
 - /blog/precompilata-2026-30-aprile-14-maggio — 730 Precompilato 2026: 30 aprile e 14 maggio (agg. 2026-04-28)
 - /blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari — Scadenze 30 novembre 2026: acconto IRPEF, TARI Roma, rottamazione e APE sociale (agg. 2026-12-15)
-- /blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai — Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità (agg. 2026-12-15)
+- /blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai — Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità (agg. 2026-12-21)
 
 ### assegno-unico
 - /blog/assegno-maternita-comune-2026-roma — Assegno di maternità dei Comuni 2026: chi può averlo, soglia ISEE, importo e come fare domanda a Roma (agg. 2026-11-27)
@@ -136,7 +136,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/congedo-parentale-guida-mesi-80-per-cento-domanda — Congedo parentale: quanti mesi spettano, quanto è pagato e come si chiede (agg. 2026-11-24)
 - /blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps — Fondo Valore nuovi nati 2027: il \"salvadanaio\" INPS da 100 euro l'anno per i bambini, cosa sappiamo (agg. 2026-12-20)
 - /blog/maternita-obbligatoria-5-mesi-gravidanza-a-rischio-lavori-pericolosi — Maternità obbligatoria: i 5 mesi, la gravidanza a rischio e i lavori pericolosi (agg. 2026-11-24)
-- /blog/nuovo-bonus-mamme-2026-domanda-inps-31-dicembre — Nuovo bonus mamme 2026: fino a 720 euro, domanda INPS entro il 31 dicembre (agg. 2026-11-26)
+- /blog/nuovo-bonus-mamme-2026-domanda-inps-31-dicembre — Nuovo bonus mamme 2026: fino a 720 euro, domanda INPS entro il 31 dicembre (agg. 2026-12-21)
 
 ### bonus-fiscali
 - /blog/bollo-auto-2027-esenzione-80-kw-legge-209-2026 — Bollo auto 2027 gratis per un'auto a benzina o diesel fino a 80 kW: ora è legge. Chi non paga (agg. 2026-12-10)
@@ -151,7 +151,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/voucher-sport-lazio-2026-scorrimento-graduatoria-come-controllare — Voucher Sport Lazio 2026: scorrimento della graduatoria a oltre 77mila posizioni. Come controllare i 500 € (agg. 2026-12-03)
 
 ### detrazioni-deduzioni
-- /blog/bonus-ristrutturazione-convivente-2026-detrazione — Bonus ristrutturazione 2026 per il convivente: quanto spetta e a quali condizioni (agg. 2026-11-26)
+- /blog/bonus-ristrutturazione-convivente-2026-detrazione — Bonus ristrutturazione 2026 per il convivente: quanto spetta e a quali condizioni (agg. 2026-12-21)
 - /blog/detrazioni-spese-mediche-730-2026-guida-completa — Detrazioni spese mediche 730/2026: cosa scaricare e come (agg. 2026-11-28)
 - /blog/lavori-condominio-pagati-da-un-condomino-detrazione-50-principio-4-2026 — Lavori in condominio pagati da un solo condòmino: detrazione al 50% se è la tua abitazione principale (agg. 2026-11-28)
 - /blog/spese-detraibili-entro-31-dicembre-2026-730-2027 — Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027 (agg. 2026-11-24)
@@ -170,7 +170,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 ### invalidita-civile
 - /blog/adhd-invalidita-civile-indennita-frequenza-104 — ADHD e invalidità civile: indennità di frequenza, legge 104 e cosa portare (agg. 2026-11-30)
 - /blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola — Bando INPS assegni di frequenza e contributi formativi 2026: per chi è e come si chiede (agg. 2026-11-28)
-- /blog/buoni-servizio-non-autosufficienti-lazio-2027-700-euro — Buoni servizio Lazio 2027 per persone non autosufficienti: fino a 700 € al mese, domanda entro il 30 dicembre (agg. 2026-12-16)
+- /blog/buoni-servizio-non-autosufficienti-lazio-2027-700-euro — Buoni servizio Lazio 2027 per persone non autosufficienti: fino a 700 € al mese, domanda entro il 30 dicembre (agg. 2026-12-21)
 - /blog/ciechi-sordi-civili-2026-importi-requisiti — Ciechi civili e sordi civili 2026: chi è, cosa spetta, importi e come si chiede a Roma (agg. 2026-11-29)
 - /blog/collocamento-mirato-legge-68-come-iscriversi-roma — Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Roma e quali quote devono rispettare le aziende (agg. 2026-12-17)
 - /blog/congedo-malattie-oncologiche-24-mesi-contributi-volontari — Congedo fino a 24 mesi per tumore o invalidità al 74%: come coprire i contributi (circolare INPS 121/2026) (agg. 2026-12-14)

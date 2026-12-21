@@ -148,6 +148,13 @@ CRM c'è un altro è un problema"). Fonte unica: `PREZZI` (centesimi IVA compres
   ordini non si fermano.
 - Cambiare un prezzo: `PREZZI` in `ordini.py`, poi lo stesso importo sul prezzo GHL con quel nome (il link di pagamento
   usa il prezzo, non va rifatto); merge, deploy dei due progetti Vercel e `prezzi_ghl` = ok.
+- Prezzi in ufficio (Antonio, 21/12/2026): i prezzi di `PREZZI` valgono solo per la richiesta online fatta e pagata dal
+  cliente. Chi viene in ufficio a farla fare paga i prezzi di `UFFICIO` in `ordini.py` (con la tessera, senza la tessera);
+  le voci senza riga in `UFFICIO` (elaborato planimetrico, visura PRA per targa, visura bolli, visure camerali) in ufficio
+  hanno "costi di segreteria, ti diciamo il costo prima". Il sito li mostra sotto il prezzo della testata, nel listino
+  "Quanto costa" e in /prezzi. In GHL sono altri due prezzi dello stesso prodotto "Documento online", con nome
+  `nome_ufficio()` ("<nome> - in ufficio, con tessera" / "senza tessera"); `controllo_prezzi_ghl()` li confronta in
+  `prezzi_ghl.ufficio` senza bloccare gli ordini online. Al 21/12/2026: 54 prezzi nel prodotto (24 online + 30 in ufficio).
 
 Proposta del 19/12/2026 con la regola di Antonio (minimo 10 €, ricarico a scalare): costo Openapi con IVA fino a 3 €
 → 10 €; 3-10 € ×3; 10-20 € ×2,2; 20-40 € ×1,7; oltre 40 € ×1,5, arrotondato all'euro (`prezzo_da_regola`, provata nei
