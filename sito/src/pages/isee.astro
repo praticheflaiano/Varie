@@ -103,7 +103,9 @@ const iCome = body.indexOf(M_COME);
 if (!(i2 < iCome && iCome < i3)) throw new Error("isee.astro: \"Come preferisci?\" non è tra i calendari e le domande");
 const part1 = body.slice(0, i1).replace("ISEE 2027 · Vigne Nuove e online", "ISEE 2027 · CAF a Vigne Nuove, Roma · in ufficio"); // fino al banner del test
 const part2 = body.slice(i1, i2); // 3 mosse, documenti, prezzo
-const part3a = body.slice(i2, iCome).replace('<a href="https://link.arcanis.it/widget/booking/Pmb0CMLRrNULKjYV0KGW"', '<a data-isee-2026 href="https://link.arcanis.it/widget/booking/Pmb0CMLRrNULKjYV0KGW"'); // calendari (la scheda ISEE 2026 sparisce dal 24/12/2026, script in fondo) ("Quale ISEE devi prenotare?")
+const part3a = body.slice(i2, iCome); // calendario ISEE 2027 (la scheda ISEE 2026 è stata tolta il 21/12/2026: calendario GHL spento, Antonio)
+// Dal 1° gennaio (data della build) l'avviso dice che l'ISEE 2026 è scaduto.
+const scaduto2026 = new Date() >= new Date("2027-01-01T00:00:00+01:00");
 const part3b = body.slice(iCome, i3); // "Come preferisci?"
 const part4 = body.slice(i4); // "Già che ci sei" + chiusura del div c36
 
@@ -138,8 +140,8 @@ const tipi = [
   <div class="lp"><div class="c36">
     <section id="scadenza" style="background:#14142B;color:#fff;border-radius:28px;padding:24px 26px;margin:8px 0 24px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between">
       <div style="flex:1 1 420px;min-width:0">
-        <p style="font-weight:800;font-size:20px;line-height:1.25;color:#D4FF4F;margin:0 0 6px">L'ISEE 2026 scade il 31 dicembre 2026</p>
-        <p style="margin:0;color:#E4DEFF;line-height:1.5">Dal 1° gennaio 2027 serve una nuova DSU. A gennaio gli uffici si riempiono: prenota adesso il tuo appuntamento per l'ISEE 2027, così sei tra i primi. Per l'Assegno Unico pieno da marzo conta presentarla entro fine febbraio.</p>
+        <p style="font-weight:800;font-size:20px;line-height:1.25;color:#D4FF4F;margin:0 0 6px">{scaduto2026 ? "L'ISEE 2026 è scaduto il 31 dicembre 2026" : "L'ISEE 2026 scade il 31 dicembre 2026"}</p>
+        <p style="margin:0;color:#E4DEFF;line-height:1.5">Dal 1° gennaio 2027 serve una nuova DSU: prenota il tuo appuntamento per l'ISEE 2027. Per l'Assegno Unico pieno da marzo conta presentarla entro fine febbraio.</p>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:10px">
         <a href={BOOK_2027} style="background:#D4FF4F;color:#14142B;font-weight:800;border-radius:999px;padding:12px 20px;text-decoration:none;white-space:nowrap">Prenota l'ISEE 2027</a>
@@ -240,5 +242,4 @@ const tipi = [
 
   <div class="lp"><Fragment set:html={'<div class="c36">' + part4} /></div>
   <LandingArticles categories={["isee-dsu", "assegno-unico"]} />
-  <script is:inline>if (new Date() >= new Date("2026-12-24T00:00:00+01:00")) document.querySelectorAll("[data-isee-2026]").forEach(function (e) { e.style.display = "none"; });</script>
 </BaseLayout>

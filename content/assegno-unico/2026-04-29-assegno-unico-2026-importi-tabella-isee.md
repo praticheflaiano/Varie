@@ -3,7 +3,7 @@ title: "Assegno Unico 2026: tabella importi per fascia ISEE"
 slug: "assegno-unico-2026-importi-tabella-isee"
 seo_title: "Tabella Assegno Unico 2026: da 58,30 a 203,80 € per figlio"
 date: 2026-04-29
-last_updated: 2026-11-28
+last_updated: 2026-12-21
 category: "assegno-unico"
 tags: ["assegno-unico", "guida", "famiglie", "inps", "isee", "disabilita"]
 meta_description: "Assegno unico 2026: da 58,30 a 203,80 € al mese per figlio minorenne in base all'ISEE, maggiorazioni e disabilità. Ti aiutiamo a Vigne Nuove, Roma."
@@ -25,7 +25,7 @@ image_alt: "Illustrazione editoriale: pattern bar-chart astratto in toni di blu 
 
 # Assegno Unico 2026: tabella importi per fascia ISEE, maggiorazioni e disabilita
 
-**Ultimo aggiornamento: 28 novembre 2026** (importi verificati sull'Allegato 1 della circolare INPS n. 7/2026)
+**Ultimo aggiornamento: 21 dicembre 2026** (importi verificati sull'Allegato 1 della circolare INPS n. 7/2026)
 
 **Nota (13 novembre 2026):** la scadenza del 30 giugno 2026 per avere gli arretrati da marzo è passata. Per il rinnovo dell'ISEE e le date del 2027 leggi la [guida all'Assegno unico 2027](/blog/assegno-unico-2027-rinnovo-isee-scadenze).
 
@@ -119,7 +119,7 @@ Per ogni figlio **successivo al secondo** spetta una maggiorazione da **99,10 �
 
 ## Decorrenza, durata e pagamenti
 
-**Decorrenza**: l'AUU spetta dal **mese di presentazione della domanda** (non retroattivo, salvo eccezioni). Se la domanda e presentata **entro il 30 giugno**, l'importo viene corrisposto a partire da **marzo dell'anno** (recupero arretrati). Vedi articolo dedicato: [ISEE 2026 e DSU 30 giugno per gli arretrati AUU](https://praticheflaiano.it/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico).
+**Decorrenza**: l'AUU spetta dal **mese di presentazione della domanda** (non retroattivo, salvo eccezioni). Se la domanda e presentata **entro il 30 giugno**, l'importo viene corrisposto a partire da **marzo dell'anno** (recupero arretrati). Vedi articolo dedicato: [ISEE 2027 e arretrati dell'Assegno Unico](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico).
 
 **Durata**: la domanda vale **fino al compimento dei 21 anni** del figlio (o senza limite per disabili) **senza necessita di rinnovo annuale**. **L'ISEE invece va rinnovato ogni anno** entro il 30 giugno per non perdere arretrati.
 
@@ -158,7 +158,7 @@ L'AUU si interrompe (in tutto o in parte) se:
 - Il figlio **non e piu a carico** (reddito sopra soglia o sposato)
 - Il genitore **trasferisce la residenza all'estero** in modo definitivo
 - Si verifica un **evento incompatibile** (es. domanda fraudolenta accertata)
-- L'**ISEE non viene rinnovato** entro il 30 giugno: scende all'**importo minimo** dal 1° marzo dell'anno (vedi nostra guida [ISEE 2026 DSU 30 giugno](https://praticheflaiano.it/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico))
+- L'**ISEE non viene rinnovato** entro il 30 giugno: scende all'**importo minimo** dal 1° marzo dell'anno (vedi [ISEE 2027 e arretrati dell'Assegno Unico](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico))
 
 ## ISEE corrente per cali di reddito improvvisi
 
@@ -172,7 +172,7 @@ Operiamo a **Roma**, zona **Vigne Nuove** (Municipio III Montesacro), come **CAF
 
 La domanda di Assegno Unico con noi costa **15 € in ufficio** (**10 €** con la tessera), **19 € online** (**15 €** con la tessera); l'**ISEE** che serve per l'assegno è **gratuito**. I nostri operatori si occupano di:
 
-- Calcolare correttamente l'**ISEE 2026** prima della domanda AUU
+- Calcolare correttamente l'**ISEE** prima della domanda AUU
 - Verificare le **maggiorazioni applicabili** (entrambi genitori lavoratori, madre under 21, disabilita)
 - Trasmettere la domanda online all'INPS
 - Gestire **integrazioni e variazioni** del nucleo (nascita figlio, separazione, cambio residenza)
@@ -183,7 +183,7 @@ La domanda di Assegno Unico con noi costa **15 € in ufficio** (**10 €** con 
 
 > [Prenota la domanda di Assegno Unico](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza.
 
-> **Consiglio:** Se non hai ancora rinnovato l'ISEE 2026, fallo **entro il 30 giugno** per non perdere gli arretrati AUU da marzo. Vedi la nostra [guida ISEE 2026](https://praticheflaiano.it/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico).
+> **Consiglio:** l'ISEE 2026 scade il **31 dicembre 2026**. Rinnova l'ISEE **entro fine febbraio 2027** per avere da marzo l'importo giusto e non il minimo.
 
 ## Domande frequenti sull'Assegno Unico 2026
 
@@ -217,7 +217,7 @@ Di default si applica la **ripartizione 50/50** automatica tra i due genitori. S
 
 ## Articoli correlati
 
-- [ISEE 2026 e DSU 30 giugno per arretrati Assegno Unico](https://praticheflaiano.it/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico)
+- [ISEE 2027 e arretrati dell'Assegno Unico](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico)
 - [Bonus Asilo Nido 2026 fino a 3.600 euro](https://praticheflaiano.it/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps)
 - [Categoria: Assegno Unico](https://praticheflaiano.it/blog/categoria/assegno-unico)
 - [Categoria: ISEE e DSU](https://praticheflaiano.it/blog/categoria/isee-dsu)

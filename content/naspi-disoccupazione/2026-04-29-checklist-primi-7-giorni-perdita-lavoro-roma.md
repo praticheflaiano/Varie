@@ -94,12 +94,12 @@ Al **Centro Pratiche Flaiano** prendi un appuntamento dalla pagina [prenota](/pr
 
 Quando il reddito cala bruscamente (perdita lavoro, cassa integrazione, fine contratto), l'**ISEE corrente** e una mossa decisiva. Ti permette di:
 
-- Aggiornare l'**Assegno Unico Universale (AUU)** se hai figli (l'AUU si ricalcola automaticamente sull'ISEE corrente, vedi la [guida ISEE 2026](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico) per le date e gli arretrati)
+- Aggiornare l'**Assegno Unico Universale (AUU)** se hai figli (l'AUU si ricalcola automaticamente sull'ISEE corrente, vedi la [guida a ISEE 2027 e arretrati](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico) per le date e gli arretrati)
 - Accedere a **bonus** che prima erano fuori soglia (Bonus Asilo Nido, riduzioni utenze, riduzioni mensa scolastica)
 - Ridurre le **rette pubbliche** (asili nido comunali, RSA per genitori anziani a carico)
 - **Assegno di inclusione (ADI)** o **Supporto formazione e lavoro (SFL)** se hai i requisiti (il Reddito di Cittadinanza non esiste più dal 2024)
 
-L'ISEE ordinario fotografa i redditi di **2 anni fa** (per il 2026: redditi 2024). Se nel 2024 lavoravi ma nel 2026 no, il tuo ISEE ordinario e fittiziamente alto. L'**ISEE corrente** ricalcola sui 12 mesi reali e spesso ti fa scattare in fasce piu favorevoli.
+L'ISEE ordinario fotografa i redditi di **2 anni fa** (per il 2027: redditi 2025). Se nel 2025 lavoravi ma adesso no, il tuo ISEE ordinario e fittiziamente alto. L'**ISEE corrente** ricalcola sui 12 mesi reali e spesso ti fa scattare in fasce piu favorevoli.
 
 > **Bonus**: da noi l'**ISEE è gratis**, anche l'ISEE corrente - lo paga l'INPS al CAF tramite la convenzione nazionale (D.M. 7 maggio 1999 n. 164).
 
@@ -184,7 +184,7 @@ La domanda NASpI con il Patronato è **gratuita**. Per chi non ha mai fatto doma
 
 ## Articoli correlati
 
-- [ISEE 2026 e DSU 30 giugno per arretrati Assegno Unico](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico)
+- [ISEE 2027 e arretrati dell'Assegno Unico](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico)
 - [Assegno Unico 2026: importi e fasce ISEE](/blog/assegno-unico-2026-importi-tabella-isee)
 - [Bonus Asilo Nido 2026 fino a 3.600 euro](/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps)
 - [Categoria: NASpI e Disoccupazione](/blog/categoria/naspi-disoccupazione)
