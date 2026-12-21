@@ -73,6 +73,7 @@ const TUTTI: Calcolatore[] = [
 
   // Casa, tasse e successioni
   { tema: "casa-tasse", nome: "Bollo auto Lazio", url: "/calcolo-bollo-auto", cta: "Calcola il bollo auto", breve: "Quanto paghi e se sei esente", cosa: "Quanto paghi di bollo auto nel Lazio con le tariffe 2026, e se sei esente." },
+  { tema: "casa-tasse", nome: "Ravvedimento IMU e TARI", url: "/calcolo-ravvedimento-operoso", cta: "Calcola il ravvedimento operoso", breve: "Sanzione e interessi se paghi in ritardo", cosa: "Quanto paghi di sanzione ridotta e interessi se versi in ritardo IMU o TARI." },
   { tema: "casa-tasse", nome: "Imposte di successione", url: "/calcolo-imposte-successione", cta: "Calcola le imposte di successione", breve: "Quanto paga ogni erede", cosa: "Imposta per ogni erede, ipotecaria, catastale, tasse e bollo della successione." },
 
   // Aiuti e ISEE

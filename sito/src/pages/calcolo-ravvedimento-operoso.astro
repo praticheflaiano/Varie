@@ -1,0 +1,157 @@
+---
+/**
+ * Calcolo del ravvedimento operoso per IMU, TARI e altri tributi senza dichiarazione periodica (21/12/2026, strategia dei
+ * calcolatori approvata da Antonio). Regole, tassi e fonti in src/lib/ravvedimento.ts; esempi calcolati con la stessa funzione.
+ * Codici F24 e moduli (es. 621 di AMA) non si danno qui: li prepara l'ufficio (prezzo non pubblicato in /prezzi).
+ */
+import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
+import { calcolaRavvedimento, TASSI, AGGIORNATO_RAVV } from "~/lib/ravvedimento";
+
+const eur = (n: number) => { const [i, d] = n.toFixed(2).split("."); return i.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + "," + d + " €"; };
+const pc = (n: number) => (Math.round(n * 10000) / 10000).toString().replace(".", ",") + "%";
+const ESEMPI = [
+  { t: "IMU di 300 €, scadenza 16/12/2026, pagata il 23/12/2026", r: calcolaRavvedimento({ importo: 300, scadenza: "2026-12-16", pagamento: "2026-12-23" }) },
+  { t: "IMU di 300 €, scadenza 16/12/2026, pagata il 12/01/2027", r: calcolaRavvedimento({ importo: 300, scadenza: "2026-12-16", pagamento: "2027-01-12" }) },
+  { t: "Rata TARI di 120 €, scadenza 01/09/2026, pagata il 15/01/2027", r: calcolaRavvedimento({ importo: 120, scadenza: "2026-09-01", pagamento: "2027-01-15" }) },
+  { t: "Rata TARI di 120 €, scadenza 01/09/2025, pagata il 15/01/2027", r: calcolaRavvedimento({ importo: 120, scadenza: "2025-09-01", pagamento: "2027-01-15" }) },
+];
+const anni = Object.keys(TASSI).map(Number).filter((y) => y >= 2022).sort((a, b) => b - a);
+
+const faqs = [
+  { q: "Come si calcola il ravvedimento operoso?", a: "Paghi l'imposta, una sanzione ridotta e gli interessi al tasso legale per i giorni di ritardo. Per i ritardi dal 1° settembre 2024 la sanzione va dallo 0,083% al giorno (primi 14 giorni) al 3,57% oltre un anno." },
+  { q: "Quanto si paga di sanzione con 10 giorni di ritardo?", a: "Per una scadenza dal 1° settembre 2024, 10 giorni × 0,0833% = 0,83% dell'imposta, più gli interessi. Su 300 € sono 2,50 € di sanzione." },
+  { q: "Qual è il tasso degli interessi nel 2027?", a: "Il 3,4% dal 1° gennaio 2027 (nel 2026 era l'1,6%). Gli interessi si contano anno per anno con il tasso di ciascun anno." },
+  { q: "Vale anche per IRPEF e IVA?", a: "Il calcolo qui è per IMU, TARI e altri tributi senza dichiarazione periodica. Per IRPEF, IVA e tributi con dichiarazione annuale le soglie si contano dal termine della dichiarazione: ti aiutiamo noi." },
+  { q: "Posso fare il ravvedimento se mi è arrivato un avviso di accertamento?", a: "No. Il ravvedimento non si può fare dopo la notifica dell'avviso di accertamento. Un semplice promemoria di pagamento non lo impedisce: in caso di dubbio, mandaci l'avviso." },
+  { q: "Per la TARI di Roma devo avvisare AMA?", a: "Sì: dopo il pagamento si manda ad AMA il modulo 621 con la ricevuta dell'F24, altrimenti il pagamento può non essere abbinato all'avviso. Lo prepariamo noi." },
+];
+const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo ravvedimento operoso IMU e TARI", url: "https://praticheflaiano.it/calcolo-ravvedimento-operoso", applicationCategory: "FinanceApplication", operatingSystem: "Web", isAccessibleForFree: true, inLanguage: "it-IT", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } });
+---
+
+<ToolGuideLayout
+  title="Calcolo ravvedimento operoso IMU e TARI 2027: sanzioni e interessi"
+  description="Calcola il ravvedimento operoso di IMU e TARI: sanzione ridotta e interessi al 3,4% dal 2027, giorno per giorno. Gratis, con l'F24 pronto nel CAF di Roma."
+  path="/calcolo-ravvedimento-operoso"
+  h1="Calcolo del ravvedimento operoso per IMU e TARI: sanzione e interessi"
+  kicker="Calcolatore gratuito · tasse sulla casa"
+  crumbs={[{ name: "IMU e TARI", href: "/imu-tari" }, { name: "Calcolo ravvedimento", href: "/calcolo-ravvedimento-operoso" }]}
+  category="imu-tributi-locali"
+  prenota={{ t: "Prenota: l'F24 del ravvedimento lo prepariamo noi", s: "A Roma Vigne Nuove o a distanza da tutta Italia: ti diciamo il costo prima" }}
+  calcolo="il calcolo del ravvedimento operoso"
+  updated="2026-12-21"
+  published="2026-12-21"
+  image="/og/calcolo-ravvedimento-operoso.jpg"
+  imageAlt="Calcolo del ravvedimento operoso per IMU e TARI"
+  related={["imu-saldo-16-dicembre-2026-roma", "tari-roma-esenzione-bonus-sociale-riduzioni", "definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026"]}
+  sources={[
+    { t: "Agenzia delle Entrate, Ravvedimento: come regolarizzare (riduzioni, sanzioni dei versamenti, formula e tassi degli interessi; letta il 21/12/2026)", url: "https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/come-regolarizzare-versimpo" },
+    "Decreto legislativo 18 dicembre 1997, n. 472, art. 13; decreto legislativo 18 dicembre 1997, n. 471, art. 13 (testi modificati dal decreto legislativo 14 giugno 2024, n. 87)",
+    "Codice civile, art. 1284 (tasso degli interessi legali)",
+  ]}
+  faq={faqs}
+>
+  <script slot="head" type="application/ld+json" set:html={appLd} />
+
+  <blockquote slot="intro">
+    <p><strong>Quanto costa il ravvedimento operoso?</strong> L'imposta, più una sanzione ridotta (dallo 0,083% al giorno nelle prime due settimane fino al 3,57% oltre un anno) e gli interessi al tasso legale: <strong>3,4% dal 1° gennaio 2027</strong>.</p>
+    <p><strong>In breve</strong></p>
+    <ul>
+      <li>Entro 14 giorni: <strong>0,0833% per ogni giorno</strong> di ritardo.</li>
+      <li>Da 15 a 30 giorni <strong>1,25%</strong>; fino a 90 giorni <strong>1,39%</strong>; entro un anno <strong>3,125%</strong>; oltre <strong>3,57%</strong>.</li>
+      <li>Sono le sanzioni per le scadenze <strong>dal 1° settembre 2024</strong>; per quelle prima il calcolo usa le regole vecchie.</li>
+      <li>Vale per IMU, TARI e tributi senza dichiarazione annuale, se non ti è stato notificato un accertamento.</li>
+    </ul>
+  </blockquote>
+
+  <div slot="tool">
+    <form id="rv" onsubmit="return false" novalidate style="background:#F1EEFF;border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 6px 0 #14142B">
+      <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:28px;line-height:1.1;color:#14142B">Calcola il ravvedimento</h2>
+      <label class="cc-l" for="rv-imp">1. Imposta non pagata (la rata)
+        <input id="rv-imp" class="cc-in" type="text" inputmode="decimal" autocomplete="off" placeholder="es. 300" style="max-width:240px">
+      </label>
+      <div style="display:flex;flex-wrap:wrap;gap:16px">
+        <label class="cc-l" for="rv-sca" style="flex:1 1 200px">2. Scadenza
+          <input id="rv-sca" class="cc-in" type="date" min="2019-01-01" max="2027-12-31" aria-describedby="rv-sca-h">
+          <small id="rv-sca-h" class="cc-h">Se cadeva di sabato, domenica o festivo, scrivi il primo giorno lavorativo dopo.</small>
+        </label>
+        <label class="cc-l" for="rv-pag" style="flex:1 1 200px">3. Giorno in cui paghi
+          <input id="rv-pag" class="cc-in" type="date" min="2019-01-02" max="2027-12-31">
+        </label>
+      </div>
+      <button id="rv-b" type="button" style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:14px 26px;font-size:17px;cursor:pointer">Calcola</button>
+      <div id="rv-out" aria-live="polite"></div>
+      <p style="margin:0;font-size:14px;color:#3F3F5A">Regole e tassi dell'Agenzia delle Entrate aggiornati al {AGGIORNATO_RAVV}. Se paghi più tardi del giorno scritto, il conto va rifatto.</p>
+    </form>
+  </div>
+
+  <p><strong>Ultimo aggiornamento: 21 dicembre 2026.</strong> Con il tasso legale del 3,4% in vigore dal 1° gennaio 2027.</p>
+
+  <h2>Come si calcola il ravvedimento operoso?</h2>
+  <p>Hai saltato una rata dell'IMU o della TARI? Puoi rimediare da solo, prima che arrivi un accertamento, pagando con l'F24 tre cose:</p>
+  <ol>
+    <li><strong>L'imposta</strong> non pagata.</li>
+    <li><strong>La sanzione ridotta.</strong> Per le scadenze dal 1° settembre 2024 la sanzione piena è il 25% (12,5% se paghi entro 90 giorni); il ravvedimento la riduce a una frazione: 1/10 entro 30 giorni, 1/9 entro 90 giorni, 1/8 entro un anno, 1/7 oltre.</li>
+    <li><strong>Gli interessi</strong>: imposta × tasso legale × giorni di ritardo ÷ 36.500, con il tasso di ogni anno.</li>
+  </ol>
+
+  <h2>Sanzioni del ravvedimento: la tabella</h2>
+  <table>
+    <thead><tr><th>Ritardo</th><th>Scadenza dal 1/9/2024</th><th>Scadenza fino al 31/8/2024</th></tr></thead>
+    <tbody>
+      <tr><td>1-14 giorni</td><td>0,0833% al giorno</td><td>0,1% al giorno</td></tr>
+      <tr><td>15-30 giorni</td><td>1,25%</td><td>1,5%</td></tr>
+      <tr><td>31-90 giorni</td><td>1,39%</td><td>1,67%</td></tr>
+      <tr><td>Entro un anno</td><td>3,125%</td><td>3,75%</td></tr>
+      <tr><td>Oltre un anno</td><td>3,57%</td><td>4,29% fino a due anni, 5% oltre</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Il tasso degli interessi anno per anno</h2>
+  <ul>
+    {anni.map((y) => <li>{y}: <strong>{String(TASSI[y]).replace(".", ",")}%</strong></li>)}
+  </ul>
+  <p>Se il ritardo è a cavallo di due anni, gli interessi si contano con il tasso di ciascun anno.</p>
+
+  <h2>Esempi di calcolo</h2>
+  <table tabindex="0" aria-label="Esempi di calcolo del ravvedimento operoso">
+    <thead><tr><th>Caso</th><th>Giorni</th><th>Sanzione</th><th>Interessi</th><th>Totale da pagare</th></tr></thead>
+    <tbody>
+      {ESEMPI.map((e) => <tr><td>{e.t}</td><td>{e.r.giorni}</td><td>{eur(e.r.sanzione)} ({pc(e.r.perc)})</td><td>{eur(e.r.interessi)}</td><td><strong>{eur(e.r.totale)}</strong></td></tr>)}
+    </tbody>
+  </table>
+
+  <h2>Come ti aiuta il Centro Pratiche Flaiano a Roma</h2>
+  <p>Nel nostro CAF a Roma Vigne Nuove, nel Municipio III, facciamo il conto del ravvedimento con la data in cui paghi davvero e ti diamo l'F24 compilato. Per la TARI di Roma prepariamo anche il modulo 621 da mandare ad AMA dopo il pagamento. Si può fare anche a distanza; il costo te lo diciamo prima.</p>
+  <p>Tutto il servizio sulle tasse della casa è nella pagina <a href="/imu-tari">IMU e TARI a Roma</a>.</p>
+</ToolGuideLayout>
+
+<style is:global>
+  #rv-out{scroll-margin-top:90px}
+  .cc-l{display:flex;flex-direction:column;gap:6px;font-weight:800}
+  .cc-h{font-weight:400;color:#5B5B72;font-size:14px}
+  .cc-in{border:2px solid #14142B;border-radius:14px;padding:11px 12px;font-size:17px;background:#fff;width:100%;max-width:100%;font-weight:400;color:#14142B}
+  .cc-res{border-radius:20px;padding:18px 20px;line-height:1.5;margin-top:4px}
+  .cc-ok{background:#D4FF4F;color:#14142B}
+  .cc-warn{background:#FFF4D6;color:#14142B}
+  .cc-res b.big{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:40px;line-height:1.05;margin:4px 0}
+</style>
+
+<script>
+  import { calcolaRavvedimento } from "~/lib/ravvedimento";
+  import { leggiImporto } from "~/lib/costo-colf";
+  const $ = (i: string) => document.getElementById(i) as HTMLInputElement;
+  const eur = (n: number) => n.toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+  { const d = new Date(); $("rv-pag").value = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function show(c: string, h: string) { const o = $("rv-out"); o.innerHTML = '<div class="cc-res ' + c + '">' + h + "</div>"; o.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+  $("rv-b").addEventListener("click", () => {
+    const importo = leggiImporto($("rv-imp").value);
+    if (importo === undefined || Number.isNaN(importo)) { show("cc-warn", "Non riesco a leggere l'importo: scrivi solo il numero, per esempio 300 o 120,50."); return; }
+    const r = calcolaRavvedimento({ importo, scadenza: $("rv-sca").value, pagamento: $("rv-pag").value });
+    if (!r.ok) { show("cc-warn", r.errore ?? "Controlla i dati."); return; }
+    const det = r.dettaglioInteressi.map((x) => x.anno + ": " + x.giorni + " giorni al " + String(x.tasso).replace(".", ",") + "% = " + eur(x.importo)).join("; ");
+    show("cc-ok", "Totale da pagare con l'F24:<b class=\"big\">" + eur(r.totale) + "</b>" +
+      "Imposta " + eur(importo) + " + sanzione " + eur(r.sanzione) + " + interessi " + eur(r.interessi) + "." +
+      '<p style="margin:8px 0 0;font-size:15px">Ritardo di ' + r.giorni + " giorni, " + r.fascia + " (" + (Math.round(r.perc * 10000) / 10000).toString().replace(".", ",") + "%" + (r.nuovo ? "" : ", regole prima del 1/9/2024") + "). Interessi: " + det + ".</p>" +
+      '<p style="margin:8px 0 0;font-size:14px">Stima per IMU, TARI e tributi senza dichiarazione annuale. Non vale se ti è già stato notificato un avviso di accertamento.</p>');
+  });
+</script>

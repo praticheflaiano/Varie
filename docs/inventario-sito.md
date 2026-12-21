@@ -3,7 +3,7 @@
 Generato da `node sito/scripts/inventario.mjs` il 2026-12-21. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
-## Calcolatori (18)
+## Calcolatori (19)
 - /calcolo-naspi — Calcolo NASpI
 - /calcolo-somma-aggiuntiva-naspi — Somma aggiuntiva NASpI
 - /anticipo-naspi — Anticipo NASpI
@@ -16,6 +16,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /stima-pensione — Stima e calcolo della pensione
 - /calcolo-percentuale-invalidita — Percentuale di invalidità civile
 - /calcolo-bollo-auto — Bollo auto Lazio
+- /calcolo-ravvedimento-operoso — Ravvedimento IMU e TARI
 - /calcolo-imposte-successione — Imposte di successione
 - /quale-isee — Quale ISEE ti serve
 - /quale-isee?modo=bonus — Cosa ti spetta
@@ -23,7 +24,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (91)
+## Pagine (92)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -46,6 +47,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-maternita-congedi — Calcolo maternità e congedi: date e importi
 - /calcolo-naspi — NASpI 2026: quanto si prende e quanto dura (calcolo)
 - /calcolo-percentuale-invalidita — Calcolo percentuale invalidità civile con la tabella ufficiale
+- /calcolo-ravvedimento-operoso — Calcolo ravvedimento operoso IMU e TARI 2027: sanzioni e interessi
 - /calcolo-somma-aggiuntiva-naspi — Calcolo somma aggiuntiva NASpI 2026: quanto ti spetta
 - /calcolo-tfr-colf-badanti — Calcolo TFR colf e badanti: quanto spetta e come si gestisce
 - /caregiver — Caregiver familiare a Roma: permessi, pensione e contributi
@@ -161,13 +163,13 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 ### imu-tributi-locali
 - /blog/definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026 — Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026 (agg. 2026-12-19)
 - /blog/imu-acconto-16-giugno-2026 — IMU Acconto 16 giugno 2026: chi paga, calcolo e F24 (agg. 2026-11-08)
-- /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-12-07)
+- /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-12-21)
 - /blog/rateizzazione-cartelle-2027-96-rate — Rateizzazione cartelle 2027: fino a 96 rate senza documenti dal 1° gennaio, cosa cambia (agg. 2026-12-19)
 - /blog/rottamazione-quater-rate-2027-scadenze — Rottamazione quater 2027: le ultime 4 rate, scadenze con i 5 giorni di tolleranza e cosa succede se ne salti una (agg. 2026-12-10)
 - /blog/rottamazione-quinquies-2026 — Rottamazione quinquies 2026: come funziona, rate, scadenze e decadenza (agg. 2026-11-26)
 - /blog/rottamazione-quinquies-rate-2027-scadenze — Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa succede se ne salti una (agg. 2026-12-19)
 - /blog/rottamazione-quinquies-terza-rata-30-novembre-2026 — Rottamazione quinquies: terza rata entro il 30 novembre 2026, cosa succede se non paghi (agg. 2026-12-19)
-- /blog/tari-roma-esenzione-bonus-sociale-riduzioni — TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno (agg. 2026-12-19)
+- /blog/tari-roma-esenzione-bonus-sociale-riduzioni — TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno (agg. 2026-12-21)
 
 ### invalidita-civile
 - /blog/adhd-invalidita-civile-indennita-frequenza-104 — ADHD e invalidità civile: indennità di frequenza, legge 104 e cosa portare (agg. 2026-11-30)
