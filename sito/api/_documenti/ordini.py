@@ -40,7 +40,7 @@ import archivio  # noqa: E402
 import crm  # noqa: E402
 import report  # noqa: E402
 
-VERSIONE_CONDIZIONI = "2026-12-20"   # testo in sito/src/components/documenti/CondizioniDocumenti.astro
+VERSIONE_CONDIZIONI = "2026-12-21"   # testo in sito/src/components/documenti/CondizioniDocumenti.astro
 # Conferma su mezzo durevole del consenso all'esecuzione immediata (Codice del consumo, artt. 51 c.7 e 59 c.1 lett. a e o).
 RECESSO = ("Come hai chiesto firmando l'ordine, la richiesta è partita subito dopo il pagamento: per questo il diritto di recesso non si applica "
            f"(Codice del consumo, art. 59, comma 1, lettere a e o). Condizioni del servizio, versione {VERSIONE_CONDIZIONI}: https://praticheflaiano.it/documenti-online.")

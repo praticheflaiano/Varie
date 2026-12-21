@@ -2,9 +2,9 @@
 // Note legali (dati dell'associazione da ORG_CREDENTIALS di consts.ts).
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import Breadcrumb from "~/components/layout/Breadcrumb.astro";
-import { CONTACT, SITE, ORG_CREDENTIALS } from "~/consts";
+import { CONTACT, SITE, ORG_CREDENTIALS, ENTE } from "~/consts";
 
-const updatedAt = "26 aprile 2026";
+const updatedAt = "21 dicembre 2026";
 ---
 
 <BaseLayout
@@ -22,7 +22,7 @@ const updatedAt = "26 aprile 2026";
   <article class="container-narrow prose-article py-12">
     <h2>Identificazione del titolare</h2>
     <p>
-      Il sito {SITE.url} è di proprietà di {SITE.legalName}, con sede in {CONTACT.address.street}, {CONTACT.address.postalCode} {CONTACT.address.locality} ({CONTACT.address.region}). Email: <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>.
+      Il sito {SITE.url} è di proprietà di {ENTE.denominazione}, che opera con il nome {SITE.legalName}, codice fiscale {ENTE.codiceFiscale}, partita IVA {ENTE.partitaIva}, con sede in {CONTACT.address.street}, {CONTACT.address.postalCode} {CONTACT.address.locality} ({CONTACT.address.region}). Email: <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>.
     </p>
 
     <h2>Natura giuridica e accreditamenti</h2>
