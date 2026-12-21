@@ -16,14 +16,18 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
 
 - In produzione gli ordini **non** si accettano finché sul progetto Vercel `praticheflaiano-sito` non c'è
   `DOCUMENTI_ATTIVO=1`; la pagina resta `noindex`, fuori da sitemap e ricerca finché nel progetto
-  `info-praticheflaiano` non c'è `PUBLIC_DOCUMENTI_ATTIVO=1`. Nessun link dal menu.
+  `info-praticheflaiano` non c'è `PUBLIC_DOCUMENTI_ATTIVO=1`. La voce "Documenti e visure online" nel menu Servizi e nel
+  piè di pagina è pronta (Antonio, 21/12/2026) e compare da sola con quella variabile (`VOCI_DOCUMENTI_ONLINE` in
+  `sito/src/consts.ts`).
 - Prima di accendere servono:
-  1. **autorizzazione scritta di Openapi** alla consegna dei documenti ai clienti (CGC v.3.0 del 29/11/2024, art. 7.3:
+  1. ~~autorizzazione scritta di Openapi~~: Antonio, 21/12/2026: "per Openapi non servono altre autorizzazioni"
+     (decisione sua, punto chiuso). Nota del 19/12 sul contratto, per memoria: autorizzazione alla consegna dei documenti ai clienti (CGC v.3.0 del 29/11/2024, art. 7.3:
      dati "ad uso esclusivo del Cliente", cessione a terzi solo con autorizzazione; violazione = risoluzione, art. 14.1).
      Il programma "Reseller Partner" di openapi.com è un listino dedicato in cambio di volumi garantiti, non
      l'autorizzazione. L'art. 11.4 dice anche che i documenti dei "Servizi Dati" non vanno prodotti in giudizio;
   2. prezzi: approvati da Antonio il 20/12/2026 e pubblicati il 21/12/2026 (sotto, "Prezzi");
-  3. ok di Antonio sulle condizioni del servizio (in fondo a `/visure-catastali`): rimborso se il documento non arriva,
+  3. ok di Antonio sulle condizioni del servizio e sulla privacy, dopo un controllo fatto da Claude (Antonio, 21/12/2026,
+     invece del legale) (condizioni in fondo a `/visure-catastali` e alle pagine documento): rimborso se il documento non arriva,
      nessun rimborso se la ricerca non trova nulla, recesso escluso (Codice del consumo art. 59 c.1 lett. o);
   4. token Openapi vero con credito in `OPENAPI_TOKEN` e `GHL_API_TOKEN` valido (vedi [[procedure/07-report-persona]]);
   5. in GHL il workflow sull'ordine che chiama il webhook (sotto): creato da Claude il 19/12/2026 come BOZZA
@@ -62,17 +66,16 @@ Condizioni uniche in `sito/src/components/documenti/CondizioniDocumenti.astro` (
   (non nel listino pubblico: cercarla nel catalogo dell'account).
 - Una voce non si vende se chiede allegati o se il prezzo non copre più 1,3 volte il costo Openapi con IVA
   (`vendibile` in `ordini.py`: protegge da un aumento del listino).
-- Collegamenti che compaiono da soli con `PUBLIC_DOCUMENTI_ATTIVO=1`: voce in `/servizi/servizi-vari`, voci della ricerca interna (`VOCI_DOCUMENTI` in `sito/src/data/ricerca-sinonimi.ts`), sitemap. Copertine `public/og/p-documenti-online*.jpg`. Privacy aggiornata (tutti gli enti). Menu e home: da decidere con Antonio all'accensione.
+- Collegamenti che compaiono da soli con `PUBLIC_DOCUMENTI_ATTIVO=1`: voce in `/servizi/servizi-vari`, voci della ricerca interna (`VOCI_DOCUMENTI` in `sito/src/data/ricerca-sinonimi.ts`), sitemap, voce del menu Servizi e del piè di pagina (21/12/2026). Copertine `public/og/p-documenti-online*.jpg`. Privacy aggiornata (tutti gli enti). Home: da decidere con Antonio all'accensione.
 - Prezzi approvati da Antonio il 20/12/2026 (quelli di `PREZZI`). Ricevuta con il nome del documento (richiesta di
   Antonio, 20/12/2026): in GHL la riga dell'ordine è "<prodotto> - <prezzo>", quindi il prodotto si chiama "Documento
   online" e c'è UN prezzo e UN link di pagamento per ogni voce di `PREZZI`, con il nome del documento (23 link: anche
   visura catastale, ispezione ipotecaria e ricerca immobili separate per persona e per immobile/provincia, su richiesta
   di Antonio del 20/12/2026). `DOCUMENTI_LINK_PAGAMENTO` ha come chiavi le voci di `PREZZI`
   (`link_pagamento(centesimi, ident)`), più i centesimi come riserva. Un documento nuovo = prezzo + link in GHL + voce nella
-  variabile. All'accensione restano: prezzi anche in `/prezzi`, autorizzazione Openapi, condizioni.
-  21/12/2026: in GHL creati i prezzi dei 5 documenti nuovi; i loro link di pagamento (si fanno solo dall'interfaccia GHL)
-  e le voci nella variabile sono DA FARE. Prezzi e link dei 4 certificati del Comune restano in GHL finché Antonio non dà
-  l'ok a toglierli (le chiavi in `DOCUMENTI_LINK_PAGAMENTO` non fanno danni: il catalogo non ha più quelle voci).
+  variabile. 21/12/2026: creati in GHL prezzi e link dei 5 documenti nuovi e messi nella variabile (24 voci, tutte
+  rispondono 200); tolti da GHL i 4 prezzi e i 4 link dei certificati del Comune (ok di Antonio). All'accensione resta
+  solo l'ok di Antonio su condizioni e privacy.
 - Tempi di consegna (richiesta di Antonio del 20/12/2026: "deve essere chiaro quanto ci vuole"): campo `tempi` di ogni
   documento in `documenti-online.ts`, presi dalla pagina prodotto di openapi.it (link in `fonte`, letta il 20/12/2026);
   per il modulo e la pagina dell'ordine gli stessi testi sono in `TEMPI` di `ordini.py` (il catalogo DocuEngine dice solo
