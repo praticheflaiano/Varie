@@ -3,7 +3,7 @@
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import LandingArticles from "~/components/blog/LandingArticles.astro";
 import JsonLdService from "~/components/seo/JsonLdService.astro";
-import { CONTACT, HOURS, CLOSURES } from "~/consts";
+import { BOOKING, CONTACT, HOURS, CLOSURES } from "~/consts";
 import DaCasa from "~/components/ui/DaCasa.astro";
 import rawBody from "~/fragments/isee.html?raw";
 
@@ -33,12 +33,12 @@ const DACASA_SOSTITUZIONI: [string, string][] = [
   ['<span class="c76">Di persona o in video</span>', '<span class="c76">In ufficio a Vigne Nuove</span>'],
   ['<span class="c12">Fai tutto online</span>', '<span class="c12">Prepara tutto da casa</span>'],
 ];
-let body = rawBody;
+let body = rawBody.replaceAll(BOOKING.isee2027Calendario, BOOKING.isee2027);
 for (const [da, a] of DACASA_SOSTITUZIONI) {
   if (!body.includes(da)) throw new Error("isee.astro: testo non trovato nel frammento: " + da.slice(0, 60));
   body = body.replace(da, a);
 }
-const BOOK_2027 = "https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G";
+const BOOK_2027 = BOOKING.isee2027;
 const oraRiga = HOURS.filter((h) => h.open).map((h) => `${h.day.slice(0, 3)} ${h.open}-${h.close}${h.afternoon ? " / " + h.afternoon.open + "-" + h.afternoon.close : ""}`);
 // Orari in una frase, da HOURS: giorni di fila con lo stesso orario insieme ("dal lunedì al giovedì 9:30-13:00 e 15:30-18:00, il venerdì 9:30-14:00").
 const ora = (t: string) => t.replace(/^0/, "");
@@ -103,7 +103,7 @@ const iCome = body.indexOf(M_COME);
 if (!(i2 < iCome && iCome < i3)) throw new Error("isee.astro: \"Come preferisci?\" non è tra i calendari e le domande");
 const part1 = body.slice(0, i1).replace("ISEE 2027 · Vigne Nuove e online", "ISEE 2027 · CAF a Vigne Nuove, Roma · in ufficio"); // fino al banner del test
 const part2 = body.slice(i1, i2); // 3 mosse, documenti, prezzo
-const part3a = body.slice(i2, iCome); // calendari ("Quale ISEE devi prenotare?")
+const part3a = body.slice(i2, iCome).replace('<a href="https://link.arcanis.it/widget/booking/Pmb0CMLRrNULKjYV0KGW"', '<a data-isee-2026 href="https://link.arcanis.it/widget/booking/Pmb0CMLRrNULKjYV0KGW"'); // calendari (la scheda ISEE 2026 sparisce dal 24/12/2026, script in fondo) ("Quale ISEE devi prenotare?")
 const part3b = body.slice(iCome, i3); // "Come preferisci?"
 const part4 = body.slice(i4); // "Già che ci sei" + chiusura del div c36
 
@@ -240,4 +240,5 @@ const tipi = [
 
   <div class="lp"><Fragment set:html={'<div class="c36">' + part4} /></div>
   <LandingArticles categories={["isee-dsu", "assegno-unico"]} />
+  <script is:inline>if (new Date() >= new Date("2026-12-24T00:00:00+01:00")) document.querySelectorAll("[data-isee-2026]").forEach(function (e) { e.style.display = "none"; });</script>
 </BaseLayout>

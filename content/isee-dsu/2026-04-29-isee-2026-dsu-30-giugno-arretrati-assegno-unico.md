@@ -228,7 +228,7 @@ Per la DSU controlliamo: **giacenze medie reali** (a volte la precompilata sbagl
 
 ## Prenota la DSU prima del 30 giugno
 
-> [Prenota il tuo ISEE](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico): nel nostro ufficio a Roma Vigne Nuove.
+> [Prenota il tuo ISEE](/prenota-isee): nel nostro ufficio a Roma Vigne Nuove.
 
 > **Consiglio:** Non aspettare l'ultima settimana di giugno. Tra documenti da raccogliere (giacenze medie da banca, visure catastali) e tempi INPS di rilascio (10-15 giorni), conviene partire entro **fine maggio** per essere sereni.
 

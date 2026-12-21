@@ -109,7 +109,7 @@ async function main() {
     // controlli di forma (20/12/2026): un solo Prenota nel testo, FAQ con "### Domanda?"
     if (!/^status:\s*"?draft/m.test(out)) {
       const corpo = out.replace(/^---\n[\s\S]*?\n---\n/, "");
-      const prenota = (corpo.match(/\]\(\/prenota[)?#]|link\.arcanis\.it\/widget\/(?:booking|group)/g) || []).length;
+      const prenota = (corpo.match(/\]\(\/prenota(?:-isee)?[)?#]|link\.arcanis\.it\/widget\/(?:booking|group)/g) || []).length;
       if (prenota !== 1) console.warn(`[sync-content] AVVISO: "${slug}" ha ${prenota} pulsanti Prenota (deve essere 1, subito dopo "In breve")`);
       const faq = corpo.match(/^## (?:Domande frequenti|FAQ)[^\n]*\n([\s\S]*?)(?=^## |(?![\s\S]))/m);
       if (faq && /^\*\*[^*\n]+\?\*\*\s*$/m.test(faq[1])) console.warn(`[sync-content] AVVISO: "${slug}" ha domande frequenti in grassetto: usa "### Domanda?"`);

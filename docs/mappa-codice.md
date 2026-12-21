@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-21. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-270 file, 4 senza descrizione.
+271 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -213,6 +213,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/note-legali.astro` — Note legali (dati dell'associazione da ORG_CREDENTIALS di consts.ts).
 - `sito/src/pages/pagamenti-inps.astro` — Pagina fissa "Pagamenti INPS": l'URL resta /pagamenti-inps, cambia solo il mese.
 - `sito/src/pages/pensioni.astro` — Pagina servizio patronato pensioni (ServiceLanding).
+- `sito/src/pages/prenota-isee.astro` — Prenotazione ISEE 2027 con il calendario dentro la pagina (21/12/2026, piano "prenotazioni ISEE" di Antonio, solo organico).
 - `sito/src/pages/prenota.astro` — Pagina /prenota: scelta tra ufficio, videochiamata e richiesta online, poi link ai servizi.
 - `sito/src/pages/prezzi.astro` — /prezzi - Prezzi delle pratiche (27/11/2026, aggiornato il 28/11/2026).
 - `sito/src/pages/privacy.astro` — Privacy policy (testo legale).

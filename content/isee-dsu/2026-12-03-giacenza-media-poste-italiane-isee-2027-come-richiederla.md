@@ -38,7 +38,7 @@ Hai il conto BancoPosta, un libretto postale o una Postepay Evolution e devi far
 | **Online** | Area personale di **poste.it**, con credenziali e **secondo fattore** |
 | **Per un figlio minore** | Solo in **ufficio postale**, con documento e codice fiscale del minore |
 
-> [Prenota l'ISEE 2027 gratis](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/giacenza-media-poste-italiane-isee-2027-come-richiederla): porta il documento di Poste, al resto pensiamo noi.
+> [Prenota l'ISEE 2027 gratis](/prenota-isee): porta il documento di Poste, al resto pensiamo noi.
 
 ## Perché la certificazione ISEE non basta?
 

@@ -24,7 +24,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (92)
+## Pagine (93)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -86,6 +86,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /pagamenti-inps — Pagamenti INPS di {MESE}:
 - /pensioni — Pensioni: patronato a Vigne Nuove, Roma
 - /prenota — Prenota CAF e patronato a Roma Nord
+- /prenota-isee — Prenota l
 - /prezzi — Prezzi CAF e Patronato a Roma: ISEE gratis, 730 da 30 €
 - /privacy — Privacy Policy
 - /quale-isee — Quale ISEE ti serve e cosa ti spetta: test gratis
