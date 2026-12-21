@@ -24,6 +24,14 @@ export const SITE = {
   themeColor: "#5B3DF5",
 } as const;
 
+/** Ente che gestisce il Centro Pratiche Flaiano (certificato di attribuzione della partita IVA, Agenzia delle Entrate;
+ *  Antonio 21/12/2026). Sede = indirizzo di CONTACT. Usato da piè di pagina, note legali, privacy e condizioni dei documenti online. */
+export const ENTE = {
+  denominazione: "Associazione Territoriale U.N.S.I.C. di Roma - RM/326",
+  codiceFiscale: "97956680587",
+  partitaIva: "16217401005",
+} as const;
+
 export const CONTACT = {
   address: {
     street: "Via Filoteo Alberini 25, int. 10",

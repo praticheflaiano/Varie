@@ -28,7 +28,12 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
   2. prezzi: approvati da Antonio il 20/12/2026 e pubblicati il 21/12/2026 (sotto, "Prezzi");
   3. ok di Antonio sulle condizioni del servizio e sulla privacy, dopo un controllo fatto da Claude (Antonio, 21/12/2026,
      invece del legale) (condizioni in fondo a `/visure-catastali` e alle pagine documento): rimborso se il documento non arriva,
-     nessun rimborso se la ricerca non trova nulla, recesso escluso (Codice del consumo art. 59 c.1 lett. o);
+     nessun rimborso se la ricerca non trova nulla, recesso escluso (Codice del consumo art. 59 c.1 lett. o).
+     Controllo di Claude fatto il 21/12/2026, 7 correzioni approvate da Antonio e messe nelle condizioni (versione
+     `VERSIONE_CONDIZIONI` 2026-12-21) e in `/privacy`: dati dell'ente (`ENTE` in `sito/src/consts.ts`, anche nel piè di
+     pagina e in `/note-legali`), enti giusti (niente anagrafi dei Comuni), GoHighLevel e trasferimento negli Stati Uniti,
+     allegati via WhatsApp (Centrale dei rischi solo per sé o con delega), prezzi in ufficio diversi, reclami e foro del
+     consumatore (art. 66-bis; la piattaforma ODR è chiusa dal 20/07/2025), ricevute conservate 10 anni. Resta l'ok finale;
   4. token Openapi vero con credito in `OPENAPI_TOKEN` e `GHL_API_TOKEN` valido (vedi [[procedure/07-report-persona]]);
   5. in GHL il workflow sull'ordine che chiama il webhook (sotto): creato da Claude il 19/12/2026 come BOZZA
      "Documenti online - avviso pagamento al sito" (trigger Ordine inviato con il prodotto "Documenti online", webhook

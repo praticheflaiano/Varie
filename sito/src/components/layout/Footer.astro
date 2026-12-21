@@ -1,6 +1,6 @@
 ---
 // Piè di pagina di tutte le pagine: contatti, orari, colonne da LANDING (campo area) e categorie.
-import { SITE, CONTACT, HOURS, SOCIAL, ORG_CREDENTIALS, LANDING, VOCI_DOCUMENTI_ONLINE } from "~/consts";
+import { SITE, CONTACT, HOURS, SOCIAL, ORG_CREDENTIALS, LANDING, VOCI_DOCUMENTI_ONLINE, ENTE } from "~/consts";
 import { CATEGORY_LIST } from "~/utils/categories";
 import Logo from "~/components/illustrations/Logo.astro";
 
@@ -131,7 +131,10 @@ const colonne: { id: string; titolo: string; links: FLink[] }[] = [
     <hr class="my-10" style="border:0;border-top:1px solid #33334D" />
 
     <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between text-xs" style="color:#A3A3BD">
-      <p>&copy; {year} {SITE.legalName} · {ORG_CREDENTIALS.caf.network} e {ORG_CREDENTIALS.patronato.network}</p>
+      <div>
+        <p>&copy; {year} {SITE.legalName} · {ORG_CREDENTIALS.caf.network} e {ORG_CREDENTIALS.patronato.network}</p>
+        <p class="mt-1">{ENTE.denominazione} · C.F. {ENTE.codiceFiscale} · P.IVA {ENTE.partitaIva}</p>
+      </div>
       <ul class="flex flex-wrap gap-x-6 gap-y-2">
         <li><a href="/privacy">Privacy</a></li>
         <li><a href="/cookie">Cookie</a></li>
