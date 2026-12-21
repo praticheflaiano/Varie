@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-20. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-21. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (17)
@@ -114,7 +114,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (117, status published o ready)
+## Articoli online (118, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -145,6 +145,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/canone-rai-2027-esenzione-over-75-non-detenzione — Esenzione canone RAI 2027: over 75, dichiarazione di non detenzione, scadenze e costo (agg. 2026-11-26)
 - /blog/carta-acquisti-2026-80-euro-differenza-carta-dedicata-a-te — Carta Acquisti 2026: 80 euro ogni due mesi, chi la prende e differenza con Carta Dedicata a te e Carta di inclusione (agg. 2026-11-27)
 - /blog/carta-dedicata-a-te-2026-2027-scadenza-16-dicembre — Carta Dedicata a te 2026-2027: 500 euro, primo acquisto entro il 16 dicembre (agg. 2026-11-26)
+- /blog/case-popolari-roma-nuovo-bando-2027-cosa-cambia — Case popolari Roma: nuovo bando a gennaio 2027, cosa cambia e come prepararsi alla domanda (agg. 2026-12-21)
 - /blog/ebit-lazio-welfare-2026-rimborsi-libri-tasse-universitarie-trasporti — EBIT Lazio 2026: rimborsi per libri, tasse universitarie, trasporti e sport (agg. 2026-11-26)
 - /blog/legge-di-bilancio-2027-novita-famiglie-pensionati — Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati (agg. 2026-12-20)
 - /blog/treni-bus-gratis-giovani-lazio-natale-2026-carta-bella-x-noi — Treni e bus gratis per i giovani nel Lazio a Natale 2026: dall'8 dicembre al 6 gennaio con la Carta Bella X Noi (agg. 2026-12-03)
