@@ -169,6 +169,9 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Bonus nuovi nati: 1.000 euro per ogni figlio", "/blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni", "guida"],
     ["Bonus nido, nuovi nati e maternità: la domanda", "/bonus-famiglia", "servizio", true],
   ),
+  // 22/12/2026: novità della legge di bilancio 2027
+  ...gruppo(["bonus 300 euro", "300 euro", "over 75", "salute 75", "carta over 75", "bonus anziani", "carta 300 euro"], ["Bonus 300 euro over 75", "/blog/bonus-300-euro-over-75-salute-domanda-inps", "guida"]),
+  ...gruppo(["conto cointestato", "stipendio cointestato", "iban stipendio", "stipendio conto"], ["Stipendio sul conto cointestato", "/blog/stipendio-conto-cointestato-2027-cosa-cambia", "guida"]),
   // 3/12/2026: Fondo "Valore nuovi nati" (legge di bilancio 2027, art. 58)
   ...gruppo(
     ["valore nuovi nati", "fondo nuovi nati", "salvadanaio inps", "salvadanaio neonati", "salvadanaio", "100 euro neonati", "100 euro all'anno bambini", "conto neonati inps", "salvadanaio nuovi nati", "100 euro nuovi nati"],
