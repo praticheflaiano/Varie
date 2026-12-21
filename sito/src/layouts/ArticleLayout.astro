@@ -220,7 +220,7 @@ const showToc = tocItems.length >= 4;
     <Disclaimer lastUpdated={formatDateIt(lastUpdated)} />
     </div>
 
-    <PageAside toc={showToc ? tocItems.map((h) => ({ slug: h.slug, text: h.text })) : []} />
+    <PageAside isee={article.data.category === "isee-dsu"} toc={showToc ? tocItems.map((h) => ({ slug: h.slug, text: h.text })) : []} />
 
     <div class="ps-rel">
       <RelatedArticles articles={related} />

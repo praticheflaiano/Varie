@@ -42,7 +42,7 @@ Qui trovi le date da segnare, cosa succede se arrivi in ritardo e le novità del
 
 Le regole sono quelle che l'INPS ha applicato negli anni scorsi (messaggio n. 15/2024 e, per il 2026, circolare n. 7/2026). Per il 2027 l'INPS pubblica le istruzioni e il calendario dei pagamenti a inizio anno: se cambia qualcosa, aggiorniamo questa guida.
 
-> [Prenota l'ISEE 2027 gratis](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G): presentalo entro febbraio per non scendere all'importo minimo da marzo.
+> [Prenota l'ISEE 2027 gratis](/prenota-isee): presentalo entro febbraio per non scendere all'importo minimo da marzo.
 
 > [calcolatore dell'Assegno Unico 2026](/calcolo-assegno-unico): scopri quanto ti spetta con il tuo ISEE.
 

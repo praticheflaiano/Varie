@@ -1,0 +1,94 @@
+---
+/**
+ * Prenotazione ISEE 2027 con il calendario dentro la pagina (21/12/2026, piano "prenotazioni ISEE" di Antonio, solo organico).
+ * Motivo: 175 clic su Prenota in una settimana ma circa 5 appuntamenti dal sito; molti lettori degli articoli non sono di Roma.
+ * Qui si dice subito dove siamo e che si fa solo in ufficio, poi si sceglie l'orario senza uscire dal sito.
+ * noindex: la pagina per Google è /isee (niente doppioni). Tutti i pulsanti ISEE del sito portano qui (BOOKING.isee2027).
+ * Il calendario riceve la provenienza (utm_content = pagina di prima, utm_term = pagina d'ingresso), come i link a GHL.
+ * Fatti: solo quelli di /isee e consts.ts.
+ */
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import Breadcrumb from "~/components/layout/Breadcrumb.astro";
+import { BOOKING, CONTACT } from "~/consts";
+import { orariFrase, giorniChiusi } from "~/utils/orari";
+
+const wa = `${CONTACT.whatsapp.link}?text=${encodeURIComponent("Ciao, vorrei prenotare l'ISEE 2027 in ufficio a Vigne Nuove. Il mio nome è ")}`;
+---
+<BaseLayout
+  title="Prenota l'ISEE 2027 gratis a Roma Vigne Nuove"
+  description="Scegli giorno e ora per l'ISEE 2027: gratis, in ufficio a Roma Vigne Nuove (Municipio III), su appuntamento."
+  noindex={true}
+  mobileBar={{ href: "#cal-isee", label: "Calendario", waText: "Ciao, vorrei prenotare l'ISEE 2027 in ufficio a Vigne Nuove. Il mio nome è " }}
+>
+  <section class="wrap" style="padding-block:24px 16px">
+    <Breadcrumb items={[{ name: "ISEE", href: "/isee" }, { name: "Prenota l'ISEE 2027", href: "/prenota-isee" }]} class="mb-5" />
+    <div class="flex flex-col gap-3" style="max-width:820px">
+      <h1 style="font-size:clamp(32px,6vw,52px)">Prenota l'ISEE 2027. <span class="hl-lime">È gratis.</span></h1>
+      <p style="font-size:18px;line-height:1.5;margin:0">Si fa <strong>solo in ufficio, a Roma Vigne Nuove</strong> ({CONTACT.address.street}, Centro Acquisti Flaiano, parcheggio gratuito). Scegli giorno e ora qui sotto.</p>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-bottom:32px" aria-label="Calendario ISEE 2027">
+    <iframe id="cal-isee" title="Calendario per prenotare l'ISEE 2027" data-src={BOOKING.isee2027Calendario} scrolling="no" style="display:block;width:100%;min-height:760px;border:2px solid #14142B;border-radius:24px;background:#fff"></iframe>
+    <noscript><p><a href={BOOKING.isee2027Calendario}>Apri il calendario ISEE 2027</a></p></noscript>
+    <p style="margin:14px 0 0;font-size:16px">Il calendario non si apre o non hai un'email? <a href={wa} target="_blank" rel="noopener" style="font-weight:800">Prenota su WhatsApp al {CONTACT.phone.mobile}</a> o chiama il <a href={`tel:${CONTACT.phone.landlineRaw}`} style="font-weight:800">{CONTACT.phone.landline}</a>.</p>
+  </section>
+
+  <section class="wrap" style="padding-bottom:56px">
+    <div class="grid gap-5 lg:grid-cols-3">
+      <div style="background:#F1EEFF;border-radius:28px;padding:24px">
+        <h2 style="font-size:24px;margin:0 0 10px">Cosa portare</h2>
+        <ul style="margin:0;padding-left:20px;line-height:1.55;list-style:disc">
+          <li>Il tuo documento d'identità e i codici fiscali di tutta la famiglia</li>
+          <li>Saldo al 31/12/2025 e giacenza media 2025 di ogni conto, libretto e carta, anche Postepay senza IBAN</li>
+          <li>Contratto d'affitto registrato, se sei in affitto</li>
+          <li>Dati di case e terreni e mutuo residuo al 31/12/2025, se ne hai</li>
+          <li>Targhe delle auto e delle moto da 500 cc in su</li>
+        </ul>
+        <p class="cta-tool-wrap" style="margin:16px 0 0"><a class="cta-tool" href="/guide/isee-2027-documenti-centro-pratiche-flaiano.pdf" target="_blank" rel="noopener"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Scarica la lista completa</span><span class="cta-tool-s">Tutti i documenti da preparare, in PDF</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+      <div style="background:#F7F7FB;border-radius:28px;padding:24px">
+        <h2 style="font-size:24px;margin:0 0 10px">Come arrivare</h2>
+        <p style="margin:0;line-height:1.55">Siamo nel Municipio III, vicino a Talenti, Bufalotta, Porta di Roma, Serpentara, Fidene, Tufello e Conca d'Oro. Orari: <Fragment set:html={orariFrase()} />. Chiusi {giorniChiusi()}.</p>
+        <p style="margin:12px 0 0"><a href="/contatti" style="font-weight:800">Mappa e indicazioni</a></p>
+      </div>
+      <div style="background:#F7F7FB;border-radius:28px;padding:24px">
+        <h2 style="font-size:24px;margin:0 0 10px">Non abiti a Roma?</h2>
+        <p style="margin:0;line-height:1.55">L'ISEE lo facciamo solo in ufficio. Se sei lontano puoi farlo da solo con SPID o CIE sul <a href="https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.Portale-unico-ISEE.html" target="_blank" rel="noopener">Portale unico ISEE dell'INPS</a>, oppure in un CAF della tua città.</p>
+        <p style="margin:12px 0 0">Altri servizi li facciamo anche a distanza: <a href="/prenota">vedi come prenotare</a>.</p>
+      </div>
+    </div>
+    <p style="margin:20px 0 0">Vuoi saperne di più prima di venire? Leggi <a href="/isee">come funziona l'ISEE da noi</a>.</p>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var f = document.getElementById("cal-isee");
+      if (!f) return;
+      var da = "diretto", ing = "";
+      try {
+        if (document.referrer) {
+          var r = new URL(document.referrer);
+          if (r.hostname === location.hostname) da = r.pathname;
+        }
+        ing = sessionStorage.getItem("pf-ingresso") || "";
+      } catch (e) {}
+      var q = new URLSearchParams(location.search);
+      // Prima pagina della visita: "pf-ingresso" lo scrive BaseLayout più sotto, quindi qui si ricava allo stesso modo.
+      if (!ing) ing = location.pathname + " da " + (q.get("utm_source") || (document.referrer ? document.referrer.split("/")[2] : "diretto"));
+      var u = new URL(f.getAttribute("data-src"));
+      u.searchParams.set("utm_source", q.get("utm_source") || "praticheflaiano.it");
+      u.searchParams.set("utm_medium", q.get("utm_medium") || "sito");
+      u.searchParams.set("utm_campaign", q.get("utm_campaign") || "prenota-isee");
+      u.searchParams.set("utm_content", q.get("utm_content") || da);
+      u.searchParams.set("utm_term", ing.slice(0, 150));
+      f.src = u.toString();
+    })();
+  </script>
+  <script is:inline src="https://link.arcanis.it/js/form_embed.js" async></script>
+</BaseLayout>
+
+<style is:global>
+  /* Niente altri "Prenota" fissi mentre si compila il modulo: toccandoli si perdevano i dati scritti (21/12/2026). */
+  header a[href="/prenota"] { display: none !important; }
+</style>

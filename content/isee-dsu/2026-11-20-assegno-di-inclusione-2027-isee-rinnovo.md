@@ -42,7 +42,7 @@ Chi prende l'**Assegno di inclusione (ADI)** ha due cose da sapere per il 2027. 
 | **Abolizione nel 2027** | **no**: l'ADI è in vigore e la manovra 2027 non lo abolisce |
 | **Aumento nel 2027** | **nessun aumento ufficiale** al 28 novembre 2026 |
 
-> [Prenota: rinnoviamo l'ISEE 2027 per l'Assegno di inclusione](https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G?utm_source=praticheflaiano.it&utm_medium=sito&utm_campaign=prenota&utm_content=/blog/assegno-di-inclusione-2027-isee-rinnovo): gratis, nel nostro ufficio a Roma Vigne Nuove.
+> [Prenota: rinnoviamo l'ISEE 2027 per l'Assegno di inclusione](/prenota-isee): gratis, nel nostro ufficio a Roma Vigne Nuove.
 
 ## L'ISEE scade il 31 dicembre: cosa fare
 

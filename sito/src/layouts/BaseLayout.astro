@@ -54,7 +54,7 @@ const {
 const ogSlug = Astro.url.pathname.replace(/^\/|\/$/g, "").replace(/\//g, "-");
 // Fascia "Condividi": su tutte le pagine tranne home, moduli, pagine di servizio interne ed elenchi del blog.
 const sharePath = Astro.url.pathname.replace(/\/$/, "") || "/";
-const NO_SHARE = ["/", "/grazie", "/cerca", "/404", "/certificazioni", "/mandato", "/richiesta", "/prenota", "/info", "/privacy", "/cookie", "/note-legali", "/blog"];
+const NO_SHARE = ["/", "/grazie", "/cerca", "/404", "/certificazioni", "/mandato", "/richiesta", "/prenota", "/prenota-isee", "/info", "/privacy", "/cookie", "/note-legali", "/blog"];
 const showShare = share ?? (!noindex && !NO_SHARE.includes(sharePath) && !sharePath.startsWith("/blog/"));
 // Ginevra (assistente AI, chat e voce, 14/12/2026): su tutte le pagine tranne quelle riservate o con modulo dedicato.
 const NO_GINEVRA = ["/certificazioni", "/mandato", "/riservata", "/grazie"];

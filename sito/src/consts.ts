@@ -111,6 +111,9 @@ export const HOURS_SCHEMA = [
 export const REVIEWS = { rating: "5,0", label: "oltre 300 recensioni" } as const;
 
 export const BOOKING = {
+  /** ISEE 2027 (21/12/2026): tutti i pulsanti ISEE vanno a questa pagina, che contiene il calendario GHL qui sotto. */
+  isee2027: "/prenota-isee",
+  isee2027Calendario: "https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G",
   arcanisGroup: "https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1",
   /** Calendario GHL "Centro pratiche Flaiano" (in sede): da usare per le dimissioni (Antonio, 15/11/2026). */
   centroPratiche: "https://link.arcanis.it/widget/booking/K5geXmjt2N7PefI1LOqM",
