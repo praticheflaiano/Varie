@@ -3,7 +3,7 @@ title: "Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quant
 seo_title: "Somma aggiuntiva NASpI 2026: quando arriva e quanto è"
 slug: "somma-non-imponibile-naspi-cassa-integrazione-2026"
 date: 2026-11-15
-last_updated: 2026-12-19
+last_updated: 2026-12-21
 category: "naspi-disoccupazione"
 tags: ["disoccupazione", "inps", "bonus", "novita", "lavoro", "pagamenti"]
 meta_description: "Somma aggiuntiva NASpI 2026: l'INPS la paga dopo il 9 dicembre con gli arretrati da gennaio. Il giorno lo vedi su MyINPS. Quanto è e aiuto a Roma."
@@ -28,7 +28,7 @@ image_alt: "Somma aggiuntiva su NASpI e cassa integrazione 2026: pagamento dopo 
 
 # Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quanto è e arretrati
 
-**Ultimo aggiornamento: 19 dicembre 2026**
+**Ultimo aggiornamento: 21 dicembre 2026**
 
 **Somma aggiuntiva NASpI 2026: quando arriva?** In automatico **dopo il 9 dicembre 2026**, con gli **arretrati dal 1° gennaio**. I **primi pagamenti sono partiti**: in ufficio li abbiamo visti disposti **dal 18 dicembre**. L'INPS però non ha pubblicato un calendario e non arriva a tutti lo stesso giorno: il tuo lo vedi su **MyINPS**, in "Stato di un pagamento" (messaggio INPS n. 3649/2026).
 
@@ -104,6 +104,8 @@ Gli esempi usano **importi lordi** e immaginano che nel 2026 la persona abbia **
 | **NASpI** di 1.300 € al mese per tutto il 2026 | 1.300 × 12 = 15.600 € | **4,8%** | 1.300 × 4,8% = **62,40 € al mese**: il primo pagamento, dopo il 9 dicembre, comprende i mesi maturati dal 1° gennaio (per esempio gennaio-novembre: 11 × 62,40 = **686,40 €**) |
 
 Nel secondo esempio la NASpI è già finita a giugno, ma gli arretrati spettano lo stesso: lo dice il messaggio INPS.
+
+> [Calcola la tua somma aggiuntiva NASpI](/calcolo-somma-aggiuntiva-naspi): scrivi l'importo al mese e i mesi, ti diciamo fascia e totale.
 
 > [calcolo NASpI 2026](/calcolo-naspi): quanto prendi al mese e per quanti mesi, con i valori INPS 2026.
 

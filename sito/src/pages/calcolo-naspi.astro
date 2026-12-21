@@ -40,6 +40,7 @@ const d7 = DURATE.find((d) => d.m === 7)!;
 
 const faqs = [
   { q: "Come si calcola la NASpI?", a: `Si prende la retribuzione media mensile degli ultimi 4 anni. Fino a ${eur(SOGLIA)} € la NASpI è il 75%. Sulla parte che supera questa cifra si aggiunge il 25%. Nel 2026 non si possono superare ${eur(MAX)} € lordi al mese.` },
+  { q: "Quanto si prende di NASpI al mese?", a: `Il 75% della retribuzione media mensile lorda degli ultimi 4 anni, più il 25% della parte sopra ${eur(SOGLIA)} €. Nel 2026 al massimo ${eur(MAX)} € lordi al mese; dal sesto mese l'importo scende del 3% ogni mese.` },
   { q: "Quanto dura la NASpI?", a: "La metà delle settimane di contributi degli ultimi 4 anni, al massimo 24 mesi. Non contano le settimane che hanno già dato una precedente NASpI." },
   { q: "La NASpI resta uguale per tutti i mesi?", a: "No. Dal sesto mese (dal 151° giorno) scende del 3% ogni mese. Se alla data della domanda hai già 55 anni, la riduzione parte dall'ottavo mese." },
   { q: "Quante settimane servono per avere la NASpI?", a: "Almeno 13 settimane di contributi negli ultimi 4 anni. Dal 2025, se nei 12 mesi prima ti eri dimesso da un altro lavoro a tempo indeterminato, servono anche 13 settimane di contributi da quelle dimissioni." },
@@ -59,16 +60,16 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
 ---
 
 <ToolGuideLayout
-  title="Calcolo NASpI 2026: calcolatore online, quanto prendi e durata"
-  description={`Calcolatore NASpI 2026 gratis: quanto prendi al mese e quanto dura. Con 1.800 € prendi ${eur(ESEMPI[1].n)} € lordi, al massimo ${eur(MAX)} €. Patronato a Roma.`}
+  title="NASpI 2026: quanto si prende e quanto dura (calcolo)"
+  description={`NASpI 2026: quanto si prende al mese e quanto dura. Con 1.800 € lordi prendi ${eur(ESEMPI[1].n)} €, al massimo ${eur(MAX)} €. Calcolo gratis, patronato a Roma.`}
   path="/calcolo-naspi"
-  h1="Calcolo NASpI 2026: quanto prendi e per quanto tempo"
+  h1="NASpI 2026: quanto si prende e quanto dura. Calcolo gratis"
   kicker="Calcolatore gratuito · disoccupazione"
   crumbs={[{ name: "NASpI", href: "/naspi" }, { name: "Calcolo NASpI", href: "/calcolo-naspi" }]}
   category="naspi-disoccupazione"
   prenota={{ t: "Prenota: la domanda NASpI la facciamo noi", s: "Patronato ENASC a Roma Vigne Nuove o in videochiamata da tutta Italia" }}
   calcolo="il calcolo della NASpI"
-  updated="2026-12-08"
+  updated="2026-12-21"
   published="2026-11-25"
   image="/og/calcolo-naspi.jpg"
   imageAlt="Calcolo NASpI 2026: importo e durata"
@@ -86,6 +87,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   <script slot="head" type="application/ld+json" set:html={appLd} />
 
   <blockquote slot="intro">
+    <p><strong>Quanto si prende di NASpI?</strong> Il 75% della retribuzione media mensile lorda, al massimo {eur(MAX)} € al mese nel 2026: con 1.800 € lordi sono {eur(ESEMPI[1].n)} €. Dura la metà delle settimane di contributi degli ultimi 4 anni.</p>
     <p><strong>In breve</strong></p>
     <ul>
       <li>La NASpI è il <strong>75%</strong> della retribuzione media mensile fino a <strong>{eur(SOGLIA)} €</strong>, più il <strong>25%</strong> della parte che supera.</li>
@@ -98,7 +100,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
 
   <div slot="tool" class="nz"><NaspiCalculator client:load /></div>
 
-  <p><strong>Ultimo aggiornamento: 8 dicembre 2026.</strong> Valori 2026 della circolare INPS n. 4 del 28 gennaio 2026. Gli importi 2027 escono di solito a fine gennaio: aggiorneremo il calcolatore appena pubblicati.</p>
+  <p><strong>Ultimo aggiornamento: 21 dicembre 2026.</strong> Valori 2026 della circolare INPS n. 4 del 28 gennaio 2026. Gli importi 2027 escono di solito a fine gennaio: aggiorneremo il calcolatore appena pubblicati.</p>
 
   <h2>Come si calcola la NASpI nel 2026?</h2>
   <p>La NASpI è il <strong>75% della retribuzione media mensile</strong>, con un'aggiunta del 25% sulla parte che supera {eur(SOGLIA)} €. La retribuzione media è la retribuzione su cui hai versato i contributi negli ultimi 4 anni, divisa per le settimane di contributi e moltiplicata per 4,33.</p>

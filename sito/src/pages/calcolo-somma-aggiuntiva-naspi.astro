@@ -1,0 +1,156 @@
+---
+/**
+ * Calcolo della somma aggiuntiva (somma non imponibile) su NASpI, disoccupazione agricola e cassa integrazione
+ * (21/12/2026, strategia dei calcolatori approvata da Antonio: oltre 3.000 impressioni in 90 giorni su "calcolo somma
+ * aggiuntiva" senza uno strumento). Regole e fonti in src/lib/somma-aggiuntiva.ts; esempi calcolati con la stessa funzione.
+ * Date di pagamento: solo quello che dice l'articolo (verificato il 19/12/2026), qui non si ripetono.
+ */
+import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
+import PortaleNaspi from "~/components/blog/PortaleNaspi.astro";
+import { calcolaSomma, FASCE, AGGIORNATO_SOMMA } from "~/lib/somma-aggiuntiva";
+
+const eur = (n: number) => { const [i, d] = n.toFixed(2).split("."); return i.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + "," + d + " €"; };
+const pc = (n: number) => String(n).replace(".", ",") + "%";
+const ESEMPI = [
+  { t: "Cassa integrazione di 650 € al mese, tutto l'anno", r: calcolaSomma({ prestazione: "cig", mensile: 650, mesi: 12 }) },
+  { t: "NASpI di 900 € al mese, da gennaio a giugno", r: calcolaSomma({ prestazione: "naspi", mensile: 900, mesi: 6 }) },
+  { t: "NASpI di 1.300 € al mese, da gennaio a novembre", r: calcolaSomma({ prestazione: "naspi", mensile: 1300, mesi: 11 }) },
+  { t: "NASpI di 1.700 € al mese", r: calcolaSomma({ prestazione: "naspi", mensile: 1700, mesi: 12 }) },
+];
+const es = ESEMPI[2].r;
+
+const faqs = [
+  { q: "Come si calcola la somma aggiuntiva NASpI?", a: `Si porta a un anno l'importo che ricevi (per esempio la NASpI al mese × 12) per trovare la fascia: fino a 8.500 € il 7,1%, fino a 15.000 € il 5,3%, fino a 20.000 € il 4,8%. La percentuale si applica a quello che hai ricevuto davvero.` },
+  { q: "Quanto è la somma aggiuntiva con una NASpI di 1.300 € al mese?", a: `Portata all'anno fa 15.600 €, quindi fascia del 4,8%: ${eur(es.alMese)} al mese. Da gennaio a novembre sono ${eur(es.totale)} in tutto.` },
+  { q: "La somma aggiuntiva spetta se la NASpI è già finita?", a: "Sì. Il messaggio INPS n. 3649/2026 riconosce gli arretrati dal 1° gennaio 2026 anche per le prestazioni già finite." },
+  { q: "Spetta con la DIS-COLL o l'anticipo NASpI?", a: "No. Il messaggio INPS esclude DIS-COLL, ISCRO, prestazioni dei lavoratori autonomi e anticipo della NASpI per avviare un'attività." },
+  { q: "Bisogna fare domanda?", a: "No, la paga l'INPS in automatico. Quando arriva e come vederla su MyINPS lo spieghiamo nell'articolo sulla somma aggiuntiva NASpI 2026." },
+  { q: "Il risultato è quello ufficiale?", a: "No, è una stima. L'INPS fa il calcolo ogni mese con gli importi veri e con gli altri redditi di lavoro dipendente dell'anno, che possono cambiare la fascia." },
+];
+const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo somma aggiuntiva NASpI 2026", alternateName: ["Calcolo somma non imponibile NASpI", "Calcolo bonus NASpI"], url: "https://praticheflaiano.it/calcolo-somma-aggiuntiva-naspi", applicationCategory: "FinanceApplication", operatingSystem: "Web", isAccessibleForFree: true, inLanguage: "it-IT", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } });
+---
+
+<ToolGuideLayout
+  title="Calcolo somma aggiuntiva NASpI 2026: quanto ti spetta"
+  description="Calcola la somma aggiuntiva NASpI 2026 (somma non imponibile): 7,1%, 5,3% o 4,8% di quanto ricevi, con gli arretrati da gennaio. Gratis, patronato a Roma."
+  path="/calcolo-somma-aggiuntiva-naspi"
+  h1="Calcolo della somma aggiuntiva NASpI 2026: quanto ti spetta"
+  kicker="Calcolatore gratuito · disoccupazione"
+  crumbs={[{ name: "NASpI", href: "/naspi" }, { name: "Calcolo somma aggiuntiva", href: "/calcolo-somma-aggiuntiva-naspi" }]}
+  category="naspi-disoccupazione"
+  prenota={{ t: "Prenota: la domanda NASpI la facciamo noi", s: "Patronato ENASC a Roma Vigne Nuove o a distanza da tutta Italia" }}
+  calcolo="il calcolo della somma aggiuntiva NASpI"
+  updated="2026-12-21"
+  published="2026-12-21"
+  image="/og/calcolo-somma-aggiuntiva-naspi.jpg"
+  imageAlt="Calcolo della somma aggiuntiva NASpI 2026"
+  related={["somma-non-imponibile-naspi-cassa-integrazione-2026", "checklist-primi-7-giorni-perdita-lavoro-roma", "naspi-2026-patronato-vs-caf-cosa-fa-cosa"]}
+  sources={[
+    { t: "INPS, messaggio n. 3649 del 10 novembre 2026 (somma non imponibile sulle prestazioni non pensionistiche)", url: "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3649-del-10-11-2026_16410.html" },
+    { t: "Legge 30 dicembre 2024, n. 207, art. 1, commi da 4 a 9", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-12-30;207" },
+    "Agenzia delle Entrate, circolare n. 4/E del 16 maggio 2025 (reddito annuale teorico ed esempio di calcolo)",
+  ]}
+  faq={faqs}
+>
+  <script slot="head" type="application/ld+json" set:html={appLd} />
+
+  <blockquote slot="intro">
+    <p><strong>Quanto è la somma aggiuntiva NASpI?</strong> Il 7,1%, il 5,3% o il 4,8% di quello che ricevi, in base al reddito portato a un anno: con 1.300 € di NASpI al mese sono {eur(es.alMese)} al mese, senza tasse, con gli arretrati da gennaio 2026.</p>
+    <p><strong>In breve</strong></p>
+    <ul>
+      {FASCE.map((f, i) => <li>Reddito {i === 0 ? "fino a" : `da ${FASCE[i - 1].fino.toLocaleString("it-IT")} a`} <strong>{f.fino.toLocaleString("it-IT")} €</strong>: <strong>{pc(f.perc)}</strong></li>)}
+      <li>Sopra <strong>20.000 €</strong> l'anno non spetta.</li>
+      <li>Vale per NASpI, disoccupazione agricola e cassa integrazione pagate dall'INPS. <strong>Non</strong> per DIS-COLL, ISCRO e anticipo NASpI.</li>
+      <li>Non serve la domanda: la paga l'INPS in automatico.</li>
+    </ul>
+  </blockquote>
+
+  <div slot="tool">
+    <form id="sa" onsubmit="return false" novalidate style="background:#F1EEFF;border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 6px 0 #14142B">
+      <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:28px;line-height:1.1;color:#14142B">Calcola la somma aggiuntiva</h2>
+      <label class="cc-l" for="sa-tipo">1. Cosa ricevi dall'INPS?
+        <select id="sa-tipo" class="cc-in">
+          <option value="naspi">NASpI</option>
+          <option value="dsagr">Disoccupazione agricola</option>
+          <option value="cig">Cassa integrazione pagata dall'INPS</option>
+          <option value="fis">Assegno del FIS o di un fondo di solidarietà</option>
+          <option value="cig-azienda">Cassa integrazione anticipata in busta paga dall'azienda</option>
+          <option value="dis-coll">DIS-COLL</option>
+          <option value="iscro">ISCRO</option>
+          <option value="anticipo">Anticipo NASpI per aprire un'attività</option>
+        </select>
+      </label>
+      <div style="display:flex;flex-wrap:wrap;gap:16px">
+        <label class="cc-l" for="sa-mens" style="flex:1 1 220px">2. Importo lordo al mese
+          <input id="sa-mens" class="cc-in" type="text" inputmode="decimal" autocomplete="off" placeholder="es. 1.300" aria-describedby="sa-mens-h">
+          <small id="sa-mens-h" class="cc-h">Il lordo è nella lettera INPS o su MyINPS, prima delle tasse.</small>
+        </label>
+        <label class="cc-l" for="sa-mesi" style="flex:1 1 160px">3. Mesi ricevuti nel 2026
+          <input id="sa-mesi" class="cc-in" type="number" min="1" max="12" step="1" inputmode="numeric" value="12">
+        </label>
+      </div>
+      <button id="sa-b" type="button" style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:14px 26px;font-size:17px;cursor:pointer">Calcola</button>
+      <div id="sa-out" aria-live="polite"></div>
+      <p style="margin:0;font-size:14px;color:#3F3F5A">Stima con le regole in vigore al {AGGIORNATO_SOMMA}, senza altri redditi: il calcolo ufficiale lo fa l'INPS.</p>
+    </form>
+  </div>
+
+  <p><strong>Ultimo aggiornamento: 21 dicembre 2026.</strong> Regole della legge 207/2024 applicate dall'INPS con il messaggio n. 3649 del 10 novembre 2026.</p>
+
+  <h2>Come si calcola la somma aggiuntiva NASpI?</h2>
+  <p><strong>In due passi:</strong> prima si trova la fascia, poi si applica la percentuale a quello che ricevi davvero. Lo spiega la circolare 4/E del 2025 dell'Agenzia delle Entrate, a cui rimanda l'INPS.</p>
+  <ol>
+    <li>Il reddito si <strong>porta a un anno intero</strong>: per una NASpI di 1.300 € al mese, 1.300 × 12 = 15.600 €. Serve solo a scegliere la fascia.</li>
+    <li>La percentuale della fascia (qui il <strong>4,8%</strong>) si applica all'importo ricevuto: 1.300 × 4,8% = <strong>{eur(es.alMese)}</strong> al mese.</li>
+  </ol>
+  <p>L'INPS rifà il calcolo <strong>ogni mese</strong>. Se nel 2026 hai avuto anche uno stipendio, quel reddito entra nel conto e può cambiare la fascia.</p>
+
+  <h2>Esempi di calcolo 2026</h2>
+  <table tabindex="0" aria-label="Esempi di calcolo della somma aggiuntiva">
+    <thead><tr><th>Situazione</th><th>Reddito portato all'anno</th><th>Fascia</th><th>Somma al mese</th><th>Totale</th></tr></thead>
+    <tbody>
+      {ESEMPI.map((e) => <tr><td>{e.t}</td><td>{eur(e.r.annuo)}</td><td>{e.r.spetta ? pc(e.r.perc) : "oltre 20.000 €"}</td><td>{e.r.spetta ? eur(e.r.alMese) : "non spetta"}</td><td><strong>{e.r.spetta ? eur(e.r.totale) : "0,00 €"}</strong></td></tr>)}
+    </tbody>
+  </table>
+  <p>Gli importi sono lordi e immaginano che nel 2026 la persona abbia avuto solo quella prestazione.</p>
+
+  <h2>Quando arriva e come la vedo?</h2>
+  <p>La paga l'INPS in automatico, con un pagamento separato dalla NASpI, e comprende gli arretrati dal 1° gennaio 2026. Date, passaggi su MyINPS e casi particolari sono nell'articolo sulla <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma aggiuntiva NASpI 2026</a>, che aggiorniamo appena l'INPS pubblica novità.</p>
+
+  <h2>Come ti aiuta il Centro Pratiche Flaiano a Roma</h2>
+  <p>Al Centro Pratiche Flaiano, a Roma Vigne Nuove nel Municipio III, la domanda NASpI la presenta il nostro patronato, anche a distanza da tutta Italia. Prima, guarda quanto ti spetta:</p>
+  <p class="cta-tool-wrap"><a href="/calcolo-naspi" class="cta-tool"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h8"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Apri il calcolo della NASpI</span><span class="cta-tool-s">Quanto prendi al mese e per quanti mesi</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+
+  <div slot="after"><PortaleNaspi current="/calcolo-somma-aggiuntiva-naspi" /></div>
+</ToolGuideLayout>
+
+<style is:global>
+  #sa-out{scroll-margin-top:90px}
+  .cc-l{display:flex;flex-direction:column;gap:6px;font-weight:800}
+  .cc-h{font-weight:400;color:#5B5B72;font-size:14px}
+  .cc-in{border:2px solid #14142B;border-radius:14px;padding:11px 12px;font-size:17px;background:#fff;width:100%;max-width:100%;font-weight:400;color:#14142B}
+  .cc-res{border-radius:20px;padding:18px 20px;line-height:1.5;margin-top:4px}
+  .cc-ok{background:#D4FF4F;color:#14142B}
+  .cc-warn{background:#FFF4D6;color:#14142B}
+  .cc-res b.big{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:40px;line-height:1.05;margin:4px 0}
+</style>
+
+<script>
+  import { calcolaSomma, type Prestazione } from "~/lib/somma-aggiuntiva";
+  import { leggiImporto } from "~/lib/costo-colf";
+  const $ = (i: string) => document.getElementById(i) as HTMLInputElement;
+  const eur = (n: number) => n.toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+  function show(c: string, h: string) { const o = $("sa-out"); o.innerHTML = '<div class="cc-res ' + c + '">' + h + "</div>"; o.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+  $("sa-b").addEventListener("click", () => {
+    const prestazione = $("sa-tipo").value as Prestazione;
+    const mensile = leggiImporto($("sa-mens").value);
+    const mesi = parseInt($("sa-mesi").value, 10);
+    if (!["cig-azienda", "dis-coll", "iscro", "anticipo"].includes(prestazione) && (mensile === undefined || Number.isNaN(mensile) || !(mensile > 0))) { show("cc-warn", "Non riesco a leggere l'importo: scrivi solo il numero, per esempio 1.300 o 950,50."); return; }
+    if (!(mesi >= 1 && mesi <= 12)) { show("cc-warn", "Scrivi i mesi da 1 a 12."); return; }
+    const r = calcolaSomma({ prestazione, mensile: mensile ?? 0, mesi });
+    if (!r.spetta) { show("cc-warn", r.motivo ?? "La somma non spetta."); return; }
+    show("cc-ok", "Somma aggiuntiva stimata:<b class=\"big\">" + eur(r.totale) + "</b>" +
+      eur(r.alMese) + " al mese per " + mesi + (mesi === 1 ? " mese" : " mesi") + ". Reddito portato all'anno " + eur(r.annuo) + ", fascia del " + String(r.perc).replace(".", ",") + "%." +
+      '<p style="margin:8px 0 0;font-size:14px">La somma è senza tasse. La stima non conta altri redditi: se nel 2026 hai avuto anche uno stipendio, la fascia può cambiare.</p>');
+  });
+</script>
