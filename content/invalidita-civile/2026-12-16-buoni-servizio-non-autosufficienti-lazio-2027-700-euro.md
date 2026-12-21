@@ -3,7 +3,7 @@ title: "Buoni servizio Lazio 2027 per persone non autosufficienti: fino a 700 �
 seo_title: "Buoni servizio non autosufficienti Lazio 2027: 700 €"
 slug: "buoni-servizio-non-autosufficienti-lazio-2027-700-euro"
 date: 2026-12-16
-last_updated: 2026-12-16
+last_updated: 2026-12-21
 category: "invalidita-civile"
 tags: ["buoni servizio", "non autosufficienza", "regione lazio", "familylazio", "badante", "caregiver", "isee"]
 meta_description: "Buoni servizio Regione Lazio 2027 per non autosufficienti: fino a 700 € al mese, ISEE fino a 50.000 €, domanda su FamilyLazio entro il 30/12. Roma."
@@ -22,7 +22,7 @@ image_alt: "Buoni servizio Regione Lazio 2027 per persone non autosufficienti: f
 
 # Buoni servizio Lazio 2027 per persone non autosufficienti: fino a 700 € al mese, domanda entro il 30 dicembre
 
-**Ultimo aggiornamento: 16 dicembre 2026**
+**Ultimo aggiornamento: 21 dicembre 2026**
 
 Se assisti un familiare non autosufficiente e vivi a Roma o nel Lazio, la Regione paga o rimborsa una parte delle spese per la badante, l'assistenza a domicilio o il centro diurno: **fino a 700 € al mese per tutto il 2027**. Quest'anno il limite ISEE sale a **50.000 €**. La domanda si fa solo online su FamilyLazio e **scade alle 12 del 30 dicembre 2026**. Ti spieghiamo chi può chiederlo, cosa serve e gli errori da evitare.
 
@@ -38,9 +38,9 @@ Se assisti un familiare non autosufficiente e vivi a Roma o nel Lazio, la Region
 | **Chi fa la domanda** | il familiare che paga, con **meno di 67 anni**, che lavora o è disoccupato |
 | **ISEE** | **ordinario** del familiare, fino a **50.000 €** |
 | **Scadenza** | **ore 12 del 30 dicembre 2026**, solo online su FamilyLazio con SPID o CIE |
-| **Da noi** | ISEE gratis e aiuto con la domanda, in ufficio fino al **22 dicembre** |
+| **Da noi** | ISEE gratis e aiuto con la domanda, in ufficio fino al **23 dicembre** |
 
-> [Prenota: ISEE e domanda dei buoni servizio](/prenota): nel nostro ufficio a Roma Vigne Nuove, entro il 22 dicembre.
+> [Prenota: ISEE e domanda dei buoni servizio](/prenota): nel nostro ufficio a Roma Vigne Nuove, entro il 23 dicembre.
 
 ## Cosa sono i buoni servizio per persone non autosufficienti?
 
@@ -128,7 +128,7 @@ Nel nostro ufficio a **Roma Vigne Nuove**, nel Municipio III vicino a Talenti e 
 - ti aiutiamo con la **domanda su FamilyLazio**: il costo te lo diciamo prima;
 - per la badante, prepariamo o controlliamo il **contratto di lavoro domestico** e il livello C Super o D Super ([colf e badanti](/colf-badanti)).
 
-Attenzione ai tempi: siamo chiusi per le feste **dal 23 dicembre al 10 gennaio**, quindi per farla con noi l'ultimo giorno utile è **martedì 22 dicembre**.
+Attenzione ai tempi: siamo chiusi per le feste **dal 24 dicembre al 10 gennaio**, quindi per farla con noi l'ultimo giorno utile è **mercoledì 23 dicembre**.
 
 ## Domande frequenti
 
