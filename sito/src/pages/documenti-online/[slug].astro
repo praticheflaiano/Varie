@@ -17,6 +17,7 @@ import CopertinaDocumento from "~/components/documenti/CopertinaDocumento.astro"
 import IconaDocumento from "~/components/documenti/IconaDocumento.astro";
 import { CONTACT } from "~/consts";
 import { CATEGORIE, DOCUMENTI_ONLINE, type DocumentoOnline } from "~/data/documenti-online";
+import { euro, prezzoBreve, vociDi } from "~/data/prezzi-documenti";
 
 export function getStaticPaths() {
   return DOCUMENTI_ONLINE.map((d) => ({ params: { slug: d.slug }, props: { d } }));
@@ -25,6 +26,9 @@ const { d } = Astro.props as { d: DocumentoOnline };
 const attivo = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
 const API = (import.meta.env.PUBLIC_STIMA_PENSIONE_API ?? "").replace(/\/api\/stima\/invia$/, "");
 const cat = CATEGORIE[d.categoria];
+// Prezzi (21/12/2026, Antonio: "fatti bene, chiaro il riferimento al prezzo"): da ordini.py, gli stessi del modulo e di GHL.
+const voci = vociDi(d.ids);
+const prezzo = prezzoBreve(d.ids);
 const altri = DOCUMENTI_ONLINE.filter((x) => x.categoria === d.categoria && x.slug !== d.slug);
 // Titolo con l'evidenziatore lime sull'ultima parte, come le altre landing del sito.
 const parole = d.titolo.split(" ");
@@ -33,7 +37,7 @@ const [titoloInizio, titoloEvidenza] = [parole.slice(0, -quante).join(" "), paro
 const fascia = [
   { icona: "lucide:file-check", t: "Dati ufficiali dell'ente", d: "Il PDF arriva dalla banca dati pubblica, non da noi." },
   { icona: d.tempi.tipo === "subito" || d.tempi.tipo === "minuti" ? "lucide:zap" : "lucide:clock", t: d.tempi.breve, d: "Sabato, domenica e festivi non contano." },
-  { icona: "lucide:badge-euro", t: "Paghi una volta", d: "Prezzo unico IVA compresa, niente abbonamenti." },
+  { icona: "lucide:badge-euro", t: `${prezzo[0].toUpperCase()}${prezzo.slice(1)} IVA compresa`, d: "Paghi una volta, niente abbonamenti né costi nascosti." },
   { icona: "lucide:shield-check", t: "Senza SPID e senza code", d: "Fai tutto dal telefono o dal computer." },
 ];
 const schede = [
@@ -53,8 +57,8 @@ const schede = [
         <div class="mt-5 flex flex-wrap items-center gap-2">
           <TempiDocumento tempi={d.tempi} />
           <span class="do-chip"><Icon name="lucide:mail" aria-hidden="true" />PDF per email</span>
-          <span class="do-chip"><Icon name="lucide:badge-euro" aria-hidden="true" />Prezzo unico</span>
         </div>
+        <p class="do-prezzo"><Icon name="lucide:badge-euro" aria-hidden="true" /><span><span class="do-prezzo-cifra">{prezzo}</span> IVA compresa</span><a href="#prezzo" class="do-prezzo-link">{voci.length > 1 ? "Tutti i prezzi" : "Cosa comprende"}</a></p>
         <div class="mt-7 flex flex-wrap gap-3">
           <a href="#richiedi" class="btn btn-primary btn-lg">Richiedi il documento</a>
           <a href="#esempio" class="btn btn-ghost btn-lg">Guarda com'è fatto</a>
@@ -101,6 +105,16 @@ const schede = [
   </section>
 
   <ComeFunziona tempi={d.tempi} />
+
+  <section class="mx-auto max-w-5xl px-4 pb-10" id="prezzo" aria-labelledby="do-prezzo-titolo">
+    <h2 id="do-prezzo-titolo" class="text-3xl font-extrabold text-[#14142B]">Quanto costa</h2>
+    <ul class="do-listino mt-5">
+      {voci.map((v) => (
+        <li><span class="min-w-0 font-bold text-[#14142B]">{v.nome}</span><span class="do-listino-prezzo">{euro(v.centesimi)}</span></li>
+      ))}
+    </ul>
+    <p class="mt-4 max-w-3xl text-[#3F3F5A]">È il prezzo totale, <strong>IVA compresa</strong>: lo vedi uguale nel modulo, sul pagamento e sulla ricevuta, senza costi in più e senza abbonamenti. Lo trovi anche nella pagina <a href="/prezzi#documenti-online">dei nostri prezzi</a>.</p>
+  </section>
 
   <section class="mx-auto max-w-5xl px-4 pb-10" aria-labelledby="do-dati">
     <h2 id="do-dati" class="text-3xl font-extrabold text-[#14142B]">Cosa ti serve per ordinarlo</h2>
@@ -174,6 +188,13 @@ const schede = [
   .do-lead { margin-top: 18px; max-width: 40rem; font-size: 1.2rem; color: #3F3F5A; }
   .do-chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #F7F7FB; color: #14142B; font-weight: 700; }
   .do-chip :global(svg) { width: 18px; height: 18px; color: #4B2FE0; }
+  .do-prezzo { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 18px; color: #14142B; font-weight: 700; font-size: 1.1rem; }
+  .do-prezzo > :global(svg) { width: 30px; height: 30px; color: #4B2FE0; }
+  .do-prezzo-cifra { display: inline-block; padding: 2px 12px; border-radius: 12px; background: #D4FF4F; font-family: var(--font-display); font-size: 2rem; font-weight: 800; line-height: 1.2; transform: rotate(-2deg); }
+  .do-prezzo-link { display: inline-block; padding: 4px 0; color: #4B2FE0; font-size: 1rem; text-decoration: underline; }
+  .do-listino { display: grid; gap: 10px; max-width: 48rem; padding: 0; list-style: none; }
+  .do-listino li { display: flex; align-items: center; justify-content: space-between; gap: 16px; border: 2px solid #14142B; border-radius: 18px; background: #fff; padding: 14px 18px; }
+  .do-listino-prezzo { flex: none; border-radius: 999px; background: #14142B; padding: 4px 14px; color: #D4FF4F; font-weight: 800; font-size: 1.15rem; }
 
   .do-fascia { background: #14142B; padding: 22px 16px; }
   .do-fascia-in { display: grid; gap: 16px; max-width: var(--container-base, 1240px); margin: 0 auto; padding: 0; list-style: none; }

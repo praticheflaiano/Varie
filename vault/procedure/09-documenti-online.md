@@ -22,8 +22,7 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
      dati "ad uso esclusivo del Cliente", cessione a terzi solo con autorizzazione; violazione = risoluzione, art. 14.1).
      Il programma "Reseller Partner" di openapi.com è un listino dedicato in cambio di volumi garantiti, non
      l'autorizzazione. L'art. 11.4 dice anche che i documenti dei "Servizi Dati" non vanno prodotti in giudizio;
-  2. ok di Antonio sui prezzi (proposta in `PREZZI` di `sito/api/_documenti/ordini.py`), poi i prezzi anche in
-     `sito/src/pages/prezzi.astro`;
+  2. prezzi: approvati da Antonio il 20/12/2026 e pubblicati il 21/12/2026 (sotto, "Prezzi");
   3. ok di Antonio sulle condizioni del servizio (in fondo a `/visure-catastali`): rimborso se il documento non arriva,
      nessun rimborso se la ricerca non trova nulla, recesso escluso (Codice del consumo art. 59 c.1 lett. o);
   4. token Openapi vero con credito in `OPENAPI_TOKEN` e `GHL_API_TOKEN` valido (vedi [[procedure/07-report-persona]]);
@@ -136,6 +135,19 @@ Archivio: `documenti/ordini/`, `documenti/attesa/`, `documenti/aperti/`, `docume
 richiesta (`report/file/<richiesta>/`), 12 mesi.
 
 ## Prezzi
+
+Pubblicati da subito (Antonio, 21/12/2026: "fatti bene, chiaro il riferimento al prezzo"; "se vedono un prezzo e poi sul
+CRM c'è un altro è un problema"). Fonte unica: `PREZZI` (centesimi IVA compresa) e `NOMI` di `sito/api/_documenti/ordini.py`.
+- Il sito li legge alla build da lì (`sito/src/data/prezzi-documenti.ts`, che ferma la build se il formato cambia o se un
+  documento non ha prezzo): testata e sezione "Quanto costa" di ogni `/documenti-online/<slug>`, schede di
+  `/documenti-online`, sezione "Documenti e visure online" di `/prezzi` (con "sta per partire" finché il servizio è spento).
+  Il modulo li riceve dal server: è lo stesso numero.
+- GHL: nel prodotto "Documento online" c'è un prezzo per voce con nome = `NOMI[voce]` e lo stesso importo.
+  `controllo_prezzi_ghl()` li confronta (ricordato 10 minuti); il risultato è in `prezzi_ghl` di `GET /api/documenti/ordine`
+  (controllo del mattino) e un ordine di una voce con prezzo diverso o mancante in GHL non parte. Se GHL non risponde gli
+  ordini non si fermano.
+- Cambiare un prezzo: `PREZZI` in `ordini.py`, poi lo stesso importo sul prezzo GHL con quel nome (il link di pagamento
+  usa il prezzo, non va rifatto); merge, deploy dei due progetti Vercel e `prezzi_ghl` = ok.
 
 Proposta del 19/12/2026 con la regola di Antonio (minimo 10 €, ricarico a scalare): costo Openapi con IVA fino a 3 €
 → 10 €; 3-10 € ×3; 10-20 € ×2,2; 20-40 € ×1,7; oltre 40 € ×1,5, arrotondato all'euro (`prezzo_da_regola`, provata nei

@@ -14,6 +14,9 @@
  * 8/12/2026 (Antonio): domanda DIS-COLL e domanda di disoccupazione agricola gratis (pagine /naspi/dis-coll e articolo
  * disoccupazione-agricola-2026-domanda-31-marzo-2027); a distanza non ancora deciso.
  * consts.ts TESSERAMENTO (30 €/anno). Tutto il resto: preventivo prima. Se cambia un prezzo, cambiarlo anche qui.
+ * 21/12/2026 (Antonio: prezzi dei documenti online pubblicati da subito): sezione "Documenti e visure online" letta da
+ * sito/src/data/prezzi-documenti.ts, cioè da PREZZI e NOMI di sito/api/_documenti/ordini.py (fonte unica di pagine, modulo e
+ * GHL): quei prezzi non si scrivono qui a mano.
  * Ricerche coperte: "quanto costa ... al caf/patronato", "listino prezzi caf", "prezzi patronato".
  */
 import BaseLayout from "~/layouts/BaseLayout.astro";
@@ -22,8 +25,12 @@ import JsonLdFaq from "~/components/seo/JsonLdFaq.astro";
 import FaqList from "~/components/ui/FaqList.astro";
 import PageAside from "~/components/layout/PageAside.astro";
 import { CONTACT, TESSERAMENTO } from "~/consts";
+import { DOCUMENTI_ONLINE } from "~/data/documenti-online";
+import { euro, prezzoBreve, vociDi } from "~/data/prezzi-documenti";
 
-const AGG = "8 dicembre 2026";
+const AGG = "21 dicembre 2026";
+const documentiAttivi = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
+const documenti = DOCUMENTI_ONLINE.map((d) => ({ nome: d.nome, href: `/documenti-online/${d.slug}`, prezzo: prezzoBreve(d.ids), voci: vociDi(d.ids) }));
 const T = TESSERAMENTO.annual.price;
 
 const prezzi = [
@@ -98,6 +105,22 @@ const faq = [
       <p class="mt-4 text-sm text-[var(--color-ink-soft)] leading-relaxed">
         Le imposte, i bolli e i versamenti dovuti allo Stato o al Comune non sono compresi: li vedi sempre a parte prima di firmare.
       </p>
+
+      <h2 id="documenti-online" class="mt-10 font-display text-2xl font-bold text-[var(--color-ink)]">Documenti e visure online</h2>
+      <p class="mt-3 text-[var(--color-ink-soft)] leading-relaxed">
+        Visure, ispezioni ipotecarie, PRA, Camera di Commercio e protesti: li chiedi online e ricevi il PDF per email. Prezzo totale IVA compresa, lo stesso che vedi al pagamento.{!documentiAttivi && <> <strong>Il servizio online sta per partire</strong>: intanto puoi chiederli su <a href={CONTACT.whatsapp.link} target="_blank" rel="noopener">WhatsApp</a>.</>}
+      </p>
+      <ul class="pz-list mt-4 space-y-3">
+        {documenti.map((p) => (
+          <li class="rounded-[20px] bg-[#F7F7FB] p-5">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="font-display text-lg font-bold text-[var(--color-ink)]"><a href={p.href} class="text-[var(--color-ink)]" style="text-decoration:underline">{p.nome}</a></h3>
+              <span class="rounded-full bg-white border-2 border-[#14142B] px-3 py-1 text-base font-extrabold text-[#14142B]">{p.prezzo}</span>
+            </div>
+            {p.voci.length > 1 && <p class="mt-2 text-sm text-[var(--color-ink-soft)] leading-relaxed">{p.voci.map((v) => `${v.nome}: ${euro(v.centesimi)}`).join(" · ")}</p>}
+          </li>
+        ))}
+      </ul>
 
       <h2 class="mt-10 font-display text-2xl font-bold text-[var(--color-ink)]">E le altre pratiche?</h2>
       <p class="mt-3 text-[var(--color-ink-soft)] leading-relaxed">
