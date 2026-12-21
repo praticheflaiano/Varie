@@ -3,7 +3,7 @@ title: "TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e 
 slug: "tari-roma-esenzione-bonus-sociale-riduzioni"
 seo_title: "TARI Roma 2026: scadenze rate, esenzione e bonus 25%"
 date: 2026-11-08
-last_updated: 2026-12-19
+last_updated: 2026-12-21
 category: "imu-tributi-locali"
 tags: ["tari", "tributi-locali", "famiglie", "isee", "bonus"]
 meta_description: "TARI Roma 2026: rate 31 marzo, 31 maggio, 31 agosto e 30 novembre, ora scadute (rata saltata? ravvedimento). Esenzione con ISEE fino a 6.500 €."
@@ -27,7 +27,7 @@ image_alt: "TARI Roma: esenzione e bonus sociale rifiuti"
 
 # TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno
 
-**Ultimo aggiornamento: 19 dicembre 2026**
+**Ultimo aggiornamento: 21 dicembre 2026**
 
 La **TARI** è la tassa sui rifiuti. A **Roma** la decide Roma Capitale e la gestisce **AMA**, che manda gli avvisi di pagamento. Molte famiglie romane pagano più del dovuto perché non sanno di avere diritto all'**esenzione** o al **bonus sociale del 25%**, oppure perché l'avviso ha metri quadri o occupanti sbagliati.
 
@@ -153,6 +153,8 @@ Variazioni, cessazioni e nuove iscrizioni si comunicano ad **AMA** (portale "La 
 ## Se hai pagato in ritardo
 
 **Se una rata è scaduta puoi rimediare con il ravvedimento operoso: paghi la TARI con una sanzione ridotta e gli interessi legali.** Si paga con l'F24 (codici tributo **3944** per la TARI, **3945** per gli interessi e **3946** per le sanzioni, Risoluzione dell'Agenzia delle Entrate n. 45/E del 2014; per il tributo provinciale TEFA, che si versa a parte, i codici **TEFA**, **TEFN** per gli interessi e **TEFZ** per le sanzioni, istituiti dalla Risoluzione dell'Agenzia delle Entrate n. 5/E del 2021). Il ravvedimento è previsto dall'art. 13 del D.Lgs. 472/1997, con le regole del D.Lgs. 87/2024 per le violazioni dal 1° settembre 2024. Prima regolarizzi, meno paghi. Dopo il pagamento va inviata ad AMA la comunicazione di ravvedimento con la quietanza: senza quella, il pagamento potrebbe non essere abbinato all'avviso.
+
+> [Calcola il ravvedimento della TARI](/calcolo-ravvedimento-operoso): sanzione ridotta e interessi giorno per giorno, con il tasso 2027.
 
 ## Quali documenti servono per il controllo della TARI?
 
