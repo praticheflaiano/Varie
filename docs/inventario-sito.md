@@ -3,8 +3,9 @@
 Generato da `node sito/scripts/inventario.mjs` il 2026-12-21. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
-## Calcolatori (17)
+## Calcolatori (18)
 - /calcolo-naspi — Calcolo NASpI
+- /calcolo-somma-aggiuntiva-naspi — Somma aggiuntiva NASpI
 - /anticipo-naspi — Anticipo NASpI
 - /naspi/domanda — Scadenze della domanda NASpI
 - /naspi/fondo-garanzia-tfr — Fondo di garanzia INPS
@@ -22,7 +23,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (90)
+## Pagine (91)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -45,6 +46,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-maternita-congedi — Calcolo maternità e congedi: date e importi
 - /calcolo-naspi — NASpI 2026: quanto si prende e quanto dura (calcolo)
 - /calcolo-percentuale-invalidita — Calcolo percentuale invalidità civile con la tabella ufficiale
+- /calcolo-somma-aggiuntiva-naspi — Calcolo somma aggiuntiva NASpI 2026: quanto ti spetta
 - /calcolo-tfr-colf-badanti — Calcolo TFR colf e badanti: quanto spetta e come si gestisce
 - /caregiver — Caregiver familiare a Roma: permessi, pensione e contributi
 - /cartelle-rateizzazione — Cartelle a rate a Roma: fino a 96 rate dal 2027
@@ -227,7 +229,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/malattia-durante-naspi-sospensione-60-giorni — Malattia durante la NASpI: quando si sospende, la regola dei 60 giorni e quando riprende (agg. 2026-11-28)
 - /blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa — NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF (agg. 2026-11-28)
 - /blog/naspi-malattia-fine-rapporto-lavoro — In malattia l'ultimo giorno di lavoro: continuare la malattia o chiedere la NASpI? Il certificato di capacità lavorativa (agg. 2026-11-28)
-- /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quanto è e arretrati (agg. 2026-12-19)
+- /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quanto è e arretrati (agg. 2026-12-21)
 
 ### pensioni
 - /blog/ape-sociale-2026-ultima-scadenza-30-novembre — APE sociale 2026: domande chiuse il 30 novembre. E nel 2027? (agg. 2026-12-15)

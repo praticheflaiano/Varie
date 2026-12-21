@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-21. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-266 file, 4 senza descrizione.
+268 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -148,6 +148,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/lib/rehype-a11y.mjs` — Accessibilita degli articoli (regola del 24/11/2026): vale per tutto il markdown.
 - `sito/src/lib/rehype-faq.mjs` — Domande frequenti degli articoli come riquadri apribili (richiesta di Antonio del 26/11/2026).
 - `sito/src/lib/remark-cta.mjs` — Trasforma in un grande pulsante i rimandi a calcolatori e documenti scaricabili.
+- `sito/src/lib/somma-aggiuntiva.ts` — Stima della somma aggiuntiva (somma non imponibile) su NASpI, disoccupazione agricola e cassa integrazione (pagina /calcolo-somma-aggiuntiva-naspi, 21/12/2026; richiesta di Antonio: "tutti i calcolatori che servono").
 - `sito/src/lib/tfr-colf.ts` — TFR di colf, badanti e baby sitter (lavoro domestico).
 - `sito/src/lib/video-ufficiale.mjs` — Video ufficiali di enti pubblici (INPS, Agenzia Entrate-Riscossione, Roma Capitale) nel riquadro di YouTube.
 
@@ -181,6 +182,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/calcolo-maternita-congedi.astro` — Calcolo maternità e congedi: calendario completo (maternità all'80%, paternità al 100%, congedo parentale all'80% e al 30%).
 - `sito/src/pages/calcolo-naspi.astro` — Calcolo NASpI (strumento arrivato dal portale domandedisoccupazione.it il 25/11/2026; dal 26/11/2026 impaginato come gli articoli con ToolGuideLayout e logica ricontrollata).
 - `sito/src/pages/calcolo-percentuale-invalidita.astro` — Calcolo (stima) della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (29/11/2026, richiesta di Antonio).
+- `sito/src/pages/calcolo-somma-aggiuntiva-naspi.astro` — Calcolo della somma aggiuntiva (somma non imponibile) su NASpI, disoccupazione agricola e cassa integrazione (21/12/2026, strategia dei calcolatori approvata da Antonio: oltre 3.000 impressioni in 90 …
 - `sito/src/pages/calcolo-tfr-colf-badanti.astro` — Calcolatore del TFR di colf, badanti e baby sitter (26/11/2026).
 - `sito/src/pages/caregiver.astro` — Caregiver familiare: cosa spetta, distinto per livello (Stato/INPS, fisco, Regione Lazio, Roma Capitale).
 - `sito/src/pages/cartelle-rateizzazione.astro` — Pagina servizio cartelle esattoriali e rateizzazione (ServiceLanding).

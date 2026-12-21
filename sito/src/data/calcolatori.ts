@@ -52,6 +52,7 @@ export const TEMI: Tema[] = [
 const TUTTI: Calcolatore[] = [
   // Lavoro e disoccupazione
   { tema: "lavoro", nome: "Calcolo NASpI", url: "/calcolo-naspi", cta: "Calcola la NASpI", breve: "Quanto prendi e per quanti mesi", cosa: "Quanto prendi di NASpI e per quanti mesi, con i valori INPS 2026." },
+  { tema: "lavoro", nome: "Somma aggiuntiva NASpI", url: "/calcolo-somma-aggiuntiva-naspi", cta: "Calcola la somma aggiuntiva NASpI", breve: "Il 7,1%, 5,3% o 4,8% in più", cosa: "La somma senza tasse in più su NASpI e cassa integrazione, con gli arretrati da gennaio 2026." },
   { tema: "lavoro", nome: "Anticipo NASpI", url: "/anticipo-naspi", cta: "Calcola l'anticipo NASpI", breve: "Le due rate se apri un'attività", cosa: "Se apri un'attività: le due rate dell'anticipo, 70% subito e 30% dopo." },
   { tema: "lavoro", nome: "Scadenze della domanda NASpI", url: "/naspi/domanda", cta: "Calcola le scadenze NASpI", breve: "Entro quando fare la domanda", cosa: "Entro quando fare la domanda e da quale giorno parte la NASpI." },
   { tema: "lavoro", nome: "Fondo di garanzia INPS", url: "/naspi/fondo-garanzia-tfr", cta: "Fai la verifica del Fondo", breve: "TFR e stipendi non pagati", cosa: "Il datore è fallito o non paga? Verifica se puoi chiedere TFR e ultimi stipendi all'INPS." },
