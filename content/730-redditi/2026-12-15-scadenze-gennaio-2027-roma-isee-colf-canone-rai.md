@@ -3,7 +3,7 @@ title: "Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RA
 seo_title: "Scadenze gennaio 2027 a Roma: ISEE, colf e canone RAI"
 slug: "scadenze-gennaio-2027-roma-isee-colf-canone-rai"
 date: 2026-12-15
-last_updated: 2026-12-15
+last_updated: 2026-12-21
 category: "730-redditi"
 tags: ["scadenza", "gennaio", "isee", "colf", "canone-rai", "roma"]
 meta_description: "Scadenze di gennaio 2027 a Roma: ISEE nuovo, contributi colf entro l'11, canone RAI, carta d'identità cartacea, rottamazione e bonus mamme. Aiuto al CAF."
@@ -37,7 +37,7 @@ image_alt: "Calendario delle scadenze di gennaio 2027 a Roma: ISEE, colf, canone
 
 # Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità
 
-**Ultimo aggiornamento: 15 dicembre 2026**
+**Ultimo aggiornamento: 21 dicembre 2026**
 
 Gennaio è il mese in cui **scade l'ISEE** e si riparte da capo con bonus e assegni. Se abiti a Roma, qui trovi in ordine le date da segnare tra fine dicembre e il 1° febbraio 2027, con cosa fare per ognuna. Non tutte riguardano tutti: guarda le righe che fanno al caso tuo.
 
@@ -55,7 +55,7 @@ Gennaio è il mese in cui **scade l'ISEE** e si riparte da capo con bonus e asse
 
 > [Prenota per le scadenze di gennaio](/prenota): ISEE 2027 gratis, contributi colf e canone RAI nel nostro ufficio di Roma Vigne Nuove.
 
-**Attenzione:** il nostro ufficio è **chiuso dal 23 dicembre 2026 al 10 gennaio 2027** e riapre **lunedì 11 gennaio**. Per bonus nido e bonus mamme (scadenza 31 dicembre) vieni **entro il 22 dicembre**; per i contributi di colf e badanti, se vuoi farli da noi, prenota prima delle feste.
+**Attenzione:** il nostro ufficio è **chiuso dal 24 dicembre 2026 al 10 gennaio 2027** e riapre **lunedì 11 gennaio**. Per bonus nido e bonus mamme (scadenza 31 dicembre) vieni **entro il 23 dicembre**; per i contributi di colf e badanti, se vuoi farli da noi, prenota prima delle feste.
 
 ## Cosa scade a gennaio 2027?
 

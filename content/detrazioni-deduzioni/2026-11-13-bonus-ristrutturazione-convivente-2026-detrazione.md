@@ -3,7 +3,7 @@ title: "Bonus ristrutturazione 2026 per il convivente: quanto spetta e a quali c
 seo_title: "Familiare convivente: detrazione ristrutturazione 50 o 36%?"
 slug: "bonus-ristrutturazione-convivente-2026-detrazione"
 date: 2026-11-13
-last_updated: 2026-11-26
+last_updated: 2026-12-21
 category: "detrazioni-deduzioni"
 tags: ["detrazioni", "bonus-casa", "730", "famiglie", "guida"]
 meta_description: "Familiare convivente o coniuge non proprietario: detrazione ristrutturazione al 36% nel 2026, il 50% solo al proprietario. Condizioni e bonifici. CAF Roma."
@@ -21,7 +21,7 @@ image_alt: "Bonus ristrutturazione 2026 per il convivente"
 
 # Bonus ristrutturazione 2026 per il convivente: quanto spetta e a quali condizioni
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 21 dicembre 2026**
 
 Vivi nella casa del tuo compagno o della tua compagna, o in quella dei tuoi genitori, e paghi tu i lavori? Puoi avere anche tu il **bonus ristrutturazione**, ma con una percentuale diversa da quella del proprietario.
 
@@ -80,7 +80,7 @@ Se paghi in due, ognuno detrae per la parte che ha pagato, con la propria aliquo
 
 Per i lavori pagati nel **2027** la detrazione scende al **36%** per il proprietario sulla prima casa e al **30%** negli altri casi, sempre entro 96.000 euro. Conta la **data del bonifico**, non quella di fine lavori.
 
-Se hai lavori da fare, pagare entro il **31 dicembre 2026** ti fa avere qualche punto in più. Ricorda che dal 23 dicembre il nostro ufficio è chiuso: per un controllo prenota prima.
+Se hai lavori da fare, pagare entro il **31 dicembre 2026** ti fa avere qualche punto in più. Ricorda che dal 24 dicembre il nostro ufficio è chiuso: per un controllo prenota prima.
 
 ## Come ti aiuta il Centro Pratiche Flaiano
 

@@ -3,7 +3,7 @@ title: "Nuovo bonus mamme 2026: fino a 720 euro, domanda INPS entro il 31 dicemb
 seo_title: "Bonus mamme 2026: quando pagano, 720 € e domanda entro 31/12"
 slug: "nuovo-bonus-mamme-2026-domanda-inps-31-dicembre"
 date: 2026-11-10
-last_updated: 2026-11-26
+last_updated: 2026-12-21
 category: "assegno-unico"
 tags: ["bonus", "famiglie", "inps", "patronato", "lavoro"]
 meta_description: "Bonus mamme 2026: fino a 720 €, pagati a dicembre 2026 in unica soluzione (o da gennaio 2027). Domanda INPS entro il 31 dicembre. Ti aiutiamo a Roma."
@@ -22,7 +22,7 @@ image_alt: "Nuovo bonus mamme 2026: fino a 720 euro, domanda entro il 31 dicembr
 
 # Nuovo bonus mamme 2026: fino a 720 euro, domanda INPS entro il 31 dicembre
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 21 dicembre 2026**
 
 Se lavori e hai **almeno due figli**, per il 2026 puoi avere il **Nuovo bonus mamme**: **60 euro per ogni mese lavorato**, fino a **720 euro** in tutto. L'INPS lo paga **a dicembre, in un'unica volta**.
 
@@ -161,7 +161,7 @@ Prima di inviare la domanda controlliamo con te **quali mesi ti spettano**: tipo
 
 - **Bonus per la famiglia:** [cosa seguiamo](/bonus-famiglia)
 
-Ricorda: dal **23 dicembre 2026 al 10 gennaio 2027** l'ufficio è chiuso. Per rispettare la scadenza del 31 dicembre prenota **entro metà dicembre**.
+Ricorda: dal **24 dicembre 2026 al 10 gennaio 2027** l'ufficio è chiuso. Per rispettare la scadenza del 31 dicembre prenota **entro metà dicembre**.
 
 ## Domande frequenti
 
