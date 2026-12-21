@@ -538,6 +538,9 @@ def _voce(d):
 # Categorie VisEngine escluse: sono pratiche di CAF e Patronato (730, ISEE, NASpI, pensioni...) che Openapi
 # rivende e che l'ufficio fa già da sé.
 ESCLUSE_VISENGINE = r"patronat|\bcaf\b|assistenza fiscale"
+# Eccezioni: documenti veri che Openapi mette in quelle categorie. La Visura Proprietari PRA (veicoli intestati a una
+# persona) nella pagina prodotto di openapi.it ha categoria "Patronato" (21/12/2026): si vende in /documenti-online.
+AMMESSE_VISENGINE = {"89031e957e9cebc4f6e64948f2353727"}
 
 
 def _voce_visengine(d):
@@ -587,7 +590,8 @@ def _leggi_docuengine():
 def _leggi_visengine():
     """Elenco dei servizi e poi il dettaglio di ognuno (prezzi e campi), in parallelo."""
     elenco = [x for x in (json.loads(_openapi("visengine", "GET", "/visure", attesa=40) or b"{}").get("data") or [])
-              if isinstance(x, dict) and x.get("hash_visura") and not re.search(ESCLUSE_VISENGINE, normale(x.get("nome_categoria")))]
+              if isinstance(x, dict) and x.get("hash_visura")
+              and (str(x.get("hash_visura")) in AMMESSE_VISENGINE or not re.search(ESCLUSE_VISENGINE, normale(x.get("nome_categoria"))))]
 
     def dettaglio(x):
         try:

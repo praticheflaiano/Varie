@@ -64,6 +64,23 @@ def test_prezzi_seguono_la_regola(ordini):
     assert ordini.prezzo_da_regola(60) == 1000   # ricerche a 0,60 € + IVA: sempre il minimo
 
 
+def test_catalogo_21_dicembre(ordini):
+    """21/12/2026, decisione di Antonio: fuori i certificati del Comune, dentro i nuovi documenti con la stessa regola
+    (costi IVA esclusa dalle pagine prodotto di openapi.it e dal listino DocuEngine, letti il 21/12/2026)."""
+    assert not [k for k in ordini.PREZZI if "residenza" in k or "stato-famiglia" in k]
+    costi = {"IT-certificato-di-iscrizione": 1370, "IT-bilancio-ottico": 450, "IT-visura-protesti-persona": 90,
+             "ve-89031e957e9cebc4f6e64948f2353727": 2990, "ve-526b6c8415936433f5a217d2bf7d2a72": 1750}
+    for ident, costo in costi.items():
+        assert ordini.PREZZI[ident] == ordini.prezzo_da_regola(costo), ident
+
+
+def test_visengine_eccezioni_alle_categorie_escluse():
+    import re
+    import report
+    assert re.search(report.ESCLUSE_VISENGINE, "patronato")                     # pratiche di Patronato: fuori
+    assert "89031e957e9cebc4f6e64948f2353727" in report.AMMESSE_VISENGINE       # visura proprietari PRA: dentro
+
+
 def test_catalogo_pubblico(ordini):
     c = ordini.catalogo()
     ids = [v["id"] for v in c]
