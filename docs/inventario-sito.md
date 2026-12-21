@@ -27,7 +27,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
 - /adi-sfl — ADI e SFL: domanda a Roma Vigne Nuove
-- /anticipo-naspi — Anticipo NASpI 2026 per la partita IVA: calcolo e requisiti
+- /anticipo-naspi — Anticipo NASpI 2026: quanto prendi e come chiederlo (calcolo)
 - /assegno-unico — Assegno Unico a Roma: domanda da 10 €
 - /assegno-vedovanza — Assegno di vedovanza 2026: calcolo e requisiti
 - /blog — Blog: guide, scadenze e novità fiscali
@@ -35,15 +35,15 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/categoria/[category] — ${category.label}: articoli e guide
 - /blog/tag/[tag] — #${tag}: articoli e guide
 - /bonus-famiglia — Bonus nido, bonus nuovi nati e maternità: domanda a Roma
-- /calcolatori — Calcolatori gratuiti: NASpI, ADI, Assegno Unico | Roma
+- /calcolatori — Calcolatori gratuiti CAF e Patronato: NASpI, ADI, invalidità
 - /calcolo-assegno-inclusione — Calcolo Assegno di inclusione 2026: quanto spetta di ADI
-- /calcolo-assegno-unico — Calcolo Assegno Unico 2026: quanto ti spetta per figlio
-- /calcolo-bollo-auto — Bollo auto Lazio: calcolo 2026 ed esenzione 2027
+- /calcolo-assegno-unico — Assegno Unico 2026: quanto spetta per figlio, calcolo INPS
+- /calcolo-bollo-auto — Calcolo bollo auto Lazio 2026: quanto paghi con la tua auto
 - /calcolo-congedo-parentale — Calcolo congedo parentale: mesi e quanto ti pagano
 - /calcolo-costo-colf-badante — Calcolo costo colf e badante 2026: contributi e festività
-- /calcolo-imposte-successione — Calcolo imposte di successione 2026: quanto si paga
+- /calcolo-imposte-successione — Tasse di successione 2026: quanto si paga, calcolo ed esempi
 - /calcolo-maternita-congedi — Calcolo maternità e congedi: date e importi
-- /calcolo-naspi — Calcolo NASpI 2026: calcolatore online, quanto prendi e durata
+- /calcolo-naspi — NASpI 2026: quanto si prende e quanto dura (calcolo)
 - /calcolo-percentuale-invalidita — Calcolo percentuale invalidità civile con la tabella ufficiale
 - /calcolo-tfr-colf-badanti — Calcolo TFR colf e badanti: quanto spetta e come si gestisce
 - /caregiver — Caregiver familiare a Roma: permessi, pensione e contributi
@@ -72,7 +72,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /naspi — NASpI online e a Roma: domanda gratis con il patronato
 - /naspi/did — DID online: dichiarazione di immediata disponibilità e NASpI
 - /naspi/dis-coll — DIS-COLL 2026: disoccupazione per collaboratori, requisiti e importo
-- /naspi/domanda — Requisiti NASpI 2026 e domanda: chi ha diritto e quando farla
+- /naspi/domanda — Domanda NASpI 2026: entro quando farla e chi ha diritto
 - /naspi/fondo-garanzia-tfr — Fondo di garanzia INPS: TFR e ultimi stipendi non pagati
 - /naspi/nuovo-lavoro — Lavorare durante la NASpI: limiti di reddito e NASpI-Com
 - /naspi/pagamento — Pagamento NASpI ${MESE}: quando arriva e dove vederlo
