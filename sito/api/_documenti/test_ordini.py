@@ -54,7 +54,9 @@ def ordini(monkeypatch):
     monkeypatch.delenv("VERCEL_ENV", raising=False)
     sys.path.insert(0, QUI)
     import ordini as modulo
-    tr.stato["prezzi_ghl"] = [{"name": modulo.NOMI[i], "amount": c / 100, "deleted": False} for i, c in modulo.PREZZI.items()]
+    tr.stato["prezzi_ghl"] = [{"name": modulo.NOMI[i], "amount": c / 100, "deleted": False} for i, c in modulo.PREZZI.items()] + [
+        {"name": modulo.nome_ufficio(i, t), "amount": c / 100, "deleted": False}
+        for i, coppia in modulo.UFFICIO.items() for t, c in zip((True, False), coppia)]
     modulo._prezzi_ghl.clear()
     yield modulo
     server.shutdown()
@@ -256,7 +258,7 @@ def test_nomi_e_prezzi_stesse_voci(ordini):
 
 def test_prezzi_ghl_coerenti_col_sito(ordini):
     esito = ordini.controllo_prezzi_ghl(forza=True)
-    assert esito == {"stato": "ok", "diversi": []}
+    assert esito == {"stato": "ok", "diversi": [], "ufficio": {"stato": "ok", "diversi": []}}
     assert ordini.salute()["prezzi_ghl"]["stato"] == "ok"
     # In GHL il prezzo della visura per persona diventa 12 € e il bilancio sparisce: l'ordine di quella voce non parte.
     tr.stato["prezzi_ghl"] = [p if p["name"] != "Visura catastale per persona" else {**p, "amount": 12} for p in tr.stato["prezzi_ghl"] if p["name"] != "Bilancio di un'impresa"]
@@ -266,6 +268,20 @@ def test_prezzi_ghl_coerenti_col_sito(ordini):
     o, errore = nuovo(ordini)
     assert o is None and "aggiornando il prezzo" in errore
     assert ordini.prezzo_coerente("catasto-visura-immobile")
+
+
+def test_prezzi_in_ufficio(ordini):
+    # Ogni prezzo in ufficio è di una voce in vendita, con la tessera costa meno e comunque più che online.
+    assert set(ordini.UFFICIO) <= set(ordini.PREZZI)
+    assert all(ordini.PREZZI[i] < con < senza for i, (con, senza) in ordini.UFFICIO.items())
+    assert ordini.nome_ufficio("catasto-visura-immobile", True) == "Visura catastale per immobile - in ufficio, con tessera"
+    # Un prezzo in ufficio diverso in GHL si vede in "ufficio" ma non blocca gli ordini online.
+    tr.stato["prezzi_ghl"] = [p if p["name"] != ordini.nome_ufficio("IT-bilancio-ottico", False) else {**p, "amount": 31} for p in tr.stato["prezzi_ghl"]]
+    esito = ordini.controllo_prezzi_ghl(forza=True)
+    assert esito["stato"] == "ok" and esito["ufficio"]["stato"] == "diversi"
+    assert [(d["id"], d["sito"], d["ghl"]) for d in esito["ufficio"]["diversi"]] == [("IT-bilancio-ottico", 3000, 3100)]
+    o, errore = nuovo(ordini)
+    assert errore is None and o
 
 
 def test_ghl_irraggiungibile_non_blocca_gli_ordini(ordini, monkeypatch):

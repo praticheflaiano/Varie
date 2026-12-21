@@ -119,6 +119,35 @@ NOMI = {
     "ve-89031e957e9cebc4f6e64948f2353727": "Veicoli intestati a una persona (PRA)",
     "ve-526b6c8415936433f5a217d2bf7d2a72": "Centrale Rischi Banca d'Italia",
 }
+# Prezzi IN UFFICIO (Antonio, 21/12/2026): i prezzi di PREZZI valgono solo per chi fa la richiesta online da solo e paga
+# online; chi viene in ufficio a farla fare paga questi, (con la tessera, senza la tessera), in centesimi, IVA compresa.
+# Voci senza riga qui: in ufficio "si aggiungono i costi di segreteria, ti diciamo il costo prima" (nessun prezzo pubblicato).
+# Stesso formato da tenere (il sito lo legge alla build). In GHL sono due prezzi in più dello stesso prodotto PRODOTTO_GHL,
+# con il nome di nome_ufficio(); controllo_prezzi_ghl li confronta in "ufficio" (non bloccano gli ordini online).
+UFFICIO = {
+    "catasto-ricerca-nazionale": (1500, 2000),
+    "catasto-ricerca-persona": (1500, 2000),
+    "catasto-visura-soggetto": (1500, 2000),
+    "catasto-visura-immobile": (1500, 2000),
+    "catasto-estratto-mappa": (3500, 4000),
+    "catasto-nota": (3500, 4000),
+    "catasto-ipoteche-soggetto": (3900, 4400),
+    "catasto-ipoteche-immobile": (3900, 4400),
+    "catasto-ipoteche-nazionale": (6500, 7000),
+    "IT-planimetria-catastale": (3500, 4000),
+    "IT-certificato-di-iscrizione": (4500, 4900),
+    "IT-bilancio-ottico": (2500, 3000),
+    "IT-visura-protesti-persona": (1500, 2000),
+    "ve-89031e957e9cebc4f6e64948f2353727": (7900, 8500),
+    "ve-526b6c8415936433f5a217d2bf7d2a72": (4500, 4900),
+}
+
+
+def nome_ufficio(ident, tessera):
+    """Nome del prezzo in ufficio nel prodotto GHL (e sulla ricevuta)."""
+    return f"{NOMI[ident]} - in ufficio, {'con' if tessera else 'senza'} tessera"
+
+
 PRODOTTO_GHL = "Documento online"   # prodotto GHL (nascosto dallo store) con un prezzo per voce, nome = NOMI[voce]
 ORDINE_VOCI = list(PREZZI)
 # Tempi di consegna mostrati nel modulo per le voci DocuEngine (il catalogo Openapi dice solo "subito" o "in differita").
@@ -636,7 +665,10 @@ def controllo_prezzi_ghl(forza=False):
         prezzi = (crm._api("GET", f"/products/{prodotto['_id']}/price?locationId={loc}&limit=100") or {}).get("prices") or [] if prodotto else []
         importi = {str(p.get("name") or "").strip(): int(round(float(p.get("amount") or 0) * 100)) for p in prezzi if not p.get("deleted")}
         diversi = [{"id": i, "nome": NOMI[i], "sito": c, "ghl": importi.get(NOMI[i])} for i, c in PREZZI.items() if importi.get(NOMI[i]) != c]
-        esito = {"stato": "diversi" if diversi else "ok", "diversi": diversi}
+        uff = [{"id": i, "nome": nome_ufficio(i, t), "sito": c, "ghl": importi.get(nome_ufficio(i, t))}
+               for i, coppia in UFFICIO.items() for t, c in zip((True, False), coppia) if importi.get(nome_ufficio(i, t)) != c]
+        esito = {"stato": "diversi" if diversi else "ok", "diversi": diversi,
+                 "ufficio": {"stato": "diversi" if uff else "ok", "diversi": uff}}
     except crm.urllib.error.HTTPError as e:
         esito = {"stato": "rifiutato" if e.code in (401, 403) else "irraggiungibile", "diversi": []}
     except Exception:
