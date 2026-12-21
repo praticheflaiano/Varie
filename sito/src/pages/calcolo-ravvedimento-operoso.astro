@@ -2,19 +2,25 @@
 /**
  * Calcolo del ravvedimento operoso per IMU, TARI e altri tributi senza dichiarazione periodica (21/12/2026, strategia dei
  * calcolatori approvata da Antonio). Regole, tassi e fonti in src/lib/ravvedimento.ts; esempi calcolati con la stessa funzione.
- * Codici F24 e moduli (es. 621 di AMA) non si danno qui: li prepara l'ufficio (prezzo non pubblicato in /prezzi).
+ * TARI di Roma (21/12/2026, Antonio: "ogni comune ha i suoi regolamenti"): scadenze per anno e rata, TARI e TEFA separate,
+ * righe F24 con i codici di AMA, modulo 621 (fonti in src/lib/ravvedimento.ts). Il prezzo dell'F24 fatto da noi non è in /prezzi.
  */
 import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
-import { calcolaRavvedimento, TASSI, AGGIORNATO_RAVV } from "~/lib/ravvedimento";
+import { calcolaRavvedimento, calcolaTariRoma, primoLavorativo, SCADENZE_TARI_ROMA, TASSI, AGGIORNATO_RAVV } from "~/lib/ravvedimento";
 
 const eur = (n: number) => { const [i, d] = n.toFixed(2).split("."); return i.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + "," + d + " €"; };
 const pc = (n: number) => (Math.round(n * 10000) / 10000).toString().replace(".", ",") + "%";
 const ESEMPI = [
   { t: "IMU di 300 €, scadenza 16/12/2026, pagata il 23/12/2026", r: calcolaRavvedimento({ importo: 300, scadenza: "2026-12-16", pagamento: "2026-12-23" }) },
   { t: "IMU di 300 €, scadenza 16/12/2026, pagata il 12/01/2027", r: calcolaRavvedimento({ importo: 300, scadenza: "2026-12-16", pagamento: "2027-01-12" }) },
-  { t: "Rata TARI di 120 €, scadenza 01/09/2026, pagata il 15/01/2027", r: calcolaRavvedimento({ importo: 120, scadenza: "2026-09-01", pagamento: "2027-01-15" }) },
-  { t: "Rata TARI di 120 €, scadenza 01/09/2025, pagata il 15/01/2027", r: calcolaRavvedimento({ importo: 120, scadenza: "2025-09-01", pagamento: "2027-01-15" }) },
 ];
+const dmy = (iso: string) => iso.split("-").reverse().join("/");
+// Esempi TARI di Roma: rata con TARI 120 € e tributo provinciale 6 € (importi di esempio), pagata il 15/01/2027
+const ES_TARI = [
+  { t: "Terza rata TARI 2026 (scadenza 31/08/2026)", r: calcolaTariRoma({ anno: 2026, rata: 3, tari: 120, tefa: 6, pagamento: "2027-01-15" }) },
+  { t: "Seconda rata TARI 2025 (31/08/2025 era domenica: scadenza 01/09/2025)", r: calcolaTariRoma({ anno: 2025, rata: 2, tari: 120, tefa: 6, pagamento: "2027-01-15" }) },
+];
+const ANNI_TARI = Object.keys(SCADENZE_TARI_ROMA).map(Number).sort((a, b) => b - a);
 const anni = Object.keys(TASSI).map(Number).filter((y) => y >= 2022).sort((a, b) => b - a);
 
 const faqs = [
@@ -23,7 +29,8 @@ const faqs = [
   { q: "Qual è il tasso degli interessi nel 2027?", a: "Il 3,4% dal 1° gennaio 2027 (nel 2026 era l'1,6%). Gli interessi si contano anno per anno con il tasso di ciascun anno." },
   { q: "Vale anche per IRPEF e IVA?", a: "Il calcolo qui è per IMU, TARI e altri tributi senza dichiarazione periodica. Per IRPEF, IVA e tributi con dichiarazione annuale le soglie si contano dal termine della dichiarazione: ti aiutiamo noi." },
   { q: "Posso fare il ravvedimento se mi è arrivato un avviso di accertamento?", a: "No. Il ravvedimento non si può fare dopo la notifica dell'avviso di accertamento. Un semplice promemoria di pagamento non lo impedisce: in caso di dubbio, mandaci l'avviso." },
-  { q: "Per la TARI di Roma devo avvisare AMA?", a: "Sì: dopo il pagamento si manda ad AMA il modulo 621 con la ricevuta dell'F24, altrimenti il pagamento può non essere abbinato all'avviso. Lo prepariamo noi." },
+  { q: "Per la TARI di Roma devo avvisare AMA?", a: "Sì: dopo il pagamento si manda ad AMA il modulo 621 con l'F24 pagato e la copia del documento d'identità, per PEC a tari@pec.amaroma.it, allo sportello su appuntamento o per raccomandata. Senza documento AMA non lavora la pratica. Lo prepariamo noi." },
+  { q: "Come si calcola il ravvedimento della TARI di Roma?", a: "Come per gli altri tributi, ma la sanzione e gli interessi si calcolano a parte sulla TARI (codici F24 3944, 3945, 3946) e sul tributo provinciale (TEFA, TEFN, TEFZ). Dal 2023 il ritardo si conta dalla scadenza della rata; fino al 2022 dal 60° giorno dalla notifica dell'avviso." },
 ];
 const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo ravvedimento operoso IMU e TARI", url: "https://praticheflaiano.it/calcolo-ravvedimento-operoso", applicationCategory: "FinanceApplication", operatingSystem: "Web", isAccessibleForFree: true, inLanguage: "it-IT", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } });
 ---
@@ -47,6 +54,8 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     { t: "Agenzia delle Entrate, Ravvedimento: come regolarizzare (riduzioni, sanzioni dei versamenti, formula e tassi degli interessi; letta il 21/12/2026)", url: "https://www.agenziaentrate.gov.it/portale/schede/accertamenti/ravvedimento-operoso/come-regolarizzare-versimpo" },
     "Decreto legislativo 18 dicembre 1997, n. 472, art. 13; decreto legislativo 18 dicembre 1997, n. 471, art. 13 (testi modificati dal decreto legislativo 14 giugno 2024, n. 87)",
     "Codice civile, art. 1284 (tasso degli interessi legali)",
+    { t: "AMA, Ravvedimento operoso TARI (sanzioni, scadenze per anno, codici F24, modulo 621; letta il 21/12/2026)", url: "https://www.amaroma.it/it/tari/ravvedimento-operoso" },
+    "Decreto-legge 13 maggio 2011, n. 70, art. 7, comma 2, lettera l) (scadenze di sabato o festive)",
   ]}
   faq={faqs}
 >
@@ -60,27 +69,53 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
       <li>Da 15 a 30 giorni <strong>1,25%</strong>; fino a 90 giorni <strong>1,39%</strong>; entro un anno <strong>3,125%</strong>; oltre <strong>3,57%</strong>.</li>
       <li>Sono le sanzioni per le scadenze <strong>dal 1° settembre 2024</strong>; per quelle prima il calcolo usa le regole vecchie.</li>
       <li>Vale per IMU, TARI e tributi senza dichiarazione annuale, se non ti è stato notificato un accertamento.</li>
+      <li>Per la <strong>TARI di Roma</strong> il calcolo usa le scadenze di AMA e ti dà le righe dell'F24, TARI e tributo provinciale separati.</li>
     </ul>
   </blockquote>
 
   <div slot="tool">
     <form id="rv" onsubmit="return false" novalidate style="background:#F1EEFF;border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 6px 0 #14142B">
       <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:28px;line-height:1.1;color:#14142B">Calcola il ravvedimento</h2>
-      <label class="cc-l" for="rv-imp">1. Imposta non pagata (la rata)
-        <input id="rv-imp" class="cc-in" type="text" inputmode="decimal" autocomplete="off" placeholder="es. 300" style="max-width:240px">
-      </label>
-      <div style="display:flex;flex-wrap:wrap;gap:16px">
-        <label class="cc-l" for="rv-sca" style="flex:1 1 200px">2. Scadenza
-          <input id="rv-sca" class="cc-in" type="date" min="2019-01-01" max="2027-12-31" aria-describedby="rv-sca-h">
-          <small id="rv-sca-h" class="cc-h">Se cadeva di sabato, domenica o festivo, scrivi il primo giorno lavorativo dopo.</small>
+      <fieldset class="cc-f"><legend>1. Che cosa hai pagato in ritardo?</legend>
+        <label class="cc-o"><input type="radio" name="rv-tipo" value="tari" checked> Una rata della TARI di Roma (avviso AMA)</label>
+        <label class="cc-o"><input type="radio" name="rv-tipo" value="altro"> IMU o un altro tributo senza dichiarazione annuale</label>
+      </fieldset>
+      <div id="rv-w-tari" style="display:flex;flex-direction:column;gap:16px">
+        <div style="display:flex;flex-wrap:wrap;gap:16px">
+          <label class="cc-l" for="rv-anno" style="flex:1 1 160px">2. Anno della TARI
+            <select id="rv-anno" class="cc-in">{ANNI_TARI.map((y) => <option value={y}>{y}</option>)}</select>
+          </label>
+          <label class="cc-l" for="rv-rata" style="flex:1 1 220px">Rata
+            <select id="rv-rata" class="cc-in"></select>
+          </label>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:16px">
+          <label class="cc-l" for="rv-tari" style="flex:1 1 200px">3. TARI della rata
+            <input id="rv-tari" class="cc-in" type="text" inputmode="decimal" autocomplete="off" placeholder="es. 120" aria-describedby="rv-tari-h">
+            <small id="rv-tari-h" class="cc-h">Come sull'avviso AMA, senza il tributo provinciale.</small>
+          </label>
+          <label class="cc-l" for="rv-tefa" style="flex:1 1 200px">Tributo provinciale (TEFA)
+            <input id="rv-tefa" class="cc-in" type="text" inputmode="decimal" autocomplete="off" placeholder="es. 6" aria-describedby="rv-tefa-h">
+            <small id="rv-tefa-h" class="cc-h">È la riga a parte sull'avviso. Se non c'è, lascia vuoto.</small>
+          </label>
+        </div>
+        <p class="cc-h" style="margin:0">TARI del 2022 o prima: il ritardo si conta dal 60° giorno dopo la notifica dell'avviso. Scegli "IMU o un altro tributo" e scrivi quella data come scadenza.</p>
+      </div>
+      <div id="rv-w-altro" style="display:none;flex-direction:column;gap:16px">
+        <label class="cc-l" for="rv-imp">2. Imposta non pagata (la rata)
+          <input id="rv-imp" class="cc-in" type="text" inputmode="decimal" autocomplete="off" placeholder="es. 300" style="max-width:240px">
         </label>
-        <label class="cc-l" for="rv-pag" style="flex:1 1 200px">3. Giorno in cui paghi
-          <input id="rv-pag" class="cc-in" type="date" min="2019-01-02" max="2027-12-31">
+        <label class="cc-l" for="rv-sca">3. Scadenza
+          <input id="rv-sca" class="cc-in" type="date" min="2019-01-01" max="2027-12-31" aria-describedby="rv-sca-h" style="max-width:240px">
+          <small id="rv-sca-h" class="cc-h">Se cadeva di sabato, domenica o festivo, la spostiamo noi al primo giorno lavorativo dopo.</small>
         </label>
       </div>
+      <label class="cc-l" for="rv-pag">4. Giorno in cui paghi
+        <input id="rv-pag" class="cc-in" type="date" min="2019-01-02" max="2027-12-31" style="max-width:240px">
+      </label>
       <button id="rv-b" type="button" style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:14px 26px;font-size:17px;cursor:pointer">Calcola</button>
       <div id="rv-out" aria-live="polite"></div>
-      <p style="margin:0;font-size:14px;color:#3F3F5A">Regole e tassi dell'Agenzia delle Entrate aggiornati al {AGGIORNATO_RAVV}. Se paghi più tardi del giorno scritto, il conto va rifatto.</p>
+      <p style="margin:0;font-size:14px;color:#3F3F5A">Regole e tassi dell'Agenzia delle Entrate e di AMA aggiornati al {AGGIORNATO_RAVV}. Se paghi più tardi del giorno scritto, il conto va rifatto.</p>
     </form>
   </div>
 
@@ -112,6 +147,31 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   </ul>
   <p>Se il ritardo è a cavallo di due anni, gli interessi si contano con il tasso di ciascun anno.</p>
 
+  <h2>TARI di Roma: cosa c'è di diverso</h2>
+  <p>A Roma la TARI la gestisce AMA per Roma Capitale. Le percentuali sono quelle della tabella, ma ci sono quattro regole in più.</p>
+  <ol>
+    <li><strong>Da quando si conta il ritardo.</strong> Dal 2023 la TARI si paga da soli alle scadenze del regolamento; fino al 2022 il ritardo si conta dal 60° giorno dopo la notifica dell'avviso.</li>
+    <li><strong>TARI e tributo provinciale si calcolano a parte</strong>, ognuno con i suoi codici F24: 3944 (TARI), 3945 (interessi), 3946 (sanzione); TEFA, TEFN, TEFZ per il tributo provinciale. Sezione EL, codice ente H501, casella "Ravv." barrata, numero dell'avviso come identificativo.</li>
+    <li><strong>Scadenza di sabato o festivo</strong>: vale il primo giorno lavorativo dopo.</li>
+    <li><strong>Dopo il pagamento</strong> si manda ad AMA il <strong>modulo 621</strong> con l'F24 pagato e la copia del documento d'identità: per PEC a tari@pec.amaroma.it, allo sportello TARI su appuntamento o per raccomandata.</li>
+  </ol>
+  <table tabindex="0" aria-label="Scadenze delle rate TARI di Roma per anno">
+    <thead><tr><th>Anno</th><th>Scadenze delle rate</th></tr></thead>
+    <tbody>
+      {ANNI_TARI.map((y) => <tr><td>{y}</td><td>{SCADENZE_TARI_ROMA[y].map((d, i) => { const v = primoLavorativo(d); return `${i + 1}ª ${dmy(d)}${v !== d ? ` (slitta al ${dmy(v)})` : ""}`; }).join(" · ")}</td></tr>)}
+    </tbody>
+  </table>
+  <p>Per la dichiarazione TARI mai fatta o sbagliata le sanzioni sono diverse: in quel caso scrivici.</p>
+
+  <h3>Due esempi con la TARI di Roma</h3>
+  <p>Rata con 120 € di TARI e 6 € di tributo provinciale, pagata il 15 gennaio 2027:</p>
+  <table tabindex="0" aria-label="Esempi di ravvedimento della TARI di Roma con le righe dell'F24">
+    <thead><tr><th>Rata</th><th>Righe F24</th><th>Totale</th></tr></thead>
+    <tbody>
+      {ES_TARI.map((e) => <tr><td>{e.t}: {e.r.tari?.giorni} giorni</td><td>{e.r.righe.map((x) => `${x.codice} ${eur(x.importo)}`).join(" · ")}</td><td><strong>{eur(e.r.totale)}</strong></td></tr>)}
+    </tbody>
+  </table>
+
   <h2>Esempi di calcolo</h2>
   <table tabindex="0" aria-label="Esempi di calcolo del ravvedimento operoso">
     <thead><tr><th>Caso</th><th>Giorni</th><th>Sanzione</th><th>Interessi</th><th>Totale da pagare</th></tr></thead>
@@ -132,26 +192,60 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   .cc-in{border:2px solid #14142B;border-radius:14px;padding:11px 12px;font-size:17px;background:#fff;width:100%;max-width:100%;font-weight:400;color:#14142B}
   .cc-res{border-radius:20px;padding:18px 20px;line-height:1.5;margin-top:4px}
   .cc-ok{background:#D4FF4F;color:#14142B}
+  .cc-f{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+  .cc-f legend{font-weight:800;margin-bottom:8px}
+  .cc-o{display:flex;align-items:center;gap:10px;font-size:16px;cursor:pointer;font-weight:400;min-height:28px}
+  .cc-o input{width:20px;height:20px;accent-color:#5B3DF5;flex:none}
   .cc-warn{background:#FFF4D6;color:#14142B}
   .cc-res b.big{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:40px;line-height:1.05;margin:4px 0}
 </style>
 
 <script>
-  import { calcolaRavvedimento } from "~/lib/ravvedimento";
+  import { calcolaRavvedimento, calcolaTariRoma, primoLavorativo, SCADENZE_TARI_ROMA } from "~/lib/ravvedimento";
   import { leggiImporto } from "~/lib/costo-colf";
   const $ = (i: string) => document.getElementById(i) as HTMLInputElement;
   const eur = (n: number) => n.toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+  const dmy = (iso: string) => iso.split("-").reverse().join("/");
+  const pc = (n: number) => (Math.round(n * 10000) / 10000).toString().replace(".", ",") + "%";
+  const tipo = () => (document.querySelector('input[name="rv-tipo"]:checked') as HTMLInputElement).value;
+  function rate() {
+    const l = SCADENZE_TARI_ROMA[+$("rv-anno").value] ?? [];
+    ($("rv-rata") as unknown as HTMLSelectElement).innerHTML = l.map((d, i) => '<option value="' + (i + 1) + '">' + (i + 1) + "ª rata, scadenza " + dmy(primoLavorativo(d)) + "</option>").join("");
+  }
+  function mostra() {
+    const t = tipo() === "tari";
+    ($("rv-w-tari") as unknown as HTMLElement).style.display = t ? "flex" : "none";
+    ($("rv-w-altro") as unknown as HTMLElement).style.display = t ? "none" : "flex";
+  }
+  document.querySelectorAll('input[name="rv-tipo"]').forEach((r) => r.addEventListener("change", mostra));
+  $("rv-anno").addEventListener("change", rate);
+  rate(); mostra();
   { const d = new Date(); $("rv-pag").value = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
   function show(c: string, h: string) { const o = $("rv-out"); o.innerHTML = '<div class="cc-res ' + c + '">' + h + "</div>"; o.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+  const avviso = '<p style="margin:8px 0 0;font-size:14px">Non vale se ti è già stato notificato un avviso di accertamento o se sono iniziati controlli di cui hai avuto notizia.</p>';
   $("rv-b").addEventListener("click", () => {
+    const pagamento = $("rv-pag").value;
+    if (tipo() === "tari") {
+      const tari = leggiImporto($("rv-tari").value), tefaTxt = $("rv-tefa").value.trim(), tefa = tefaTxt ? leggiImporto(tefaTxt) : 0;
+      if (tari === undefined || Number.isNaN(tari) || tefa === undefined || Number.isNaN(tefa)) { show("cc-warn", "Non riesco a leggere gli importi: scrivi solo il numero, per esempio 120 o 6,25."); return; }
+      const r = calcolaTariRoma({ anno: +$("rv-anno").value, rata: +$("rv-rata").value, tari, tefa, pagamento });
+      if (!r.ok || !r.tari) { show("cc-warn", r.errore ?? "Controlla i dati."); return; }
+      const righe = r.righe.map((x) => "<tr><td>" + x.codice + "</td><td>" + x.voce + "</td><td style=\"text-align:right\">" + eur(x.importo) + "</td></tr>").join("");
+      show("cc-ok", "Totale da pagare con l'F24:<b class=\"big\">" + eur(r.totale) + "</b>" +
+        "Scadenza " + dmy(r.scadenza) + ", ritardo di " + r.tari.giorni + " giorni: " + r.tari.fascia + " (" + pc(r.tari.perc) + (r.tari.nuovo ? "" : ", regole prima del 1/9/2024") + ")." +
+        '<div style="overflow-x:auto"><table style="margin-top:10px;font-size:15px;border-collapse:collapse;width:100%"><thead><tr><th style="text-align:left">Codice</th><th style="text-align:left">Voce</th><th style="text-align:right">Importo</th></tr></thead><tbody>' + righe + "</tbody></table></div>" +
+        '<p style="margin:8px 0 0;font-size:14px">F24, sezione EL, codice ente H501, casella "Ravv." barrata, anno ' + $("rv-anno").value + ", numero dell'avviso come identificativo. Dopo il pagamento: modulo 621 ad AMA con l'F24 e il documento d'identità.</p>" + avviso);
+      return;
+    }
     const importo = leggiImporto($("rv-imp").value);
     if (importo === undefined || Number.isNaN(importo)) { show("cc-warn", "Non riesco a leggere l'importo: scrivi solo il numero, per esempio 300 o 120,50."); return; }
-    const r = calcolaRavvedimento({ importo, scadenza: $("rv-sca").value, pagamento: $("rv-pag").value });
+    if (!$("rv-sca").value) { show("cc-warn", "Scrivi la scadenza."); return; }
+    const scadenza = primoLavorativo($("rv-sca").value);
+    const r = calcolaRavvedimento({ importo, scadenza, pagamento });
     if (!r.ok) { show("cc-warn", r.errore ?? "Controlla i dati."); return; }
     const det = r.dettaglioInteressi.map((x) => x.anno + ": " + x.giorni + " giorni al " + String(x.tasso).replace(".", ",") + "% = " + eur(x.importo)).join("; ");
     show("cc-ok", "Totale da pagare con l'F24:<b class=\"big\">" + eur(r.totale) + "</b>" +
       "Imposta " + eur(importo) + " + sanzione " + eur(r.sanzione) + " + interessi " + eur(r.interessi) + "." +
-      '<p style="margin:8px 0 0;font-size:15px">Ritardo di ' + r.giorni + " giorni, " + r.fascia + " (" + (Math.round(r.perc * 10000) / 10000).toString().replace(".", ",") + "%" + (r.nuovo ? "" : ", regole prima del 1/9/2024") + "). Interessi: " + det + ".</p>" +
-      '<p style="margin:8px 0 0;font-size:14px">Stima per IMU, TARI e tributi senza dichiarazione annuale. Non vale se ti è già stato notificato un avviso di accertamento.</p>');
+      '<p style="margin:8px 0 0;font-size:15px">' + (scadenza !== $("rv-sca").value ? "La scadenza cadeva di sabato, domenica o festivo: vale il " + dmy(scadenza) + ". " : "") + "Ritardo di " + r.giorni + " giorni, " + r.fascia + " (" + pc(r.perc) + (r.nuovo ? "" : ", regole prima del 1/9/2024") + "). Interessi: " + det + ".</p>" + avviso);
   });
 </script>
