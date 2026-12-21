@@ -42,9 +42,12 @@ const VOCI_DOCUMENTI: VoceRicerca[] = DOCUMENTI_ATTIVI ? [
   ...gruppo(["visura pra", "visura targa", "proprietario auto", "fermo amministrativo auto"], ["Visura PRA per targa", "/documenti-online/visura-pra", "servizio"]),
   ...gruppo(["visura bolli", "bolli pagati", "bollo arretrato"], ["Visura bolli auto", "/documenti-online/visura-bolli-auto", "servizio"]),
   ...gruppo(["visura camerale", "camera di commercio", "registro imprese"], ["Visura camerale online", "/documenti-online/visura-camerale", "servizio"]),
-  ...gruppo(["certificato di residenza", "certificato residenza"], ["Certificato di residenza online", "/documenti-online/certificato-di-residenza", "servizio"]),
-  ...gruppo(["stato di famiglia", "certificato stato di famiglia"], ["Stato di famiglia online", "/documenti-online/stato-di-famiglia", "servizio"]),
-  ...gruppo(["documenti online", "visure online", "certificati online"], ["Documenti e visure online", "/documenti-online", "servizio"]),
+  ...gruppo(["veicoli intestati", "auto intestate", "visura nominativa", "visura pra nominativa", "proprietari pra"], ["Veicoli intestati a una persona", "/documenti-online/veicoli-intestati", "servizio"]),
+  ...gruppo(["certificato camerale", "certificato iscrizione camera di commercio", "certificato registro imprese"], ["Certificato camerale online", "/documenti-online/certificato-camerale", "servizio"]),
+  ...gruppo(["bilancio societa", "bilancio azienda", "bilancio depositato", "bilancio impresa"], ["Bilancio di un'impresa online", "/documenti-online/bilancio-impresa", "servizio"]),
+  ...gruppo(["visura protesti", "protesti", "sono protestato", "protestato", "assegno protestato", "cambiale protestata"], ["Visura protesti online", "/documenti-online/visura-protesti", "servizio"]),
+  ...gruppo(["centrale rischi", "centrale dei rischi", "centrale rischi banca d italia", "segnalazione banca d italia"], ["Centrale Rischi Banca d'Italia", "/documenti-online/centrale-rischi", "servizio"]),
+  ...gruppo(["documenti online", "visure online"], ["Documenti e visure online", "/documenti-online", "servizio"]),
 ] : [];
 
 export const VOCI_RICERCA: VoceRicerca[] = [

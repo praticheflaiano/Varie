@@ -45,11 +45,22 @@ FAQ, condizioni). Testi in `sito/src/data/documenti-online.ts`; il modulo è lo 
 prop `documenti` (solo le voci della pagina). `/visure-catastali` resta (indirizzo intoccabile) con le sole voci "casa".
 Condizioni uniche in `sito/src/components/documenti/CondizioniDocumenti.astro` (versione `VERSIONE_CONDIZIONI`).
 - Documenti aggiunti (DocuEngine, catalogo letto da Openapi): planimetria catastale, visura PRA per targa, visura bolli,
-  visura camerale ordinaria e storica (ditta individuale, società di persone, società di capitali), certificato di
-  residenza e stato di famiglia (con e senza bollo). Identificativi in `PREZZI` presi dal listino pubblico DocuEngine
-  (`IT-...`): da verificare sul catalogo dell'account quando c'è il token vero (una voce assente non compare nel modulo).
-- Fuori per scelta: report sulle persone (privacy), pratiche CAF e Patronato che Openapi rivende (730, ISEE, NASpI...),
-  copia dell'atto di compravendita (non nel listino pubblico: cercarla nel catalogo dell'account).
+  visura camerale ordinaria e storica (ditta individuale, società di persone, società di capitali). Identificativi in
+  `PREZZI` presi dal listino pubblico DocuEngine (`IT-...`): da verificare sul catalogo dell'account quando c'è il token
+  vero (una voce assente non compare nel modulo).
+- 21/12/2026, decisione di Antonio: **fuori i certificati del Comune** (residenza e stato di famiglia, con e senza bollo:
+  "noi non li rilasciamo, gestiamo solo quello che si fa direttamente con Openapi") e **dentro tutti i documenti utili che
+  Openapi fa da sé**, con la stessa regola di prezzo: certificato camerale (`IT-certificato-di-iscrizione`), bilancio di
+  un'impresa (`IT-bilancio-ottico`), visura protesti (`IT-visura-protesti-persona`), veicoli intestati a una persona
+  (VisEngine, Visura Proprietari PRA) e Centrale Rischi Banca d'Italia (VisEngine, chiede documento, tessera sanitaria e
+  modulo firmato: `allegati: true`, via WhatsApp; la pagina dice che dalla Banca d'Italia è gratis). Nuovo gruppo
+  "Debiti e protesti" (`CATEGORIE.debiti`). Le voci VisEngine si chiamano `ve-<hash>` (hash dalle pagine prodotto di
+  openapi.it, da verificare sul catalogo dell'account); la Visura Proprietari PRA ha categoria "Patronato" ed è
+  ammessa con `AMMESSE_VISENGINE` in `sito/api/_report/report.py`. Le pagine dei certificati sono state tolte (erano
+  `noindex`, mai pubblicate né collegate).
+- Fuori per scelta: report sulle persone (privacy), pratiche CAF e Patronato che Openapi rivende (730, ISEE, NASpI,
+  estratto contributivo, contratti d'affitto...), certificati del Comune (vedi sopra), copia dell'atto di compravendita
+  (non nel listino pubblico: cercarla nel catalogo dell'account).
 - Una voce non si vende se chiede allegati o se il prezzo non copre più 1,3 volte il costo Openapi con IVA
   (`vendibile` in `ordini.py`: protegge da un aumento del listino).
 - Collegamenti che compaiono da soli con `PUBLIC_DOCUMENTI_ATTIVO=1`: voce in `/servizi/servizi-vari`, voci della ricerca interna (`VOCI_DOCUMENTI` in `sito/src/data/ricerca-sinonimi.ts`), sitemap. Copertine `public/og/p-documenti-online*.jpg`. Privacy aggiornata (tutti gli enti). Menu e home: da decidere con Antonio all'accensione.
@@ -60,6 +71,9 @@ Condizioni uniche in `sito/src/components/documenti/CondizioniDocumenti.astro` (
   di Antonio del 20/12/2026). `DOCUMENTI_LINK_PAGAMENTO` ha come chiavi le voci di `PREZZI`
   (`link_pagamento(centesimi, ident)`), più i centesimi come riserva. Un documento nuovo = prezzo + link in GHL + voce nella
   variabile. All'accensione restano: prezzi anche in `/prezzi`, autorizzazione Openapi, condizioni.
+  21/12/2026: in GHL creati i prezzi dei 5 documenti nuovi; i loro link di pagamento (si fanno solo dall'interfaccia GHL)
+  e le voci nella variabile sono DA FARE. Prezzi e link dei 4 certificati del Comune restano in GHL finché Antonio non dà
+  l'ok a toglierli (le chiavi in `DOCUMENTI_LINK_PAGAMENTO` non fanno danni: il catalogo non ha più quelle voci).
 - Tempi di consegna (richiesta di Antonio del 20/12/2026: "deve essere chiaro quanto ci vuole"): campo `tempi` di ogni
   documento in `documenti-online.ts`, presi dalla pagina prodotto di openapi.it (link in `fonte`, letta il 20/12/2026);
   per il modulo e la pagina dell'ordine gli stessi testi sono in `TEMPI` di `ordini.py` (il catalogo DocuEngine dice solo
@@ -71,9 +85,8 @@ Condizioni uniche in `sito/src/components/documenti/CondizioniDocumenti.astro` (
   dell'`esempio`, decorativa), fascia scura dei vantaggi, schede colorate con icone; icone lucide per documento
   (campo `icona`) e per gruppo (`CATEGORIE[...].tema`, con i colori), tessere in `IconaDocumento.astro`.
 - Planimetria: Openapi chiede documento d'identità dell'intestatario e delega come allegati; il modulo non li raccoglie
-  (`vendibile` esclude le voci con file), quindi la pagina manda a WhatsApp (`allegati: true`). Certificati del Comune:
-  li lavora a mano un CAF o Patronato scelto da Openapi; lo schema API segna come obbligatori anche motivo e documento
-  di esenzione (allegato): se nel catalogo dell'account restano obbligatori, le voci non compaiono nel modulo.
+  (`vendibile` esclude le voci con file), quindi la pagina manda a WhatsApp (`allegati: true`). Lo stesso vale per la
+  Centrale Rischi.
 
 ## Come funziona
 

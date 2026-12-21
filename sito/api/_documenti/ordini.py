@@ -78,20 +78,29 @@ PREZZI = {
     "IT-visura-storica-impresa-individuale": 1400,     # 3,90 €
     "IT-visura-storica-societa-persone": 1600,         # 4,40 €
     "IT-visura-storica-societa-capitale": 2200,        # 5,90 €
-    "IT-certificato-residenza-anagrafica": 5000,       # 23,90 €
-    "IT-certificato-residenza-anagrafica-bollo": 7100, # 39,00 €
-    "IT-certificato-stato-famiglia": 5000,             # 23,90 €
-    "IT-certificato-stato-famiglia-bollo": 7100,       # 39,00 €
+    # 21/12/2026, decisione di Antonio: fuori i certificati del Comune (residenza, stato di famiglia: "noi non li rilasciamo,
+    # gestiamo solo quello che si fa direttamente con Openapi"); dentro i documenti seguenti, stessa regola di prezzo.
+    "IT-certificato-di-iscrizione": 3700,          # 13,70 € (certificato camerale)
+    "IT-bilancio-ottico": 1600,                    # 4,40 € + ricerca 0,10 €
+    "IT-visura-protesti-persona": 1000,            # 0,90 €
+    # VisEngine (catalogo letto da Openapi): l'identificativo è "ve-" + hash della visura, preso dalle pagine prodotto di
+    # openapi.it il 21/12/2026: DA VERIFICARE sul catalogo dell'account (una voce assente non compare nel modulo).
+    "ve-89031e957e9cebc4f6e64948f2353727": 6200,   # 29,90 €: Visura Proprietari PRA (veicoli intestati a una persona)
+    "ve-526b6c8415936433f5a217d2bf7d2a72": 3600,   # 17,50 €: Centrale Rischi Banca d'Italia (chiede allegati: via WhatsApp)
 }
 ORDINE_VOCI = list(PREZZI)
 # Tempi di consegna mostrati nel modulo per le voci DocuEngine (il catalogo Openapi dice solo "subito" o "in differita").
-# Dalle pagine prodotto di openapi.it lette il 20/12/2026; gli stessi testi sono in sito/src/data/documenti-online.ts (tempi).
+# Dalle pagine prodotto di openapi.it lette il 20/12/2026 (le voci aggiunte il 21/12/2026); gli stessi testi sono in sito/src/data/documenti-online.ts (tempi).
 TEMPI = {
     "IT-planimetria-catastale": "entro 24 ore lavorative",
     "IT-visura-targa-pra": "entro 24 ore lavorative",
     "IT-visura-bolli": "entro 3 giorni lavorativi",
     **{k: "in pochi secondi" for k in PREZZI if k.startswith(("IT-visura-ordinaria-", "IT-visura-storica-"))},
-    **{k: "da 2 giorni lavorativi (lo chiede a mano un operatore)" for k in PREZZI if k.startswith("IT-certificato-")},
+    "IT-certificato-di-iscrizione": "entro 4 ore lavorative",
+    "IT-bilancio-ottico": "in circa 15 minuti",
+    "IT-visura-protesti-persona": "in pochi secondi",
+    "ve-89031e957e9cebc4f6e64948f2353727": "entro 5 giorni lavorativi",
+    "ve-526b6c8415936433f5a217d2bf7d2a72": "da 15 a 30 giorni lavorativi",
 }
 MARGINE_MINIMO = 1.3   # sotto questo ricarico sul costo Openapi con IVA (listino cambiato) la voce non si vende: prezzo da aggiornare
 
