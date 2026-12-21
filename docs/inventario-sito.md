@@ -119,7 +119,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (117, status published o ready)
+## Articoli online (119, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -145,13 +145,14 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### bonus-fiscali
 - /blog/bollo-auto-2027-esenzione-80-kw-legge-209-2026 — Bollo auto 2027 gratis per un'auto a benzina o diesel fino a 80 kW: ora è legge. Chi non paga (agg. 2026-12-10)
+- /blog/bonus-300-euro-over-75-salute-domanda-inps — Bonus 300 euro over 75 sulla pensione (Salute 75+): chi lo prende, domanda e scadenza (agg. 2026-12-22)
 - /blog/bonus-asilo-nido-2026-3600-euro-domanda-inps — Bonus nido 2026: domanda entro il 31 dicembre, importi fino a 3.600 € e ricevute (agg. 2026-12-15)
 - /blog/bonus-dopo-diploma-2026-agevolazioni-neodiplomati — Bonus dopo il diploma 2026: 10 agevolazioni per neodiplomati a Roma (agg. 2026-04-30)
 - /blog/canone-rai-2027-esenzione-over-75-non-detenzione — Esenzione canone RAI 2027: over 75, dichiarazione di non detenzione, scadenze e costo (agg. 2026-11-26)
 - /blog/carta-acquisti-2026-80-euro-differenza-carta-dedicata-a-te — Carta Acquisti 2026: 80 euro ogni due mesi, chi la prende e differenza con Carta Dedicata a te e Carta di inclusione (agg. 2026-11-27)
 - /blog/carta-dedicata-a-te-2026-2027-scadenza-16-dicembre — Carta Dedicata a te 2026-2027: 500 euro, primo acquisto entro il 16 dicembre (agg. 2026-11-26)
 - /blog/ebit-lazio-welfare-2026-rimborsi-libri-tasse-universitarie-trasporti — EBIT Lazio 2026: rimborsi per libri, tasse universitarie, trasporti e sport (agg. 2026-11-26)
-- /blog/legge-di-bilancio-2027-novita-famiglie-pensionati — Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati (agg. 2026-12-20)
+- /blog/legge-di-bilancio-2027-novita-famiglie-pensionati — Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati (agg. 2026-12-22)
 - /blog/treni-bus-gratis-giovani-lazio-natale-2026-carta-bella-x-noi — Treni e bus gratis per i giovani nel Lazio a Natale 2026: dall'8 dicembre al 6 gennaio con la Carta Bella X Noi (agg. 2026-12-03)
 - /blog/voucher-sport-lazio-2026-scorrimento-graduatoria-come-controllare — Voucher Sport Lazio 2026: scorrimento della graduatoria a oltre 77mila posizioni. Come controllare i 500 € (agg. 2026-12-03)
 
@@ -233,6 +234,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa — NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF (agg. 2026-11-28)
 - /blog/naspi-malattia-fine-rapporto-lavoro — In malattia l'ultimo giorno di lavoro: continuare la malattia o chiedere la NASpI? Il certificato di capacità lavorativa (agg. 2026-11-28)
 - /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quanto è e arretrati (agg. 2026-12-21)
+- /blog/stipendio-conto-cointestato-2027-cosa-cambia — Stipendio sul conto cointestato: cosa cambia dal 2027, chi deve cambiare IBAN e chi è escluso (agg. 2026-12-22)
 
 ### pensioni
 - /blog/ape-sociale-2026-ultima-scadenza-30-novembre — APE sociale 2026: domande chiuse il 30 novembre. E nel 2027? (agg. 2026-12-15)
