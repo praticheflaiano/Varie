@@ -18,6 +18,14 @@ CONSENSI = {"condizioni": True, "privacy": True, "titolo": True, "esecuzione": T
 
 
 class Finto(tr.Finto):
+    def do_GET(self):
+        p = self.path
+        if p.startswith("/products/?"):
+            return self._json(200, {"products": [{"_id": "prod1", "name": "Documento online"}]})
+        if p.startswith("/products/prod1/price"):
+            return self._json(200, {"prices": tr.stato.get("prezzi_ghl", [])})
+        return super().do_GET()
+
     def do_POST(self):
         p = self.path
         if p == "/contacts/upsert":
@@ -46,6 +54,8 @@ def ordini(monkeypatch):
     monkeypatch.delenv("VERCEL_ENV", raising=False)
     sys.path.insert(0, QUI)
     import ordini as modulo
+    tr.stato["prezzi_ghl"] = [{"name": modulo.NOMI[i], "amount": c / 100, "deleted": False} for i, c in modulo.PREZZI.items()]
+    modulo._prezzi_ghl.clear()
     yield modulo
     server.shutdown()
 
@@ -235,3 +245,31 @@ def test_link_di_pagamento_per_documento(ordini, monkeypatch):
     assert ordini.link_pagamento(2500, "catasto-estratto-mappa") == ""
     monkeypatch.setenv("DOCUMENTI_LINK_PAGAMENTO", "non è json")
     assert ordini.link_pagamento(1000, "catasto-visura-immobile") == ""
+
+
+def test_nomi_e_prezzi_stesse_voci(ordini):
+    # Il sito legge PREZZI e NOMI da ordini.py (sito/src/data/prezzi-documenti.ts): una riga per voce, nomi senza virgolette doppie.
+    assert list(ordini.NOMI) == list(ordini.PREZZI)
+    assert all('"' not in n and n.strip() == n for n in ordini.NOMI.values())
+    assert len(set(ordini.NOMI.values())) == len(ordini.NOMI)  # in GHL il prezzo si riconosce dal nome
+
+
+def test_prezzi_ghl_coerenti_col_sito(ordini):
+    esito = ordini.controllo_prezzi_ghl(forza=True)
+    assert esito == {"stato": "ok", "diversi": []}
+    assert ordini.salute()["prezzi_ghl"]["stato"] == "ok"
+    # In GHL il prezzo della visura per persona diventa 12 € e il bilancio sparisce: l'ordine di quella voce non parte.
+    tr.stato["prezzi_ghl"] = [p if p["name"] != "Visura catastale per persona" else {**p, "amount": 12} for p in tr.stato["prezzi_ghl"] if p["name"] != "Bilancio di un'impresa"]
+    esito = ordini.controllo_prezzi_ghl(forza=True)
+    assert esito["stato"] == "diversi"
+    assert {(d["id"], d["sito"], d["ghl"]) for d in esito["diversi"]} == {("catasto-visura-soggetto", 1000, 1200), ("IT-bilancio-ottico", 1600, None)}
+    o, errore = nuovo(ordini)
+    assert o is None and "aggiornando il prezzo" in errore
+    assert ordini.prezzo_coerente("catasto-visura-immobile")
+
+
+def test_ghl_irraggiungibile_non_blocca_gli_ordini(ordini, monkeypatch):
+    monkeypatch.setenv("GHL_API_BASE", "http://127.0.0.1:9")
+    assert ordini.controllo_prezzi_ghl(forza=True)["stato"] == "irraggiungibile"
+    o, errore = nuovo(ordini)
+    assert errore is None and o

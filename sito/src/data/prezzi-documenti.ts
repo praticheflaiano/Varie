@@ -1,0 +1,46 @@
+// Prezzi dei documenti online (IVA compresa), letti alla build da sito/api/_documenti/ordini.py (PREZZI e NOMI): è la
+// stessa fonte del modulo d'ordine e del controllo con GHL (controllo_prezzi_ghl), così pagina, modulo e CRM non possono
+// dire prezzi diversi (richiesta di Antonio del 21/12/2026). Qui non si scrive nessun prezzo: un prezzo si cambia in
+// ordini.py e poi in GHL. La build si ferma se ordini.py cambia formato o se un documento non ha prezzo e nome.
+import sorgente from "../../api/_documenti/ordini.py?raw";
+import { DOCUMENTI_ONLINE } from "./documenti-online";
+
+function blocco(nome: string): string {
+  const m = sorgente.match(new RegExp(`^${nome} = \\{\\n([\\s\\S]*?)^\\}`, "m"));
+  if (!m) throw new Error(`prezzi-documenti: blocco ${nome} non trovato in sito/api/_documenti/ordini.py`);
+  return m[1];
+}
+
+const PREZZI = new Map<string, number>();
+for (const r of blocco("PREZZI").matchAll(/^\s*"([^"]+)":\s*(\d+),/gm)) PREZZI.set(r[1], Number(r[2]));
+const NOMI = new Map<string, string>();
+for (const r of blocco("NOMI").matchAll(/^\s*"([^"]+)":\s*"([^"]+)",/gm)) NOMI.set(r[1], r[2]);
+
+export type VocePrezzo = { id: string; nome: string; centesimi: number };
+
+/** Tutte le voci in vendita, nell'ordine di PREZZI. */
+export const VOCI_PREZZO: VocePrezzo[] = [...PREZZI].map(([id, centesimi]) => ({ id, nome: NOMI.get(id) ?? "", centesimi }));
+
+// Controlli: ogni voce ha nome e prezzo, ogni documento del catalogo ha le sue voci, nessuna voce resta fuori dal catalogo.
+const usate = new Set(DOCUMENTI_ONLINE.flatMap((d) => d.ids));
+const problemi = [
+  ...VOCI_PREZZO.filter((v) => !v.nome || !(v.centesimi >= 1000)).map((v) => `${v.id}: nome o prezzo mancante`),
+  ...[...NOMI.keys()].filter((id) => !PREZZI.has(id)).map((id) => `${id}: in NOMI ma non in PREZZI`),
+  ...[...usate].filter((id) => !PREZZI.has(id)).map((id) => `${id}: documento senza prezzo`),
+  ...VOCI_PREZZO.filter((v) => !usate.has(v.id)).map((v) => `${v.id}: prezzo senza documento`),
+];
+if (PREZZI.size < 10 || problemi.length) throw new Error(`prezzi-documenti: ${problemi.join("; ") || "PREZZI letto male da ordini.py"}`);
+
+export const euro = (c: number) => (c / 100).toLocaleString("it-IT", { minimumFractionDigits: c % 100 ? 2 : 0 }) + " €";
+
+/** Le voci di un documento (es. visura per immobile e per persona), dalla meno cara. */
+export function vociDi(ids: readonly string[]): VocePrezzo[] {
+  return ids.map((id) => VOCI_PREZZO.find((v) => v.id === id)!).sort((a, b) => a.centesimi - b.centesimi);
+}
+
+/** "10 €" se il prezzo è uno solo, "da 10 €" se le voci hanno prezzi diversi. */
+export function prezzoBreve(ids: readonly string[]): string {
+  const v = vociDi(ids);
+  const unico = v.every((x) => x.centesimi === v[0].centesimi);
+  return (unico ? "" : "da ") + euro(v[0].centesimi);
+}

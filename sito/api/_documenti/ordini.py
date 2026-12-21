@@ -30,7 +30,7 @@ Variabili d'ambiente (progetto Vercel praticheflaiano-sito), oltre a quelle di r
                             richiesta di Antonio); il prezzo in centesimi resta come riserva
   DOCUMENTI_TOKEN           segreto dell'avviso di pagamento (intestazione x-documenti-token); se manca vale STIMA_PENSIONE_TOKEN
 """
-import hashlib, json, os, re, secrets, sys, time
+import hashlib, json, os, re, secrets, sys, time, urllib.parse
 from datetime import datetime, timedelta, timezone
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -50,8 +50,11 @@ ATTESA_ORE = 72                 # un ordine non pagato entro 3 giorni non si abb
 FINESTRA_UNICO = 3 * 3600       # pagamento senza email/telefono riconosciuti: vale se c'è UN solo ordine in attesa da meno di 3 ore
 BLOCCO_SECONDI = 400
 
-# Prezzi di vendita IVA compresa, in centesimi. PROPOSTA del 19/12/2026, da approvare con Antonio, poi da scrivere anche
-# in sito/src/pages/prezzi.astro. Regola di Antonio: minimo 10 €, ricarico più alto sui documenti economici e via via più basso.
+# Prezzi di vendita IVA compresa, in centesimi: FONTE UNICA (approvati da Antonio il 20/12/2026, pubblicati il 21/12/2026).
+# Il sito li legge da qui alla build (sito/src/data/prezzi-documenti.ts: pagine /documenti-online e sezione di /prezzi),
+# il modulo li riceve dal server e GHL deve avere gli stessi importi con i nomi di NOMI (controllo_prezzi_ghl). Formato da
+# tenere: una voce per riga, `"id": centesimi,` (il sito legge il blocco con un'espressione regolare e ferma la build se manca qualcosa).
+# Un prezzo cambia: qui, poi il prezzo in GHL (prodotto "Documento online") con lo stesso importo. Regola di Antonio: minimo 10 €, ricarico più alto sui documenti economici e via via più basso.
 # Costo Openapi con IVA (listino Catasto del 12/11/2026, in report.VOCI_CATASTO senza IVA): fino a 3 € -> 10 €; 3-10 € x3;
 # 10-20 € x2,2; 20-40 € x1,7; oltre 40 € x1,5; arrotondato all'euro. Il 19/12/2026 il listino Catasto dava le due ricerche
 # immobili a 0,60 € (+ IVA) invece di 0,30 €: il prezzo di vendita resta il minimo di 10 €. Ricontrollare il listino prima di accendere.
@@ -88,6 +91,35 @@ PREZZI = {
     "ve-89031e957e9cebc4f6e64948f2353727": 6200,   # 29,90 €: Visura Proprietari PRA (veicoli intestati a una persona)
     "ve-526b6c8415936433f5a217d2bf7d2a72": 3600,   # 17,50 €: Centrale Rischi Banca d'Italia (chiede allegati: via WhatsApp)
 }
+# Nome di ogni voce come compare al cliente: sulla pagina e su /prezzi, ed è il nome del prezzo nel prodotto GHL "Documento
+# online" (quindi anche della ricevuta). Stesse chiavi di PREZZI; stesso formato, una riga per voce, senza virgolette nel nome.
+NOMI = {
+    "catasto-ricerca-nazionale": "Ricerca nazionale immobili",
+    "catasto-ricerca-persona": "Elenco immobili di una persona in una provincia",
+    "catasto-visura-soggetto": "Visura catastale per persona",
+    "catasto-visura-immobile": "Visura catastale per immobile",
+    "catasto-elaborato-planimetrico": "Elaborato planimetrico",
+    "catasto-estratto-mappa": "Estratto di mappa catastale",
+    "catasto-nota": "Dettaglio di una nota di conservatoria",
+    "catasto-ipoteche-soggetto": "Ispezione ipotecaria per persona",
+    "catasto-ipoteche-immobile": "Ispezione ipotecaria per immobile",
+    "catasto-ipoteche-nazionale": "Ispezione ipotecaria nazionale",
+    "IT-planimetria-catastale": "Planimetria catastale",
+    "IT-visura-targa-pra": "Visura PRA per targa",
+    "IT-visura-bolli": "Visura bolli auto",
+    "IT-visura-ordinaria-impresa-individuale": "Visura camerale ordinaria (ditta individuale)",
+    "IT-visura-ordinaria-societa-persone": "Visura camerale ordinaria (società di persone)",
+    "IT-visura-ordinaria-societa-capitale": "Visura camerale ordinaria (società di capitali)",
+    "IT-visura-storica-impresa-individuale": "Visura camerale storica (ditta individuale)",
+    "IT-visura-storica-societa-persone": "Visura camerale storica (società di persone)",
+    "IT-visura-storica-societa-capitale": "Visura camerale storica (società di capitali)",
+    "IT-certificato-di-iscrizione": "Certificato camerale di iscrizione",
+    "IT-bilancio-ottico": "Bilancio di un'impresa",
+    "IT-visura-protesti-persona": "Visura protesti",
+    "ve-89031e957e9cebc4f6e64948f2353727": "Veicoli intestati a una persona (PRA)",
+    "ve-526b6c8415936433f5a217d2bf7d2a72": "Centrale Rischi Banca d'Italia",
+}
+PRODOTTO_GHL = "Documento online"   # prodotto GHL (nascosto dallo store) con un prezzo per voce, nome = NOMI[voce]
 ORDINE_VOCI = list(PREZZI)
 # Tempi di consegna mostrati nel modulo per le voci DocuEngine (il catalogo Openapi dice solo "subito" o "in differita").
 # Dalle pagine prodotto di openapi.it lette il 20/12/2026 (le voci aggiunte il 21/12/2026); gli stessi testi sono in sito/src/data/documenti-online.ts (tempi).
@@ -336,6 +368,8 @@ def crea(dati, sito, ip=""):
     v = report.voce(ident) if ident in PREZZI else None
     if not vendibile(ident, v):
         return None, "Documento non disponibile."
+    if not prezzo_coerente(ident):
+        return None, "Stiamo aggiornando il prezzo di questo documento: riprova tra poco o scrivici su WhatsApp."
     c = dati.get("cliente") if isinstance(dati.get("cliente"), dict) else {}
     cliente = {"nome": _pulito(c.get("nome"), 60), "cognome": _pulito(c.get("cognome"), 60), "email": _pulito(c.get("email"), 120).lower(),
                "telefono": re.sub(r"[^\d+]", "", str(c.get("telefono") or ""))[:16]}
@@ -583,6 +617,40 @@ def _ghl_stato():
     return stato
 
 
+_prezzi_ghl = {}
+
+
+def controllo_prezzi_ghl(forza=False):
+    """Coerenza sito-CRM (richiesta di Antonio del 21/12/2026: "se vedono un prezzo e sul CRM ce n'è un altro è un problema").
+    Per ogni voce di PREZZI cerca nel prodotto GHL PRODOTTO_GHL il prezzo che si chiama NOMI[voce] e ne confronta l'importo.
+    {"stato": ok / diversi / manca / rifiutato / irraggiungibile, "diversi": [{"id", "nome", "sito", "ghl"}]} (centesimi;
+    ghl None = prezzo assente in GHL). Ricordato 10 minuti: lo leggono salute() e crea()."""
+    if not crm.configurato():
+        return {"stato": "manca", "diversi": []}
+    if not forza and _prezzi_ghl.get("quando", 0) > time.time() - 600:
+        return _prezzi_ghl["esito"]
+    try:
+        loc = crm.LOCATION
+        prodotti = (crm._api("GET", f"/products/?locationId={loc}&search={urllib.parse.quote(PRODOTTO_GHL)}&limit=20") or {}).get("products") or []
+        prodotto = next((p for p in prodotti if str(p.get("name") or "").strip() == PRODOTTO_GHL), None)
+        prezzi = (crm._api("GET", f"/products/{prodotto['_id']}/price?locationId={loc}&limit=100") or {}).get("prices") or [] if prodotto else []
+        importi = {str(p.get("name") or "").strip(): int(round(float(p.get("amount") or 0) * 100)) for p in prezzi if not p.get("deleted")}
+        diversi = [{"id": i, "nome": NOMI[i], "sito": c, "ghl": importi.get(NOMI[i])} for i, c in PREZZI.items() if importi.get(NOMI[i]) != c]
+        esito = {"stato": "diversi" if diversi else "ok", "diversi": diversi}
+    except crm.urllib.error.HTTPError as e:
+        esito = {"stato": "rifiutato" if e.code in (401, 403) else "irraggiungibile", "diversi": []}
+    except Exception:
+        esito = {"stato": "irraggiungibile", "diversi": []}
+    _prezzi_ghl.update(esito=esito, quando=time.time())
+    return esito
+
+
+def prezzo_coerente(ident):
+    """False solo se GHL risponde e il suo prezzo per questa voce è diverso (o manca): l'ordine allora non parte."""
+    esito = controllo_prezzi_ghl()
+    return not (esito["stato"] == "diversi" and any(d["id"] == ident for d in esito["diversi"]))
+
+
 def salute():
     """Stato del servizio per il controllo giornaliero: nessun dato dei clienti, solo conteggi."""
     conti = {"in_attesa_pagamento": 0, "da_verificare": 0, "fermi": 0, "crm_in_attesa": 0}
@@ -598,7 +666,7 @@ def salute():
     conti["in_attesa_pagamento"] = len(_in_attesa())
     return {"quando": iso(), "attivo": attivo(), "ghl": _ghl_stato(),
             "openapi": "manca" if not report._token() else ("prova" if report.in_prova() else "vero"),
-            "link_pagamento": all(link_pagamento(p, i) for i, p in PREZZI.items()), **conti}
+            "link_pagamento": all(link_pagamento(p, i) for i, p in PREZZI.items()), "prezzi_ghl": controllo_prezzi_ghl(), **conti}
 
 
 # ---------- cliente ----------
