@@ -185,6 +185,12 @@ export const GHL = {
   tesseraFunnel: "/richiesta",
 } as const;
 
+/** Documenti online (Antonio, 21/12/2026): la voce del menu e del piè di pagina compare da sola quando il servizio è
+ *  acceso (`PUBLIC_DOCUMENTI_ATTIVO=1` nel progetto Vercel info-praticheflaiano); finché è in prova non c'è. */
+export const DOCUMENTI_ONLINE_ATTIVO = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
+const VOCE_DOCUMENTI_ONLINE = { label: "Documenti e visure online", href: "/documenti-online" };
+export const VOCI_DOCUMENTI_ONLINE = DOCUMENTI_ONLINE_ATTIVO ? [VOCE_DOCUMENTI_ONLINE] : [];
+
 export const NAV = [
   { label: "Home", href: "/" },
   {
@@ -202,6 +208,7 @@ export const NAV = [
       { label: "Dimissioni online", href: "/dimissioni-online" },
       { label: "Colf e badanti", href: "/colf-badanti" },
       { label: "Contratti d'affitto", href: "/contratti-affitto" },
+      ...VOCI_DOCUMENTI_ONLINE,
       { label: "Calcolatori gratuiti", href: "/calcolatori" },
       { label: "Tutti i servizi CAF", href: "/servizi/caf" },
       { label: "Tutti i servizi Patronato", href: "/servizi/patronato" },

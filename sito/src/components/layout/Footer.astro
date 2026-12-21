@@ -1,6 +1,6 @@
 ---
 // Piè di pagina di tutte le pagine: contatti, orari, colonne da LANDING (campo area) e categorie.
-import { SITE, CONTACT, HOURS, SOCIAL, ORG_CREDENTIALS, LANDING } from "~/consts";
+import { SITE, CONTACT, HOURS, SOCIAL, ORG_CREDENTIALS, LANDING, VOCI_DOCUMENTI_ONLINE } from "~/consts";
 import { CATEGORY_LIST } from "~/utils/categories";
 import Logo from "~/components/illustrations/Logo.astro";
 
@@ -23,6 +23,7 @@ const colonne: { id: string; titolo: string; links: FLink[] }[] = [
     links: [
       ...LANDING.filter((l) => l.area === "caf").map(servizio),
       ...LANDING.filter((l) => l.area === "vari").map(servizio),
+      ...VOCI_DOCUMENTI_ONLINE,
       { label: "Servizi vari", href: "/servizi/servizi-vari" },
       { label: "Tutti i servizi CAF", href: "/servizi/caf" },
     ],
