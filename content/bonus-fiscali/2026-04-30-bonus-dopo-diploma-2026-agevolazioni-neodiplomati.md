@@ -141,7 +141,7 @@ Per chi prosegue con l'universita e vuole studiare un semestre o un anno all'est
 Verifichi di avere a disposizione:
 
 - [ ] **SPID** o **CIE** attiva per il neodiplomato
-- [ ] **DSU/ISEE 2026 in corso di validita** (scade il 31 dicembre)
+- [ ] **ISEE valido** (quello del 2026 scade il 31 dicembre 2026: da gennaio serve l'ISEE 2027)
 - [ ] Codice fiscale e documento d'identita di tutti i componenti del nucleo
 - [ ] Diploma di maturita con voto e data di conseguimento
 - [ ] Certificato di iscrizione all'universita o all'ITS (se gia immatricolato)
@@ -199,6 +199,6 @@ Se Suo figlio ha appena finito la maturita o si sta per iscrivere all'universita
 **Orari:** Lun-Gio 9:30-13:00 / 15:30-18:00 - Ven 9:30-14:00
 
 **Articoli correlati:**
-- [ISEE 2026 e DSU: scadenza 30 giugno per gli arretrati Assegno Unico](https://praticheflaiano.it/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico)
+- [ISEE 2027 e arretrati dell'Assegno Unico](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico)
 - [Assegno Unico 2026: importi e tabella ISEE aggiornata](https://praticheflaiano.it/blog/assegno-unico-2026-importi-tabella-isee)
 - [Bonus Asilo Nido 2026: 3.600 euro di rimborso INPS](https://praticheflaiano.it/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps)

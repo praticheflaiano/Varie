@@ -81,7 +81,7 @@ Il CAF (nel nostro caso UNSIC) opera sotto **convenzione INPS** per ISEE/DSU, e 
 
 Da noi l'**ISEE è gratis**, anche l'ISEE corrente. Lo Stato remunera il CAF tramite convenzione (D.M. 7 maggio 1999 n. 164).
 
-E un punto fondamentale per chi ha appena perso il lavoro: **l'ISEE corrente** ricalcola la posizione economica sui 12 mesi reali (non sui redditi di 2 anni fa) e fa scattare in fasce piu favorevoli per AUU, bonus, riduzioni rette. Vedi la [guida ISEE 2026 / DSU 30 giugno](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico).
+E un punto fondamentale per chi ha appena perso il lavoro: **l'ISEE corrente** ricalcola la posizione economica sui 12 mesi reali (non sui redditi di 2 anni fa) e fa scattare in fasce piu favorevoli per AUU, bonus, riduzioni rette. Vedi la [guida a ISEE 2027 e arretrati](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico).
 
 ### 2. 730/2026 con effetto del periodo NASpI
 
@@ -174,7 +174,7 @@ Calcolo dell'importo, anticipo NASpI e guide su dimissioni e obblighi sono nella
 
 - [Hai perso il lavoro? La checklist dei primi 7 giorni](/blog/checklist-primi-7-giorni-perdita-lavoro-roma)
 - [Dimissioni online senza SPID: come darle tramite patronato](/blog/dimissioni-online-senza-spid-come-fare)
-- [ISEE 2026 e DSU 30 giugno per arretrati AUU](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico)
+- [ISEE 2027 e arretrati dell'Assegno Unico](/blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico)
 - [Assegno Unico 2026: importi e fasce ISEE](/blog/assegno-unico-2026-importi-tabella-isee)
 - [Categoria: NASpI e Disoccupazione](/blog/categoria/naspi-disoccupazione)
 - **Tutto sulla NASpI** (calcolo, anticipo, guide): [NASpI](/naspi)

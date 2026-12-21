@@ -3,7 +3,7 @@ title: "Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non pren
 seo_title: "Assegno unico 2027: quando fare domanda, ISEE e cosa cambia"
 slug: "assegno-unico-2027-rinnovo-isee-scadenze"
 date: 2026-11-08
-last_updated: 2026-11-28
+last_updated: 2026-12-21
 category: "assegno-unico"
 tags: ["assegno-unico", "isee", "famiglie", "inps", "scadenza"]
 meta_description: "Assegno unico 2027: nessuna nuova domanda, ma l'ISEE va rinnovato entro febbraio. Senza ISEE da marzo spetta il minimo. Scadenze e novità a Roma."
@@ -23,7 +23,7 @@ image_alt: "Assegno unico 2027: rinnovo ISEE e scadenze"
 
 # Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non prendere il minimo
 
-**Ultimo aggiornamento: 28 novembre 2026**
+**Ultimo aggiornamento: 21 dicembre 2026**
 
 Se prendi già l'**Assegno unico** per i tuoi figli, nel 2027 **non devi rifare la domanda**: continua da sola. Devi però **rinnovare l'ISEE**, perché quello del 2026 scade il 31 dicembre. Senza un ISEE valido, da marzo l'INPS ti paga solo l'**importo minimo**.
 
@@ -81,7 +81,7 @@ L'importo dell'Assegno unico dipende dall'**ISEE**. Ogni ISEE vale **fino al 31 
 - Se lo presenti **entro fine febbraio**, da marzo ricevi l'importo calcolato sul nuovo ISEE.
 - Se non lo presenti, **da marzo** prendi solo l'**importo minimo**, previsto per chi non ha ISEE o ha un ISEE sopra la soglia massima.
 - Se lo presenti **entro il 30 giugno**, l'INPS ricalcola e ti paga gli **arretrati da marzo**.
-- Se lo presenti **dopo il 30 giugno**, l'importo viene ricalcolato solo da quel momento in poi: i mesi già pagati al minimo non si recuperano.
+- Se lo presenti **dopo il 30 giugno**, rischi di non recuperare i mesi già pagati al minimo: l'INPS garantisce gli arretrati solo con la DSU entro quella data.
 
 ## Assegno unico 2027: cosa cambia?
 
