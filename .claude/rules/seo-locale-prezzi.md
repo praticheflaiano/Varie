@@ -25,6 +25,7 @@ Si carica quando lavori su: pagine zona, pagine servizio, `/prezzi`, `/tesserame
 - Eccezione (Antonio, 21/12/2026): i prezzi dei documenti online in /prezzi e nelle pagine `/documenti-online` non si scrivono a mano, li legge `sito/src/data/prezzi-documenti.ts` da `sito/api/_documenti/ordini.py` (procedura `vault/procedure/09-documenti-online.md`).
 - Eccezione (Antonio, 29/11/2026): il prezzo della DSU rifatta resta solo come è scritto su /isee e non va in /prezzi.
 - Senza un prezzo pubblicato: "ti diciamo il costo prima" o preventivo su WhatsApp. Mai "gratis" se /prezzi non lo dice. Usa la formula esatta di /prezzi (es. successione "tutto compreso", mai "a partire da").
+- Prezzo da tesserato nei moduli online (Antonio, 22/12/2026): mai a scelta del cliente. Il modulo pubblico delle dimissioni ha solo il prezzo senza tessera; quello ridotto si manda dopo il controllo delle etichette "tesserato" nel CRM.
 - Tessera: si pubblicizza solo l'annuale (`TESSERAMENTO` in `sito/src/consts.ts`); la semestrale no (decisione 19/11/2026). La tessera dà sconti su alcune pratiche, non rende tutto gratis.
 
 ## Servizi a distanza (decisione di Antonio, 29/11/2026)
