@@ -119,7 +119,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (121, status published o ready)
+## Articoli online (130, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -152,6 +152,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/carta-acquisti-2026-80-euro-differenza-carta-dedicata-a-te — Carta Acquisti 2026: 80 euro ogni due mesi, chi la prende e differenza con Carta Dedicata a te e Carta di inclusione (agg. 2026-11-27)
 - /blog/carta-dedicata-a-te-2026-2027-scadenza-16-dicembre — Carta Dedicata a te 2026-2027: 500 euro, primo acquisto entro il 16 dicembre (agg. 2026-11-26)
 - /blog/ebit-lazio-welfare-2026-rimborsi-libri-tasse-universitarie-trasporti — EBIT Lazio 2026: rimborsi per libri, tasse universitarie, trasporti e sport (agg. 2026-11-26)
+- /blog/fermo-amministrativo-auto-come-verificare-targa — Fermo amministrativo auto: verifica con la targa, come toglierlo e vendita (agg. 2026-12-22)
 - /blog/legge-di-bilancio-2027-novita-famiglie-pensionati — Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati (agg. 2026-12-22)
 - /blog/treni-bus-gratis-giovani-lazio-natale-2026-carta-bella-x-noi — Treni e bus gratis per i giovani nel Lazio a Natale 2026: dall'8 dicembre al 6 gennaio con la Carta Bella X Noi (agg. 2026-12-03)
 - /blog/voucher-sport-lazio-2026-scorrimento-graduatoria-come-controllare — Voucher Sport Lazio 2026: scorrimento della graduatoria a oltre 77mila posizioni. Come controllare i 500 € (agg. 2026-12-03)
@@ -164,7 +165,9 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/spese-detraibili-entro-31-dicembre-2026-730-2027 — Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027 (agg. 2026-11-24)
 
 ### imu-tributi-locali
+- /blog/centrale-rischi-banca-italia-come-richiederla-gratis — Centrale Rischi Banca d'Italia: come richiederla gratis, leggere le segnalazioni e correggere gli errori (agg. 2026-12-22)
 - /blog/definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026 — Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026 (agg. 2026-12-19)
+- /blog/foglio-particella-subalterno-dove-trovarli-rendita — Foglio, particella e subalterno: dove trovarli, rendita catastale e categorie A2, A3, A4 (agg. 2026-12-22)
 - /blog/imu-acconto-16-giugno-2026 — IMU Acconto 16 giugno 2026: chi paga, calcolo e F24 (agg. 2026-11-08)
 - /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-12-21)
 - /blog/rateizzazione-cartelle-2027-96-rate — Rateizzazione cartelle 2027: fino a 96 rate senza documenti dal 1° gennaio, cosa cambia (agg. 2026-12-19)
@@ -172,6 +175,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/rottamazione-quinquies-2026 — Rottamazione quinquies 2026: come funziona, rate, scadenze e decadenza (agg. 2026-11-26)
 - /blog/rottamazione-quinquies-rate-2027-scadenze — Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa succede se ne salti una (agg. 2026-12-19)
 - /blog/rottamazione-quinquies-terza-rata-30-novembre-2026 — Rottamazione quinquies: terza rata entro il 30 novembre 2026, cosa succede se non paghi (agg. 2026-12-19)
+- /blog/sono-protestato-come-saperlo-visura-protesti — Sono protestato? Come saperlo con la visura protesti, quanto dura e come cancellare il protesto (agg. 2026-12-22)
 - /blog/tari-roma-esenzione-bonus-sociale-riduzioni — TARI Roma 2026: scadenze delle rate, esenzione, bonus sociale del 25% e come pagare meno (agg. 2026-12-21)
 
 ### invalidita-civile
@@ -210,6 +214,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### iva
 - /blog/dichiarazione-iva-2026-scadenza-30-aprile — Dichiarazione IVA 2026: guida alla scadenza del 30 aprile (agg. 2026-04-16)
+- /blog/visura-camerale-ordinaria-storica-differenza-gratis — Visura camerale: quando è gratis, differenza tra ordinaria, storica e certificato, validità e come leggerla (agg. 2026-12-22)
 
 ### lavoro-domestico
 - /blog/assicurazione-casalinghe-inail-2027-24-euro-31-gennaio — Assicurazione casalinghe INAIL 2027: 24 euro entro il 31 gennaio, chi deve pagarla e chi è esonerato (agg. 2026-12-22)
@@ -264,6 +269,10 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### successioni-volture
 - /blog/dichiarazione-successione-roma-documenti-tempi-costi — Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti (agg. 2026-12-19)
+- /blog/immobili-intestati-defunto-come-scoprirli-successione — Immobili intestati a un defunto: come sapere quali case e terreni aveva prima della successione (agg. 2026-12-22)
+- /blog/ipoteca-casa-come-sapere-ispezione-ipotecaria — Come sapere se una casa ha un'ipoteca o un pignoramento: ispezione ipotecaria, costi e cancellazione (agg. 2026-12-22)
+- /blog/planimetria-catastale-come-richiederla-delega — Planimetria catastale: come richiederla gratis online, con delega, e cosa fare se non corrisponde (agg. 2026-12-22)
 - /blog/successione-caf-o-notaio-quando-serve — Successione: serve il notaio o basta il CAF? Cosa fa ciascuno e quando il notaio è obbligatorio (agg. 2026-12-17)
 - /blog/successione-solo-conto-corrente-esonero-banca — Successione con solo un conto corrente: serve la dichiarazione? Esonero, banca e imposte (agg. 2026-11-28)
 - /blog/tasse-successione-parenti-coniuge-figli-fratelli-nipoti — Tasse di successione per parenti: quanto pagano coniuge, figli, fratelli, nipoti, zii e conviventi (agg. 2026-12-17)
+- /blog/visura-catastale-gratis-online-come-richiederla — Visura catastale gratis online: come richiederla, anche con il codice fiscale, e come leggerla (agg. 2026-12-22)

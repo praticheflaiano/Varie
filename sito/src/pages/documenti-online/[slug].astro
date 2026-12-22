@@ -36,6 +36,8 @@ const altri = DOCUMENTI_ONLINE.filter((x) => x.categoria === d.categoria && x.sl
 const parole = d.titolo.split(" ");
 const quante = d.titolo.endsWith(" online") ? 1 : Math.min(3, parole.length - 1);
 const [titoloInizio, titoloEvidenza] = [parole.slice(0, -quante).join(" "), parole.slice(-quante).join(" ")];
+const waRichiesta = `${CONTACT.whatsapp.link}?text=${encodeURIComponent(`Ciao, vorrei richiedere questo documento: ${d.nome}. Il mio nome è `)}`;
+const waDubbio = `${CONTACT.whatsapp.link}?text=${encodeURIComponent(`Ciao, non so se mi serve questo documento: ${d.nome}. Devo `)}`;
 const fascia = [
   { icona: "lucide:file-check", t: "Dati ufficiali dell'ente", d: "Il PDF arriva dalla banca dati pubblica, non da noi." },
   { icona: d.tempi.tipo === "subito" || d.tempi.tipo === "minuti" ? "lucide:zap" : "lucide:clock", t: d.tempi.breve, d: "Sabato, domenica e festivi non contano." },
@@ -48,7 +50,7 @@ const schede = [
   { t: "Chi può chiederlo", icona: "lucide:id-card", voci: [d.chi], classe: "do-s3" },
 ];
 ---
-<BaseLayout title={`${d.seo} | Pratiche Flaiano`} description={d.descrizione} noindex={!attivo} share={false}>
+<BaseLayout title={`${d.seo} | Pratiche Flaiano`} description={d.descrizione} noindex={!attivo} share={false} mobileBar={{ href: "#richiedi", label: "Richiedi", waText: `Ciao, vorrei informazioni su questo documento: ${d.nome}. ` }}>
   <div data-pagefind-ignore={attivo ? undefined : "all"}>
   <section class="do-hero">
     <div class="do-hero-in">
@@ -81,7 +83,29 @@ const schede = [
 
   <div class="pl do-pl">
   <div class="pl-main">
-  <section class="mx-auto max-w-5xl px-4 pt-12 pb-10">
+  {/* Modulo subito sotto la testata (22/12/2026): chi arriva per ordinare non deve scorrere tutta la pagina. */}
+  <section class="mx-auto max-w-5xl px-4 pt-12 pb-10 do-richiedi" id="richiedi" aria-labelledby="do-richiedi-titolo">
+    <h2 id="do-richiedi-titolo" class="text-3xl font-extrabold text-[#14142B] sm:text-4xl">{d.allegati ? "Come richiederlo" : "Richiedilo qui"}</h2>
+    <div class="do-pronto">
+      <p class="font-extrabold text-[#14142B]">Tieni a portata di mano</p>
+      <ul class="mt-2 grid gap-2 p-0" style="list-style:none">
+        {d.dati.map((x) => <li class="flex gap-3 text-[#14142B]"><span class="do-spunta" aria-hidden="true"><Icon name="lucide:check" /></span><span class="pt-0.5">{x}</span></li>)}
+      </ul>
+      {!d.allegati && <p class="mt-3 text-[#3F3F5A]">Controlla bene i dati: se sono sbagliati l'ente risponde comunque e il prezzo non si rimborsa.</p>}
+    </div>
+    {d.allegati ? (
+      <div class="do-wa">
+        <p class="text-lg font-extrabold text-[#14142B]">Questo documento si chiede su WhatsApp</p>
+        <p class="mt-1 text-[#14142B]">Servono degli allegati, per esempio il documento d'identità. Scrivici: ti diciamo cosa mandare e lo chiediamo noi per te.</p>
+        <a href={waRichiesta} data-wa-pronto class="btn btn-lg do-wa-btn mt-4" target="_blank" rel="noopener">Richiedi su WhatsApp</a>
+      </div>
+    ) : (
+      <DocumentiOnline client:load api={API} modo="ordina" documenti={d.ids} />
+    )}
+    <p class="mt-4 text-[#3F3F5A]">Non sei sicuro che sia il documento giusto? <a href="/documenti-online#quale-documento">Trova quello che ti serve</a> o <a href={waDubbio} data-wa-pronto target="_blank" rel="noopener">chiedilo a noi su WhatsApp</a>.</p>
+  </section>
+
+  <section class="mx-auto max-w-5xl px-4 pt-2 pb-10">
     <h2 class="text-3xl font-extrabold text-[#14142B] sm:text-4xl">In breve</h2>
     <ul class="do-schede mt-6">
       {schede.map((s) => (
@@ -121,26 +145,6 @@ const schede = [
     </ul>
     <p class="mt-4 max-w-3xl text-[#3F3F5A]">È il prezzo totale, <strong>IVA compresa</strong>: lo vedi uguale nel modulo, sul pagamento e sulla ricevuta, senza costi in più e senza abbonamenti. Lo trovi anche nella pagina <a href="/prezzi#documenti-online">dei nostri prezzi</a>.</p>
     <p class="mt-3 max-w-3xl text-[#3F3F5A]"><strong>Il prezzo vale per la richiesta online</strong>, che compili e paghi da solo. Se non te la senti, vieni nel nostro ufficio a Roma Vigne Nuove e la facciamo noi: in quel caso si aggiungono i costi di segreteria, come scritto sopra per ogni voce (con la <a href="/tesseramento">tessera</a> costa meno).</p>
-  </section>
-
-  <section class="mx-auto max-w-5xl px-4 pb-10" aria-labelledby="do-dati">
-    <h2 id="do-dati" class="text-3xl font-extrabold text-[#14142B]">Cosa ti serve per ordinarlo</h2>
-    <p class="mt-2 text-[#3F3F5A]">Tienilo pronto prima di compilare il modulo: con dati sbagliati l'ente risponde comunque e il prezzo non si rimborsa.</p>
-    <ul class="mt-4 grid max-w-3xl gap-2 p-0" style="list-style:none">
-      {d.dati.map((x) => (
-        <li class="flex gap-3 rounded-xl bg-[#F7F7FB] p-3 text-[#14142B]">
-          <span class="do-spunta" aria-hidden="true"><Icon name="lucide:check" /></span>
-          <span class="pt-0.5">{x}</span>
-        </li>
-      ))}
-    </ul>
-    {d.allegati && (
-      <p class="mt-4 max-w-3xl rounded-xl border-2 border-[#8A4B00] bg-[#FFF4E5] p-4 text-[#14142B]"><strong>Questo documento chiede gli allegati</strong> (documento d'identità e delega) e il modulo online per ora non li raccoglie: scrivici su <a href={CONTACT.whatsapp.link}>WhatsApp</a> e lo chiediamo noi per te.</p>
-    )}
-  </section>
-
-  <section class="mx-auto max-w-5xl px-4 pb-10" id="richiedi">
-    <DocumentiOnline client:load api={API} modo="ordina" documenti={d.ids} />
   </section>
 
   <section class="mx-auto max-w-5xl px-4 pb-10">
@@ -228,6 +232,10 @@ const schede = [
   .do-esempio { display: grid; gap: 24px; align-items: center; border-radius: 30px; background: #F7F7FB; padding: 24px; }
   @media (min-width: 760px) { .do-esempio { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); padding: 32px; } }
 
+  .do-richiedi { scroll-margin-top: 80px; }
+  .do-pronto { margin: 16px 0 20px; border-radius: 22px; background: #F1EEFF; padding: 18px 20px; }
+  .do-wa { border: 2px solid #14142B; border-radius: 26px; background: #fff; padding: 22px; }
+  .do-wa-btn { background: #25D366; color: #14142B; }
   .do-spunta { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: #D4FF4F; color: #14142B; }
   .do-spunta :global(svg) { width: 18px; height: 18px; stroke-width: 3; }
 

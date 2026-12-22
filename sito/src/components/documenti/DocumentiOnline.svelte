@@ -85,18 +85,39 @@
     if (scelta?.campi.some((c) => c.tipo === "provincia")) { valori.comune = ""; valori.sezione = ""; caricaProvince(); if (valori.provincia) caricaComuni(valori.provincia); }
   }
 
+  // Controllo del codice prima di pagare (22/12/2026): un codice sbagliato dà un esito vuoto che non si rimborsa.
+  // Codice fiscale: carattere di controllo, anche con omocodia; 11 cifre (partita IVA o ente): cifra di controllo.
+  function codiceValido(grezzo: string) {
+    const c = grezzo.replace(/\s/g, "").toUpperCase();
+    if (/^\d{11}$/.test(c)) {
+      let s = 0;
+      for (let i = 0; i < 11; i++) { let n = Number(c[i]); if (i % 2) { n *= 2; if (n > 9) n -= 9; } s += n; }
+      return s % 10 === 0;
+    }
+    if (!/^[A-Z]{6}[0-9LMNPQRSTUV]{2}[A-Z][0-9LMNPQRSTUV]{2}[A-Z][0-9LMNPQRSTUV]{3}[A-Z]$/.test(c)) return false;
+    const dispari = [1, 0, 5, 7, 9, 13, 15, 17, 19, 21, 2, 4, 18, 20, 11, 3, 6, 8, 12, 14, 16, 10, 22, 25, 24, 23];
+    let s = 0;
+    for (let i = 0; i < 15; i++) { const n = /\d/.test(c[i]) ? Number(c[i]) : c.charCodeAt(i) - 65; s += i % 2 ? n : dispari[n]; }
+    return String.fromCharCode(65 + (s % 26)) === c[15];
+  }
+  // Passi dell'ordine come pagine virtuali (senza cookie e senza dati della persona): si vede dove ci si ferma.
+  function traccia(nome: string) {
+    try { (window as any).va?.("pageview", { route: `/_ordine/${nome}`, path: `/_ordine/${nome}/${scelta?.id ?? "nessuno"}` }); } catch {}
+  }
+
   function datiDocumentoCompleti() {
     if (!scelta) return false;
     for (const c of scelta.campi) {
       const v = (valori[c.chiave] || "").trim();
       if (c.obbligatorio && !v) { errore = `Manca: ${c.nome}.`; return false; }
       if (v && c.tipo === "integer" && !/^\d{1,9}$/.test(v)) { errore = `${c.nome}: scrivi solo il numero.`; return false; }
-      if (v && c.tipo === "taxCode" && !/^([A-Za-z0-9]{16}|\d{11})$/.test(v.replace(/\s/g, ""))) { errore = `${c.nome}: controlla il codice (16 caratteri, o 11 cifre per una partita IVA).`; return false; }
+      if (v && c.tipo === "taxCode" && !codiceValido(v)) { errore = `${c.nome}: c'è un errore di battitura. Ricontrolla il codice sulla tessera sanitaria (16 caratteri) o la partita IVA (11 cifre).`; return false; }
     }
     errore = ""; return true;
   }
   function vaiA(n: number) {
     if (n === 3 && !datiDocumentoCompleti()) return;
+    if (n === 3) traccia("dati-completi");
     passo = n; errore = "";
     queueMicrotask(() => document.getElementById("doc-passo")?.focus());
   }
@@ -106,17 +127,25 @@
     const f = norm(firma);
     return !!f && (f === norm(`${cliente.nome} ${cliente.cognome}`) || f === norm(`${cliente.cognome} ${cliente.nome}`));
   });
-  const puoiInviare = $derived(!!cliente.nome.trim() && !!cliente.cognome.trim() && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(cliente.email.trim())
-    && consensi.titolo && consensi.esecuzione && consensi.condizioni && consensi.privacy && firmaOk);
+  // Cosa manca per confermare: il pulsante resta attivo e lo dice, invece di restare spento senza spiegazioni.
+  const mancano = $derived([
+    ...(cliente.nome.trim() ? [] : ["il nome"]),
+    ...(cliente.cognome.trim() ? [] : ["il cognome"]),
+    ...(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(cliente.email.trim()) ? [] : ["un'email valida"]),
+    ...(consensi.titolo && consensi.esecuzione && consensi.condizioni && consensi.privacy ? [] : ["le dichiarazioni da spuntare (sono 4)"]),
+    ...(firmaOk ? [] : ["la firma: scrivi nome e cognome uguali ai tuoi dati"]),
+  ]);
 
   async function invia(e: SubmitEvent) {
     e.preventDefault();
-    if (!scelta || !puoiInviare || invio) { if (!firmaOk) errore = "Per firmare scrivi il tuo nome e cognome, uguali a quelli dei tuoi dati."; return; }
+    if (!scelta || invio) return;
+    if (mancano.length) { errore = `Per continuare manca: ${mancano.join("; ")}.`; return; }
     invio = true; errore = "";
     const { ok, dati } = await chiama({ azione: "crea", documento: scelta.id, valori, cliente, consensi, firma });
     invio = false;
     if (!ok) { errore = dati.dettaglio || (dati.errore === "non-attivo" ? "Il servizio non è ancora attivo." : "Non siamo riusciti a registrare l'ordine. Riprova."); return; }
     try { localStorage.setItem(CHIAVE, JSON.stringify({ o: dati.ordine.codice, email: dati.email })); } catch {}
+    traccia("creato");
     location.href = `/visure-catastali/ordine#o=${dati.ordine.codice}`;
   }
 
@@ -300,7 +329,7 @@
           </div>
           {#if errore}<p class="mt-4 font-bold text-[#B81F56]" role="alert">{errore}</p>{/if}
           <div class="mt-6 flex flex-wrap gap-3">
-            <button type="submit" class={bottone} disabled={!puoiInviare || invio}>{invio ? "Registro l'ordine…" : `Conferma e vai al pagamento (${euro(scelta.prezzo)})`}</button>
+            <button type="submit" class={bottone} disabled={invio}>{invio ? "Registro l'ordine…" : `Conferma e vai al pagamento (${euro(scelta.prezzo)})`}</button>
             <button type="button" class={secondario} onclick={() => vaiA(2)}>Indietro</button>
           </div>
         </form>

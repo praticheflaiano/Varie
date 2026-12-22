@@ -379,6 +379,17 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Opposizione alle spese sanitarie nel 730/2027: date e come fare", "/blog/opposizione-spese-sanitarie-precompilata-730-2027-come-fare", "guida"],
   ),
 
+  // Visure e documenti: guide del 22/12/2026
+  ...gruppo(["visura catastale", "visure catastali", "visura catasto", "visura catastale gratis"], ["Visura catastale gratis online: come richiederla", "/blog/visura-catastale-gratis-online-come-richiederla", "guida"]),
+  ...gruppo(["foglio particella subalterno", "dati catastali", "rendita catastale", "categoria catastale", "foglio e particella"], ["Foglio, particella, subalterno e rendita: dove trovarli", "/blog/foglio-particella-subalterno-dove-trovarli-rendita", "guida"]),
+  ...gruppo(["immobili intestati defunto", "immobili defunto", "case del defunto", "immobili intestati"], ["Immobili di un defunto: come sapere quali aveva", "/blog/immobili-intestati-defunto-come-scoprirli-successione", "guida"]),
+  ...gruppo(["ispezione ipotecaria", "ipoteca", "ipoteche", "casa pignorata", "pignoramento casa", "conservatoria", "ipoteca mutuo estinto"], ["Come sapere se una casa ha un'ipoteca o è pignorata", "/blog/ipoteca-casa-come-sapere-ispezione-ipotecaria", "guida"]),
+  ...gruppo(["planimetria", "planimetria catastale", "piantina casa"], ["Planimetria catastale: come richiederla", "/blog/planimetria-catastale-come-richiederla-delega", "guida"]),
+  ...gruppo(["fermo amministrativo", "fermo amministrativo auto", "ganasce fiscali", "auto con fermo"], ["Fermo amministrativo auto: verifica e come toglierlo", "/blog/fermo-amministrativo-auto-come-verificare-targa", "guida"]),
+  ...gruppo(["protesti", "protestato", "sono protestato", "visura protesti", "cambiale protestata", "assegno protestato"], ["Sono protestato? Come saperlo", "/blog/sono-protestato-come-saperlo-visura-protesti", "guida"]),
+  ...gruppo(["centrale rischi", "centrale dei rischi", "segnalazione banca d italia", "cattivo pagatore"], ["Centrale Rischi Banca d'Italia: come richiederla gratis", "/blog/centrale-rischi-banca-italia-come-richiederla-gratis", "guida"]),
+  ...gruppo(["visura camerale", "camera di commercio", "registro imprese", "visura ditta"], ["Visura camerale: ordinaria, storica e quando è gratis", "/blog/visura-camerale-ordinaria-storica-differenza-gratis", "guida"]),
+
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.
   ...gruppo(

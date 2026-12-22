@@ -1,0 +1,106 @@
+---
+// "Quale documento ti serve?": scegli la situazione, vedi i documenti giusti in ordine con prezzo e tempi.
+// Senza JavaScript le situazioni sono link ai riquadri, tutti visibili. Testi: sito/src/data/guida-documenti.ts.
+import { Icon } from "astro-icon/components";
+import { SITUAZIONI } from "~/data/guida-documenti";
+import { DOCUMENTI_ONLINE } from "~/data/documenti-online";
+import { prezzoBreve } from "~/data/prezzi-documenti";
+import { CONTACT } from "~/consts";
+import TempiDocumento from "./TempiDocumento.astro";
+const doc = (s: string) => DOCUMENTI_ONLINE.find((d) => d.slug === s)!;
+const wa = `${CONTACT.whatsapp.link}?text=${encodeURIComponent("Ciao, non so quale documento mi serve. La mia situazione è: ")}`;
+---
+<section class="gd" id="quale-documento" aria-labelledby="gd-titolo">
+  <h2 id="gd-titolo" class="gd-h2">Quale documento ti serve?</h2>
+  <p class="gd-lead">Dicci cosa devi fare: ti mostriamo i documenti giusti, in ordine.</p>
+  <ul class="gd-scelte">
+    {SITUAZIONI.map((s) => (
+      <li><a href={`#per-${s.id}`} data-gd={s.id} class="gd-scelta"><Icon name={s.icona} aria-hidden="true" /><span>{s.voce}</span></a></li>
+    ))}
+  </ul>
+  {SITUAZIONI.map((s) => (
+    <div class="gd-esito" id={`per-${s.id}`} data-gd-esito={s.id}>
+      <h3 tabindex="-1">{s.titolo}</h3>
+      <ol>
+        {s.passi.map((p, i) => {
+          const d = doc(p.slug);
+          return (
+            <li>
+              {s.passi.length > 1 && <span class="gd-n" aria-hidden="true">{i + 1}</span>}
+              <div class="gd-testo">
+                <strong>{d.nome}</strong>
+                <p>{p.perche}</p>
+                <p class="gd-info"><span class="gd-prezzo">{prezzoBreve(d.ids)}</span><TempiDocumento tempi={d.tempi} piccola /></p>
+              </div>
+              <a href={`/documenti-online/${d.slug}#richiedi`} class="btn btn-primary gd-btn" aria-label={`Richiedi: ${d.nome}`}>Richiedi</a>
+            </li>
+          );
+        })}
+      </ol>
+      {s.nota && <p class="gd-nota" set:html={s.nota} />}
+    </div>
+  ))}
+  <p class="gd-aiuto">Non trovi il tuo caso? <a href={wa} data-wa-pronto target="_blank" rel="noopener">Scrivici su WhatsApp cosa devi fare</a>: ti diciamo quale documento serve.</p>
+</section>
+
+<script>
+  const radice = document.getElementById("quale-documento");
+  if (radice) {
+    const scelte = [...radice.querySelectorAll<HTMLAnchorElement>("[data-gd]")];
+    const esiti = [...radice.querySelectorAll<HTMLElement>("[data-gd-esito]")];
+    const apri = (id: string, fuoco: boolean) => {
+      for (const e of esiti) e.hidden = e.dataset.gdEsito !== id;
+      for (const a of scelte) { if (a.dataset.gd === id) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); }
+      if (!fuoco) return;
+      const e = esiti.find((x) => !x.hidden);
+      e?.querySelector<HTMLElement>("h3")?.focus({ preventScroll: true });
+      e?.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    };
+    const daIndirizzo = () => (location.hash.match(/^#per-([a-z-]+)$/) || [])[1] || "";
+    const primo = daIndirizzo();
+    apri(primo, false);
+    if (primo) requestAnimationFrame(() => document.getElementById(`per-${primo}`)?.scrollIntoView({ block: "center" }));
+    radice.addEventListener("click", (ev) => {
+      const a = (ev.target as HTMLElement).closest<HTMLAnchorElement>("[data-gd]");
+      if (!a) return;
+      ev.preventDefault();
+      const id = a.dataset.gd!;
+      history.replaceState(null, "", `#per-${id}`);
+      apri(id, true);
+      try { (window as any).va?.("pageview", { route: "/_ordine/guida", path: `/_ordine/guida/${id}` }); } catch {}
+    });
+    addEventListener("hashchange", () => { const id = daIndirizzo(); if (id) apri(id, true); });
+  }
+</script>
+
+<style>
+  .gd { max-width: var(--container-base, 1240px); margin: 0 auto; padding: 8px 16px 44px; scroll-margin-top: 90px; }
+  @media (min-width: 900px) { .gd { padding-inline: 32px; } }
+  .gd-h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.1; color: #14142B; }
+  .gd-lead { margin-top: 8px; font-size: 1.15rem; color: #3F3F5A; }
+  .gd-scelte { display: grid; gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; }
+  @media (min-width: 560px) { .gd-scelte { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1000px) { .gd-scelte { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .gd-scelta { display: flex; align-items: center; gap: 12px; height: 100%; min-height: 60px; padding: 12px 16px; border: 2px solid #14142B; border-radius: 18px; background: #fff; color: #14142B; font-weight: 700; line-height: 1.25; text-decoration: none; }
+  .gd-scelta :global(svg) { flex: none; width: 24px; height: 24px; color: #4B2FE0; }
+  .gd-scelta:hover { background: #F1EEFF; color: #14142B; }
+  .gd-scelta[aria-current] { background: #5B3DF5; border-color: #5B3DF5; color: #fff; }
+  .gd-scelta[aria-current] :global(svg) { color: #D4FF4F; }
+  .gd-esito { margin-top: 20px; padding: 22px 18px; border-radius: 26px; background: #F1EEFF; scroll-margin: 90px; }
+  @media (min-width: 760px) { .gd-esito { padding: 28px; } }
+  .gd-esito[hidden] { display: none; }
+  .gd-esito h3 { font-size: 1.5rem; font-weight: 800; color: #14142B; }
+  .gd-esito h3:focus { outline: none; }
+  .gd-esito ol { display: grid; gap: 12px; margin: 16px 0 0; padding: 0; list-style: none; }
+  .gd-esito li { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 16px; border-radius: 18px; background: #fff; color: #14142B; }
+  .gd-n { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 11px; background: #D4FF4F; font-weight: 900; }
+  .gd-testo { flex: 1 1 220px; min-width: 0; }
+  .gd-testo strong { font-size: 1.1rem; }
+  .gd-testo p { margin-top: 2px; color: #3F3F5A; }
+  .gd-info { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 6px; }
+  .gd-prezzo { border-radius: 999px; background: #14142B; padding: 3px 12px; color: #D4FF4F; font-weight: 800; }
+  @media (max-width: 559px) { .gd-btn { width: 100%; justify-content: center; text-align: center; } }
+  .gd-nota { margin-top: 14px; color: #14142B; }
+  .gd-nota :global(a), .gd-aiuto a { color: #4B2FE0; font-weight: 700; text-decoration: underline; }
+  .gd-aiuto { margin-top: 18px; color: #3F3F5A; }
+</style>
