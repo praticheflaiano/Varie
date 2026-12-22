@@ -370,6 +370,15 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["CAF e patronato Labaro: successioni e colf anche a distanza", "/zone/caf-patronato-labaro", "servizio", true],
   ),
 
+  ...gruppo(
+    ["assicurazione casalinghe", "inail casalinghe", "infortuni domestici", "assicurazione infortuni domestici", "polizza casalinghe", "24 euro inail", "assicurazione inail casa"],
+    ["Assicurazione casalinghe INAIL 2027: 24 euro entro il 31 gennaio", "/blog/assicurazione-casalinghe-inail-2027-24-euro-31-gennaio", "guida"],
+  ),
+  ...gruppo(
+    ["opposizione spese sanitarie", "spese sanitarie precompilata", "sistema ts opposizione", "togliere spese mediche 730", "privacy spese sanitarie", "opposizione 730"],
+    ["Opposizione alle spese sanitarie nel 730/2027: date e come fare", "/blog/opposizione-spese-sanitarie-precompilata-730-2027-come-fare", "guida"],
+  ),
+
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.
   ...gruppo(
