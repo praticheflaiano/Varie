@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-21. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-22. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-271 file, 4 senza descrizione.
+273 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -32,6 +32,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/documenti/CopertinaDocumento.astro` — Illustrazione della testata di /documenti-online/<slug> e /documenti-online: un foglio con i dati INVENTATI dell'esempio, appoggiato su una tessera del colore del gruppo, con il timbro "PDF" e l'adesivo dei tempi.
 - `sito/src/components/documenti/DocumentiOnline.svelte` — Documenti online (visure catastali, ispezioni ipotecarie): ordine e pagina dell'ordine.
 - `sito/src/components/documenti/EsempioDocumento.astro` — Esempio di documento con dati INVENTATI per le pagine /documenti-online/<slug>: non è un fac-simile ufficiale.
+- `sito/src/components/documenti/GuidaDocumenti.astro` — "Quale documento ti serve?": scegli la situazione, vedi i documenti giusti in ordine con prezzo e tempi.
 - `sito/src/components/documenti/IconaDocumento.astro` — Tessera quadrata con l'icona di un documento o di un gruppo (colori del gruppo in CATEGORIE[...].tema).
 - `sito/src/components/documenti/TempiDocumento.astro` — Etichetta con i tempi di consegna di un documento online (verde: subito o pochi minuti; arancio: ore; viola: giorni).
 
@@ -111,6 +112,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/dacasa.ts` — Dati del blocco "Fallo da casa" (componente ui/DaCasa.astro), 14/11/2026.
 - `sito/src/data/documenti-online.ts` — Catalogo dei documenti online venduti dal sito (pagine /documenti-online e /documenti-online/<slug>).
 - `sito/src/data/domande-momento.ts` — "Le domande del momento" (28/11/2026): riquadro in home e in fondo a /pagamenti-inps (componente src/components/home/DomandeMomento.astro).
+- `sito/src/data/guida-documenti.ts` — "Quale documento ti serve?" su /documenti-online: dalla situazione della persona ai documenti giusti, in ordine (Antonio, 22/12/2026: renderlo facile).
 - `sito/src/data/invalidita-dm-1992.json` — (senza descrizione)
 - `sito/src/data/invalidita-guida-dati.ts` — Percorso guidato di /calcolo-percentuale-invalidita (29/11/2026, richiesta di Antonio): parti del corpo (aree), condizioni con una domanda facile sulla gravità, nome semplice di ognuna delle 428 voci del DM 5/2/1992.
 - `sito/src/data/invalidita-stati.ts` — Fatti verificati per il percorso guidato di /calcolo-percentuale-invalidita: cecità, sordità, minori, over 67, criteri del DM 94/2025 (diabete di tipo 2, autismo, sclerosi multipla), domanda a Roma, over 70, legge 104.

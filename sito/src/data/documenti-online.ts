@@ -71,7 +71,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     dati: ["Per un immobile: provincia, comune, foglio, particella e, se c'è, subalterno (li trovi nel rogito, nel contratto o in una vecchia visura)", "Per tutti gli immobili di una persona: il suo codice fiscale e la provincia", "Se vuoi la visura attuale o storica"],
     tempi: { tipo: "minuti", breve: "Pronto in pochi minuti", spiegazione: "Il Catasto risponde in pochi minuti: di solito il PDF ti arriva per email poco dopo il pagamento.", fonte: "https://openapi.it/prodotti/visura-catastale-immobile" },
     chi: "Chiunque abbia un interesse lecito, per esempio un erede, chi compra o chi affitta.",
-    daSolo: "Per gli immobili intestati a te puoi consultarla gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE. Per immobili di altri c'è la visura catastale telematica sul sito dell'Agenzia, a pagamento con pagoPA.",
+    daSolo: "Sì, ed è gratis: dal 1° gennaio 2025 con SPID o CIE la scarichi dall'area riservata del sito dell'Agenzia delle Entrate, sia per i tuoi immobili sia per quelli di altri (esclusi Trento e Bolzano). Allo sportello è gratis per i tuoi immobili; per quelli di altri si pagano 3 euro.",
     ids: ["catasto-visura-immobile", "catasto-visura-soggetto"],
     esempio: {
       ente: "Agenzia delle Entrate · Catasto fabbricati",
@@ -99,7 +99,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     dati: ["Codice fiscale (o partita IVA) della persona", "Per la ricerca provinciale: la provincia", "Se cerchi fabbricati, terreni o tutti e due"],
     tempi: { tipo: "minuti", breve: "Pronto in pochi minuti", spiegazione: "La risposta del Catasto arriva in pochi minuti: di solito il PDF ti arriva per email poco dopo il pagamento.", fonte: "https://openapi.it/prodotti/ricerca-nazionale-immobili" },
     chi: "Chi ha un interesse lecito, per esempio gli eredi per la successione.",
-    daSolo: "Per i tuoi immobili lo trovi gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE.",
+    daSolo: "Sì, ed è gratis: con SPID o CIE, nell'area riservata del sito dell'Agenzia delle Entrate, trovi i tuoi immobili e puoi chiedere la visura attuale anche per un'altra persona.",
     ids: ["catasto-ricerca-nazionale", "catasto-ricerca-persona"],
     esempio: {
       ente: "Catasto · ricerca nazionale",
@@ -154,7 +154,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     dati: ["Provincia e comune", "Foglio e particella (e la sezione, se il comune ne ha)"],
     tempi: { tipo: "subito", breve: "Pronto in pochi secondi", spiegazione: "Il Catasto rilascia l'estratto di mappa in pochi secondi: il PDF ti arriva per email subito dopo il pagamento.", fonte: "https://openapi.it/prodotti/estratto-mappa-catastale" },
     chi: "Chi ha un interesse lecito.",
-    daSolo: "Per i tuoi terreni puoi vederla gratis nell'area riservata dell'Agenzia delle Entrate, con SPID o CIE; per gli altri c'è la visura telematica a pagamento sul sito dell'Agenzia.",
+    daSolo: "Con SPID o CIE la mappa di una particella si vede gratis nell'area riservata del sito dell'Agenzia delle Entrate, anche per terreni di altri. Se a un tecnico serve proprio l'estratto di mappa, chiedigli in che formato.",
     ids: ["catasto-estratto-mappa"],
     esempio: {
       ente: "Catasto terreni",
@@ -206,7 +206,7 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     dati: ["Per persona: codice fiscale e conservatoria (per esempio ROMA 1)", "Per immobile: conservatoria e dati catastali", "Per la nazionale: solo il codice fiscale", "Per il dettaglio di una nota: conservatoria, anno, registro e numero (li trovi nell'ispezione)"],
     tempi: { tipo: "minuti", breve: "Pronto in pochi minuti", spiegazione: "La Conservatoria risponde in pochi minuti: di solito il PDF ti arriva per email poco dopo il pagamento.", fonte: "https://openapi.it/prodotti/visura-ipotecaria-soggetto-italia" },
     chi: "Chi ha un interesse lecito.",
-    daSolo: "Per gli immobili di cui sei titolare puoi farla gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE. Altrimenti si chiede all'Agenzia delle Entrate (servizio di pubblicità immobiliare).",
+    daSolo: "Per gli immobili di cui sei titolare puoi farla gratis nell'area riservata del sito dell'Agenzia delle Entrate, con SPID o CIE. Per gli altri c'è lo stesso servizio online, a pagamento con pagoPA, oppure lo sportello dell'Agenzia (servizio di pubblicità immobiliare).",
     ids: ["catasto-ipoteche-soggetto", "catasto-ipoteche-immobile", "catasto-ipoteche-nazionale", "catasto-nota"],
     esempio: {
       ente: "Agenzia delle Entrate · Servizio di pubblicità immobiliare",

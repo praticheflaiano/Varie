@@ -3,7 +3,7 @@ title: "Procedura: documenti online (visure catastali e ispezioni ipotecarie ven
 type: procedura
 tags: [openapi, documenti-online, catasto, ghl, servizio-a-pagamento]
 created: 2026-12-19
-updated: 2026-12-20
+updated: 2026-12-22
 ---
 
 # Documenti online (`/visure-catastali`)
@@ -94,6 +94,21 @@ Condizioni uniche in `sito/src/components/documenti/CondizioniDocumenti.astro` (
 - Planimetria: Openapi chiede documento d'identità dell'intestatario e delega come allegati; il modulo non li raccoglie
   (`vendibile` esclude le voci con file), quindi la pagina manda a WhatsApp (`allegati: true`). Lo stesso vale per la
   Centrale Rischi.
+
+## Facilità d'uso e articoli (22/12/2026, richiesta di Antonio: "facile e che converta al meglio", più una serie di articoli)
+
+- "Quale documento ti serve?" in cima a `/documenti-online`: 8 situazioni e per ognuna i documenti in ordine. Testi in
+  `sito/src/data/guida-documenti.ts`, componente `sito/src/components/documenti/GuidaDocumenti.astro`; ogni situazione ha
+  il suo indirizzo, per esempio `/documenti-online#per-successione`. Un documento nuovo va messo anche qui.
+- Pagina del documento: modulo subito sotto la testata, con i dati da avere pronti; i documenti con allegati
+  (`allegati: true`) mostrano il pulsante WhatsApp con il messaggio già scritto al posto del modulo.
+- Modulo: codice fiscale e partita IVA controllati prima di pagare (carattere di controllo, come `cf_valido` sul server);
+  il pulsante di conferma è sempre attivo e dice cosa manca.
+- Misura senza cookie (pagine virtuali Vercel): `/_ordine/guida/<situazione>`, `/_ordine/dati-completi/<voce>`,
+  `/_ordine/creato/<voce>`. Si leggono con il filtro `startswith(requestPath, '/_ordine/')`.
+- Articoli della serie: elenco in `DOCUMENTI` di `sito/src/data/servizio-collegato.mjs`. A servizio spento il riquadro
+  invita solo su WhatsApp; con `PUBLIC_DOCUMENTI_ATTIVO=1`, alla build dopo, compaiono da soli i link ai documenti (anche
+  in due articoli già online, `extra: true`). Nel testo degli articoli niente link né prezzi dei documenti online.
 
 ## Come funziona
 

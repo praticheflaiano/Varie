@@ -8,7 +8,7 @@ import TempiDocumento from "./TempiDocumento.astro";
 interface Props { tempi: Tempi; titolo?: string }
 const { tempi, titolo = "Come funziona" } = Astro.props;
 const passi = [
-  { t: "Scegli e scrivi i dati", d: "Compili il modulo qui sotto con i dati del documento e i tuoi.", icona: "M9 12h6M9 16h6M9 8h2M6 3h9l4 4v14H6z" },
+  { t: "Scegli e scrivi i dati", d: "Compili il modulo in cima alla pagina con i dati del documento e i tuoi.", icona: "M9 12h6M9 16h6M9 8h2M6 3h9l4 4v14H6z" },
   { t: "Paghi una volta", d: "Pagamento sicuro con carta, prezzo unico IVA compresa. Nessun abbonamento.", icona: "M3 7h18v10H3zM3 11h18M7 15h3" },
   { t: "L'ente prepara il documento", d: tempi.spiegazione, icona: "M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" },
   { t: "Ricevi il PDF per email", d: "Ti scriviamo appena è pronto. Lo scarichi anche dalla pagina del tuo ordine, per 12 mesi.", icona: "M3 6h18v12H3zM3 7l9 6 9-6" },

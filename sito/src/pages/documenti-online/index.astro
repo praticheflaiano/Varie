@@ -11,6 +11,7 @@ import { prezzoBreve } from "~/data/prezzi-documenti";
 import { CONTACT } from "~/consts";
 import TempiDocumento from "~/components/documenti/TempiDocumento.astro";
 import CopertinaDocumento from "~/components/documenti/CopertinaDocumento.astro";
+import GuidaDocumenti from "~/components/documenti/GuidaDocumenti.astro";
 import IconaDocumento from "~/components/documenti/IconaDocumento.astro";
 import { Icon } from "astro-icon/components";
 
@@ -46,6 +47,7 @@ const faq = [
   description="Visure catastali, ispezioni ipotecarie, visura PRA, visura camerale e certificati: li chiedi online, paghi una volta e ricevi il PDF per email. Centro Pratiche Flaiano, Roma."
   noindex={!attivo}
   share={false}
+  mobileBar={{ href: "#quale-documento", label: "Quale mi serve?", waText: "Ciao, non so quale documento mi serve. La mia situazione è: " }}
 >
   <div data-pagefind-ignore={attivo ? undefined : "all"}>
   <section class="di-hero">
@@ -54,6 +56,7 @@ const faq = [
         <p class="di-occhiello"><Icon name="lucide:globe" aria-hidden="true" />Servizio online · da tutta Italia</p>
         <h1 class="di-h1">Documenti e visure <span class="hl-lime">online</span></h1>
         <p class="di-lead">Visure catastali, ispezioni ipotecarie, visura PRA, visura camerale e certificati: scegli il documento, paghi una volta e ricevi il PDF per email. Senza venire in ufficio e senza abbonamenti.</p>
+        <p class="mt-6"><a href="#quale-documento" class="btn btn-primary btn-lg">Trova il documento che ti serve</a></p>
         <nav aria-label="Gruppi di documenti" class="mt-6">
           <ul class="di-gruppi">
             {gruppi.map((g) => (
@@ -69,6 +72,8 @@ const faq = [
       </div>
     </div>
   </section>
+
+  <GuidaDocumenti />
 
   <section class="di-fascia" aria-labelledby="di-come">
     <div class="di-fascia-in">

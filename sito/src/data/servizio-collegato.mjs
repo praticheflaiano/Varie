@@ -48,6 +48,36 @@ export const GRUPPI = {
   },
 };
 
+// Documenti online (22/12/2026, Antonio: articoli che portano al portale dei documenti). Finché il servizio è spento
+// (PUBLIC_DOCUMENTI_ATTIVO diverso da "1") gli articoli invitano solo a scrivere su WhatsApp; quando si accende, alla build
+// successiva compaiono da soli i link alle pagine dei documenti. `extra`: articoli già online, riquadro solo a servizio acceso.
+const D = "/documenti-online";
+const DOCUMENTI_ACCESI = typeof process !== "undefined" && process.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
+const DOCUMENTI = {
+  "visura-catastale-gratis-online-come-richiederla": { link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"], [`${D}/ricerca-immobili`, "Ricerca immobili di una persona"]] },
+  "foglio-particella-subalterno-dove-trovarli-rendita": { link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"], [`${D}/elaborato-planimetrico`, "Elaborato planimetrico"]] },
+  "immobili-intestati-defunto-come-scoprirli-successione": { link: [[`${D}/ricerca-immobili`, "Richiedi la ricerca immobili"], [`${D}#per-successione`, "Tutti i documenti per la successione"]] },
+  "ipoteca-casa-come-sapere-ispezione-ipotecaria": { link: [[`${D}/ispezione-ipotecaria`, "Richiedi l'ispezione ipotecaria"], [`${D}#per-comprare-casa`, "I documenti prima di comprare casa"]] },
+  "planimetria-catastale-come-richiederla-delega": { allegati: true, link: [[`${D}/planimetria-catastale`, "Richiedi la planimetria"], [`${D}/elaborato-planimetrico`, "Elaborato planimetrico"], [`${D}/estratto-di-mappa`, "Estratto di mappa"]] },
+  "fermo-amministrativo-auto-come-verificare-targa": { link: [[`${D}/visura-pra`, "Richiedi la visura PRA per targa"], [`${D}/visura-bolli-auto`, "Visura bolli auto"]] },
+  "sono-protestato-come-saperlo-visura-protesti": { link: [[`${D}/visura-protesti`, "Richiedi la visura protesti"]] },
+  "centrale-rischi-banca-italia-come-richiederla-gratis": { allegati: true, link: [[`${D}/centrale-rischi`, "Chiedi a noi la Centrale Rischi"], [`${D}/visura-protesti`, "Visura protesti"]] },
+  "visura-camerale-ordinaria-storica-differenza-gratis": { link: [[`${D}/visura-camerale`, "Richiedi la visura camerale"], [`${D}/certificato-camerale`, "Certificato camerale"], [`${D}/bilancio-impresa`, "Bilancio di un'impresa"]] },
+  "dichiarazione-successione-roma-documenti-tempi-costi": { extra: true, link: [[`${D}#per-successione`, "I documenti per la successione"]] },
+  "bollo-auto-2027-esenzione-80-kw-legge-209-2026": { extra: true, link: [[`${D}/visura-bolli-auto`, "Visura bolli auto"], [`${D}/visura-pra`, "Visura PRA per targa"]] },
+};
+for (const [slug, d] of Object.entries(DOCUMENTI)) {
+  if (d.extra && !DOCUMENTI_ACCESI) continue;
+  GRUPPI[`doc:${slug}`] = {
+    t: DOCUMENTI_ACCESI && !d.allegati ? "Preferisci riceverlo per email, senza SPID?" : "Non riesci a farlo da solo?",
+    d: DOCUMENTI_ACCESI && !d.allegati ? "Lo chiedi online in pochi minuti: prezzo unico scritto prima, nessun abbonamento, PDF per email." : "Scrivici su WhatsApp quale documento ti serve: lo chiediamo noi per te e ti diciamo il costo prima.",
+    link: DOCUMENTI_ACCESI ? d.link.map(([h, b]) => ({ h, b })) : [],
+    whatsapp: true,
+    // successioni: resta anche il riquadro di categoria; negli altri (ISEE, IMU, partita IVA) non c'entra
+    categoria: Boolean(d.extra) || slug.includes("defunto"),
+  };
+}
+
 // slug dell'articolo (o percorso della pagina) -> gruppo
 export const PAGINE = {
   "somma-non-imponibile-naspi-cassa-integrazione-2026": "naspi",
@@ -68,6 +98,7 @@ export const PAGINE = {
   "percentuale-invalidita-diabete-tabella-punti": "invalidita",
   "percentuale-invalidita-tumore-tabella-punti-cosa-spetta": "invalidita",
   "percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta": "invalidita",
+  ...Object.fromEntries(Object.keys(DOCUMENTI).filter((s) => GRUPPI[`doc:${s}`]).map((s) => [s, `doc:${s}`])),
 };
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
