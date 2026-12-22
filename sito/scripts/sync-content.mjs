@@ -16,7 +16,7 @@ import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import { readFileSync } from "node:fs";
-import { servizioHtml, togliCategoria } from "../src/data/servizio-collegato.mjs";
+import { prezziDiversi, servizioHtml, togliCategoria } from "../src/data/servizio-collegato.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const projectRoot = resolve(__dirname, "..");
@@ -56,6 +56,10 @@ async function main() {
     console.warn("[sync-content] Skip mirror.");
     return;
   }
+
+  // i prezzi dei pulsanti "Fatelo voi" devono essere quelli di /prezzi: se no la build si ferma
+  const diversi = prezziDiversi(await readFile(new URL("../src/pages/prezzi.astro", import.meta.url), "utf8"));
+  if (diversi.length) throw new Error(`[sync-content] prezzi diversi da /prezzi in servizio-collegato.mjs: ${diversi.join(", ")}`);
 
   const sourceStat = await stat(sourceDir);
   if (!sourceStat.isDirectory()) {
