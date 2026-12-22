@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-21. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-22. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (19)
@@ -119,7 +119,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (119, status published o ready)
+## Articoli online (121, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -160,6 +160,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/bonus-ristrutturazione-convivente-2026-detrazione — Bonus ristrutturazione 2026 per il convivente: quanto spetta e a quali condizioni (agg. 2026-12-21)
 - /blog/detrazioni-spese-mediche-730-2026-guida-completa — Detrazioni spese mediche 730/2026: cosa scaricare e come (agg. 2026-11-28)
 - /blog/lavori-condominio-pagati-da-un-condomino-detrazione-50-principio-4-2026 — Lavori in condominio pagati da un solo condòmino: detrazione al 50% se è la tua abitazione principale (agg. 2026-11-28)
+- /blog/opposizione-spese-sanitarie-precompilata-730-2027-come-fare — Opposizione spese sanitarie nel 730/2027: entro il 2 febbraio all'Agenzia o dal 9 febbraio al Sistema TS (agg. 2026-12-22)
 - /blog/spese-detraibili-entro-31-dicembre-2026-730-2027 — Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027 (agg. 2026-11-24)
 
 ### imu-tributi-locali
@@ -211,6 +212,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/dichiarazione-iva-2026-scadenza-30-aprile — Dichiarazione IVA 2026: guida alla scadenza del 30 aprile (agg. 2026-04-16)
 
 ### lavoro-domestico
+- /blog/assicurazione-casalinghe-inail-2027-24-euro-31-gennaio — Assicurazione casalinghe INAIL 2027: 24 euro entro il 31 gennaio, chi deve pagarla e chi è esonerato (agg. 2026-12-22)
 - /blog/assumere-colf-badante-roma-2026-come-fare — Assumere una colf o una badante nel 2026: passi, documenti, contratto e INPS (agg. 2026-12-19)
 - /blog/badante-convivente-2026-orari-riposi-ferie-vitto-alloggio — Badante convivente 2026: orari, riposi, festività, vitto e alloggio secondo il contratto (agg. 2026-11-26)
 - /blog/badante-morte-assistito-ape-sociale-precoci-messaggio-inps-3694 — Badante o colf rimasta senza lavoro per la morte dell'assistito: ora vale come licenziamento per l'APE sociale (agg. 2026-12-15)
