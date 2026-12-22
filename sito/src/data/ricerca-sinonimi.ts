@@ -370,6 +370,11 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["CAF e patronato Labaro: successioni e colf anche a distanza", "/zone/caf-patronato-labaro", "servizio", true],
   ),
 
+  ...gruppo(
+    ["addizionale comunale", "addizionale comunale roma", "addizionale irpef roma", "addizionale comunale 2027", "addizionale irpef comunale"],
+    ["Addizionale comunale IRPEF Roma 2027: aliquote ed esenzione", "/blog/addizionale-comunale-irpef-roma-2027-aliquote-esenzione", "guida"],
+  ),
+
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.
   ...gruppo(

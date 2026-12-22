@@ -67,7 +67,7 @@ const faqTutte = [
     },
     {
         q: 'La somma aggiuntiva NASpI 2026 arriva con la NASpI di dicembre?',
-        a: 'No, è un pagamento separato. L\'INPS la paga dopo il 9 dicembre 2026, con gli arretrati dal 1° gennaio 2026, ma al 15 dicembre non ha indicato il giorno: controlla "Stato di un pagamento" su MyINPS.',
+        a: 'No, è un pagamento separato. L\'INPS l\'ha pagata dopo il 9 dicembre 2026, con gli arretrati dal 1° gennaio 2026: al 18 dicembre a 2.766.944 persone (notizia INPS del 21 dicembre 2026). Il tuo pagamento lo vedi in "Stato di un pagamento" su MyINPS; se non è arrivata e hai i requisiti, si può recuperare con la dichiarazione dei redditi.',
     },
     {
         q: 'Come verifico il pagamento della disoccupazione INPS?',
@@ -96,7 +96,7 @@ const faq = DIC_2026 ? faqTutte : faqTutte.filter((f) => !f.q.includes("somma ag
     h1={`Pagamento NASpI di ${MESE}: quando arriva e come controllarlo`}
     kicker="Pagamento mensile, controlli e trattenute"
     crumb="Quando arriva la NASpI"
-    updated="2026-12-18"
+    updated="2026-12-22"
     published="2026-11-26"
     image="/og/naspi-pagamento.jpg"
     imageAlt="Quando arriva la NASpI e come controllare il pagamento"
@@ -112,6 +112,7 @@ const faq = DIC_2026 ? faqTutte : faqTutte.filter((f) => !f.q.includes("somma ag
         { t: 'Scheda INPS "Fascicolo previdenziale del cittadino"', url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.fascicolo-previdenziale-del-cittadino-50865.fascicolo-previdenziale-del-cittadino.html" },
         { t: "INPS, app INPS Mobile", url: "https://www.inps.it/it/it/dettaglio-app-mobile.app-mobile.inps-mobile.html" },
         { t: "INPS, \"Che cos'è MyINPS\" (accesso con SPID, CIE o CNS; Bacheca e Centro notifiche)", url: "https://inps.it/it/it/assistenza/che-cos-e-myinps.html" },
+        { t: 'INPS, notizia del 21 dicembre 2026 "Somma aggiuntiva non imponibile: oltre 2,7 milioni di pagamenti"', url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.somma-aggiuntiva-non-imponibile-oltre-2-7-milioni-di-pagamenti.html" },
         { t: 'INPS, avviso "Prestazioni non pensionistiche, somma aggiuntiva e servizio di rinuncia" (rinuncia prorogata al 9 dicembre 2026, poi il pagamento; letto il 7 dicembre 2026)', url: "https://www.inps.it/it/it.html" },
         { t: 'Scheda INPS "Dichiarazione per il diritto alle detrazioni d\'imposta per reddito e per carichi di famiglia"', url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.dichiarazione-per-il-diritto-alle-detrazioni-d-imposta-per-reddito-e-per-carichi-di-famiglia.html" },
         { t: 'Scheda INPS "Assegno per il nucleo familiare - ANF (dipendenti privati)"', url: "https://www.inps.it/it/it/dettaglio-scheda.schede-servizio-strumento.schede-servizi.assegno-per-il-nucleo-familiare---anf-(dipendenti-privati).html" },
@@ -126,7 +127,7 @@ const faq = DIC_2026 ? faqTutte : faqTutte.filter((f) => !f.q.includes("somma ag
             <li>La NASpI si paga <strong>una volta al mese</strong>, su un conto, un libretto o una carta con IBAN <strong>intestati o cointestati a te</strong>.</li>
             <li>L'INPS <strong>non pubblica un calendario</strong> con i giorni di pagamento della NASpI: anche per <strong>{MESE}</strong> non c'è una data ufficiale.</li>
             <li>Il pagamento si vede su <strong>MyINPS</strong> con SPID, CIE o CNS: <strong>"Stato di un pagamento"</strong> (ultimi due mesi), <strong>"NASpI: consultazione domande"</strong> e <strong>Fascicolo previdenziale</strong>, sezione Prestazioni.</li>
-            {DIC_2026 && <li>La <strong>somma aggiuntiva NASpI 2026</strong> è un pagamento a parte: l'INPS la paga <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati da gennaio; al 15 dicembre il giorno non è stato indicato.</li>}
+            {DIC_2026 && <li>La <strong>somma aggiuntiva NASpI 2026</strong> è un pagamento a parte: l'INPS l'ha pagata <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati da gennaio: al 18 dicembre a <strong>2.766.944 persone</strong>.</li>}
             <li>Dal <strong>6° mese</strong> l'importo scende del <strong>3% ogni mese</strong> (dall'<strong>8° mese</strong> se avevi 55 anni quando hai fatto domanda).</li>
         </ul>
     </blockquote>
@@ -144,7 +145,7 @@ const faq = DIC_2026 ? faqTutte : faqTutte.filter((f) => !f.q.includes("somma ag
 
     <h2>Quando pagano la NASpI a {MESE}?</h2>
     <p><strong>L'INPS non ha pubblicato un giorno di pagamento della NASpI di {MESE}</strong>: le date che leggi online sono stime. Il tuo pagamento lo vedi su MyINPS appena l'INPS lo dispone.</p>
-    {DIC_2026 && <p>A dicembre 2026 può arrivarti anche un altro pagamento, separato dalla NASpI: la <strong>somma aggiuntiva</strong> (o somma non imponibile) per chi ha un reddito fino a 20.000 euro. L'INPS la paga <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati dal 1° gennaio. Il termine per rinunciare è passato; al <strong>15 dicembre</strong> l'INPS non ha indicato il giorno del pagamento, che vedrai su MyINPS come voce separata. Tutto nell'articolo <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma aggiuntiva NASpI 2026: quando arriva e quanto è</a>.</p>}
+    {DIC_2026 && <p>A dicembre 2026 può arrivarti anche un altro pagamento, separato dalla NASpI: la <strong>somma aggiuntiva</strong> (o somma non imponibile) per chi ha un reddito fino a 20.000 euro. L'INPS l'ha pagata <strong>dopo il 9 dicembre 2026</strong>, con gli arretrati dal 1° gennaio: al <strong>18 dicembre</strong> l'aveva versata a 2.766.944 persone (notizia INPS del 21 dicembre 2026). La vedi su MyINPS come voce separata; se non è arrivata o il pagamento non è andato a buon fine, non è persa: se hai i requisiti, si può recuperare con la dichiarazione dei redditi. Tutto nell'articolo <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma aggiuntiva NASpI 2026: quando arriva e quanto è</a>.</p>}
 
     <h2>Quando arriva il primo pagamento della NASpI?</h2>
     <p>Il primo pagamento arriva <strong>dopo che l'INPS ha accolto la domanda</strong>: non c'è un numero di giorni fissato. Di solito comprende tutti i giorni maturati dalla data di inizio della NASpI, quindi può essere più alto delle rate successive.</p>

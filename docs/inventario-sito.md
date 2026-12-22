@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-21. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-22. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (19)
@@ -119,7 +119,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (119, status published o ready)
+## Articoli online (120, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -163,6 +163,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/spese-detraibili-entro-31-dicembre-2026-730-2027 — Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027 (agg. 2026-11-24)
 
 ### imu-tributi-locali
+- /blog/addizionale-comunale-irpef-roma-2027-aliquote-esenzione — Addizionale comunale IRPEF Roma 2027: aliquote 0,6% e 0,8%, esenzione fino a 14.000 € e quanto risparmi (agg. 2026-12-22)
 - /blog/definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026 — Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026 (agg. 2026-12-19)
 - /blog/imu-acconto-16-giugno-2026 — IMU Acconto 16 giugno 2026: chi paga, calcolo e F24 (agg. 2026-11-08)
 - /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-12-21)
@@ -233,7 +234,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/malattia-durante-naspi-sospensione-60-giorni — Malattia durante la NASpI: quando si sospende, la regola dei 60 giorni e quando riprende (agg. 2026-11-28)
 - /blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa — NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF (agg. 2026-11-28)
 - /blog/naspi-malattia-fine-rapporto-lavoro — In malattia l'ultimo giorno di lavoro: continuare la malattia o chiedere la NASpI? Il certificato di capacità lavorativa (agg. 2026-11-28)
-- /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quanto è e arretrati (agg. 2026-12-21)
+- /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quanto è e arretrati (agg. 2026-12-22)
 - /blog/stipendio-conto-cointestato-2027-cosa-cambia — Stipendio sul conto cointestato: cosa cambia dal 2027, chi deve cambiare IBAN e chi è escluso (agg. 2026-12-22)
 
 ### pensioni

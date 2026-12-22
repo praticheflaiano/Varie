@@ -45,7 +45,7 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
     domanda: "Somma aggiuntiva NASpI 2026: quando arriva?",
     risposta:
-      "L'INPS la paga in automatico **dopo il 9 dicembre 2026**, con gli arretrati dal 1° gennaio; i primi pagamenti li abbiamo visti disposti dal 18 dicembre, ma non a tutti lo stesso giorno: lo vedi su MyINPS, in \"Stato di un pagamento\".",
+      "L'INPS l'ha pagata **dopo il 9 dicembre 2026**, con gli arretrati dal 1° gennaio: al 18 dicembre a **2.766.944 persone**. Se non ti è arrivata non è persa: se hai i requisiti, la riconosce l'Agenzia delle Entrate con la dichiarazione dei redditi.",
     href: "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026",
   },
   {
