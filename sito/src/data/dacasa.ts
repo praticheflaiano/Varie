@@ -230,6 +230,7 @@ export const DACASA: Record<DaCasaSlug, DaCasaDati> = {
     primaTitolo: "Prima di pagare",
     prima: [
       "Il pagamento con carta è nel modulo del mandato: ricevi la ricevuta.",
+      "Il modulo ha il prezzo di 25 €. Se hai la tessera scrivici prima su WhatsApp: la controlliamo e ti mandiamo il link da 20 €.",
       "Se qualcosa non torna ti chiamiamo prima di inviare.",
       "Dimissioni e revoca si fanno solo online (D.Lgs. 151/2015): se ci ripensi hai 7 giorni per revocare, a 5 €.",
     ],

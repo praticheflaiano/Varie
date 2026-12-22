@@ -21,6 +21,7 @@ import DaCasa from "~/components/ui/DaCasa.astro";
  * Prezzi indicati dal titolare il 9/11/2026; revoca 5 €, servizio online in tutta Italia e casi particolari
  * dalla pagina attuale praticheflaiano.it/dimissioni_online-3700.
  * Modulo online: sondaggio GHL "Dimissioni online – Mandato e pagamento" (14zIQoTpe0cUJhwRPT6t).
+ * 22/12/2026 (Antonio): nel modulo pubblico solo 25 € e revoca 5 €; il prezzo da tesserato lo dà l'ufficio dopo il controllo della tessera, mai a scelta del cliente.
  */
 const MANDATO = "https://link.arcanis.it/widget/survey/14zIQoTpe0cUJhwRPT6t";
 
@@ -117,7 +118,7 @@ const p = "margin:0;font-size:16px;line-height:1.55;color:#3F3F5A";
   <script slot="head" type="application/ld+json" set:html={faqLd} />
 
   <ServiceLanding {...props} bookingHref={BOOKING.centroPratiche}>
-    <DaCasa slot="da-casa" slug="dimissioni" aggiornato="14 novembre 2026" />
+    <DaCasa slot="da-casa" slug="dimissioni" aggiornato="22 dicembre 2026" />
     <!-- PREAVVISO -->
     <section class="c46" id="preavviso">
       <span style="align-self:flex-start;background:#F1EEFF;color:#5B3DF5;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px">Il preavviso</span>
@@ -217,6 +218,7 @@ const p = "margin:0;font-size:16px;line-height:1.55;color:#3F3F5A";
       <span style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px">Dimissioni online</span>
       <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(32px,5vw,48px);line-height:1;font-weight:800">Compila il mandato: 10 minuti e hai finito</h2>
       <p style="margin:0;font-size:18px;line-height:1.5;color:#3F3F5A">Nessuno SPID, nessuno sportello. Inserisci i dati, carica il documento e paghi con carta. Noi controlliamo tutto, inviamo e ti mandiamo la ricevuta via email. Se qualcosa non torna, ti chiamiamo prima di inviare.</p>
+      <p style="margin:0;font-size:18px;line-height:1.5;color:#14142B"><b>Hai la tessera?</b> Non pagare da qui: questo modulo ha il prezzo di 25 € per chi non è tesserato. <a href="https://wa.me/393716230690?text=Ciao%2C%20ho%20la%20tessera%20e%20vorrei%20fare%20le%20dimissioni%20online" target="_blank" rel="noopener" style="font-weight:800;text-decoration:underline">Scrivici su WhatsApp che sei tesserato</a>: controlliamo la tessera e ti mandiamo il link da 20 €.</p>
       <div style="background:#fff;border-radius:28px;padding:16px">
         <iframe src={MANDATO} style="width:100%;height:900px;border:none;border-radius:20px" id="inline-14zIQoTpe0cUJhwRPT6t" data-layout="{'id':'INLINE'}" title="Dimissioni online – Mandato"></iframe>
       </div>
@@ -227,7 +229,7 @@ const p = "margin:0;font-size:16px;line-height:1.55;color:#3F3F5A";
 
   <div class="lp"><section class="c47" id="fonti">
     <h2 class="c55">Fonti ufficiali</h2>
-    <p class="c4"><b>Aggiornato il 26 novembre 2026.</b> Preavviso e giusta causa seguono il codice civile (artt. 2118 e 2119) e il contratto collettivo; i prezzi sono quelli pubblicati in questa pagina.</p>
+    <p class="c4"><b>Aggiornato il 22 dicembre 2026.</b> Preavviso e giusta causa seguono il codice civile (artt. 2118 e 2119) e il contratto collettivo; i prezzi sono quelli pubblicati in questa pagina.</p>
     <ul class="c4" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
       <li><a href="https://www.lavoro.gov.it/strumenti-e-servizi/Dimissioni-volontarie/Pagine/default" target="_blank" rel="noopener">Ministero del Lavoro - Dimissioni volontarie</a> · procedura telematica, intermediari abilitati, revoca entro 7 giorni, casi esclusi</li>
       <li><a href="https://www.lavoro.gov.it/documenti-e-norme/normative/Documents/2015/Decreto_Legislativo_14_settembre_2015_n.151.pdf" target="_blank" rel="noopener">D.Lgs. 14 settembre 2015, n. 151, art. 26 (testo sul sito del Ministero del Lavoro)</a></li>
