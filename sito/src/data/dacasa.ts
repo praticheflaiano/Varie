@@ -272,14 +272,14 @@ export const DACASA: Record<DaCasaSlug, DaCasaDati> = {
       "Banche e Poste dove il defunto aveva conti o libretti",
     ],
     passi: [
-      { t: "Compili la pre-valutazione", d: "Poche domande: ti diciamo se la dichiarazione serve, entro quando e quali documenti preparare." },
+      { t: "Fai la verifica", d: "Poche domande: vedi subito se la dichiarazione serve, entro quando e quali documenti preparare. Poi ci mandi il riepilogo su WhatsApp." },
       { t: "Carichi i documenti dal telefono", d: "Foto o PDF nel modulo \"Carica i documenti\", oppure su WhatsApp." },
       { t: "Controlliamo e ti confermiamo il prezzo", d: "È 600 € tutto compreso; il preventivo scritto serve solo nei casi particolari con molte proprietà." },
       { t: "Ti mandiamo il link per l'acconto", d: "L'acconto di 150 € si paga con carta, solo dopo il controllo dei documenti." },
       P_FIRMA("Prima della firma ti mostriamo quote e imposte voce per voce. " + FIRMA),
     ],
     moduloUrl: "#verifica",
-    moduloLabel: "Compila la pre-valutazione",
+    moduloLabel: "Fai la verifica",
     documentiUrl: "https://link.arcanis.it/widget/form/3xkSAVCqTF0Rdqh652QV",
     primaTitolo: "Prima di pagare",
     prima: [

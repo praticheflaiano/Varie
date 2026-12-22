@@ -42,6 +42,8 @@ Spesso conviene farla anche quando non è obbligatoria: se il defunto aveva **sp
 
 > [Prenota per il 730 del defunto](/prenota): prepariamo la dichiarazione con gli eredi.
 
+> [Verifica se ti serve la successione](/successioni#verifica): poche domande, un minuto, con la data di scadenza.
+
 ## Quale modello si usa
 
 Per i **redditi del 2025** (la dichiarazione che si fa nel 2026), secondo la guida dell'Agenzia delle Entrate:

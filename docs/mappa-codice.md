@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-22. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-275 file, 4 senza descrizione.
+277 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -102,6 +102,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/ui/ShareBar.astro` — Pulsanti "Condividi": WhatsApp, Facebook, email, copia link e, sui telefoni, il menu di condivisione del sistema.
 - `sito/src/components/ui/SiislOnline.astro` — Acquisto online del SIISL nella pagina /siisl (22/12/2026, ok di Antonio): passi, pagamento GHL, tessera, condizioni.
 - `sito/src/components/ui/SuccessioniCalc.astro` — Calcolatore delle imposte di successione (successioni aperte dal 1/1/2025, autoliquidazione).
+- `sito/src/components/ui/VerificaSuccessione.astro` — Verifica veloce "Ti serve la successione?" (22/12/2026): al massimo 6 domande, una per volta, poi esito, scadenza, documenti, spesa e messaggio WhatsApp già scritto.
 - `sito/src/components/ui/VideoUfficiale.astro` — Video ufficiale di un ente pubblico (INPS, Agenzia Entrate-Riscossione, Roma Capitale), 19/12/2026.
 
 ## sito/src/components/zone/
@@ -123,6 +124,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/ricerca-sinonimi.ts` — Parole comuni → pagine del sito.
 - `sito/src/data/servizio-collegato.mjs` — Riquadro "servizio collegato" in alto negli articoli più letti (richiesta di Antonio del 17/12/2026).
 - `sito/src/data/situazioni.ts` — Pagine "per situazione di vita" (27/11/2026): per chi non sa come si chiama la pratica ma sa cosa gli è successo.
+- `sito/src/data/verifica-successione.ts` — Domande e regole della verifica "Ti serve la successione?" (componente ui/VerificaSuccessione.astro).
 
 ## sito/src/fragments/
 - `sito/src/fragments/730.html` — Frammento HTML grezzo incollato in `sito/src/pages/730.astro`.

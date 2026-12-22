@@ -45,6 +45,8 @@ image_alt: "Come sapere quali immobili aveva un defunto"
 
 > [Prenota: ricostruiamo con te gli immobili del defunto](/prenota): nel nostro ufficio a Roma Vigne Nuove.
 
+> [Verifica se ti serve la successione](/successioni#verifica): poche domande, un minuto, con la data di scadenza.
+
 ## Come sapere quali immobili aveva un defunto?
 
 **Si controlla in quattro passi: carte di famiglia, ricerca catastale per codice fiscale, visure di ogni immobile, ispezione ipotecaria.**

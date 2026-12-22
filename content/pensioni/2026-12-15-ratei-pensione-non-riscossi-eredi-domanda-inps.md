@@ -41,6 +41,8 @@ Quando muore un pensionato, l'INPS chiude la pensione. Ma spesso restano **soldi
 
 > [Prenota: chiediamo noi i ratei all'INPS](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza da tutta Italia.
 
+> [Verifica se ti serve la successione](/successioni#verifica): poche domande, un minuto, con la data di scadenza.
+
 ## Cosa sono i ratei di pensione maturati e non riscossi?
 
 **Sono le rate o le parti di rata che spettavano al pensionato e che non ha incassato prima della morte.** L'INPS fa due esempi: la **quota di tredicesima** maturata e la **parte dell'ultimo mese** di pensione spettante.

@@ -6,6 +6,7 @@ import LandingArticles from "~/components/blog/LandingArticles.astro";
 import JsonLdService from "~/components/seo/JsonLdService.astro";
 import SuccessioniCalc from "~/components/ui/SuccessioniCalc.astro";
 import DaCasa from "~/components/ui/DaCasa.astro";
+import VerificaSuccessione from "~/components/ui/VerificaSuccessione.astro";
 
 /*
  * Fonti (verificate il 10/11/2026):
@@ -19,6 +20,8 @@ import DaCasa from "~/components/ui/DaCasa.astro";
  * - Revisione novembre 2026 (bozza): sezioni chi/volture/tempi/prenotazione/fonti; prezzo: 600 € tutto compreso, preventivo solo per casi particolari con molte proprietà (confermato da Antonio il 14/11/2026)
  * - Moduli GHL: "Pre-valutazione successione" (ioylPrrDs1drqeYIpnW8), "Documenti successione" (3xkSAVCqTF0Rdqh652QV);
  *   calendario dedicato link.arcanis.it/widget/bookings/successioni-flaiano.
+ * - 22/12/2026: verifica in 6 domande (VerificaSuccessione) in alto al posto del modulo GHL lungo, che resta chiuso sotto;
+ *   h1 con "Dichiarazione di successione a Roma"; sezione "Cosa c'è nei 600 €".
  * - Blocco "Successione da casa" (id da-casa, 14/11/2026): dati in src/data/dacasa.ts; acconto 150 € alla consegna dei documenti,
  *   se la pratica non si può fare acconto restituito meno 49 € (decisione di Antonio, 14/11/2026).
  */
@@ -88,11 +91,11 @@ const faqs = [
 
 const props = {
   eyebrow: "Successione · a Roma o a distanza da tutta Italia",
-  title: "Un momento difficile.",
+  title: "Dichiarazione di successione a Roma.",
   highlight: "Le carte lasciale a noi.",
-  lead: "Quanto costa la successione al CAF a Roma? 600 € tutto compreso: dichiarazione, volture delle case e documenti per la banca (imposte e bolli dello Stato a parte). Per la dichiarazione il notaio non serve. In ufficio a Vigne Nuove, Municipio III, o a distanza, anche con eredi in città diverse.",
+  lead: "È un momento difficile: alla pratica pensiamo noi. 600 € tutto compreso, con dichiarazione, volture delle case e documenti per la banca. Imposte e bolli dello Stato a parte. In ufficio a Vigne Nuove, Municipio III, o a distanza, anche con eredi in città diverse.",
   bookingHref: BOOK,
-  heroCta: { label: "Calcola le tasse di successione", href: "#calcolo" },
+  heroCta: { label: "Ti serve? Scoprilo in un minuto", href: "#verifica" },
   daCasa: true,
   online: { href: "#da-casa", title: "Fallo da casa", text: "Rispondi alla pre-valutazione e carica i documenti dal telefono. L'acconto lo paghi solo dopo il nostro controllo.", cta: "Vedi come funziona →" },
   chat: {
@@ -125,13 +128,18 @@ const props = {
   price: {
     value: "600 €",
     badge: "Tutto compreso",
-    text: "Dichiarazione di successione, <b>volture catastali</b> e <b>documenti per lo svincolo in banca</b>, Solo per casi particolari con molte proprietà facciamo un preventivo scritto. Imposte e bolli dello Stato a parte, calcolati e mostrati prima della firma. Acconto di 150 € alla consegna dei documenti, saldo alla consegna della pratica. Se la pratica non si può fare, l'acconto ti viene restituito meno 49 € di spese di gestione.",
+    text: "Dichiarazione di successione, <b>volture catastali</b> e <b>documenti per lo svincolo in banca</b>. Solo per casi particolari con molte proprietà facciamo un preventivo scritto. Imposte e bolli dello Stato a parte, calcolati e mostrati prima della firma. Acconto di 150 € alla consegna dei documenti, saldo alla consegna della pratica. Se la pratica non si può fare, l'acconto ti viene restituito meno 49 € di spese di gestione.",
     cta: { label: "Fissa il primo colloquio →", href: BOOK },
   },
   faqs,
   related: [
     { label: "Guida: documenti, tempi e costi", href: "/blog/dichiarazione-successione-roma-documenti-tempi-costi" },
     { label: "Successione: CAF o notaio?", href: "/blog/successione-caf-o-notaio-quando-serve" },
+    { label: "Successione in ritardo: cosa rischi", href: "/blog/successione-in-ritardo-dopo-12-mesi-sanzioni" },
+    { label: "Successione con più eredi", href: "/blog/successione-piu-eredi-chi-la-presenta-chi-paga" },
+    { label: "Vendere la casa ereditata", href: "/blog/vendere-casa-ereditata-dopo-successione-cosa-serve" },
+    { label: "Voltura catastale per successione", href: "/blog/voltura-catastale-successione-costo-come-si-fa" },
+    { label: "Rinuncia all'eredità", href: "/blog/rinuncia-eredita-come-si-fa-costi-tempi" },
     { label: "Calcolo imposte di successione", href: "/calcolo-imposte-successione" },
     { label: "Pensione di reversibilità", href: "/pensioni" },
     { label: "730 per conto del defunto", href: "/730" },
@@ -162,10 +170,37 @@ const td = "padding:14px 16px;font-size:16px;line-height:1.45;border-top:1px sol
     <DaCasa slot="da-casa" slug="successioni" aggiornato="14 novembre 2026" />
     <!-- INDICE RAPIDO -->
     <nav aria-label="In questa pagina" style="max-width:1120px;margin:0 auto;padding:8px 24px 0;display:flex;flex-wrap:wrap;gap:8px">
-      {[["#chi","Chi deve presentarla"],["#regole","12 mesi e imposte"],["#calcolo","Calcola le imposte"],["#documenti","Documenti"],["#volture","Volture"],["#tempi","Tempi"],["#prenota","Come prenotare"],["#prezzo","Prezzo"],["#fonti","Fonti"]].map(([h,l]) => (
+      {[["#verifica","Ti serve?"],["#compreso","Cosa c'è nei 600 €"],["#chi","Chi deve presentarla"],["#regole","12 mesi e imposte"],["#calcolo","Calcola le imposte"],["#documenti","Documenti"],["#volture","Volture"],["#tempi","Tempi"],["#prenota","Come prenotare"],["#prezzo","Prezzo"],["#fonti","Fonti"]].map(([h,l]) => (
         <a href={h} style="text-decoration:none;font-weight:800;font-size:15px;color:#14142B;background:#F1EEFF;border-radius:999px;padding:10px 16px">{l}</a>
       ))}
     </nav>
+
+    <!-- VERIFICA (22/12/2026: prima era in fondo, con il solo modulo GHL da 17 campi) -->
+    <section id="verifica" style="background:#F1EEFF;scroll-margin-top:80px">
+      <div style="max-width:860px;margin:0 auto;padding:56px 24px;display:flex;flex-direction:column;gap:18px">
+        <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(32px,5vw,48px);line-height:1;font-weight:800">Ti serve la successione? Scoprilo in un minuto</h2>
+        <p style="margin:0;font-size:18px;line-height:1.5;color:#3F3F5A">Rispondi a poche domande, senza lasciare nome e telefono. Vedi subito se la dichiarazione serve, entro quando, quanto si spende e cosa portare.</p>
+        <VerificaSuccessione />
+        <details class="c11" style="background:#fff">
+          <summary class="c16">Preferisci che ti richiamiamo noi? Compila il modulo</summary>
+          <iframe loading="lazy" src={VERIFICA} style="width:100%;height:900px;border:none;border-radius:20px" id="inline-ioylPrrDs1drqeYIpnW8" data-layout="{'id':'INLINE'}" title="Pre-valutazione successione"></iframe>
+          <p style="margin:0;padding:8px 0;font-size:15px;color:#3F3F5A">Il modulo non si carica? <a href={VERIFICA} target="_blank" rel="noopener" style="font-weight:800">Aprilo in una nuova pagina</a> o chiamaci allo <a href="tel:+390697845429" style="font-weight:800">06 9784 5429</a>.</p>
+        </details>
+      </div>
+      <script is:inline src="https://link.arcanis.it/js/form_embed.js"></script>
+    </section>
+
+    <!-- COSA C'È NEI 600 € -->
+    <section class="c46" id="compreso" style="scroll-margin-top:80px">
+      <h2 class="c1">Cosa c'è nei 600 €</h2>
+      <p style={`${p};font-size:18px;max-width:780px`}>Un prezzo solo per tutta la famiglia: non cambia con il numero degli eredi né con il valore dell'eredità. Se siete in tre, sono 200 € a testa. Solo con molte proprietà facciamo prima un preventivo scritto.</p>
+      <div class="c17">
+        <div style={card}><h3 style={h3}>Prima</h3><p style={p}>Colloquio, albero genealogico, visure catastali e lista dei documenti giusta per voi. Con una delega chiediamo noi i saldi alle banche.</p></div>
+        <div style={card}><h3 style={h3}>La pratica</h3><p style={p}>Calcolo di quote e imposte voce per voce, richiesta dell'agevolazione prima casa se spetta, invio all'Agenzia delle Entrate e volture delle case.</p></div>
+        <div style={card}><h3 style={h3}>Dopo</h3><p style={p}>Controllo dell'esito delle volture, ricevuta, attestazione e documenti per sbloccare i conti. Una sola persona vi segue dall'inizio alla fine.</p></div>
+      </div>
+      <p style={p}><b>A parte:</b> imposte, tasse e bolli dello Stato, uguali ovunque andiate, e gli atti del notaio se servono. Ve lo diciamo prima della firma.</p>
+    </section>
 
     <!-- CHI DEVE PRESENTARLA -->
     <section class="c46" id="chi" style="scroll-margin-top:80px">
@@ -331,24 +366,11 @@ const td = "padding:14px 16px;font-size:16px;line-height:1.45;border-top:1px sol
       <p style={p}>Vuoi capire meglio prima? Leggi la guida <a href="/blog/dichiarazione-successione-roma-documenti-tempi-costi" style="color:#5B3DF5;font-weight:800">Dichiarazione di successione a Roma: documenti, tempi e costi</a>.</p>
     </section>
 
-    <!-- VERIFICA -->
-    <section id="verifica" style="background:#F1EEFF;scroll-margin-top:80px">
-      <div style="max-width:860px;margin:0 auto;padding:72px 24px;display:flex;flex-direction:column;gap:18px">
-        <span style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px">Senza impegno</span>
-        <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(32px,5vw,48px);line-height:1;font-weight:800">Verifica cosa serve nel tuo caso</h2>
-        <p style="margin:0;font-size:18px;line-height:1.5;color:#3F3F5A">Rispondi a poche domande: ti diciamo se la dichiarazione serve, entro quando e quali documenti preparare. Ti richiamiamo noi negli orari d'ufficio.</p>
-        <div style="background:#fff;border-radius:28px;padding:16px">
-          <iframe src={VERIFICA} style="width:100%;height:900px;border:none;border-radius:20px" id="inline-ioylPrrDs1drqeYIpnW8" data-layout="{'id':'INLINE'}" title="Pre-valutazione successione"></iframe>
-        </div>
-        <p style="margin:0;font-size:15px;color:#3F3F5A">Il modulo non si carica? <a href={VERIFICA} target="_blank" rel="noopener" style="font-weight:800">Aprilo in una nuova pagina</a>, <a href={WA} target="_blank" rel="noopener" style="font-weight:800">scrivici su WhatsApp</a> o chiamaci allo <a href="tel:+390697845429" style="font-weight:800">06 9784 5429</a>.</p>
-      </div>
-      <script is:inline src="https://link.arcanis.it/js/form_embed.js"></script>
-    </section>
   </ServiceLanding>
 
   <div class="lp"><section class="c47" id="fonti">
     <h2 class="c55">Fonti ufficiali</h2>
-    <p class="c4"><b>Aggiornato il 14 novembre 2026.</b> Termini, esonero, aliquote e pagamento seguono il D.Lgs. 346/1990 e le istruzioni dell'Agenzia delle Entrate; il prezzo è quello pubblicato in questa pagina.</p>
+    <p class="c4"><b>Aggiornato il 22 dicembre 2026.</b> Termini, esonero, aliquote e pagamento seguono il D.Lgs. 346/1990 e le istruzioni dell'Agenzia delle Entrate; il prezzo è quello pubblicato in questa pagina.</p>
     <ul class="c4" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
       <li><a href="https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-di-successione/cosa-dichiarazioni-successione" target="_blank" rel="noopener">Agenzia delle Entrate - Dichiarazione di successione</a> · chi deve presentarla, termini, esonero</li>
       <li><a href="https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-di-successione/imposte-dichsucc" target="_blank" rel="noopener">Agenzia delle Entrate - Come pagare le imposte</a></li>

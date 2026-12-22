@@ -120,7 +120,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (130, status published o ready)
+## Articoli online (135, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -273,7 +273,12 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/immobili-intestati-defunto-come-scoprirli-successione — Immobili intestati a un defunto: come sapere quali case e terreni aveva prima della successione (agg. 2026-12-22)
 - /blog/ipoteca-casa-come-sapere-ispezione-ipotecaria — Come sapere se una casa ha un'ipoteca o un pignoramento: ispezione ipotecaria, costi e cancellazione (agg. 2026-12-22)
 - /blog/planimetria-catastale-come-richiederla-delega — Planimetria catastale: come richiederla gratis online, con delega, e cosa fare se non corrisponde (agg. 2026-12-22)
+- /blog/rinuncia-eredita-come-si-fa-costi-tempi — Rinuncia all'eredità: come si fa, quanto costa, entro quando e chi subentra (agg. 2026-12-22)
 - /blog/successione-caf-o-notaio-quando-serve — Successione: serve il notaio o basta il CAF? Cosa fa ciascuno e quando il notaio è obbligatorio (agg. 2026-12-17)
+- /blog/successione-in-ritardo-dopo-12-mesi-sanzioni — Successione in ritardo dopo 12 mesi: sanzioni, ravvedimento e come rimediare (agg. 2026-12-22)
+- /blog/successione-piu-eredi-chi-la-presenta-chi-paga — Successione con più eredi: chi la presenta, chi paga e come si divide (agg. 2026-12-22)
 - /blog/successione-solo-conto-corrente-esonero-banca — Successione con solo un conto corrente: serve la dichiarazione? Esonero, banca e imposte (agg. 2026-11-28)
 - /blog/tasse-successione-parenti-coniuge-figli-fratelli-nipoti — Tasse di successione per parenti: quanto pagano coniuge, figli, fratelli, nipoti, zii e conviventi (agg. 2026-12-17)
+- /blog/vendere-casa-ereditata-dopo-successione-cosa-serve — Vendere casa ereditata: cosa serve dopo la successione, passo per passo (agg. 2026-12-22)
 - /blog/visura-catastale-gratis-online-come-richiederla — Visura catastale gratis online: come richiederla, anche con il codice fiscale, e come leggerla (agg. 2026-12-22)
+- /blog/voltura-catastale-successione-costo-come-si-fa — Voltura catastale per successione: quanto costa, come si fa e come controllarla (agg. 2026-12-22)

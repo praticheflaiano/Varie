@@ -55,6 +55,8 @@ In questa guida trovi, spiegato in modo semplice, quanto costa (il servizio e le
 
 > [Prenota una consulenza per la successione](/prenota): ti diciamo cosa serve e quanto pagherai di imposte prima di firmare.
 
+> [Verifica se ti serve la successione](/successioni#verifica): poche domande, un minuto, con la data di scadenza.
+
 ## Quanto costa fare la successione al CAF?
 
 Da noi la successione costa **600 € tutto compreso**: dichiarazione, volture catastali e documenti per sbloccare i conti in banca. Le **imposte dello Stato sono a parte** e te le mostriamo prima della firma.
