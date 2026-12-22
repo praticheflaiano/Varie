@@ -1,0 +1,55 @@
+---
+// Acquisto online del SIISL nella pagina /siisl (22/12/2026, ok di Antonio): passi, pagamento GHL, tessera, condizioni.
+// Prezzi come /prezzi. Mai chiedere SPID, password o codici: con SPID o CIE li digita la persona, in videochiamata guidata.
+import { CONTACT, PAGA_SIISL } from "~/consts";
+const wa = (t: string) => `${CONTACT.whatsapp.link}?text=${encodeURIComponent(t)}`;
+const WA_TESSERA = wa("Buongiorno, ho la tessera e vorrei il SIISL fatto da voi a 20 €. Mi mandate il link per pagare?");
+const WA_DOMANDA = wa("Buongiorno, ho una domanda sul SIISL prima di pagare: ");
+const passi = [
+  { t: "Paghi 25 € con carta", d: "Lasci nome, email e telefono nella pagina di pagamento. La ricevuta arriva per email." },
+  { t: "Ci mandi le informazioni su WhatsApp", d: "Studi, lavori fatti, patenti e il curriculum, se ce l'hai. Dopo il pagamento trovi il messaggio già pronto." },
+  { t: "Compiliamo noi", d: "Con SPID o CIE lo facciamo insieme a distanza: i codici li scrivi tu. Se non li hai, lo presentiamo noi come patronato e ti chiediamo di compilare il mandato." },
+];
+---
+<section class="c46" id="online" style="scroll-margin-top:90px">
+  <h2 class="c43">Fallo fare a noi, da casa: 25 €</h2>
+  <p class="c63">Curriculum online e Patto di attivazione digitale, da tutta Italia. Prima di pagare controlla di aver ricevuto l'SMS che ti dice che sei iscritto al SIISL.</p>
+  <ol class="so-passi">
+    {passi.map((p, i) => <li><span aria-hidden="true">{i + 1}</span><div><h3>{p.t}</h3><p>{p.d}</p></div></li>)}
+  </ol>
+  <div class="so-azioni">
+    <a class="so-paga" href={PAGA_SIISL} data-compra="siisl-paga" data-siisl-paga>Paga 25 € e iniziamo</a>
+    <a class="so-altro" href={WA_DOMANDA} target="_blank" rel="noopener">Ho una domanda</a>
+  </div>
+  <p class="c4"><b>Hai la tessera?</b> Paghi 20 €: <a href={WA_TESSERA} target="_blank" rel="noopener">scrivici prima su WhatsApp</a>, controlliamo la tessera e ti mandiamo il link giusto.</p>
+  <p class="c4"><b>Vuoi farlo da solo?</b> È gratis, con SPID o CIE su siisl.lavoro.gov.it.</p>
+  <details class="so-cond">
+    <summary>Condizioni del servizio</summary>
+    <p>Il servizio è l'aiuto a compilare il curriculum e il Patto di attivazione digitale sul SIISL. Non comprende la domanda NASpI, che è gratuita, e non garantisce un lavoro né il pagamento dell'indennità, che dipendono da altri enti.</p>
+    <p>Lavoriamo negli <a href="/contatti">orari d'ufficio</a>. I 15 giorni per completare il SIISL partono dall'iscrizione, non dal pagamento: se mancano pochi giorni, scrivici prima di pagare.</p>
+    <p>Se non possiamo completare il servizio per un motivo che non dipende da te, ti rimborsiamo tutto.</p>
+    <p>Hai 14 giorni per recedere. Pagando ci chiedi di iniziare subito: quando il servizio è stato completato il recesso non è più possibile (Codice del consumo, artt. 52 e 59).</p>
+    <p>Non ti chiediamo mai password, PIN o codici SPID: non mandarli a nessuno, nemmeno a noi. I tuoi dati sono trattati come scritto nella <a href="/privacy">pagina privacy</a>.</p>
+  </details>
+</section>
+<script is:inline>
+  // Ricorda da quale pagina è iniziata la visita, per contarla dopo il pagamento (solo il percorso, nessun dato della persona).
+  document.querySelector("[data-siisl-paga]")?.addEventListener("click", function () {
+    try { sessionStorage.setItem("pf-siisl", (sessionStorage.getItem("pf-ingresso") || location.pathname).split(" ")[0]); } catch (e) {}
+  });
+</script>
+<style>
+  .so-passi { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+  .so-passi li { display: flex; gap: 14px; background: #fff; border: 2px solid #14142B; border-radius: 24px; padding: 20px; }
+  .so-passi span { flex: none; width: 36px; height: 36px; border-radius: 999px; background: #D4FF4F; color: #14142B; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .so-passi h3 { margin: 0 0 6px; font-family: 'Bricolage Grotesque', sans-serif; font-size: 20px; line-height: 1.15; }
+  .so-passi p { margin: 0; font-size: 16px; line-height: 1.5; color: #3F3F5A; }
+  .so-azioni { display: flex; flex-wrap: wrap; gap: 12px; }
+  .so-azioni a { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 14px 26px; border-radius: 999px; font-weight: 800; font-size: 18px; text-decoration: none; }
+  .so-paga { background: #5B3DF5; color: #fff; box-shadow: 0 5px 0 #14142B; }
+  .so-altro { background: #fff; color: #14142B; border: 2px solid #14142B; }
+  .so-cond { background: #F1EEFF; border-radius: 20px; padding: 6px 20px; }
+  .so-cond summary { cursor: pointer; font-weight: 800; padding: 12px 0; }
+  .so-cond p { margin: 0 0 12px; font-size: 16px; line-height: 1.55; color: #34344A; }
+  @media (max-width: 480px) { .so-azioni a { width: 100%; } }
+</style>

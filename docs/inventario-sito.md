@@ -24,7 +24,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (93)
+## Pagine (94)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -101,6 +101,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /servizi/patronato — Patronato a Roma Vigne Nuove: pensioni, NASpI, invalidità
 - /servizi/servizi-vari — Servizi vari a Roma: PEC, utenze, certificati, assicurazioni
 - /siisl — SIISL NASpI a Roma: Patto di attivazione digitale
+- /siisl/pagato — SIISL: cosa fare dopo il pagamento
 - /situazioni — Cosa ti è successo? Le pratiche giuste a Roma
 - /situazioni/[slug]
 - /stima-pensione — Calcolo pensione online da estratto conto INPS | Flaiano Roma

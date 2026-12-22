@@ -196,6 +196,12 @@ export const GHL = {
   tesseraFunnel: "/richiesta",
 } as const;
 
+/** Acquisti online (22/12/2026, ok di Antonio): SIISL pagato dal sito e pulsanti "Fatelo voi" negli articoli.
+ *  Spenti finché `PUBLIC_ACQUISTI_ONLINE` non è "1" nel progetto Vercel info-praticheflaiano. Procedura 10. */
+export const ACQUISTI_ONLINE_ATTIVI = import.meta.env.PUBLIC_ACQUISTI_ONLINE === "1";
+/** Link di pagamento GHL "SIISL fatto da noi, online" (prodotto SIISL, 25 €); dopo il pagamento torna a /siisl/pagato. */
+export const PAGA_SIISL = "https://link.arcanis.it/payment-link/6b2aef89a17ab0498e058889";
+
 /** Documenti online (Antonio, 21/12/2026): la voce del menu e del piè di pagina compare da sola quando il servizio è
  *  acceso (`PUBLIC_DOCUMENTI_ATTIVO=1` nel progetto Vercel info-praticheflaiano); finché è in prova non c'è. */
 export const DOCUMENTI_ONLINE_ATTIVO = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";

@@ -5,8 +5,51 @@
 // Regole: solo fatti già scritti nelle pagine collegate, nessun prezzo, ISEE e RED solo in ufficio
 // (l'ISEE non si propone mai a distanza: Antonio, 7/12 e 17/12/2026).
 
+// Acquisti online e due pulsanti (22/12/2026, ok di Antonio): "Fatelo voi" con il prezzo, che porta al servizio, e "Ho una domanda"
+// su WhatsApp. Procedura vault/procedure/10-acquisti-online.md. Spenti finché PUBLIC_ACQUISTI_ONLINE non è "1" nel progetto Vercel info-praticheflaiano (accensione: 11/01/2027).
+// `compra.prezzo` si controlla alla build con la riga `voce` di src/pages/prezzi.astro (controllaPrezzi in sync-content.mjs).
+export const ACQUISTI_ACCESI = typeof process !== "undefined" && process.env.PUBLIC_ACQUISTI_ONLINE === "1";
+const NASPI_ACQUISTI = {
+  t: "Devi fare il SIISL? Lo compiliamo noi",
+  d: "Curriculum e Patto di attivazione digitale, a distanza da tutta Italia. Da solo è gratis con SPID o CIE; se lo facciamo noi costa 25 €, 20 € con la tessera.",
+  link: [
+    { h: "/naspi/ricorso", b: "Ricorso NASpI" },
+    { h: "/naspi/fondo-garanzia-tfr", b: "TFR e stipendi non pagati" },
+  ],
+  compra: { h: "/siisl#online", b: "Fatelo voi: 25 €", id: "siisl", voce: "SIISL fatto da noi", prezzo: "25 €" },
+  whatsapp: true,
+  categoria: false,
+};
+/** Gruppi che esistono solo ad acquisti accesi. */
+const GRUPPI_ACQUISTI = {
+  stima: {
+    t: "Vuoi sapere quando esci e con quanto?",
+    d: "La stima parte dal tuo estratto conto INPS: tutte le strade di uscita con date e importi stimati, in PDF, e la consulenza con un operatore. È una stima indicativa.",
+    link: [],
+    compra: { h: "/stima-pensione", b: "Fatela voi: 60 €", id: "stima", voce: "Stima della pensione online", prezzo: "60 €" },
+    whatsapp: true,
+    categoria: false,
+  },
+  dimissioni: {
+    t: "Le dimissioni le inviamo noi, anche senza SPID",
+    d: "Compili il modulo e paghi con carta, da tutta Italia. Prima di inviare controlliamo preavviso e data. Se hai la tessera costa 20 €: scrivici prima di pagare.",
+    link: [],
+    compra: { h: "/dimissioni-online#da-casa", b: "Fatele voi: 25 €", id: "dimissioni", voce: "Dimissioni online", prezzo: "25 €" },
+    whatsapp: true,
+    categoria: false,
+  },
+  successioni: {
+    t: "La successione la facciamo noi",
+    d: "Dichiarazione, volture e documenti per la banca, tutto compreso. Imposte e bolli sono a parte. In ufficio a Roma o a distanza.",
+    link: [{ h: "/calcolo-imposte-successione", b: "Calcola le imposte" }],
+    compra: { h: "/successioni", b: "Fatela voi: 600 €", id: "successioni", voce: "Successione", prezzo: "600 €" },
+    whatsapp: true,
+    categoria: false,
+  },
+};
+
 export const GRUPPI = {
-  naspi: {
+  naspi: ACQUISTI_ACCESI ? NASPI_ACQUISTI : {
     t: "Prendi la NASpI? Queste pratiche le seguiamo noi",
     d: "Anche a distanza, da tutta Italia. Scrivici su WhatsApp: ti diciamo cosa serve e il costo prima di iniziare.",
     link: [
@@ -36,6 +79,7 @@ export const GRUPPI = {
     whatsapp: true,
     categoria: false,
   },
+  ...(ACQUISTI_ACCESI ? GRUPPI_ACQUISTI : {}),
   invalidita: {
     t: "Vuoi sapere cosa aspettarti dalla visita?",
     d: "Ti leggiamo i referti prima della visita e ti aiutiamo con la domanda: medico certificatore e patronato nello stesso ufficio, oppure a distanza.",
@@ -98,6 +142,15 @@ export const PAGINE = {
   "percentuale-invalidita-diabete-tabella-punti": "invalidita",
   "percentuale-invalidita-tumore-tabella-punti-cosa-spetta": "invalidita",
   "percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta": "invalidita",
+  ...(ACQUISTI_ACCESI ? {
+    "requisiti-pensione-2027-vecchiaia-anticipata": "stima",
+    "quota-64-pensione-anticipata-2027-requisiti": "stima",
+    "dimissioni-online-senza-spid-come-fare": "dimissioni",
+    "dimissioni-giusta-causa-naspi": "dimissioni",
+    "dichiarazione-successione-roma-documenti-tempi-costi": "successioni",
+    "successione-caf-o-notaio-quando-serve": "successioni",
+    "tasse-successione-parenti-coniuge-figli-fratelli-nipoti": "successioni",
+  } : {}),
   ...Object.fromEntries(Object.keys(DOCUMENTI).filter((s) => GRUPPI[`doc:${s}`]).map((s) => [s, `doc:${s}`])),
 };
 
@@ -111,8 +164,17 @@ export function servizioHtml(chiave, { waLink, canale }) {
   const link = g.link.map((l) => `<li><a href="${l.h}">${esc(l.b)}</a></li>`).join("");
   const bottoni = [];
   if (g.canale) bottoni.push(`<a class="servizio-box__btn" href="${canale}" target="_blank" rel="noopener">Segui il canale WhatsApp</a>`);
-  if (g.whatsapp) bottoni.push(`<a class="servizio-box__btn" href="${waLink}" target="_blank" rel="noopener">Scrivici su WhatsApp</a>`);
+  if (g.compra) bottoni.push(`<a class="servizio-box__btn servizio-box__btn--compra" href="${g.compra.h}" data-compra="${g.compra.id}">${esc(g.compra.b)}</a>`);
+  if (g.whatsapp) bottoni.push(`<a class="servizio-box__btn" href="${waLink}" target="_blank" rel="noopener">${g.compra ? "Ho una domanda" : "Scrivici su WhatsApp"}</a>`);
   return `<aside class="servizio-box" data-pagefind-ignore aria-label="Servizio collegato"><p class="servizio-box__t">${esc(g.t)}</p><p class="servizio-box__d">${esc(g.d)}</p>${link ? `<ul class="servizio-box__l">${link}</ul>` : ""}<p class="servizio-box__a">${bottoni.join(" ")}</p></aside>`;
+}
+
+/** Prezzi dei pulsanti che non corrispondono alla riga di /prezzi (testo di src/pages/prezzi.astro); elenco vuoto = tutto a posto. */
+export function prezziDiversi(testoPrezzi) {
+  const righe = testoPrezzi.split("\n");
+  return Object.values(GRUPPI).map((g) => g.compra).filter(Boolean)
+    .filter((c) => !righe.some((r) => r.includes(`nome: "${c.voce}"`) && new RegExp(`(^|[^\\d.])${c.prezzo}`).test(r)) || !c.b.includes(c.prezzo))
+    .map((c) => `${c.voce} ${c.prezzo}`);
 }
 
 /** true se in quella pagina il riquadro di categoria (INLINE_CTA) va tolto. */

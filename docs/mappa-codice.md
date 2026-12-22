@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-22. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-273 file, 4 senza descrizione.
+275 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -100,6 +100,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/ui/ServiceBlock.astro` — Card servizio nello stile "giovane": colori a rotazione, icona viola/lime, link al funnel giusto.
 - `sito/src/components/ui/ServiceLanding.astro` — Pagina servizio nello stesso stile delle landing (ISEE, 730, NASpI...): usa le classi di /landing.css.
 - `sito/src/components/ui/ShareBar.astro` — Pulsanti "Condividi": WhatsApp, Facebook, email, copia link e, sui telefoni, il menu di condivisione del sistema.
+- `sito/src/components/ui/SiislOnline.astro` — Acquisto online del SIISL nella pagina /siisl (22/12/2026, ok di Antonio): passi, pagamento GHL, tessera, condizioni.
 - `sito/src/components/ui/SuccessioniCalc.astro` — Calcolatore delle imposte di successione (successioni aperte dal 1/1/2025, autoliquidazione).
 - `sito/src/components/ui/VideoUfficiale.astro` — Video ufficiale di un ente pubblico (INPS, Agenzia Entrate-Riscossione, Roma Capitale), 19/12/2026.
 
@@ -267,6 +268,9 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/servizi/index.astro` — Pagina /servizi: tutti i servizi divisi in CAF, patronato e servizi vari.
 - `sito/src/pages/servizi/patronato.astro` — Pagina /servizi/patronato: servizi patronato (ServiceBlock), guide NASpI e domande frequenti.
 - `sito/src/pages/servizi/servizi-vari.astro` — Pagina /servizi/servizi-vari: PEC, utenze, certificati, assicurazioni (ServiceBlock).
+
+## sito/src/pages/siisl/
+- `sito/src/pages/siisl/pagato.astro` — Pagina a cui torna chi ha pagato il SIISL online (link di pagamento GHL, noindex): cosa mandare su WhatsApp.
 
 ## sito/src/pages/situazioni/
 - `sito/src/pages/situazioni/[slug].astro` — Una pagina per ogni situazione di vita (dati in src/data/situazioni.ts).

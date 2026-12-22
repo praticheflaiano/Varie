@@ -11,6 +11,7 @@
 
 | Quando controllare | Cosa cambia | File da aggiornare | Fonte da controllare |
 |---|---|---|---|
+| 11/01/2027 | Accendere gli acquisti online (SIISL e pulsanti con il prezzo) dopo la prova di pagamento e l'ok di Antonio; 14 giorni dopo leggere `/_ordine/` e gli incassi GHL | `vault/procedure/10-acquisti-online.md` | GHL, Vercel Web Analytics |
 | ogni mese, giorni 1-5 | Date dei pagamenti INPS del mese (pensioni, Assegno Unico, ADI, NASpI) e banner "prossimi pagamenti" | `sito/src/data/pagamenti.ts` (PAG_MESE, PAG_DATE); `sito/src/pages/pagamenti-inps.astro` (MESE_PRINCIPALE, SEO_TITLE, SEO_DESC, AGGIORNATO, mesi) | inps.it, notizie sui pagamenti del mese |
 | ogni mese, giorno 1 (automatico) | Mese in titolo, h1, In breve e prima FAQ di /naspi/pagamento: si calcola alla build (Antonio, 18/12/2026); l'attività programmata "Deploy di inizio mese" fa il deploy di produzione e IndexNow. L'INPS non pubblica date NASpI: se un mese ne pubblica una, scriverla con la fonte | `sito/src/pages/naspi/pagamento.astro` (MESE, DIC_2026) | inps.it, messaggi e notizie sui pagamenti del mese |
 | ogni mese, giorni 1-5 | "Le domande del momento" | `sito/src/data/domande-momento.ts` (MESE, DOMANDE_MOMENTO) | Search Console, query degli ultimi 28 giorni |

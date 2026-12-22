@@ -1,0 +1,49 @@
+---
+// Pagina a cui torna chi ha pagato il SIISL online (link di pagamento GHL, noindex): cosa mandare su WhatsApp. Procedura 10.
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import { CONTACT } from "~/consts";
+const wa = (t: string) => `${CONTACT.whatsapp.link}?text=${encodeURIComponent(t)}`;
+const CON = wa("Buongiorno, ho pagato il SIISL online e vi chiedo di iniziare subito. Ho lo SPID o la CIE. Il mio nome e cognome: ");
+const SENZA = wa("Buongiorno, ho pagato il SIISL online e vi chiedo di iniziare subito. Non ho SPID né CIE. Il mio nome e cognome: ");
+---
+<BaseLayout title="SIISL: cosa fare dopo il pagamento" description="Cosa mandarci dopo il pagamento del servizio SIISL." noindex>
+  <section class="sp">
+    <h1>Pagamento fatto? Manca un messaggio</h1>
+    <p>Se il pagamento è andato a buon fine ricevi la ricevuta per email. Ora scrivici su WhatsApp, così iniziamo: scegli il pulsante giusto, il messaggio è già pronto.</p>
+    <div class="sp-az">
+      <a href={CON} target="_blank" rel="noopener">Ho SPID o CIE</a>
+      <a href={SENZA} target="_blank" rel="noopener">Non ho SPID né CIE</a>
+    </div>
+    <h2>Cosa mandarci nella chat</h2>
+    <ul>
+      <li>il curriculum, se ne hai uno, anche in foto</li>
+      <li>titoli di studio, corsi, lingue e patenti</li>
+      <li>i lavori fatti, con date e mansioni</li>
+      <li>email e cellulare che usi davvero: la piattaforma li controlla con un codice</li>
+      <li>la data dell'SMS che ti dice che sei iscritto al SIISL</li>
+    </ul>
+    <p>Se non hai SPID né CIE, compila anche il <a href="/mandato">mandato al patronato</a>: ci autorizza a presentarlo per te.</p>
+    <p><b>Non mandarci password, PIN o codici SPID.</b> Non te li chiederemo mai.</p>
+    <p>Ti rispondiamo negli <a href="/contatti">orari d'ufficio</a>. Se il pagamento non è riuscito, torna alla <a href="/siisl">pagina del SIISL</a>.</p>
+  </section>
+  <script is:inline>
+    // Acquisto contato una volta, con la pagina da cui è iniziata la visita: /_ordine/siisl-pagato<pagina>. Senza cookie né dati della persona.
+    window.addEventListener("load", function () {
+      try {
+        var da = sessionStorage.getItem("pf-siisl");
+        if (!da) return;
+        sessionStorage.removeItem("pf-siisl");
+        window.va("pageview", { route: "/_ordine/siisl-pagato", path: "/_ordine/siisl-pagato" + da });
+      } catch (e) {}
+    });
+  </script>
+</BaseLayout>
+<style>
+  .sp { max-width: 820px; margin: 0 auto; padding: 32px 16px 72px; display: flex; flex-direction: column; gap: 18px; color: #14142B; font-size: 17px; line-height: 1.55; }
+  .sp h1 { margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(30px, 6vw, 44px); line-height: 1.05; }
+  .sp h2 { margin: 8px 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; }
+  .sp p { margin: 0; }
+  .sp ul { margin: 0; padding-left: 22px; display: grid; gap: 8px; list-style: disc; }
+  .sp-az { display: flex; flex-wrap: wrap; gap: 12px; }
+  .sp-az a { flex: 1 1 260px; display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 14px 24px; border-radius: 999px; background: #25D366; color: #14142B; font-weight: 800; font-size: 18px; text-decoration: none; box-shadow: 0 5px 0 #14142B; }
+</style>

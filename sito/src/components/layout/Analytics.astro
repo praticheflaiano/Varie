@@ -174,6 +174,9 @@ const GA_ID = "G-R9QW21KB4Y";
       if (!a) return;
       var h = a.getAttribute("href") || "";
       var pag = { pagina: location.pathname };
+      // Pulsanti di acquisto con data-compra (22/12/2026): /_ordine/<servizio><pagina>, tutti contati, senza cookie
+      var compra = a.getAttribute("data-compra");
+      if (compra) try { window.va("pageview", { route: "/_ordine/" + compra, path: "/_ordine/" + compra + location.pathname }); } catch (e) {}
       if (h.indexOf("tel:") === 0) { ev("click_telefono", pag); contatto("telefono"); }
       else if (h.indexOf("whatsapp.com/channel") > -1) { ev("click_canale_whatsapp", pag); contatto("canale-whatsapp"); }
       else if (h.indexOf("wa.me") > -1 || h.indexOf("whatsapp") > -1) { ev("click_whatsapp", pag); contatto("whatsapp"); }
