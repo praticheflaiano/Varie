@@ -1,0 +1,182 @@
+---
+/**
+ * Contributo caregiver 2027: verifica del profilo e del massimo del contributo (23/12/2026, richiesta di Antonio dopo il voto
+ * definitivo del Senato). Regole e fonti in src/lib/contributo-caregiver.ts; tabella calcolata con la stessa funzione.
+ * La legge entra in vigore il giorno dopo la Gazzetta e la piattaforma INPS non è ancora aperta: quando cambia qualcosa aggiornare
+ * questa pagina, l'articolo /blog/legge-caregiver-familiare-ddl-senato-contributo e /caregiver (righe in docs/aggiornamenti-programmati.md).
+ * La legge non parla di patronati: non scrivere che presentiamo noi la domanda finché l'INPS non dà istruzioni.
+ */
+import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
+import { massimoTrimestre, AGGIORNATO_CAREGIVER } from "~/lib/contributo-caregiver";
+
+const eur = (n: number) => n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €";
+const TABELLA = [10000, 15000, 17500, 20000, 22500, 24800].map((i) => ({ i, m: massimoTrimestre(i) }));
+
+const faqs = [
+  { q: "Quanto prende il caregiver familiare dal 2027?", a: `Al massimo ${eur(1200)} a trimestre, circa 400 € al mese. Non è una cifra garantita: ogni trimestre un decreto fissa l'importo in base ai fondi e a quante persone lo hanno chiesto.` },
+  { q: "Qual è il limite di ISEE per il contributo caregiver?", a: "25.000 €. Fino a 15.000 € l'importo è uguale per tutti, poi si riduce: con un ISEE di 20.000 € è la metà." },
+  { q: "Se lavoro posso avere il contributo?", a: "Solo se i tuoi redditi da lavoro non superano 3.000 € lordi l'anno. Il riconoscimento e le tutele sul lavoro valgono invece anche per chi lavora." },
+  { q: "Quando si può fare la domanda?", a: "Non ancora. La legge deve essere pubblicata in Gazzetta Ufficiale e l'INPS deve aprire la piattaforma online: la legge dice entro il 2 gennaio 2027, ma al 23 dicembre 2026 l'INPS non ha dato una data." },
+  { q: "Il verbale della legge 104 basta per il contributo?", a: "Da solo no. Per il profilo prevalente, l'unico con il contributo, deve essere certificata anche la non autosufficienza della persona assistita." },
+  { q: "Il contributo conta nell'ISEE o si paga l'IRPEF?", a: "No. Non è tassato e non entra nel reddito dell'ISEE." },
+];
+const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Verifica del contributo caregiver 2027", alternateName: ["Calcolo contributo caregiver", "Calcolo bonus caregiver"], url: "https://praticheflaiano.it/calcolo-contributo-caregiver", applicationCategory: "FinanceApplication", operatingSystem: "Web", isAccessibleForFree: true, inLanguage: "it-IT", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } });
+---
+
+<ToolGuideLayout
+  title="Contributo caregiver 2027: ti spetta? Calcolo e requisiti"
+  description="Contributo caregiver 2027: 6 domande per sapere il tuo profilo, se ti spetta e il massimo a trimestre con il tuo ISEE. Patronato e CAF a Roma Vigne Nuove."
+  path="/calcolo-contributo-caregiver"
+  h1="Contributo caregiver 2027: ti spetta? Fai la verifica"
+  kicker="Calcolatore gratuito · chi assiste un familiare"
+  crumbs={[{ name: "Caregiver familiare", href: "/caregiver" }, { name: "Contributo caregiver 2027", href: "/calcolo-contributo-caregiver" }]}
+  category="invalidita-civile"
+  prenota={{ t: "Prenota: controlliamo verbale e ISEE", s: "In ufficio a Roma Vigne Nuove, dall'11 gennaio 2027" }}
+  calcolo="la verifica del contributo caregiver"
+  updated="2026-12-23"
+  published="2026-12-23"
+  image="/og/calcolo-contributo-caregiver.jpg"
+  imageAlt="Contributo caregiver 2027: ti spetta?"
+  related={["legge-caregiver-familiare-ddl-senato-contributo", "indennita-accompagnamento-2026-requisiti-importo-domanda", "legge-104-comma-1-comma-3-differenza-benefici"]}
+  sources={[
+    { t: "Senato della Repubblica, comunicato della seduta n. 488 del 23 dicembre 2026 (approvazione definitiva del ddl n. 2063)", url: "https://www.senato.it/lavori/assemblea/comunicato-di-seduta?num=488" },
+    { t: "Atto Senato n. 2063, testo approvato: articoli 2, 4, 14 e 18", url: "https://www.senato.it/service/PDF/PDFServer/BGT/01524438.pdf" },
+  ]}
+  faq={faqs}
+>
+  <script slot="head" type="application/ld+json" set:html={appLd} />
+
+  <blockquote slot="intro">
+    <p><strong>A chi spetta il contributo caregiver?</strong> A un familiare maggiorenne che vive con la persona non autosufficiente, la segue per almeno 91 ore a settimana, ha un ISEE fino a 25.000 € e guadagna al massimo 3.000 € lordi l'anno con il lavoro.</p>
+    <p><strong>In breve</strong></p>
+    <ul>
+      <li>Al massimo <strong>1.200 € a trimestre</strong>, dal 2027. L'importo vero si decide ogni tre mesi.</li>
+      <li>Fino a <strong>15.000 €</strong> di ISEE è pieno, poi scende fino a zero a <strong>25.000 €</strong>.</li>
+      <li>La legge è stata <strong>approvata il 23 dicembre 2026</strong>, ma non è ancora in Gazzetta Ufficiale.</li>
+      <li><strong>Oggi la domanda non si può ancora fare</strong>: l'INPS deve aprire la piattaforma.</li>
+    </ul>
+  </blockquote>
+
+  <div slot="tool">
+    <form id="cg" onsubmit="return false" novalidate style="background:#F1EEFF;border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 6px 0 #14142B">
+      <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:28px;line-height:1.1;color:#14142B">Rispondi a 6 domande</h2>
+      <label class="cc-l" for="cg-legame">1. Chi assisti?
+        <select id="cg-legame" class="cc-in">
+          <option value="secondo">Genitore, fratello o sorella, nonno, nipote (figlio di un figlio)</option>
+          <option value="coniuge">Coniuge, unione civile o convivente</option>
+          <option value="figlio">Figlio o figlia</option>
+          <option value="affine">Suocero, genero o nuora, cognato</option>
+          <option value="terzo">Zio, nipote (figlio di un fratello), bisnonno</option>
+          <option value="altro">Un amico, un vicino o un'altra persona</option>
+        </select>
+      </label>
+      <label class="cc-l" for="cg-cert">2. Che certificato ha?
+        <select id="cg-cert" class="cc-in" aria-describedby="cg-cert-h">
+          <option value="accompagnamento">Indennità di accompagnamento</option>
+          <option value="non-autosufficiente">Non autosufficienza certificata</option>
+          <option value="104">Solo legge 104, articolo 3 comma 3 (grave)</option>
+          <option value="nessuno">Nessuno di questi, o non lo so</option>
+        </select>
+        <small id="cg-cert-h" class="cc-h">Lo trovi scritto nel verbale INPS della persona che assisti.</small>
+      </label>
+      <label class="cc-l" for="cg-casa">3. Vivete insieme?
+        <select id="cg-casa" class="cc-in">
+          <option value="insieme">Sì, viviamo insieme</option>
+          <option value="vicino">No, ma ho la residenza nello stesso comune, in uno confinante o entro 40 km</option>
+          <option value="lontano">No, ho la residenza più lontano</option>
+        </select>
+      </label>
+      <label class="cc-l" for="cg-ore">4. Quante ore a settimana la segui?
+        <select id="cg-ore" class="cc-in">
+          <option value="91">91 o più (circa 13 al giorno, tutti i giorni)</option>
+          <option value="30-90">Da 30 a 90</option>
+          <option value="10-29">Da 10 a 29</option>
+          <option value="meno10">Meno di 10</option>
+        </select>
+      </label>
+      <label class="cc-l" for="cg-lavoro">5. Lavori?
+        <select id="cg-lavoro" class="cc-in">
+          <option value="no">No</option>
+          <option value="poco">Sì, ma guadagno fino a 3.000 € lordi l'anno</option>
+          <option value="si">Sì, guadagno di più</option>
+          <option value="pagato">Sì, sono pagato per assistere proprio questa persona</option>
+        </select>
+      </label>
+      <label class="cc-l" for="cg-isee">6. Quanto è il tuo ISEE?
+        <input id="cg-isee" class="cc-in" type="text" inputmode="decimal" autocomplete="off" placeholder="es. 18.000" aria-describedby="cg-isee-h">
+        <small id="cg-isee-h" class="cc-h">Il tuo, non quello della persona che assisti. Se non lo sai, lascia vuoto.</small>
+      </label>
+      <button id="cg-b" type="button" style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:14px 26px;font-size:17px;cursor:pointer">Fai la verifica</button>
+      <div id="cg-out" aria-live="polite"></div>
+      <p style="margin:0;font-size:14px;color:#3F3F5A">Verifica indicativa sul testo approvato, controllato il {AGGIORNATO_CAREGIVER}. Le risposte restano sul tuo dispositivo: non le salviamo. Il riconoscimento lo dà solo l'INPS.</p>
+    </form>
+  </div>
+
+  <p><strong>Ultimo aggiornamento: 23 dicembre 2026.</strong> Regole del testo approvato in via definitiva dal Senato il 23 dicembre 2026 (Atto Senato n. 2063), non ancora pubblicato in Gazzetta Ufficiale.</p>
+
+  <h2>Quanto si prende con il contributo caregiver?</h2>
+  <p><strong>Al massimo 1.200 € a trimestre</strong>, cioè circa 400 € al mese. Sopra i 15.000 € di ISEE la cifra scende in proporzione. Ecco il massimo possibile per una persona assistita:</p>
+  <table tabindex="0" aria-label="Massimo del contributo caregiver in base all'ISEE">
+    <thead><tr><th>ISEE del caregiver</th><th>Massimo a trimestre</th><th>Circa al mese</th></tr></thead>
+    <tbody>
+      {TABELLA.map((r) => <tr><td>{eur(r.i)}</td><td><strong>{r.m ? eur(r.m) : "non si paga"}</strong></td><td>{r.m ? eur(Math.round(r.m / 3)) : "—"}</td></tr>)}
+    </tbody>
+  </table>
+  <p>Sono <strong>tetti, non importi sicuri</strong>. Ogni trimestre un decreto fissa la cifra in base ai fondi e al numero di beneficiari: se le domande sono tante, può essere più bassa. Sopra i 15.000 € di ISEE, se nel trimestre fa 30 € o meno, non si paga.</p>
+
+  <h2>Come si contano le 91 ore a settimana?</h2>
+  <p>Sono <strong>circa 13 ore al giorno, tutti i giorni</strong>. Le ore devono risultare dal progetto di vita o dal PAI, il piano di assistenza fatto con i servizi sociali o sanitari. Se il piano c'è già ma non indica il caregiver, va integrato entro un anno: intanto valgono le ore dichiarate nella domanda. I criteri precisi per il conteggio li fisserà un decreto.</p>
+
+  <h2>Quando arrivano i soldi?</h2>
+  <p>Il contributo parte <strong>dalla data della domanda</strong> e l'INPS lo paga dopo la fine del trimestre, dal terzo mese successivo. Esempio: per una domanda fatta tra gennaio e marzo, il pagamento arriva da giugno. Prima, però, servono la Gazzetta Ufficiale, la piattaforma INPS e un decreto sulle modalità di pagamento.</p>
+
+  <h2>Cosa preparare adesso?</h2>
+  <ol>
+    <li><strong>Il verbale</strong> della persona che assisti: controlla se c'è la non autosufficienza o l'accompagnamento. La legge non dice chiaramente se l'accompagnamento basta per il contributo: servono le istruzioni dell'INPS. Se non c'è nessuno dei due, o le condizioni sono peggiorate, si parte dalla <a href="/invalidita-104">domanda di invalidità</a>.</li>
+    <li><strong>L'ISEE 2027</strong>: serve il tuo. Si può fare <a href="/isee">dal 1° gennaio 2027</a>.</li>
+    <li><strong>Il progetto di vita o il PAI</strong>: si chiede ai servizi sociali del tuo Municipio o Comune.</li>
+  </ol>
+
+  <h2>Come ti aiuta il Centro Pratiche Flaiano a Roma</h2>
+  <p>Al Centro Pratiche Flaiano, a Roma Vigne Nuove nel Municipio III, controlliamo il verbale, seguiamo la domanda di invalidità e di accompagnamento con il medico in sede e facciamo l'ISEE. Quando l'INPS aprirà la piattaforma spiegheremo qui come si fa la domanda. Gli aiuti che esistono già, come permessi 104, congedo e contributo del Comune di Roma, sono nella pagina <a href="/caregiver">caregiver familiare a Roma</a>. Tutta la legge è spiegata nell'articolo sulla <a href="/blog/legge-caregiver-familiare-ddl-senato-contributo">legge caregiver 2027</a>.</p>
+</ToolGuideLayout>
+
+<style is:global>
+  #cg-out{scroll-margin-top:90px}
+  .cc-l{display:flex;flex-direction:column;gap:6px;font-weight:800}
+  .cc-h{font-weight:400;color:#5B5B72;font-size:14px}
+  .cc-in{border:2px solid #14142B;border-radius:14px;padding:11px 12px;font-size:17px;background:#fff;width:100%;max-width:100%;font-weight:400;color:#14142B}
+  .cc-res{border-radius:20px;padding:18px 20px;line-height:1.5;margin-top:4px}
+  .cc-ok{background:#D4FF4F;color:#14142B}
+  .cc-warn{background:#FFF4D6;color:#14142B}
+  .cc-res b.big{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:32px;line-height:1.1;margin:4px 0}
+  .cc-res p{margin:8px 0 0}
+  .cc-res ul{margin:6px 0 0;padding-left:20px;list-style:disc}
+</style>
+
+<script>
+  import { verificaCaregiver, type Risposte } from "~/lib/contributo-caregiver";
+  import { leggiImporto } from "~/lib/costo-colf";
+  const $ = (i: string) => document.getElementById(i) as HTMLInputElement;
+  const eur = (n: number) => n.toLocaleString("it-IT", { maximumFractionDigits: 2, useGrouping: true }) + " €";
+  function show(c: string, h: string) { const o = $("cg-out"); o.innerHTML = '<div class="cc-res ' + c + '">' + h + "</div>"; o.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+  const lista = (v: string[]) => "<ul>" + v.map((x) => "<li>" + x + "</li>").join("") + "</ul>";
+  $("cg-b").addEventListener("click", () => {
+    const testo = $("cg-isee").value.trim();
+    const isee = testo === "" ? undefined : /^0+([.,]0+)?\s*€?$/.test(testo) ? 0 : leggiImporto(testo);
+    if (testo !== "" && (isee === undefined || Number.isNaN(isee) || isee < 0)) { show("cc-warn", "Non riesco a leggere l'ISEE: scrivi solo il numero, per esempio 18.000, oppure lascia vuoto."); return; }
+    const r = verificaCaregiver({ legame: $("cg-legame").value, certificato: $("cg-cert").value, casa: $("cg-casa").value, ore: $("cg-ore").value, lavoro: $("cg-lavoro").value, isee } as Risposte);
+    if (!r.profilo) {
+      show("cc-warn", 'Con queste risposte:<b class="big">per ora no</b>' + r.note.join(" ") + ($("cg-cert").value === "nessuno" ? ' <a href="/invalidita-104">Come si fa la domanda di invalidità</a>.' : ""));
+      return;
+    }
+    let h = (r.profilo === "prevalente" && r.contributo === "certificato" ? "Il tuo profilo, se il certificato va bene:" : "Il tuo profilo:") + '<b class="big">caregiver ' + r.profilo + "</b>";
+    if (r.contributo === "si") h += "<p><strong>Contributo: dalle tue risposte i requisiti sembrano esserci.</strong> Al massimo " + eur(r.massimo) + " a trimestre per una persona assistita. L'importo vero si decide ogni tre mesi e può essere più basso. Decide l'INPS.</p>";
+    if (r.contributo === "isee") h += "<p><strong>Contributo: manca solo l'ISEE.</strong> Deve essere al massimo di 25.000 €. Il tetto è " + eur(r.massimo) + " a trimestre fino a 15.000 € di ISEE, poi scende.</p>";
+    if (r.contributo === "certificato") h += "<p><strong>Contributo: va controllato il certificato.</strong> Per il resto le tue risposte vanno bene" + (isee === undefined ? ", manca solo l'ISEE" : "") + ". Il massimo sarebbe " + eur(r.massimo) + " a trimestre" + (isee === undefined ? " con ISEE fino a 15.000 €" : "") + ".</p>";
+    if (r.contributo === "no") h += "<p><strong>Contributo: non spetta</strong>, perché " + r.motivi.join("; ") + ".</p>";
+    if (r.note.length) h += "<p>" + r.note.join(" ") + "</p>";
+    h += "<p><strong>Cosa ti riconosce la legge:</strong></p>" + lista(r.tutele) + '<p style="font-size:14px">La domanda non si può ancora fare: l\'INPS deve aprire la piattaforma.</p>';
+    show(r.contributo === "si" || r.contributo === "isee" ? "cc-ok" : "cc-warn", h);
+  });
+</script>

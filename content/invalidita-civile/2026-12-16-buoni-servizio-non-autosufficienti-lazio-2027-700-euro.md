@@ -164,4 +164,4 @@ Entro le **ore 12 del 30 dicembre 2026**, solo online su FamilyLazio con SPID o 
 
 - [Assumere colf o badante a Roma nel 2026: come fare](/blog/assumere-colf-badante-roma-2026-come-fare)
 - [Indennità di accompagnamento 2026: requisiti, importo e domanda](/blog/indennita-accompagnamento-2026-requisiti-importo-domanda)
-- [Legge sul caregiver familiare: cosa prevede il disegno di legge](/blog/legge-caregiver-familiare-ddl-senato-contributo)
+- [Legge caregiver approvata: cosa prevede e a chi spetta il contributo](/blog/legge-caregiver-familiare-ddl-senato-contributo)

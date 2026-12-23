@@ -11,8 +11,8 @@
  * - Roma Capitale, schede "Assegno di cura e contributo caregiver familiare per disabilità gravissima" e
  *   "Caregiver familiare": importi 500-800 € e 400-700 € al mese, domanda ai Servizi sociali/PUA del Municipio;
  * - TUIR art. 15 c. 1 lett. i-septies e art. 10 c. 2 (detrazione e deduzione per l'assistenza);
- * - Disegno di legge C. 2789-A approvato dalla Camera il 14/10/2026, all'esame del Senato: NON è ancora legge
- *   (notizie di stampa specializzata: i requisiti economici possono cambiare, non riportare soglie ISEE).
+ * - Atto Senato n. 2063 (C. 2789), approvato in via definitiva il 23/12/2026: in vigore dal giorno dopo la Gazzetta Ufficiale (art. 18);
+ *   quando esce abroga l'art. 1 c. 255 L. 205/2017 (art. 17): allora cambiare `needsLead` e togliere "oggi" (docs/aggiornamenti-programmati.md).
  * Nessun prezzo pubblicato per questi servizi: riquadro "te lo diciamo prima".
  */
 import BaseLayout from "~/layouts/BaseLayout.astro";
@@ -36,7 +36,7 @@ const props = {
   sticker: "Tutto in ordine",
   strip: ["Permessi e congedo INPS", "Pensione con l'APE sociale", "Card e sostegni della Regione Lazio", "Contributo di cura a Roma"],
   needTitle: "Sei un caregiver familiare se…",
-  needsLead: "Lo dice la legge 205 del 2017: è caregiver chi assiste e si prende cura di un familiare, gratis e non per mestiere.",
+  needsLead: "Lo dice oggi la legge 205 del 2017: è caregiver chi assiste e si prende cura di un familiare. La legge approvata il 23 dicembre 2026 parte dagli stessi familiari, ma chiede almeno 10 ore di assistenza a settimana e aggiunge il certificato dell'INPS.",
   needs: [
     { t: "assisti il coniuge, il partner o il convivente", d: "Vale per il matrimonio, l'unione civile e la convivenza di fatto." },
     { t: "assisti un genitore, un figlio, un fratello, un nonno, un suocero", d: "Cioè un familiare o un affine entro il secondo grado. In alcuni casi si arriva al terzo grado, per esempio zii e nipoti." },
@@ -58,8 +58,8 @@ const props = {
   ],
   docsNote: "Non hai ancora il verbale della 104 o l'accompagnamento? Si parte da lì: seguiamo noi la domanda di invalidità.",
   faqs: [
-    { q: "Il caregiver riceve uno stipendio dallo Stato?", a: "Oggi no. Esistono permessi e congedi retribuiti per chi lavora, la pensione anticipata in alcuni casi e, per le disabilità gravissime, contributi dei Comuni." },
-    { q: "La legge sul caregiver 2027 è stata approvata?", a: "No. Il disegno di legge è stato approvato dalla Camera il 14 ottobre 2026 e al 1° dicembre 2026 è all'esame della commissione Affari sociali del Senato: il termine per gli emendamenti è scaduto il 12 novembre e non c'è ancora una data per il voto finale. Finché non è legge non c'è nessuna domanda da presentare. Cosa prevede il testo lo spieghiamo nell'articolo sulla legge caregiver del nostro blog." },
+    { q: "Il caregiver riceve uno stipendio dallo Stato?", a: "Uno stipendio no. Oggi esistono permessi e congedi retribuiti per chi lavora, la pensione anticipata in alcuni casi e, per le disabilità gravissime, contributi dei Comuni. La legge approvata il 23 dicembre 2026 prevede dal 2027 anche un contributo fino a 1.200 € a trimestre, ma solo per chi assiste a tempo pieno e ha redditi bassi: la domanda non si può ancora fare." },
+    { q: "La legge sul caregiver 2027 è stata approvata?", a: "Sì. Il Senato l'ha approvata in via definitiva il 23 dicembre 2026. Non è ancora in vigore: lo sarà il giorno dopo la pubblicazione in Gazzetta Ufficiale. L'INPS deve aprire la piattaforma per le domande entro il 2 gennaio 2027: fino ad allora non c'è nessuna domanda da presentare. Requisiti e importi sono nell'articolo sulla legge caregiver del nostro blog." },
     { q: "Siamo più fratelli: chi prende i permessi della 104?", a: "Potete averli in più di uno e alternarvi, ma il totale resta di tre giorni al mese per la stessa persona assistita." },
     { q: "Faccio la colf o lavoro in proprio: ho diritto a permessi e congedo?", a: "No. Permessi della 104 e congedo straordinario sono per i lavoratori dipendenti. Sono esclusi i lavoratori domestici, a domicilio, autonomi e parasubordinati. I dipendenti pubblici fanno domanda al proprio ente." },
     { q: "Per il congedo di due anni devo vivere con la persona che assisto?", a: "Sì. La convivenza deve iniziare al più tardi insieme al congedo e durare per tutto il periodo. Conta anche un ordine di priorità: prima il coniuge o il convivente, poi i genitori, i figli, i fratelli e infine gli altri parenti conviventi fino al terzo grado." },
@@ -69,7 +69,7 @@ const props = {
     { q: "Il contributo di Roma va rinnovato ogni anno?", a: "No, chi è già in carico continua a riceverlo senza ripresentare la domanda. Va avvisato il Segretariato sociale se cambiano l'ISEE, il caregiver, i servizi attivi o le condizioni di salute." },
   ],
   related: [
-    { label: "Legge caregiver: a che punto è", href: "/blog/legge-caregiver-familiare-ddl-senato-contributo" },
+    { label: "Legge caregiver 2027: cosa prevede", href: "/blog/legge-caregiver-familiare-ddl-senato-contributo" },
     { label: "APE sociale: 2026 e proroga 2027", href: "/blog/ape-sociale-2026-ultima-scadenza-30-novembre" },
     { label: "Invalidità e 104", href: "/invalidita-104" },
     { label: "Pensioni", href: "/pensioni" },
@@ -139,12 +139,13 @@ const livelli = [
   },
 ];
 ---
-<BaseLayout title="Caregiver familiare a Roma: permessi, pensione e contributi" description="Caregiver familiare a Roma: permessi 104, congedo, APE sociale, Card Giver del Lazio e contributo di cura del Comune. Legge nazionale: ancora al Senato.">
+<BaseLayout title="Caregiver familiare a Roma: permessi, pensione e contributi" description="Caregiver familiare a Roma: permessi 104, congedo, APE sociale, Card Giver del Lazio e contributo di cura del Comune. E la nuova legge approvata.">
   <link slot="head" rel="stylesheet" href="/landing.css" />
   <JsonLdService slot="head" slug="caregiver" name="Assistenza al caregiver familiare" description="Verifica degli aiuti per chi assiste un familiare non autosufficiente e presentazione delle domande: permessi legge 104, congedo straordinario, APE sociale, ISEE sociosanitario." serviceType="Patronato - caregiver familiare" />
   <script slot="head" type="application/ld+json" set:html={faqLd} />
   <ServiceLanding {...props}>
-    <section class="c42" style="padding-top:0" aria-label="Calcolo della percentuale di invalidità">
+    <section class="c42" style="padding-top:0" aria-label="Verifica del contributo e calcolo della percentuale di invalidità">
+      <p class="cta-tool-wrap" style="margin:0"><a class="cta-tool" href="/calcolo-contributo-caregiver"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.6-9.2-9A5.2 5.2 0 0 1 12 6.6 5.2 5.2 0 0 1 21.2 12C19 16.4 12 21 12 21z"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Contributo caregiver 2027: ti spetta?</span><span class="cta-tool-s">6 domande: il tuo profilo e il massimo a trimestre con il tuo ISEE</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
       <p class="cta-tool-wrap" style="margin:0"><a class="cta-tool" href="/calcolo-percentuale-invalidita"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h8"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Calcola la tua percentuale di invalidità</span><span class="cta-tool-s">Stima gratuita con la tabella ufficiale: racconti le malattie e vedi cosa ti spetta</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
     </section>
     <section class="c46" id="aiuti">
@@ -171,10 +172,10 @@ const livelli = [
         <p style="margin:0;font-size:16px;line-height:1.55;color:#34344A;max-width:75ch">Alla domanda si allegano la certificazione di un medico specialista di struttura pubblica, i verbali di invalidità, accompagnamento e 104, l'ISEE ordinario e quello sociosanitario, e i documenti di identità.</p>
       </div>
       <div style="background:#14142B;color:#fff;border-radius:28px;padding:24px 28px;display:flex;flex-direction:column;gap:8px">
-        <b style="font-family:'Bricolage Grotesque',sans-serif;font-size:22px;color:#D4FF4F">La legge nazionale sul caregiver non c'è ancora</b>
-        <p style="margin:0;font-size:16px;line-height:1.55;color:#E4DEFF">Il 14 ottobre 2026 la Camera ha approvato un disegno di legge che riconosce il caregiver familiare tramite l'INPS e prevede un contributo fino a 1.200 € a trimestre per chi convive con la persona assistita, la segue per almeno 91 ore a settimana e ha redditi bassi. Al 1° dicembre 2026 il testo è all'esame della commissione Affari sociali del Senato e può ancora cambiare. Finché non diventa legge non esiste nessuna domanda: appena ci saranno regole certe aggiorniamo questa pagina. <a href="/blog/legge-caregiver-familiare-ddl-senato-contributo" style="color:#D4FF4F;text-decoration:underline">Leggi cosa prevede la legge</a>.</p>
+        <b style="font-family:'Bricolage Grotesque',sans-serif;font-size:22px;color:#D4FF4F">La legge nazionale sul caregiver è stata approvata</b>
+        <p style="margin:0;font-size:16px;line-height:1.55;color:#E4DEFF">Il Senato l'ha approvata in via definitiva il 23 dicembre 2026. L'INPS riconoscerà il caregiver con un certificato e, dal 2027, chi vive con una persona non autosufficiente e la segue per almeno 91 ore a settimana potrà avere fino a 1.200 € a trimestre, con ISEE fino a 25.000 € e redditi da lavoro fino a 3.000 € lordi l'anno. Non è ancora in vigore: mancano la pubblicazione in Gazzetta Ufficiale e la piattaforma INPS, prevista entro il 2 gennaio 2027. Per la legge nazionale oggi non c'è ancora nessuna domanda da fare. <a href="/blog/legge-caregiver-familiare-ddl-senato-contributo" style="color:#D4FF4F;text-decoration:underline">Leggi cosa prevede la legge</a>.</p>
       </div>
-      <p style="margin:0;font-size:14px;line-height:1.5;color:#4A4A63">Fonti, controllate il 10 novembre 2026: legge 205/2017, articolo 1, comma 255; INPS, schede "Permessi legge 104/1992" e "Congedi straordinari" (aggiornate al 21 ottobre 2026) e messaggio n. 128 del 14 gennaio 2026 sull'APE sociale; Regione Lazio, pagina "Caregiver familiare" e legge regionale 5/2024; Roma Capitale, schede "Assegno di cura e contributo caregiver familiare per disabilità gravissima" e "Caregiver familiare"; Testo unico delle imposte sui redditi, articoli 10 e 15; per il disegno di legge sul caregiver, scheda della Camera dei deputati e lavori della commissione del Senato, controllati il 1° dicembre 2026. Importi e requisiti possono cambiare: prima di decidere li ricontrolliamo con te.</p>
+      <p style="margin:0;font-size:14px;line-height:1.5;color:#4A4A63">Fonti, controllate il 10 novembre 2026: legge 205/2017, articolo 1, comma 255; INPS, schede "Permessi legge 104/1992" e "Congedi straordinari" (aggiornate al 21 ottobre 2026) e messaggio n. 128 del 14 gennaio 2026 sull'APE sociale; Regione Lazio, pagina "Caregiver familiare" e legge regionale 5/2024; Roma Capitale, schede "Assegno di cura e contributo caregiver familiare per disabilità gravissima" e "Caregiver familiare"; Testo unico delle imposte sui redditi, articoli 10 e 15; per la legge sul caregiver, Atto Senato n. 2063 approvato in via definitiva il 23 dicembre 2026, controllato lo stesso giorno. Importi e requisiti possono cambiare: prima di decidere li ricontrolliamo con te.</p>
     </section>
   </ServiceLanding>
 </BaseLayout>

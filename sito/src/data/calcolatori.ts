@@ -70,6 +70,7 @@ const TUTTI: Calcolatore[] = [
 
   // Invalidità
   { tema: "invalidita", nome: "Percentuale di invalidità civile", url: "/calcolo-percentuale-invalidita", cta: "Stima la percentuale di invalidità", breve: "La stima con la tabella ufficiale e cosa ti spetta", cosa: "Stima la percentuale di invalidità civile in 3 passi: scrivi le malattie con parole tue o le scegli, rispondi a poche domande e il calcolo le combina con la tabella ministeriale del 1992 e le linee guida INPS. Alla fine vedi cosa ti spetta e cosa portare alla visita." },
+  { tema: "invalidita", nome: "Contributo caregiver 2027", url: "/calcolo-contributo-caregiver", cta: "Verifica il contributo caregiver", breve: "Ti spetta? Profilo e massimo a trimestre", cosa: "Assisti un familiare? 6 domande per sapere il tuo profilo di caregiver, se ti spetta il contributo dal 2027 e il massimo a trimestre con il tuo ISEE." },
 
   // Casa, tasse e successioni
   { tema: "casa-tasse", nome: "Bollo auto Lazio", url: "/calcolo-bollo-auto", cta: "Calcola il bollo auto", breve: "Quanto paghi e se sei esente", cosa: "Quanto paghi di bollo auto nel Lazio con le tariffe 2026, e se sei esente." },

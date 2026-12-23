@@ -25,6 +25,12 @@ export interface DomandaMomento {
 
 export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
+    domanda: "La legge sui caregiver è stata approvata?",
+    risposta:
+      "**Sì**, in via definitiva il 23 dicembre 2026. Prevede un contributo fino a **1.200 € a trimestre** dal 2027 per chi assiste a tempo pieno. Non è ancora in vigore e la domanda all'INPS non si può ancora fare.",
+    href: "/blog/legge-caregiver-familiare-ddl-senato-contributo",
+  },
+  {
     domanda: "Quando arriva l'Assegno Unico di dicembre 2026?",
     risposta:
       "L'INPS lo paga il **16 e 17 dicembre 2026** a chi lo prende già senza cambiamenti; prima domanda e conguagli di norma nell'ultima settimana del mese.",
@@ -47,12 +53,6 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
     risposta:
       "L'INPS l'ha pagata **dopo il 9 dicembre 2026**, con gli arretrati dal 1° gennaio: al 18 dicembre a **2.766.944 persone**. Se non ti è arrivata non è persa: se hai i requisiti, la riconosce l'Agenzia delle Entrate con la dichiarazione dei redditi.",
     href: "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026",
-  },
-  {
-    domanda: "IMU: quando scade il saldo di dicembre 2026?",
-    risposta:
-      "Il saldo IMU 2026 si paga entro **mercoledì 16 dicembre 2026**. A Roma valgono le aliquote 2025 (seconde case 1,14%).",
-    href: "/blog/imu-saldo-16-dicembre-2026-roma",
   },
   {
     domanda: "Bonus nido 2026: entro quando la domanda?",

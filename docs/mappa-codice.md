@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-23. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-296 file, 5 senza descrizione.
+298 file, 5 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -158,6 +158,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
 ## sito/src/lib/
 - `sito/src/lib/adi.ts` — Calcolo dell'Assegno di inclusione (ADI): valori e regole in vigore nel 2026 (verificati il 27/11/2026).
+- `sito/src/lib/contributo-caregiver.ts` — Profilo di caregiver familiare e contributo economico (pagina /calcolo-contributo-caregiver, 23/12/2026, richiesta di Antonio: "è stata approvata la legge sui caregiver, produci tutto il necessario").
 - `sito/src/lib/costo-colf.ts` — Costo di colf, badanti e baby sitter 2026 (lavoro domestico).
 - `sito/src/lib/invalidita-benefici.ts` — Cosa spetta in base alla percentuale di invalidità civile (adulti in età da lavoro), usato da /calcolo-percentuale-invalidita.
 - `sito/src/lib/invalidita-chat.ts` — Chat di /calcolo-percentuale-invalidita (29/11/2026): la persona racconta le sue malattie, la funzione api/trova-invalidita (repo domande-disoccupazione-web, chiave OpenRouter già lì) propone codici …
@@ -197,6 +198,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/calcolo-assegno-unico.astro` — Calcolo Assegno Unico 2026.
 - `sito/src/pages/calcolo-bollo-auto.astro` — Calcolo bollo auto Lazio: esenzioni + importo.
 - `sito/src/pages/calcolo-congedo-parentale.astro` — Calcolo congedo parentale.
+- `sito/src/pages/calcolo-contributo-caregiver.astro` — Contributo caregiver 2027: verifica del profilo e del massimo del contributo (23/12/2026, richiesta di Antonio dopo il voto definitivo del Senato).
 - `sito/src/pages/calcolo-costo-colf-badante.astro` — Calcolatore del costo di colf, badanti e baby sitter 2026 (25/11/2026).
 - `sito/src/pages/calcolo-imposte-successione.astro` — Calcolatore imposte di successione (SuccessioniCalc), impaginazione da calcolatori-larghi.css.
 - `sito/src/pages/calcolo-maternita-congedi.astro` — Calcolo maternità e congedi: calendario completo (maternità all'80%, paternità al 100%, congedo parentale all'80% e al 30%).
