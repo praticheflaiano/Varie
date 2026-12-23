@@ -69,6 +69,13 @@ non bastano.
 Dal 23/12/2026 un ordine non parte se Openapi rifiuta il token (`accesso_openapi`): nessuno paga un documento che non può
 arrivare.
 
+## Barra di ricerca (23/12/2026, richiesta di Antonio)
+
+In cima a `/documenti-online` e `/visure-catastali`: `RicercaDocumenti.astro` + `.svelte`. Le parole che portano a ogni
+documento stanno in `sito/src/data/ricerca-documenti.mjs` (una riga per voce di `PREZZI`; la build si ferma se ne manca una).
+Il risultato apre `/documenti-online/<slug>?doc=<voce>&tipo=storica#richiedi` con documento e tipo di visura già scelti.
+Dopo ogni modifica: `node scripts/controlli/ricerca-documenti.mjs` da `sito/`.
+
 ## Catalogo completo `/documenti-online` (20/12/2026)
 
 Richiesta di Antonio del 20/12/2026: una pagina con tutti i documenti (`/documenti-online`) e una pagina per documento

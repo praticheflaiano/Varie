@@ -55,7 +55,16 @@
     voci = documenti.length ? documenti.map((id) => tutte.find((v) => v.id === id)).filter((v): v is Voce => !!v) : tutte;
     attivo = dati.attivo !== false; prova = !!dati.prova;
     if (documenti.length && !voci.length) errore = "Questo documento oggi non è disponibile online. Scrivici su WhatsApp e lo chiediamo noi per te.";
-    else if (documenti.length === 1 && voci.length === 1 && attivo) scegli(voci[0], false);
+    else if (attivo) {
+      // Arrivo dalla barra di ricerca (RicercaDocumenti): ?doc=<voce>&tipo=storica = documento e tipo già scelti.
+      const q = new URLSearchParams(location.search);
+      const chiesta = voci.find((v) => v.id === q.get("doc"));
+      if (chiesta) {
+        scegli(chiesta, false);
+        const tipo = q.get("tipo");
+        if (tipo && chiesta.campi.find((c) => c.chiave === "tipo_visura")?.scelte.some((s) => s.codice === tipo)) valori.tipo_visura = tipo;
+      } else if (documenti.length === 1 && voci.length === 1) scegli(voci[0], false);
+    }
   }
 
   async function caricaProvince() {

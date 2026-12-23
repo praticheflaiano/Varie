@@ -13,6 +13,7 @@ import TempiDocumento from "~/components/documenti/TempiDocumento.astro";
 import CopertinaDocumento from "~/components/documenti/CopertinaDocumento.astro";
 import GuidaDocumenti from "~/components/documenti/GuidaDocumenti.astro";
 import IconaDocumento from "~/components/documenti/IconaDocumento.astro";
+import RicercaDocumenti from "~/components/documenti/RicercaDocumenti.astro";
 import { Icon } from "astro-icon/components";
 
 const attivo = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
@@ -55,8 +56,9 @@ const faq = [
       <div class="min-w-0">
         <p class="di-occhiello"><Icon name="lucide:globe" aria-hidden="true" />Servizio online · da tutta Italia</p>
         <h1 class="di-h1">Documenti e visure <span class="hl-lime">online</span></h1>
+        <div class="mt-6"><RicercaDocumenti /></div>
         <p class="di-lead">Visure catastali, ispezioni ipotecarie, visura PRA, visura camerale e certificati: scegli il documento, paghi una volta e ricevi il PDF per email. Senza venire in ufficio e senza abbonamenti.</p>
-        <p class="mt-6"><a href="#quale-documento" class="btn btn-primary btn-lg">Trova il documento che ti serve</a></p>
+        <p class="mt-6"><a href="#quale-documento" class="btn btn-primary btn-lg">Non so quale mi serve</a></p>
         <nav aria-label="Gruppi di documenti" class="mt-6">
           <ul class="di-gruppi">
             {gruppi.map((g) => (

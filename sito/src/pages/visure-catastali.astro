@@ -8,6 +8,7 @@ import BaseLayout from "~/layouts/BaseLayout.astro";
 import PageAside from "~/components/layout/PageAside.astro";
 import DocumentiOnline from "~/components/documenti/DocumentiOnline.svelte";
 import { DOCUMENTI_ONLINE } from "~/data/documenti-online";
+import RicercaDocumenti from "~/components/documenti/RicercaDocumenti.astro";
 import CondizioniDocumenti from "~/components/documenti/CondizioniDocumenti.astro";
 
 const attivo = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
@@ -31,8 +32,9 @@ const passi = [
   <section class="mx-auto max-w-5xl px-4 pt-10 pb-6 sm:pt-16">
     <p class="mb-3 inline-block rounded-full bg-[#F1EEFF] px-4 py-1.5 text-sm font-bold text-[#4B2FE0]">Casa e successioni · servizio online</p>
     <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-[#14142B] sm:text-5xl">Visure catastali e ispezioni ipotecarie <span class="text-[#5B3DF5]">online</span></h1>
+    <div class="mt-6"><RicercaDocumenti /></div>
     <p class="mt-5 max-w-3xl text-lg text-[#3F3F5A] sm:text-xl">Ti serve una visura per una successione, una compravendita o per sapere quali immobili risultano a un nome? La ordini qui e ricevi il PDF per email, senza venire in ufficio.</p>
-    <ol class="mt-6 grid max-w-3xl gap-3">
+    <ol class="mt-8 grid max-w-3xl gap-3">
       {passi.map((p, i) => <li class="flex gap-3 text-[#14142B]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#5B3DF5] font-bold text-white">{i + 1}</span><span class="pt-1">{p}</span></li>)}
     </ol>
   </section>
