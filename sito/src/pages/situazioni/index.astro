@@ -5,7 +5,7 @@
  */
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import Breadcrumb from "~/components/layout/Breadcrumb.astro";
-import { CONTACT } from "~/consts";
+import { CONTACT, DOCUMENTI_ONLINE_ATTIVO, SITUAZIONE_DOCUMENTO } from "~/consts";
 import { SITUAZIONI } from "~/data/situazioni";
 ---
 
@@ -27,6 +27,15 @@ import { SITUAZIONI } from "~/data/situazioni";
 
   <section class="container-wide section-tight">
     <ul class="sit-index">
+      {DOCUMENTI_ONLINE_ATTIVO && (
+        <li>
+          <a href={SITUAZIONE_DOCUMENTO.href} class="tile sit-tile" style="background:#5B3DF5;color:#fff">
+            <h2 class="tile-title sit-tile-t" style="color:#fff">{SITUAZIONE_DOCUMENTO.nome}</h2>
+            <span style="font-size:17px;line-height:1.45;color:#F1EEFF">{SITUAZIONE_DOCUMENTO.breve}</span>
+            <span class="tile-go" style="color:#D4FF4F" aria-hidden="true">Chiedilo online →</span>
+          </a>
+        </li>
+      )}
       {SITUAZIONI.map((s) => (
         <li>
           <a href={`/situazioni/${s.slug}`} class="tile sit-tile" style={`background:${s.colori.bg};color:${s.colori.fg};${s.colori.bordo ? "border:2px solid #14142B;" : ""}`}>

@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-23. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-293 file, 5 senza descrizione.
+294 file, 5 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -30,6 +30,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/documenti/ComeFunziona.astro` — Come funziona l'ordine di un documento online, in 4 passi con una barra che avanza (richiesta di Antonio del 20/12/2026: "chiaro, a scanso di equivoci, con qualche animazione").
 - `sito/src/components/documenti/CondizioniDocumenti.astro` — Condizioni del servizio dei documenti online: uniche per /visure-catastali e /documenti-online/<slug>.
 - `sito/src/components/documenti/CopertinaDocumento.astro` — Illustrazione della testata di /documenti-online/<slug> e /documenti-online: un foglio con i dati INVENTATI dell'esempio, appoggiato su una tessera del colore del gruppo, con il timbro "PDF" e l'adesivo dei tempi.
+- `sito/src/components/documenti/DocumentiInVista.astro` — Riquadro "Documenti e visure online" (Antonio, 23/12/2026: "non trovo sul sito tasti o collegamenti"): home, /servizi e pagine servizio vicine.
 - `sito/src/components/documenti/DocumentiOnline.svelte` — Documenti online (visure catastali, ispezioni ipotecarie): ordine e pagina dell'ordine.
 - `sito/src/components/documenti/EsempioDocumento.astro` — Esempio di documento con dati INVENTATI per le pagine /documenti-online/<slug>: non è un fac-simile ufficiale.
 - `sito/src/components/documenti/GuidaDocumenti.astro` — "Quale documento ti serve?": scegli la situazione, vedi i documenti giusti in ordine con prezzo e tempi.

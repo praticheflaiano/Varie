@@ -209,6 +209,8 @@ export const PAGA_SIISL = "https://link.arcanis.it/payment-link/6b2aef89a17ab049
 export const DOCUMENTI_ONLINE_ATTIVO = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
 const VOCE_DOCUMENTI_ONLINE = { label: "Documenti e visure online", href: "/documenti-online" };
 export const VOCI_DOCUMENTI_ONLINE = DOCUMENTI_ONLINE_ATTIVO ? [VOCE_DOCUMENTI_ONLINE] : [];
+/** Scheda in "Cosa ti è successo?" (home e /situazioni; Antonio, 23/12/2026): porta a /documenti-online, non è una pagina situazione. */
+export const SITUAZIONE_DOCUMENTO = { nome: "Hai bisogno di un documento?", breve: "Visure catastali, ipoteche, PRA, Camera di Commercio: lo chiedi online e arriva in PDF.", href: "/documenti-online" };
 
 export const NAV = [
   { label: "Home", href: "/" },

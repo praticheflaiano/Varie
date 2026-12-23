@@ -9,10 +9,11 @@ import OrariBreve from "~/components/home/OrariBreve.astro";
 import BannerPagamenti from "~/components/ui/BannerPagamenti.astro";
 import DomandeMomento from "~/components/home/DomandeMomento.astro";
 import ArticleCard from "~/components/blog/ArticleCard.astro";
+import DocumentiInVista from "~/components/documenti/DocumentiInVista.astro";
 import FaqList from "~/components/ui/FaqList.astro";
 import JsonLdFaq from "~/components/seo/JsonLdFaq.astro";
 import { getVisibleArticles } from "~/utils/articles";
-import { CONTACT, ZONE_SERVITE, TESSERAMENTO, GHL } from "~/consts";
+import { CONTACT, ZONE_SERVITE, TESSERAMENTO, GHL, DOCUMENTI_ONLINE_ATTIVO, SITUAZIONE_DOCUMENTO } from "~/consts";
 
 // Pagina zona di ogni zona servita (le zone senza pagina restano testo).
 const ZONA_PAGINA: Record<string, string> = {
@@ -134,7 +135,15 @@ const homeFaq = [
       <a href="/situazioni" style="font-weight:800;display:inline-block;padding:4px 0">Tutte le situazioni →</a>
     </div>
     <ul class="grid gap-3 home-sit" style="list-style:none;padding:0">
-      {SITUAZIONI.slice(0, 6).map((s) => (
+      {DOCUMENTI_ONLINE_ATTIVO && (
+        <li style="display:flex">
+          <a href={SITUAZIONE_DOCUMENTO.href} class="mini" style="width:100%;background:#5B3DF5;color:#fff">
+            <span style="font-size:19px;font-weight:800">{SITUAZIONE_DOCUMENTO.nome}</span>
+            <span class="home-sit-d" style="font-size:15px;color:#F1EEFF">{SITUAZIONE_DOCUMENTO.breve}</span>
+          </a>
+        </li>
+      )}
+      {SITUAZIONI.slice(0, DOCUMENTI_ONLINE_ATTIVO ? 7 : 6).map((s) => (
         <li style="display:flex">
           <a href={`/situazioni/${s.slug}`} class="mini" style={`width:100%;background:${s.colori.bg};color:${s.colori.fg};${s.colori.bordo ? "border:2px solid #14142B;" : ""}`}>
             <span style="font-size:19px;font-weight:800">{s.nome}</span>
@@ -148,6 +157,9 @@ const homeFaq = [
       @media (max-width: 639px) { .home-sit { grid-template-columns: 1fr 1fr; } .home-sit .mini { padding: 16px; } .home-sit-d { display: none; } }
     </style>
   </section>
+
+  <!-- DOCUMENTI E VISURE ONLINE (Antonio, 23/12/2026): subito dopo le situazioni, compare solo a servizio acceso -->
+  <DocumentiInVista />
 
   <!-- LE DOMANDE DEL MOMENTO (28/11/2026): risposte in una riga dagli articoli più cercati. Aggiornare ogni mese in ~/data/domande-momento.ts -->
   <DomandeMomento />
