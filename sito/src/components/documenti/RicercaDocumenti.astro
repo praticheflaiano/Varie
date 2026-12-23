@@ -1,0 +1,19 @@
+---
+// Barra di ricerca dei documenti online (Antonio, 23/12/2026): /documenti-online e /visure-catastali. Parole e regole di
+// ricerca in ~/data/ricerca-documenti.mjs; prezzi da prezzi-documenti.ts; pagina e tempi da documenti-online.ts.
+import RicercaDocumenti from "./RicercaDocumenti.svelte";
+import { VOCI } from "~/data/ricerca-documenti.mjs";
+import { DOCUMENTI_ONLINE } from "~/data/documenti-online";
+import { VOCI_PREZZO, prezzoBreve } from "~/data/prezzi-documenti";
+import { CONTACT } from "~/consts";
+
+const voci = VOCI.map((v: { id: string; nome: string; parole: string; tipo?: string }) => {
+  const d = DOCUMENTI_ONLINE.find((x) => x.ids.includes(v.id));
+  if (!d) throw new Error(`ricerca-documenti: ${v.id} non è in documenti-online.ts`);
+  const parametri = d.allegati ? "" : `?doc=${encodeURIComponent(v.id)}${v.tipo ? `&tipo=${v.tipo}` : ""}`;
+  return { nome: v.nome, parole: v.parole, prezzo: prezzoBreve([v.id]), tempi: d.allegati ? "Si chiede su WhatsApp" : d.tempi.breve, href: `/documenti-online/${d.slug}${parametri}#richiedi` };
+});
+const fuori = VOCI_PREZZO.filter((p) => !VOCI.some((v: { id: string }) => v.id === p.id));
+if (fuori.length) throw new Error(`ricerca-documenti: mancano ${fuori.map((p) => p.id).join(", ")}`);
+---
+<RicercaDocumenti client:load voci={voci} whatsapp={CONTACT.whatsapp.link} />

@@ -8,11 +8,14 @@ import BaseLayout from "~/layouts/BaseLayout.astro";
 import PageAside from "~/components/layout/PageAside.astro";
 import DocumentiOnline from "~/components/documenti/DocumentiOnline.svelte";
 import { DOCUMENTI_ONLINE } from "~/data/documenti-online";
+import { percorso } from "~/data/percorso-documenti";
+import { CONTACT } from "~/consts";
+import RicercaDocumenti from "~/components/documenti/RicercaDocumenti.astro";
 import CondizioniDocumenti from "~/components/documenti/CondizioniDocumenti.astro";
 
 const attivo = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
 // Qui solo Catasto e Conservatoria; gli altri documenti stanno in /documenti-online.
-const CATASTO = DOCUMENTI_ONLINE.filter((d) => d.categoria === "casa").flatMap((d) => d.ids);
+const CATASTO = DOCUMENTI_ONLINE.filter((d) => d.categoria === "casa" && !d.allegati).map((d) => percorso(d.slug));
 const API = (import.meta.env.PUBLIC_STIMA_PENSIONE_API ?? "").replace(/\/api\/stima\/invia$/, "");
 const passi = [
   "Scegli il documento e scrivi i dati: codice fiscale, oppure provincia, comune, foglio e particella dell'immobile.",
@@ -31,15 +34,17 @@ const passi = [
   <section class="mx-auto max-w-5xl px-4 pt-10 pb-6 sm:pt-16">
     <p class="mb-3 inline-block rounded-full bg-[#F1EEFF] px-4 py-1.5 text-sm font-bold text-[#4B2FE0]">Casa e successioni · servizio online</p>
     <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-[#14142B] sm:text-5xl">Visure catastali e ispezioni ipotecarie <span class="text-[#5B3DF5]">online</span></h1>
+    <div class="mt-6"><RicercaDocumenti /></div>
     <p class="mt-5 max-w-3xl text-lg text-[#3F3F5A] sm:text-xl">Ti serve una visura per una successione, una compravendita o per sapere quali immobili risultano a un nome? La ordini qui e ricevi il PDF per email, senza venire in ufficio.</p>
-    <ol class="mt-6 grid max-w-3xl gap-3">
+    <ol class="mt-8 grid max-w-3xl gap-3">
       {passi.map((p, i) => <li class="flex gap-3 text-[#14142B]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#5B3DF5] font-bold text-white">{i + 1}</span><span class="pt-1">{p}</span></li>)}
     </ol>
   </section>
 
   <section class="mx-auto max-w-5xl px-4 pb-10" id="ordina">
-    <p class="mb-4 text-[#3F3F5A]">Cerchi una visura PRA, una visura camerale o un certificato? Sono tutti nella pagina <a href="/documenti-online" class="font-bold" style="text-decoration:underline">documenti online</a>.</p>
-    <DocumentiOnline client:load api={API} modo="ordina" documenti={CATASTO} />
+    <h2 class="mb-3 text-3xl font-extrabold text-[#14142B]">Ordina qui</h2>
+    <p class="mb-4 text-[#3F3F5A]">Cerchi la <a href="/documenti-online/planimetria-catastale" class="font-bold" style="text-decoration:underline">planimetria</a>, una visura PRA, una visura camerale o un certificato? Sono tutti nella pagina <a href="/documenti-online" class="font-bold" style="text-decoration:underline">documenti online</a>.</p>
+    <DocumentiOnline client:load api={API} modo="ordina" percorsi={CATASTO} whatsapp={CONTACT.whatsapp.link} />
   </section>
 
   <CondizioniDocumenti />

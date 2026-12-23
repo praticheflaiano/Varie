@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-23. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-285 file, 4 senza descrizione.
+293 file, 5 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -34,6 +34,11 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/documenti/EsempioDocumento.astro` — Esempio di documento con dati INVENTATI per le pagine /documenti-online/<slug>: non è un fac-simile ufficiale.
 - `sito/src/components/documenti/GuidaDocumenti.astro` — "Quale documento ti serve?": scegli la situazione, vedi i documenti giusti in ordine con prezzo e tempi.
 - `sito/src/components/documenti/IconaDocumento.astro` — Tessera quadrata con l'icona di un documento o di un gruppo (colori del gruppo in CATEGORIE[...].tema).
+- `sito/src/components/documenti/JsonLdDocumento.astro` — Dati strutturati di un documento online (Service con un'offerta per voce + Breadcrumb): prezzi da ordini.py, tempi e testi da documenti-online.ts.
+- `sito/src/components/documenti/RicercaDocumenti.astro` — Barra di ricerca dei documenti online (Antonio, 23/12/2026): /documenti-online e /visure-catastali.
+- `sito/src/components/documenti/RicercaDocumenti.svelte` — (senza descrizione)
+- `sito/src/components/documenti/SceltaElenco.svelte` — Provincia, comune: si scrivono le prime lettere e si tocca il pulsante giusto.
+- `sito/src/components/documenti/Scelte.svelte` — Domanda con pulsanti grandi (gruppo di radio): sostituisce i menu a tendina nel modulo dei documenti online.
 - `sito/src/components/documenti/TempiDocumento.astro` — Etichetta con i tempi di consegna di un documento online (verde: subito o pochi minuti; arancio: ore; viola: giorni).
 
 ## sito/src/components/home/
@@ -122,8 +127,10 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/invalidita-inps.ts` — Voci delle Linee guida INPS per l'accertamento degli stati invalidanti usate da /calcolo-percentuale-invalidita per le malattie che la tabella del DM Sanità 5/2/1992 non ha (pressione alta, artrosi, …
 - `sito/src/data/invalidita-stati.ts` — Fatti verificati per il percorso guidato di /calcolo-percentuale-invalidita: cecità, sordità, minori, over 67, criteri del DM 94/2025 (diabete di tipo 2, autismo, sclerosi multipla), domanda a Roma, over 70, legge 104.
 - `sito/src/data/pagamenti.ts` — Banner "Prossimi pagamenti INPS" (home e articoli) e mese principale della pagina /pagamenti-inps.
+- `sito/src/data/percorso-documenti.ts` — Percorso di scelta nel modulo dei documenti online (Antonio, 23/12/2026: pulsanti al posto dei menu a tendina, facile anche per chi non è del mestiere).
 - `sito/src/data/prezzi-documenti.ts` — Prezzi dei documenti online (IVA compresa), letti alla build da sito/api/_documenti/ordini.py (PREZZI e NOMI): è la stessa fonte del modulo d'ordine e del controllo con GHL (controllo_prezzi_ghl), …
 - `sito/src/data/recensioni.ts` — Recensioni lasciate dai clienti sulla scheda Google dell'ufficio, trascritte così come sono (controllo del 10/11/2026: 5,0 su 299 recensioni).
+- `sito/src/data/ricerca-documenti.mjs` — Barra di ricerca dei documenti online (richiesta di Antonio del 23/12/2026): parole con cui le persone chiamano ogni documento.
 - `sito/src/data/ricerca-sinonimi.ts` — Parole comuni → pagine del sito.
 - `sito/src/data/servizio-collegato.mjs` — Riquadro "servizio collegato" in alto negli articoli più letti (richiesta di Antonio del 17/12/2026).
 - `sito/src/data/situazioni.ts` — Pagine "per situazione di vita" (27/11/2026): per chi non sa come si chiama la pratica ma sa cosa gli è successo.
@@ -380,6 +387,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/scripts/controlli/_comune.mjs` — Parti comuni degli script di controllo `axe.mjs` e `larghezza.mjs`: Playwright del sistema, indirizzo di base, elenco delle pagine.
 - `sito/scripts/controlli/axe.mjs` — Controllo di accessibilità con axe-core sulle pagine indicate, a 390 e 1366 px di larghezza.
 - `sito/scripts/controlli/larghezza.mjs` — Misura della larghezza del contenuto e dello scorrimento orizzontale delle pagine indicate, a 390, 1366 e 1920 px.
+- `sito/scripts/controlli/ricerca-documenti.mjs` — Prove della barra di ricerca dei documenti online: node scripts/controlli/ricerca-documenti.mjs (da sito/).
 
 ## scripts/
 - `scripts/factcheck-via-openrouter.py` — Fact-check fallback via OpenRouter / DeepSeek V4 Pro.
