@@ -59,6 +59,8 @@ const FAQ_COMUNI = [
   { question: "Serve l'appuntamento?", answer: "<strong>Sì, riceviamo su appuntamento</strong>, in sede a Vigne Nuove. Molte pratiche, ma non l'ISEE, si fanno anche a distanza in videochiamata. Puoi prenotare online dalla pagina Prenota o scriverci su WhatsApp al 371 623 0690." },
   // 18/12/2026: la domanda nomina la zona della pagina e porta a /isee (richiesta di Antonio: chi cerca un CAF per l'ISEE in zona deve trovarci).
   { question: `Dove faccio l'ISEE 2027 gratis se abito a ${p.breadcrumbName.replace(/^(.*), /, "$1 o ").replace(" e ", " o ")}?`, answer: `<strong>Da noi l'ISEE è gratis</strong>: lo facciamo in ufficio a Vigne Nuove, ${CONTACT.address.street}, ${p.altroMunicipio ? "a Roma Nord" : "nel tuo stesso Municipio III"}, su appuntamento. L'ISEE 2027 si presenta dal 1° gennaio 2027 (redditi e giacenze del 2025): puoi già prenotare. Documenti, tipi di ISEE e calendario nella <a href="/isee">pagina ISEE</a>. Per le altre pratiche ti diciamo il costo prima di iniziare.` },
+  // 23/12/2026 (Antonio: più domande di invalidità): stessi fatti di /invalidita-104.
+  { question: `Dove faccio la domanda di invalidità civile o 104 se abito a ${p.breadcrumbName.replace(/^(.*), /, "$1 o ").replace(" e ", " o ")}?`, answer: `Da noi, a Vigne Nuove: <strong>medico certificatore e patronato sono nello stesso ufficio</strong>. Il primo incontro è gratis. Come funziona e come scriverci nella <a href="/invalidita-104">pagina invalidità e 104</a>.` },
   { question: "Qual è il numero di telefono del Centro Pratiche Flaiano?", answer: "Telefono <strong>06 9784 5429</strong>, WhatsApp <strong>371 623 0690</strong>, email info@praticheflaiano.it." },
 ];
 const faqTutte = [...(p.faqs ?? []), ...FAQ_COMUNI];

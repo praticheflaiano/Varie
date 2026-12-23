@@ -69,7 +69,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /grazie — Richiesta ricevuta
 - /imu-tari — IMU e TARI a Roma: calcolo, F24 ed esenzioni
 - /info — Orari CAF Vigne Nuove e Bufalotta | Pratiche Flaiano
-- /invalidita-104 — Patronato invalidità civile e 104 a Roma, medico in sede
+- /invalidita-104 — Domanda invalidità civile e 104 a Roma: medico e patronato
 - /isee — CAF per l
 - /luce-gas — Controllo bollette luce e gas a Roma, gratis | Flaiano
 - /mandato — Compilazione mandato di patronato
@@ -121,7 +121,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (135, status published o ready)
+## Articoli online (138, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -182,8 +182,10 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### invalidita-civile
 - /blog/adhd-invalidita-civile-indennita-frequenza-104 — ADHD e invalidità civile: indennità di frequenza, legge 104 e cosa portare (agg. 2026-11-30)
+- /blog/aggravamento-invalidita-civile-quando-come-chiederlo — Aggravamento dell'invalidità civile: quando chiederlo, come si fa e cosa portare (agg. 2026-12-23)
 - /blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola — Bando INPS assegni di frequenza e contributi formativi 2026: per chi è e come si chiede (agg. 2026-11-28)
 - /blog/buoni-servizio-non-autosufficienti-lazio-2027-700-euro — Buoni servizio Lazio 2027 per persone non autosufficienti: fino a 700 € al mese, domanda entro il 30 dicembre (agg. 2026-12-21)
+- /blog/certificato-medico-invalidita-civile-quanto-costa-chi-lo-fa — Certificato medico per l'invalidità civile: quanto costa, chi lo fa e cosa succede dopo (agg. 2026-12-23)
 - /blog/ciechi-sordi-civili-2026-importi-requisiti — Ciechi civili e sordi civili 2026: chi è, cosa spetta, importi e come si chiede a Roma (agg. 2026-11-29)
 - /blog/collocamento-mirato-legge-68-come-iscriversi-roma — Collocamento mirato (legge 68/99): chi può iscriversi, come si fa a Roma e quali quote devono rispettare le aziende (agg. 2026-12-17)
 - /blog/congedo-malattie-oncologiche-24-mesi-contributi-volontari — Congedo fino a 24 mesi per tumore o invalidità al 74%: come coprire i contributi (circolare INPS 121/2026) (agg. 2026-12-14)
@@ -194,6 +196,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/indennita-accompagnamento-2026-requisiti-importo-domanda — Indennità di accompagnamento 2026: chi ne ha diritto, importo, requisiti e come si chiede a Roma (agg. 2026-11-29)
 - /blog/indennita-frequenza-minori-disabilita-2026 — Indennità mensile di frequenza 2026 per minori con disabilità: requisiti, 340,71 € al mese e domanda a Roma (agg. 2026-11-29)
 - /blog/invalidita-2026-cosa-spetta-34-46-67-74-100 — Invalidità civile 2026: cosa spetta con il 34, 46, 67, 74 e 100% (agg. 2026-11-30)
+- /blog/invalidita-civile-respinta-percentuale-bassa-ricorso-cosa-fare — Invalidità civile respinta o percentuale troppo bassa: ricorso, tempi e cosa fare (agg. 2026-12-23)
 - /blog/legge-104-comma-1-comma-3-differenza-benefici — Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà (agg. 2026-11-29)
 - /blog/legge-caregiver-familiare-ddl-senato-contributo — Legge sul caregiver familiare: cosa prevede il testo ora al Senato (agg. 2026-12-01)
 - /blog/percentuale-invalidita-cuore-infarto-tabella-punti — Percentuale di invalidità per infarto e malattie del cuore: tabella, punti e cosa spetta (agg. 2026-11-30)
@@ -201,7 +204,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/percentuale-invalidita-diabete-tabella-punti — Percentuale di invalidità per il diabete: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-tumore-tabella-punti-cosa-spetta — Percentuale di invalidità per il tumore: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/protesi-anca-ginocchio-percentuale-invalidita — Percentuale di invalidità con protesi all'anca o al ginocchio: tabella, punti e cosa spetta (agg. 2026-11-30)
-- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-12-10)
+- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-12-23)
 - /blog/trasporto-disabili-roma-lista-attesa-2027-domanda — Trasporto disabili Roma: domanda per la lista d'attesa 2027 entro il 15 gennaio (agg. 2026-11-23)
 
 ### isee-dsu

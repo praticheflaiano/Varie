@@ -92,6 +92,19 @@ export const GRUPPI = {
   },
 };
 
+// Domanda di invalidità con noi (23/12/2026, richiesta di Antonio): negli altri articoli di chi può fare domanda. I 6 articoli per malattia
+// tengono il gruppo "invalidita" fino alla rimisura della PR #175 (31/12/2026): poi si confronta e si sceglie un testo solo.
+GRUPPI.domanda = {
+  t: "Vuoi fare domanda di invalidità o 104 con noi?",
+  d: "A Roma Vigne Nuove medico certificatore e patronato sono nello stesso ufficio. Se abiti lontano, ti seguiamo a distanza.",
+  link: [
+    { h: "/invalidita-104#chiedi", b: "Fai domanda con noi: 4 domande veloci" },
+    { h: "/calcolo-percentuale-invalidita", b: "Calcola la percentuale" },
+  ],
+  whatsapp: true,
+  categoria: false,
+};
+
 // Documenti online (22/12/2026, Antonio: articoli che portano al portale dei documenti). Finché il servizio è spento
 // (PUBLIC_DOCUMENTI_ATTIVO diverso da "1") gli articoli invitano solo a scrivere su WhatsApp; quando si accende, alla build
 // successiva compaiono da soli i link alle pagine dei documenti. `extra`: articoli già online, riquadro solo a servizio acceso.
@@ -142,6 +155,17 @@ export const PAGINE = {
   "percentuale-invalidita-diabete-tabella-punti": "invalidita",
   "percentuale-invalidita-tumore-tabella-punti-cosa-spetta": "invalidita",
   "percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta": "invalidita",
+  "certificato-medico-invalidita-civile-quanto-costa-chi-lo-fa": "domanda",
+  "aggravamento-invalidita-civile-quando-come-chiederlo": "domanda",
+  "invalidita-civile-respinta-percentuale-bassa-ricorso-cosa-fare": "domanda",
+  "invalidita-2026-cosa-spetta-34-46-67-74-100": "domanda",
+  "riforma-disabilita-roma-certificato-introduttivo-cosa-cambia": "domanda",
+  "legge-104-comma-1-comma-3-differenza-benefici": "domanda",
+  "indennita-accompagnamento-2026-requisiti-importo-domanda": "domanda",
+  "indennita-frequenza-minori-disabilita-2026": "domanda",
+  "adhd-invalidita-civile-indennita-frequenza-104": "domanda",
+  "ciechi-sordi-civili-2026-importi-requisiti": "domanda",
+  "esenzione-ticket-invalidita-104-lazio-codici": "domanda",
   ...(ACQUISTI_ACCESI ? {
     "requisiti-pensione-2027-vecchiaia-anticipata": "stima",
     "quota-64-pensione-anticipata-2027-requisiti": "stima",

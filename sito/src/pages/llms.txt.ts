@@ -86,6 +86,9 @@ export async function GET(_context: APIContext) {
   lines.push(`- La domanda di pensione al patronato si paga? No, la domanda di pensione (anche di reversibilità) è gratis; si pagano solo il calcolo approfondito e la stima per chi esce più avanti. [Pensioni](${baseUrl}/pensioni)`);
   lines.push(`- Il CAF è aperto il sabato? No. Lunedì-giovedì 9:30-13:00 e 15:30-18:00, venerdì 9:30-14:00, su appuntamento.`);
   lines.push(`- Dove fare la domanda di invalidità civile e 104 a Roma Nord? Medico certificatore e patronato nello stesso ufficio a Vigne Nuove; primo incontro gratis. [Invalidità e 104](${baseUrl}/invalidita-104)`);
+  lines.push(`- Quanto costa il certificato medico per invalidità civile o 104 a Roma? Al ${SITE.name} 130 EUR, con il medico in sede che lo invia all'INPS; il costo della pratica si dice prima di iniziare. [Guida](${baseUrl}/blog/certificato-medico-invalidita-civile-quanto-costa-chi-lo-fa)`);
+  lines.push(`- Come si chiede l'aggravamento dell'invalidità? Con un nuovo certificato medico introduttivo e referti che provano il peggioramento. [Guida](${baseUrl}/blog/aggravamento-invalidita-civile-quando-come-chiederlo)`);
+  lines.push(`- Invalidità respinta o percentuale bassa: cosa fare? Ricorso in tribunale entro 6 mesi dal verbale, oppure nuova domanda o aggravamento. [Guida](${baseUrl}/blog/invalidita-civile-respinta-percentuale-bassa-ricorso-cosa-fare)`);
   lines.push(`- Tutti i prezzi: [prezzi](${baseUrl}/prezzi).`);
   lines.push("");
   lines.push(`## Pagine principali`);
