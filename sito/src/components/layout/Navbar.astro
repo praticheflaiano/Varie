@@ -1,6 +1,6 @@
 ---
 // Barra in alto di tutte le pagine (BaseLayout): logo, voci NAV di consts.ts, Prenota, menu mobile.
-import { NAV, CONTACT } from "~/consts";
+import { NAV, CONTACT, DOCUMENTI_ONLINE_ATTIVO } from "~/consts";
 import Logo from "~/components/illustrations/Logo.astro";
 import MobileMenu from "./MobileMenu.svelte";
 
@@ -27,11 +27,14 @@ const serviziActive = serviziPaths.some((p) => path === p || path.startsWith(p +
 
     <nav class="nav-main" aria-label="Navigazione principale">
       <a href="/servizi" class:list={[{ active: serviziActive }]}>Servizi</a>
-      <a href="/situazioni" class:list={["nav-sit", { active: isActive("/situazioni") }]}><span class="nav-sit-long">Cosa ti è successo?</span><span class="nav-sit-short">Situazioni</span></a>
+      <a href="/situazioni" class:list={["nav-sit", { active: isActive("/situazioni") }]}>Situazioni</a>
+      {/* "Documenti" (Antonio, 23/12/2026) al posto di FAQ, che resta nel menu del telefono e nel piè di pagina: la barra è piena. */}
+      {DOCUMENTI_ONLINE_ATTIVO
+        ? <a href="/documenti-online" class:list={[{ active: isActive("/documenti-online") || isActive("/visure-catastali") }]}>Documenti</a>
+        : <a href="/faq" class:list={[{ active: isActive("/faq") }]}>FAQ</a>}
       <a href="/tesseramento" class:list={[{ active: isActive("/tesseramento") }]}>Tessera</a>
       <a href="/calcolatori" class:list={[{ active: calcolatoriActive }]}>Calcolatori</a>
       <a href="/blog" class:list={[{ active: isActive("/blog") }]}>Blog</a>
-      <a href="/faq" class:list={[{ active: isActive("/faq") }]}>FAQ</a>
       <a href="/chi-siamo" class:list={[{ active: isActive("/chi-siamo") }]}>Chi siamo</a>
       <a href="/contatti" class:list={[{ active: isActive("/contatti") }]}>Contatti</a>
       <a href="/naspi" class:list={[{ active: naspiActive }]}>Disoccupazione</a>
@@ -46,6 +49,7 @@ const serviziActive = serviziPaths.some((p) => path === p || path.startsWith(p +
       <MobileMenu
         client:load
         items={items}
+        documenti={DOCUMENTI_ONLINE_ATTIVO}
         bookingUrl="/prenota"
         phoneRaw={CONTACT.phone.landlineRaw}
         whatsappLink={CONTACT.whatsapp.link}
@@ -56,10 +60,8 @@ const serviziActive = serviziPaths.some((p) => path === p || path.startsWith(p +
 
 <style>
   /* Voce "Cosa ti è successo?" (27/11/2026). La barra in alto è già piena: sotto i 1280 px la voce resta
-     nel menu mobile, in home e nel piè di pagina; da 1280 px compare come "Situazioni", da 1440 px per intero. */
-  .nav-sit-long { display: none; }
+     nel menu mobile, in home e nel piè di pagina; da 1280 px compare come "Situazioni" (per intero non ci sta più, dal 23/12/2026 c'è "Documenti"). */
   @media (max-width: 1279px) { .nav-main .nav-sit { display: none; } }
-  @media (min-width: 1440px) { .nav-sit-long { display: inline; } .nav-sit-short { display: none; } }
   /* Voce "Calcolatori" (30/11/2026): con 8-9 voci la barra non ci stava tra 1024 e 1439 px (scorreva di 12-55 px):
      voci un po' più strette e senza spazio tra l'una e l'altra; da 1440 px resta come prima. */
   @media (min-width: 1024px) and (max-width: 1439px) {

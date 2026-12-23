@@ -12,9 +12,10 @@
     bookingUrl: string;
     phoneRaw: string;
     whatsappLink: string;
+    documenti?: boolean;
   }
 
-  let { items, bookingUrl, phoneRaw, whatsappLink }: Props = $props();
+  let { items, bookingUrl, phoneRaw, whatsappLink, documenti = false }: Props = $props();
 
   let open = $state(false);
   let openSub = $state<number | null>(null);
@@ -127,6 +128,17 @@
             <span class="block text-sm font-normal text-[var(--color-ink-soft)]">NASpI, ADI, Assegno Unico, maternità e altro</span>
           </a>
         </li>
+        {#if documenti}
+          <li>
+            <a
+              href="/documenti-online"
+              class="block rounded-xl px-4 py-3 text-lg font-semibold text-[var(--color-ink)] hover:bg-[var(--color-surface-soft)]"
+            >
+              Documenti e visure online
+              <span class="block text-sm font-normal text-[var(--color-ink-soft)]">Catasto, ipoteche, auto, imprese: PDF per email</span>
+            </a>
+          </li>
+        {/if}
         {#each items as item, i}
           <li>
             {#if item.children}
