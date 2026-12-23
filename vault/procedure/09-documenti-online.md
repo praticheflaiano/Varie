@@ -12,14 +12,15 @@ Richiesta di Antonio del 19/12/2026: trasformare i documenti Openapi della pagin
 Il cliente compila un modulo, firma le dichiarazioni, paga sullo **store di GHL** (carte gestite da GHL) e il
 documento arriva da solo, per email e dalla pagina dell'ordine.
 
-## Stato (19/12/2026): costruito, IN PROVA, non aperto al pubblico
+## Stato: APERTO AL PUBBLICO dal 23/12/2026 (ok di Antonio)
 
-- In produzione gli ordini **non** si accettano finché sul progetto Vercel `praticheflaiano-sito` non c'è
-  `DOCUMENTI_ATTIVO=1`; la pagina resta `noindex`, fuori da sitemap e ricerca finché nel progetto
-  `info-praticheflaiano` non c'è `PUBLIC_DOCUMENTI_ATTIVO=1`. La voce "Documenti e visure online" nel menu Servizi e nel
-  piè di pagina è pronta (Antonio, 21/12/2026) e compare da sola con quella variabile (`VOCI_DOCUMENTI_ONLINE` in
-  `sito/src/consts.ts`).
-- Prima di accendere servono:
+- Due interruttori, tutti e due accesi: `DOCUMENTI_ATTIVO=1` sul progetto Vercel `praticheflaiano-sito` (gli ordini si
+  accettano) e `PUBLIC_DOCUMENTI_ATTIVO=1` su `info-praticheflaiano` (pagine senza `noindex`, menu Servizi, piè di pagina,
+  ricerca interna, sitemap, `/llms.txt`, collegamenti negli articoli). Online 22 documenti; Planimetria e Centrale Rischi
+  si chiedono su WhatsApp.
+- Per chiudere in fretta: togliere `DOCUMENTI_ATTIVO` e rifare il deploy delle funzioni; per nascondere le pagine togliere
+  anche `PUBLIC_DOCUMENTI_ATTIVO` e rifare il deploy del sito. Una variabile cambiata vale solo dal deploy dopo.
+- Come si è arrivati all'apertura (punti tutti chiusi, restano per memoria):
   1. ~~autorizzazione scritta di Openapi~~: Antonio, 21/12/2026: "per Openapi non servono altre autorizzazioni"
      (decisione sua, punto chiuso). Nota del 19/12 sul contratto, per memoria: autorizzazione alla consegna dei documenti ai clienti (CGC v.3.0 del 29/11/2024, art. 7.3:
      dati "ad uso esclusivo del Cliente", cessione a terzi solo con autorizzazione; violazione = risoluzione, art. 14.1).
@@ -33,7 +34,7 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
      `VERSIONE_CONDIZIONI` 2026-12-21) e in `/privacy`: dati dell'ente (`ENTE` in `sito/src/consts.ts`, anche nel piè di
      pagina e in `/note-legali`), enti giusti (niente anagrafi dei Comuni), GoHighLevel e trasferimento negli Stati Uniti,
      allegati via WhatsApp (Centrale dei rischi solo per sé o con delega), prezzi in ufficio diversi, reclami e foro del
-     consumatore (art. 66-bis; la piattaforma ODR è chiusa dal 20/07/2025), ricevute conservate 10 anni. Resta l'ok finale;
+     consumatore (art. 66-bis; la piattaforma ODR è chiusa dal 20/07/2025), ricevute conservate 10 anni. Ok finale di Antonio il 23/12/2026;
   4. token Openapi vero con credito in `OPENAPI_TOKEN` e `GHL_API_TOKEN` valido (vedi [[procedure/07-report-persona]]);
   5. in GHL il workflow sull'ordine che chiama il webhook (sotto): creato da Claude il 19/12/2026 come BOZZA
      "Documenti online - avviso pagamento al sito" (trigger Ordine inviato con il prodotto "Documenti online", webhook
@@ -60,6 +61,8 @@ credito non basta, serve un token nuovo. L'automazione GHL dell'avviso di pagame
 5. `DOCUMENTI_ATTIVO=1` e deploy delle funzioni, pagine ancora `noindex`: un ordine vero pagato da Antonio (visura
    catastale), dall'ordine all'email con il PDF.
 6. `PUBLIC_DOCUMENTI_ATTIVO=1` su `info-praticheflaiano` e deploy: menu, ricerca, sitemap; poi IndexNow.
+Passi 4-6 fatti il 23/12/2026 (ordine vero con coupon al 100%). Non ancora provati: un ordine pagato con carta e un ordine
+vero di DocuEngine o VisEngine: seguire i primi che arrivano.
 Fatto il 23/12/2026: token nuovo accettato dai tre servizi (passi 1-3). Il catalogo vero di DocuEngine usa codici
 esadecimali: la corrispondenza con i nostri `IT-...` è in `DOCUENGINE_ID` di `ordini.py`, le etichette per il cliente in
 `CAMPI_CLIENTE`. Le visure camerali chiedono numero REA e provincia della Camera di Commercio (non la partita IVA).
