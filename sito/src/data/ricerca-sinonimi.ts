@@ -406,6 +406,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["protesti", "protestato", "sono protestato", "visura protesti", "cambiale protestata", "assegno protestato"], ["Sono protestato? Come saperlo", "/blog/sono-protestato-come-saperlo-visura-protesti", "guida"]),
   ...gruppo(["centrale rischi", "centrale dei rischi", "segnalazione banca d italia", "cattivo pagatore"], ["Centrale Rischi Banca d'Italia: come richiederla gratis", "/blog/centrale-rischi-banca-italia-come-richiederla-gratis", "guida"]),
   ...gruppo(["visura camerale", "camera di commercio", "registro imprese", "visura ditta"], ["Visura camerale: ordinaria, storica e quando è gratis", "/blog/visura-camerale-ordinaria-storica-differenza-gratis", "guida"]),
+  ...gruppo(["case popolari", "casa popolare", "bando case popolari", "alloggi popolari", "erp roma", "bando erp", "graduatoria case popolari"], ["Case popolari Roma: nuovo bando a gennaio 2027", "/blog/case-popolari-roma-nuovo-bando-2027-cosa-cambia", "guida"]),
 
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.
