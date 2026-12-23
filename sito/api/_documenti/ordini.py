@@ -307,8 +307,10 @@ CODICE_IMPRESA = ("Codice fiscale o partita IVA dell'impresa", "")
 def voce(ident):
     """Voce del catalogo Openapi per un nostro identificativo, con nome e campi scritti per il cliente."""
     v = report.voce(DOCUENGINE_ID.get(ident, ident))
-    if not v or ident not in DOCUENGINE_ID:
+    if not v:
         return v
+    if ident not in DOCUENGINE_ID:
+        return {**v, "nome": NOMI[ident]} if ident in NOMI else v   # "per persona" al cliente, non "per soggetto"
     campi = []
     for c in v["campi"]:
         chiave = c["nome"].strip().lower()
@@ -380,7 +382,8 @@ def _contatto(o):
     esito = crm._prova("contatto", lambda: crm._api("POST", "/contacts/upsert", corpo))
     ident = ((esito or {}).get("contact") or {}).get("id")
     if ident:
-        o["crm"] = {**(o.get("crm") or {}), "contatto": ident}
+        principale = impronta_email((esito["contact"] or {}).get("email"))
+        o["crm"] = {**(o.get("crm") or {}), "contatto": ident, **({"email": principale} if principale else {})}
     return ident
 
 
@@ -399,7 +402,13 @@ def _esegui(ident, azione):
         esito = crm._prova("compito", lambda: crm._api("POST", f"/contacts/{ident}/tasks", crm.compito(azione["titolo"], azione["testo"], iso())))
     else:
         html = "".join(f"<p>{r}</p>" for r in azione["righe"])
-        esito = crm._prova("email al cliente", lambda: crm._api("POST", "/conversations/messages", {"type": "Email", "contactId": ident, "subject": azione["oggetto"], "html": html}))
+        corpo = {"type": "Email", "contactId": ident, "subject": azione["oggetto"], "html": html}
+        # All'indirizzo principale del contatto e, se è diverso, anche a quello scritto nell'ordine ("a"): uno dei due può
+        # avere un errore di battitura (prova di Antonio del 23/12/2026).
+        esito = crm._prova("email al cliente", lambda: crm._api("POST", "/conversations/messages", corpo))
+        if azione.get("a"):
+            altra = crm._prova("email all'indirizzo dell'ordine", lambda: crm._api("POST", "/conversations/messages", {**corpo, "emailTo": azione["a"]}))
+            esito = altra if esito is None else esito
     return esito is not None
 
 
@@ -447,7 +456,9 @@ def _compito(o, titolo, testo):
 
 
 def _email(o, oggetto, righe, consegna=False):
-    return _crm(o, {"tipo": "email", "oggetto": oggetto, "righe": righe, "consegna": consegna})
+    _contatto(o)
+    principale, altra = (o.get("crm") or {}).get("email"), o["cliente"]["email"]
+    return _crm(o, {"tipo": "email", "a": altra if principale and principale != impronta_email(altra) else "", "oggetto": oggetto, "righe": righe, "consegna": consegna})
 
 
 def link_ordine(o):
@@ -481,8 +492,9 @@ def crea(dati, sito, ip=""):
         return None, "Scrivi nome e cognome."
     if not EMAIL.match(cliente["email"]):
         return None, "L'email non sembra valida: controllala, ti mandiamo lì il documento."
-    if cliente["telefono"] and not impronta_telefono(cliente["telefono"]):
-        return None, "Il numero di telefono è troppo corto."
+    # Obbligatorio dal 23/12/2026 (Antonio): se l'email è sbagliata resta un modo per avvisare il cliente.
+    if not impronta_telefono(cliente["telefono"]):
+        return None, "Scrivi un numero di cellulare valido: ci serve se l'email non arriva."
     consensi = dati.get("consensi") if isinstance(dati.get("consensi"), dict) else {}
     for chiave in ("condizioni", "privacy", "titolo", "esecuzione"):
         if consensi.get(chiave) is not True:
@@ -656,7 +668,7 @@ def consegna(o):
     o["email_preparata"] = iso()
     _email(o, f"Il tuo documento è pronto: {o['titolo']}", [
         f"Ciao {o['cliente']['nome']},", f"il tuo documento è pronto: {o['titolo']}.",
-        f"Scaricalo da qui: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a> (ti chiediamo l'email con cui hai fatto l'ordine).",
+        f"Scaricalo da qui: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a> (ti chiediamo l'email con cui hai fatto l'ordine: {email_velata(o)}).",
         "Il PDF resta scaricabile per 12 mesi. Se hai bisogno di aiuto per leggerlo, rispondi a questa email.", RECESSO, "Centro Pratiche Flaiano"], consegna=True)
     salva(o)
     return o
@@ -813,7 +825,16 @@ def salute():
 # ---------- cliente ----------
 
 def stesso_cliente(o, email):
-    return bool(o) and impronta_email(email) == impronta_email(o["cliente"]["email"])
+    """L'email dell'ordine, o quella principale del suo contatto GHL: è lì che può arrivare il link (23/12/2026: ordine fatto
+    con un indirizzo, email arrivata sull'altro, pagina che non si apriva)."""
+    i = impronta_email(email)
+    return bool(o) and bool(i) and i in (impronta_email(o["cliente"]["email"]), (o.get("crm") or {}).get("email"))
+
+
+def email_velata(o):
+    """a•••@me.com: aiuta a ricordare quale email è stata usata, senza mostrarla."""
+    nome, _, dominio = o["cliente"]["email"].partition("@")
+    return f"{nome[:1]}•••@{dominio}"
 
 
 def file(o, n):

@@ -76,6 +76,18 @@ documento stanno in `sito/src/data/ricerca-documenti.mjs` (una riga per voce di 
 Il risultato apre `/documenti-online/<slug>?doc=<voce>&tipo=storica#richiedi` con documento e tipo di visura già scelti.
 Dopo ogni modifica: `node scripts/controlli/ricerca-documenti.mjs` da `sito/`.
 
+## Percorso con i pulsanti (23/12/2026, richiesta di Antonio)
+
+- Niente menu a tendina: domande con pulsanti grandi (`Scelte.svelte`), provincia e comune si scrivono e si toccano
+  (`SceltaElenco.svelte`). Domande e voci di `PREZZI` a cui portano: `sito/src/data/percorso-documenti.ts` (la build si
+  ferma se un caso resta scoperto). Le parole semplici per i campi del server sono in `ETICHETTE`, `DOMANDE`, `OPZIONI` di
+  `DocumentiOnline.svelte`: cambiano solo i testi, mai chiavi e codici.
+- Google e assistenti AI: dati strutturati (`JsonLdDocumento.astro`, FAQ, elenco) e sezione di `/llms.txt`, che compare
+  con `PUBLIC_DOCUMENTI_ATTIVO=1`.
+- Prova vera del 23/12/2026 (visura storica, coupon al 100%): dal pagamento al PDF circa 50 secondi.
+- Email dell'ordine diversa da quella principale del contatto GHL (trovato dal telefono): il link arrivava all'altra e la
+  pagina non si apriva. Ora l'email parte verso quella dell'ordine e la pagina accetta tutte e due.
+
 ## Catalogo completo `/documenti-online` (20/12/2026)
 
 Richiesta di Antonio del 20/12/2026: una pagina con tutti i documenti (`/documenti-online`) e una pagina per documento

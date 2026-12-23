@@ -2,15 +2,20 @@
   // Documenti online (visure catastali, ispezioni ipotecarie): ordine e pagina dell'ordine.
   // Logica sul server: sito/api/_documenti/ordini.py (procedura in vault/procedure/09-documenti-online.md).
   // I prezzi arrivano dal server con il catalogo: qui non ce ne sono.
+  // Scelta con pulsanti: domande in ~/data/percorso-documenti.ts, componenti Scelte e SceltaElenco (23/12/2026).
+  import Scelte from "./Scelte.svelte";
+  import SceltaElenco from "./SceltaElenco.svelte";
+  import type { Percorso } from "~/data/percorso-documenti";
   interface Props {
     /** Indirizzo delle funzioni (progetto praticheflaiano-sito); vuoto = stesso sito. */
     api?: string;
     /** "ordina" = scelta, dati, firma e pagamento; "ordine" = stato e download di un ordine. */
     modo?: "ordina" | "ordine";
-    /** Solo queste voci (pagine /documenti-online/<slug>); con una sola voce si parte dai dati. */
-    documenti?: string[];
+    /** Documenti ordinabili qui: uno solo sulle pagine /documenti-online/<slug>, più di uno su /visure-catastali. */
+    percorsi?: Percorso[];
+    whatsapp?: string;
   }
-  let { api = "", modo = "ordina", documenti = [] }: Props = $props();
+  let { api = "", modo = "ordina", percorsi = [], whatsapp = "/contatti" }: Props = $props();
   const URL_FUNZIONE = `${api}/api/documenti/ordine`;
   const CHIAVE = "pf-documenti-ordine";
 
@@ -38,11 +43,51 @@
   let valori = $state<Record<string, string>>({});
   let province = $state<Territorio[]>([]);
   let comuni = $state<Territorio[]>([]);
+  let leggoComuni = $state(false);
   let elenchiDisponibili = $state(true);
   let cliente = $state({ nome: "", cognome: "", email: "", telefono: "" });
+  let emailBis = $state("");
   let consensi = $state({ titolo: false, esecuzione: false, condizioni: false, privacy: false });
   let firma = $state("");
   let invio = $state(false);
+
+  let slug = $state("");
+  let risposte = $state<Record<string, string>>({});
+  let tipoChiesto = "";
+  const strada = $derived(percorsi.find((p) => p.slug === slug) ?? null);
+  const risposto = $derived(!!strada && strada.domande.every((q) => risposte[q.chiave]));
+  const idScelto = $derived(strada && risposto ? strada.voci[strada.domande.map((q) => risposte[q.chiave]).join("|")] : "");
+
+  // Parole semplici per i campi che arrivano dal server (stesse chiavi e stessi codici: cambiano solo i testi).
+  const ETICHETTE: Record<string, { nome?: string; aiuto?: string }> = {
+    cf_piva: { nome: "Codice fiscale del proprietario", aiuto: "Per una successione scrivi quello del defunto. Per una società, la partita IVA." },
+    foglio: { aiuto: "Un numero, per esempio 254." },
+    particella: { aiuto: "Un numero. A volte è scritta \"mappale\"." },
+    subalterno: { aiuto: "Il numero dell'appartamento, se c'è." },
+    conservatoria: { aiuto: "Il nome dell'ufficio, per esempio ROMA 1. Se non lo sai, scegli \"in tutta Italia\": ti dice quali sono." },
+  };
+  const DOMANDE: Record<string, string> = { tipo_catasto: "Che immobile è?", tipo_visura: "Attuale o storica?", tipo_registro: "Che numero hai?", tipo_nota: "Che nota è?", "tipo di veicolo": "Che veicolo è?" };
+  const OPZIONI: Record<string, { titolo: string; testo?: string }> = {
+    "tipo_catasto:F": { titolo: "Casa o altro edificio", testo: "Appartamento, box, cantina, negozio, ufficio." },
+    "tipo_catasto:T": { titolo: "Terreno" },
+    "tipo_catasto:TF": { titolo: "Case e terreni", testo: "Tutto quello che risulta." },
+    "tipo_visura:ordinaria": { titolo: "Attuale", testo: "La situazione di oggi." },
+    "tipo_visura:storica": { titolo: "Storica", testo: "Anche il passato: vecchi proprietari, categoria e rendita." },
+    "tipo_registro:generale": { titolo: "Registro generale" }, "tipo_registro:particolare": { titolo: "Registro particolare" },
+    AUTOVEICOLO: { titolo: "Auto, furgone o camion" }, MOTOVEICOLO: { titolo: "Moto o scooter" }, RIMORCHIO: { titolo: "Rimorchio" },
+  };
+  const nomeCampo = (c: Campo) => ETICHETTE[c.chiave]?.nome ?? c.nome;
+  const aiutoCampo = (c: Campo) => ETICHETTE[c.chiave]?.aiuto ?? c.aiuto;
+  const domandaCampo = (c: Campo) => (c.chiave === "tipo_catasto" && c.scelte.length === 3 ? "Cosa vuoi vedere?" : DOMANDE[c.chiave] ?? DOMANDE[c.nome.toLowerCase()] ?? c.nome);
+  const opzioniCampo = (c: Campo) => [
+    ...c.scelte.map((s) => { const o = OPZIONI[`${c.chiave}:${s.codice}`] ?? OPZIONI[s.codice]; return { valore: s.codice, titolo: o?.titolo ?? s.nome, testo: o?.testo }; }),
+    ...(c.obbligatorio ? [] : [{ valore: "", titolo: "Non lo so" }]),
+  ];
+  const leggibile = (c: Campo) => opzioniCampo(c).find((o) => o.valore && o.valore === valori[c.chiave])?.titolo ?? province.find((p) => c.tipo === "provincia" && p.codice === valori[c.chiave])?.nome ?? valori[c.chiave];
+  const nomeCompleto = $derived(scelta ? scelta.nome + (valori.tipo_visura === "storica" ? " (storica)" : "") : "");
+  const campiScelta = $derived(scelta ? scelta.campi.filter((c) => c.scelte.length) : []);
+  // La sezione serve solo in pochi comuni: il campo compare solo lì.
+  const campiTesto = $derived(scelta ? scelta.campi.filter((c) => !c.scelte.length && (c.tipo !== "sezione" || (elenchiDisponibili ? sezioniComune.length > 0 : true))) : []);
 
   const tipoTerritorio = $derived((valori.tipo_catasto || "F") === "T" ? "T" : "F");
   const sezioniComune = $derived(comuni.find((c) => c.codice === valori.comune)?.sezioni ?? []);
@@ -51,21 +96,42 @@
     const { ok, dati } = await chiama({ azione: "catalogo" });
     caricamento = false;
     if (!ok) { errore = "Il servizio non risponde in questo momento. Riprova tra poco o scrivici su WhatsApp."; return; }
-    const tutte: Voce[] = dati.voci || [];
-    voci = documenti.length ? documenti.map((id) => tutte.find((v) => v.id === id)).filter((v): v is Voce => !!v) : tutte;
+    voci = dati.voci || [];
     attivo = dati.attivo !== false; prova = !!dati.prova;
-    if (documenti.length && !voci.length) errore = "Questo documento oggi non è disponibile online. Scrivici su WhatsApp e lo chiediamo noi per te.";
-    else if (attivo) {
-      // Arrivo dalla barra di ricerca (RicercaDocumenti): ?doc=<voce>&tipo=storica = documento e tipo già scelti.
-      const q = new URLSearchParams(location.search);
-      const chiesta = voci.find((v) => v.id === q.get("doc"));
-      if (chiesta) {
-        scegli(chiesta, false);
-        const tipo = q.get("tipo");
-        if (tipo && chiesta.campi.find((c) => c.chiave === "tipo_visura")?.scelte.some((s) => s.codice === tipo)) valori.tipo_visura = tipo;
-      } else if (documenti.length === 1 && voci.length === 1) scegli(voci[0], false);
+    if (!attivo) return;
+    if (percorsi.length === 1) slug = percorsi[0].slug;
+    // Arrivo da un pulsante o dalla ricerca: ?doc=<voce>&tipo=storica = scelte già fatte.
+    const q = new URLSearchParams(location.search);
+    const doc = q.get("doc") || "", tipo = q.get("tipo") || "";
+    for (const p of percorsi) {
+      const caso = Object.keys(p.voci).find((k) => p.voci[k] === doc);
+      if (caso === undefined) continue;
+      slug = p.slug;
+      p.domande.forEach((d, i) => (risposte[d.chiave] = caso.split("|")[i]));
     }
+    if (tipo === "storica" || tipo === "ordinaria") {
+      if (strada?.domande.some((d) => d.chiave === "tipo")) risposte.tipo = tipo; else tipoChiesto = tipo;
+    }
+    aggiorna();
   }
+
+  /** Dopo ogni risposta: se le domande sono finite prepara i campi, tenendo quello che la persona ha già scritto. */
+  function aggiorna() {
+    errore = "";
+    const v = idScelto ? voci.find((x) => x.id === idScelto) ?? null : null;
+    if (idScelto && !v) { scelta = null; errore = "Questo documento oggi non è disponibile online. Scrivici su WhatsApp e lo chiediamo noi per te."; return; }
+    if (!v || v.id === scelta?.id) { if (!v) scelta = null; return; }
+    const prima = valori;
+    valori = {}; comuni = []; scelta = v;
+    for (const c of v.campi) {
+      if (c.scelte.length && c.obbligatorio) valori[c.chiave] = c.scelte.some((s) => s.codice === prima[c.chiave]) ? prima[c.chiave] : c.scelte[0].codice;
+      else if (["cf_piva", "foglio", "particella", "subalterno", "conservatoria", "field0", "field1"].includes(c.chiave) && !c.scelte.length && prima[c.chiave]) valori[c.chiave] = prima[c.chiave];
+    }
+    if (tipoChiesto && v.campi.some((c) => c.chiave === "tipo_visura")) { valori.tipo_visura = tipoChiesto; tipoChiesto = ""; }
+    if (v.campi.some((c) => c.tipo === "provincia")) { caricaProvince(); if (prima.provincia) cambiaProvincia(prima.provincia); }
+  }
+  function scegliDocumento(s: string) { slug = s; risposte = {}; valori = {}; scelta = null; aggiorna(); }
+  function rispondi(chiave: string, valore: string) { risposte[chiave] = valore; aggiorna(); }
 
   async function caricaProvince() {
     const { ok, dati } = await chiama({ azione: "territorio", tipo_catasto: tipoTerritorio });
@@ -74,18 +140,13 @@
   async function caricaComuni(sigla: string) {
     comuni = [];
     if (!sigla) return;
+    leggoComuni = true;
     const { ok, dati } = await chiama({ azione: "territorio", provincia: sigla, tipo_catasto: tipoTerritorio });
+    leggoComuni = false;
+    if (valori.provincia !== sigla) return;   // nel frattempo ha cambiato provincia
     comuni = ok ? dati.voci : [];
     // Elenco dei comuni non leggibile (Catasto che non risponde): campi liberi, il server ricontrolla comunque.
     if (!ok || dati.disponibile === false || !comuni.length) elenchiDisponibili = false;
-  }
-
-  function scegli(v: Voce, fuoco = true) {
-    scelta = v; valori = {}; comuni = []; errore = "";
-    for (const c of v.campi) if (c.scelte.length && c.obbligatorio) valori[c.chiave] = c.scelte[0].codice;
-    if (v.campi.some((c) => c.tipo === "provincia")) caricaProvince();
-    passo = 2;
-    if (fuoco) queueMicrotask(() => document.getElementById("doc-passo")?.focus());
   }
 
   function cambiaProvincia(sigla: string) { valori.provincia = sigla; valori.comune = ""; valori.sezione = ""; caricaComuni(sigla); }
@@ -114,21 +175,26 @@
     try { (window as any).va?.("pageview", { route: `/_ordine/${nome}`, path: `/_ordine/${nome}/${scelta?.id ?? "nessuno"}` }); } catch {}
   }
 
+  function manca(c: Campo, testo: string) {
+    errore = testo;
+    queueMicrotask(() => document.getElementById(`doc-${c.chiave}`)?.focus());
+    return false;
+  }
   function datiDocumentoCompleti() {
-    if (!scelta) return false;
-    for (const c of scelta.campi) {
-      const v = (valori[c.chiave] || "").trim();
-      if (c.obbligatorio && !v) { errore = `Manca: ${c.nome}.`; return false; }
-      if (v && c.tipo === "integer" && !/^\d{1,9}$/.test(v)) { errore = `${c.nome}: scrivi solo il numero.`; return false; }
-      if (v && c.tipo === "taxCode" && !codiceValido(v)) { errore = `${c.nome}: c'è un errore di battitura. Ricontrolla il codice sulla tessera sanitaria (16 caratteri) o la partita IVA (11 cifre).`; return false; }
+    if (!scelta) { errore = "Rispondi prima alle domande qui sopra."; return false; }
+    for (const c of [...campiScelta, ...campiTesto]) {
+      const v = (valori[c.chiave] || "").trim(), nome = nomeCampo(c);
+      if (c.obbligatorio && !v) return manca(c, `Manca: ${nome}.`);
+      if (v && c.tipo === "integer" && !/^\d{1,9}$/.test(v)) return manca(c, `${nome}: scrivi solo il numero.`);
+      if (v && c.tipo === "taxCode" && !codiceValido(v)) return manca(c, `${nome}: c'è un errore di battitura. Ricontrolla il codice sulla tessera sanitaria (16 caratteri) o la partita IVA (11 cifre).`);
     }
     errore = ""; return true;
   }
   function vaiA(n: number) {
-    if (n === 3 && !datiDocumentoCompleti()) return;
-    if (n === 3) traccia("dati-completi");
+    if (n === 2 && !datiDocumentoCompleti()) return;
+    if (n === 2) traccia("dati-completi");
     passo = n; errore = "";
-    queueMicrotask(() => document.getElementById("doc-passo")?.focus());
+    queueMicrotask(() => { const h = document.getElementById("doc-passo"); h?.focus({ preventScroll: true }); h?.scrollIntoView({ block: "center" }); });
   }
 
   const firmaOk = $derived.by(() => {
@@ -141,6 +207,8 @@
     ...(cliente.nome.trim() ? [] : ["il nome"]),
     ...(cliente.cognome.trim() ? [] : ["il cognome"]),
     ...(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(cliente.email.trim()) ? [] : ["un'email valida"]),
+    ...(cliente.email.trim().toLowerCase() === emailBis.trim().toLowerCase() ? [] : ["la stessa email nei due campi (controlla che non ci siano errori)"]),
+    ...(cliente.telefono.replace(/\D/g, "").length >= 9 ? [] : ["un numero di cellulare valido"]),
     ...(consensi.titolo && consensi.esecuzione && consensi.condizioni && consensi.privacy ? [] : ["le dichiarazioni da spuntare (sono 4)"]),
     ...(firmaOk ? [] : ["la firma: scrivi nome e cognome uguali ai tuoi dati"]),
   ]);
@@ -172,7 +240,7 @@
     clearTimeout(timer);
     const { ok, status, dati } = await chiama({ azione: "stato", o: codice, email });
     caricamento = false;
-    if (!ok) { ordine = null; chiediEmail = true; errore = status === 404 ? "Ordine non trovato con questa email: controlla di aver scritto quella usata per l'ordine." : "Il servizio non risponde. Riprova tra poco."; return; }
+    if (!ok) { ordine = null; chiediEmail = true; errore = status === 404 ? (dati.suggerimento ? `Questo ordine è stato fatto con un'altra email: ${dati.suggerimento}. Scrivi quella.` : "Ordine non trovato: apri di nuovo il link che ti abbiamo mandato per email.") : "Il servizio non risponde. Riprova tra poco."; return; }
     ordine = dati.ordine; chiediEmail = false; errore = "";
     try { localStorage.setItem(CHIAVE, JSON.stringify({ o: codice, email })); } catch {}
     if (["attesa_pagamento", "pagato", "in_lavorazione"].includes(ordine!.stato) && controlli < 60) {
@@ -238,82 +306,81 @@
       <p class="text-lg text-[#14142B]">Il servizio non è ancora attivo. Per un documento scrivici su WhatsApp o vieni in ufficio.</p>
     {:else}
       <ol class="mb-6 flex flex-wrap gap-2 text-sm font-bold" aria-label="Passi dell'ordine">
-        {#each ["Documento", "Dati", "Firma e pagamento"] as nome, i}
+        {#each ["Scegli e scrivi i dati", "Firma e paga"] as nome, i}
           <li class="rounded-full px-4 py-1.5 {passo === i + 1 ? 'bg-[#5B3DF5] text-white' : 'bg-white text-[#3F3F5A]'}" aria-current={passo === i + 1 ? "step" : undefined}>{i + 1}. {nome}</li>
         {/each}
       </ol>
 
       {#if passo === 1}
-        <h2 id="doc-passo" tabindex="-1" class="text-2xl font-extrabold text-[#14142B]">Quale documento ti serve?</h2>
-        <ul class="mt-5 grid gap-4 sm:grid-cols-2">
-          {#each voci as v (v.id)}
-            <li class="flex flex-col rounded-2xl border-2 border-[#E4E4EE] bg-white p-5">
-              <h3 class="text-lg font-extrabold text-[#14142B]">{v.nome}</h3>
-              <p class="mt-2 flex-1 text-[#3F3F5A]">{v.descrizione}</p>
-              <p class="mt-3 text-sm font-bold text-[#14142B]">Tempi di consegna: {v.tempi}</p>
-              <div class="mt-4 flex items-center justify-between gap-3">
-                <span class="text-xl font-extrabold text-[#14142B]">{euro(v.prezzo)}</span>
-                <button type="button" class="rounded-full bg-[#5B3DF5] px-5 py-2.5 font-bold text-white" onclick={() => scegli(v)} aria-label={`Scegli: ${v.nome}`}>Scegli</button>
+        <h3 id="doc-passo" tabindex="-1" class="sr-only">Scegli e scrivi i dati</h3>
+        <div class="do-domande">
+          {#if percorsi.length > 1}
+            <Scelte id="doc-quale" domanda="Quale documento ti serve?" opzioni={percorsi.map((p) => ({ valore: p.slug, titolo: p.nome, testo: p.testo }))} valore={slug} onscelta={scegliDocumento} />
+          {/if}
+          {#each strada?.domande ?? [] as q (slug + q.chiave)}
+            <Scelte id={`doc-q-${q.chiave}`} domanda={q.domanda} opzioni={q.opzioni} valore={risposte[q.chiave] ?? ""} onscelta={(v) => rispondi(q.chiave, v)} />
+          {/each}
+
+          {#if scelta}
+            {#each campiScelta as c (scelta.id + c.chiave)}
+              <Scelte id={`doc-${c.chiave}`} domanda={domandaCampo(c)} opzioni={opzioniCampo(c)} valore={valori[c.chiave] ?? ""} onscelta={(v) => (c.chiave === "tipo_catasto" ? cambiaTipo(v) : (valori[c.chiave] = v))} />
+            {/each}
+
+            <div>
+              <h4 class="do-titolo">Scrivi i dati</h4>
+              <div class="mt-3 grid gap-4 sm:grid-cols-2">
+                {#each campiTesto as c (scelta.id + c.chiave)}
+                  {@const id = `doc-${c.chiave}`}
+                  {@const aiuto = aiutoCampo(c)}
+                  <div class={c.tipo === "taxCode" ? "sm:col-span-2" : ""}>
+                    {#if c.tipo === "provincia" && elenchiDisponibili}
+                      <SceltaElenco {id} etichetta="Provincia" voci={province} valore={valori.provincia || ""} rapide={["RM"]} segnaposto="Scrivi le prime lettere" sigla onscelta={cambiaProvincia} />
+                    {:else if c.tipo === "comune" && elenchiDisponibili}
+                      <SceltaElenco {id} etichetta="Comune" voci={comuni} valore={valori.comune || ""} rapide={valori.provincia === "RM" ? ["ROMA"] : []} segnaposto="Scrivi le prime lettere" bloccato={!valori.provincia ? "Prima scegli la provincia" : leggoComuni ? "Carico i comuni…" : ""} onscelta={(v) => { valori.comune = v; valori.sezione = ""; }} />
+                    {:else if c.tipo === "sezione" && elenchiDisponibili}
+                      <SceltaElenco {id} etichetta="Sezione (se la conosci)" voci={sezioniComune} valore={valori.sezione || ""} rapide={sezioniComune.length <= 8 ? sezioniComune.map((s) => s.codice) : []} segnaposto="Scrivi la sezione" onscelta={(v) => (valori.sezione = v)} />
+                    {:else}
+                      <label class={etichetta} for={id}>{nomeCampo(c)}{c.obbligatorio ? "" : " (facoltativo)"}</label>
+                      <input {id} class={input} bind:value={valori[c.chiave]} autocomplete="off"
+                        inputmode={c.tipo === "integer" || c.tipo === "rea" ? "numeric" : undefined}
+                        style={c.tipo === "taxCode" || c.nome === "Targa" ? "text-transform:uppercase" : undefined}
+                        maxlength={c.tipo === "taxCode" ? 16 : c.tipo === "provincia" || c.tipo === "cciaa" ? 2 : 60}
+                        aria-describedby={aiuto ? `${id}-aiuto` : undefined} />
+                      {#if aiuto}<p id={`${id}-aiuto`} class="mt-1 text-sm text-[#3F3F5A]">{aiuto}</p>{/if}
+                    {/if}
+                  </div>
+                {/each}
               </div>
-            </li>
-          {/each}
-        </ul>
-      {:else if passo === 2 && scelta}
-        <h2 id="doc-passo" tabindex="-1" class="text-2xl font-extrabold text-[#14142B]">{scelta.nome}: i dati per la richiesta</h2>
-        <p class="mt-2 text-[#3F3F5A]">{scelta.descrizione}</p>
-        <div class="mt-5 grid gap-4 sm:grid-cols-2">
-          {#each scelta.campi as c (c.chiave)}
-            {@const id = `doc-${c.chiave}`}
-            <div class={c.tipo === "taxCode" ? "sm:col-span-2" : ""}>
-              <label class={etichetta} for={id}>{c.nome}{c.obbligatorio ? "" : " (facoltativo)"}</label>
-              {#if c.chiave === "tipo_catasto"}
-                <select {id} class={input} value={valori.tipo_catasto} onchange={(e) => cambiaTipo(e.currentTarget.value)}>
-                  {#each c.scelte as s}<option value={s.codice}>{s.nome}</option>{/each}
-                </select>
-              {:else if c.scelte.length}
-                <select {id} class={input} bind:value={valori[c.chiave]}>
-                  {#if !c.obbligatorio}<option value="">Nessuno</option>{/if}
-                  {#each c.scelte as s}<option value={s.codice}>{s.nome}</option>{/each}
-                </select>
-              {:else if c.tipo === "provincia" && elenchiDisponibili}
-                <select {id} class={input} value={valori.provincia || ""} onchange={(e) => cambiaProvincia(e.currentTarget.value)}>
-                  <option value="">Scegli la provincia</option>
-                  {#each province as p}<option value={p.codice}>{p.nome} ({p.codice})</option>{/each}
-                </select>
-              {:else if c.tipo === "comune" && elenchiDisponibili}
-                <select {id} class={input} bind:value={valori.comune} disabled={!valori.provincia || !comuni.length}>
-                  <option value="">{valori.provincia ? "Scegli il comune" : "Prima scegli la provincia"}</option>
-                  {#each comuni as m}<option value={m.codice}>{m.nome}</option>{/each}
-                </select>
-              {:else if c.tipo === "sezione" && elenchiDisponibili}
-                <select {id} class={input} bind:value={valori.sezione} disabled={!sezioniComune.length}>
-                  <option value="">{sezioniComune.length ? "Nessuna" : "Il comune non ha sezioni"}</option>
-                  {#each sezioniComune as s}<option value={s.codice}>{s.nome}</option>{/each}
-                </select>
-              {:else}
-                <input {id} class={input} bind:value={valori[c.chiave]} autocomplete="off"
-                  inputmode={c.tipo === "integer" ? "numeric" : undefined}
-                  style={c.tipo === "taxCode" ? "text-transform:uppercase" : undefined}
-                  maxlength={c.tipo === "taxCode" ? 16 : c.tipo === "provincia" ? 2 : 60}
-                  aria-describedby={c.aiuto ? `${id}-aiuto` : undefined} />
+              {#if strada?.senzaDati && campiTesto.some((c) => c.chiave === "foglio")}
+                {@const sd = strada.senzaDati}
+                <div class="do-senza">
+                  <p>{sd.testo}</p>
+                  {#if sd.href}<a href={sd.href}>{sd.pulsante}</a>
+                  {:else}<button type="button" onclick={() => { for (const [k, v] of Object.entries(sd.risposte ?? {})) risposte[k] = v; aggiorna(); queueMicrotask(() => document.getElementById("doc-cf_piva")?.focus()); }}>{sd.pulsante}</button>{/if}
+                </div>
               {/if}
-              {#if c.aiuto}<p id={`${id}-aiuto`} class="mt-1 text-sm text-[#3F3F5A]">{c.aiuto}</p>{/if}
+              {#if campiTesto.some((c) => c.tipo === "rea")}
+                <div class="do-senza"><p>Non hai il numero REA? Mandaci il nome o la partita IVA dell'impresa: ti aiutiamo noi.</p><a href={whatsapp} target="_blank" rel="noopener">Scrivici su WhatsApp</a></div>
+              {/if}
             </div>
-          {/each}
+          {/if}
         </div>
-        {#if errore}<p class="mt-4 font-bold text-[#B81F56]" role="alert">{errore}</p>{/if}
-        <div class="mt-6 flex flex-wrap gap-3">
-          <button type="button" class={bottone} onclick={() => vaiA(3)}>Avanti</button>
-          <button type="button" class={secondario} onclick={() => vaiA(1)}>Cambia documento</button>
-        </div>
-      {:else if passo === 3 && scelta}
+
+        {#if errore}<p class="mt-5 font-bold text-[#B81F56]" role="alert">{errore}</p>{/if}
+        {#if scelta}
+          <div class="do-riepilogo">
+            <p><span class="do-riepilogo-nome">{nomeCompleto}</span><span>{euro(scelta.prezzo)} IVA compresa · {scelta.tempi}</span></p>
+            <button type="button" class="do-avanti" onclick={() => vaiA(2)}>Avanti</button>
+          </div>
+        {/if}
+      {:else if passo === 2 && scelta}
         <form onsubmit={invia} novalidate>
-          <h2 id="doc-passo" tabindex="-1" class="text-2xl font-extrabold text-[#14142B]">I tuoi dati, la firma e il pagamento</h2>
+          <h3 id="doc-passo" tabindex="-1" class="text-2xl font-extrabold text-[#14142B]">I tuoi dati, la firma e il pagamento</h3>
           <div class="mt-4 rounded-2xl bg-white p-4 text-[#14142B]">
-            <p class="font-extrabold">{scelta.nome} · {euro(scelta.prezzo)} IVA compresa</p>
+            <p class="font-extrabold">{nomeCompleto} · {euro(scelta.prezzo)} IVA compresa</p>
             <ul class="mt-2 text-sm text-[#3F3F5A]">
               {#each scelta.campi.filter((c) => valori[c.chiave]) as c}
-                <li>{c.nome}: <b>{c.scelte.find((s) => s.codice === valori[c.chiave])?.nome ?? valori[c.chiave]}</b></li>
+                <li>{c.scelte.length ? domandaCampo(c).replace("?", "") : nomeCampo(c)}: <b>{leggibile(c)}</b></li>
               {/each}
             </ul>
           </div>
@@ -322,7 +389,10 @@
             <div><label class={etichetta} for="doc-cognome">Cognome</label><input id="doc-cognome" class={input} bind:value={cliente.cognome} autocomplete="family-name" /></div>
             <div><label class={etichetta} for="doc-email">Email</label><input id="doc-email" type="email" class={input} bind:value={cliente.email} autocomplete="email" aria-describedby="doc-email-aiuto" />
               <p id="doc-email-aiuto" class="mt-1 text-sm text-[#3F3F5A]">Ti mandiamo qui il documento. Usa la stessa email anche per pagare.</p></div>
-            <div><label class={etichetta} for="doc-telefono">Cellulare (facoltativo)</label><input id="doc-telefono" type="tel" class={input} bind:value={cliente.telefono} autocomplete="tel" /></div>
+            <div><label class={etichetta} for="doc-email-bis">Ripeti l'email</label><input id="doc-email-bis" type="email" class={input} bind:value={emailBis} autocomplete="off" aria-describedby="doc-email-bis-aiuto" />
+              <p id="doc-email-bis-aiuto" class="mt-1 text-sm {emailBis && !cliente.email.trim().toLowerCase().startsWith(emailBis.trim().toLowerCase()) ? 'font-bold text-[#B81F56]' : 'text-[#3F3F5A]'}">{emailBis && !cliente.email.trim().toLowerCase().startsWith(emailBis.trim().toLowerCase()) ? "Le due email sono diverse: controllale." : "Serve a evitare errori: il documento arriva lì."}</p></div>
+            <div><label class={etichetta} for="doc-telefono">Cellulare</label><input id="doc-telefono" type="tel" class={input} bind:value={cliente.telefono} autocomplete="tel" aria-describedby="doc-telefono-aiuto" />
+              <p id="doc-telefono-aiuto" class="mt-1 text-sm text-[#3F3F5A]">Lo usiamo solo se c'è un problema con il tuo ordine.</p></div>
           </div>
           <fieldset class="mt-6 space-y-3 text-[#14142B]">
             <legend class="mb-2 text-lg font-extrabold">Dichiarazioni</legend>
@@ -339,11 +409,10 @@
           {#if errore}<p class="mt-4 font-bold text-[#B81F56]" role="alert">{errore}</p>{/if}
           <div class="mt-6 flex flex-wrap gap-3">
             <button type="submit" class={bottone} disabled={invio}>{invio ? "Registro l'ordine…" : `Conferma e vai al pagamento (${euro(scelta.prezzo)})`}</button>
-            <button type="button" class={secondario} onclick={() => vaiA(2)}>Indietro</button>
+            <button type="button" class={secondario} onclick={() => vaiA(1)}>Correggi i dati</button>
           </div>
         </form>
       {/if}
-      {#if errore && passo === 1}<p class="mt-4 font-bold text-[#B81F56]" role="alert">{errore}</p>{/if}
     {/if}
   </div>
 {:else}
@@ -393,3 +462,17 @@
     {/if}
   </div>
 {/if}
+
+<style>
+  .do-domande { display: grid; gap: 28px; }
+  .do-titolo { font-size: 1.25rem; font-weight: 800; color: #14142B; }
+  .do-senza { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; padding: 16px; border-radius: 18px; background: #FFF4D6; color: #14142B; }
+  .do-senza p { flex: 1 1 260px; }
+  .do-senza a, .do-senza button { display: inline-flex; align-items: center; min-height: 46px; padding: 8px 18px; border: 2px solid #14142B; border-radius: 999px; background: #fff; color: #14142B; font-weight: 700; text-decoration: none; cursor: pointer; }
+  .do-riepilogo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: 28px; padding: 18px 20px; border-radius: 22px; background: #14142B; color: #fff; }
+  .do-riepilogo p { flex: 1 1 220px; }
+  .do-riepilogo-nome { display: block; color: #D4FF4F; font-size: 1.15rem; font-weight: 800; }
+  .do-avanti { min-height: 54px; padding: 12px 34px; border: 0; border-radius: 999px; background: #D4FF4F; color: #14142B; font-size: 1.1rem; font-weight: 800; cursor: pointer; }
+  .do-avanti:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  @media (max-width: 480px) { .do-avanti { width: 100%; } }
+</style>

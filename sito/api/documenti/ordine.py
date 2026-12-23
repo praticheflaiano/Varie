@@ -63,7 +63,7 @@ class handler(BaseHTTPRequestHandler):
             if azione in ("stato", "file", "reclama", "simula"):
                 o = ordini.carica(str(dati.get("o") or ""))
                 if not o or not ordini.stesso_cliente(o, dati.get("email")):
-                    return report.rispondi(self, 404, {"errore": "non-trovato"})
+                    return report.rispondi(self, 404, {"errore": "non-trovato", **({"suggerimento": ordini.email_velata(o)} if o else {})})
                 if azione == "file":
                     voce, contenuto = ordini.file(o, dati.get("n", 0))
                     if not contenuto:

@@ -1,0 +1,17 @@
+---
+// Dati strutturati di un documento online (Service con un'offerta per voce + Breadcrumb): prezzi da ordini.py, tempi e
+// testi da documenti-online.ts. Servono a Google e agli assistenti AI per rispondere con prezzo, tempi e indirizzo giusti.
+import { SITE } from "~/consts";
+import type { DocumentoOnline } from "~/data/documenti-online";
+import { vociDi } from "~/data/prezzi-documenti";
+const { d } = Astro.props as { d: DocumentoOnline };
+const url = `${SITE.url}/documenti-online/${d.slug}`;
+const dati = { "@context": "https://schema.org", "@graph": [
+  { "@type": "Service", "@id": `${url}#servizio`, name: d.titolo, description: `${d.breve} ${d.tempi.breve}. Il PDF arriva per email.`, serviceType: d.nome, url,
+    provider: { "@id": `${SITE.url}/#organization` }, areaServed: { "@type": "Country", name: "Italia" },
+    availableChannel: { "@type": "ServiceChannel", name: d.allegati ? "Richiesta su WhatsApp" : "Richiesta e pagamento online", serviceUrl: `${url}#richiedi` },
+    offers: vociDi(d.ids).map((v) => ({ "@type": "Offer", name: `${v.nome}, richiesta online`, price: (v.centesimi / 100).toFixed(2), priceCurrency: "EUR", url: `${url}#richiedi`, priceSpecification: { "@type": "PriceSpecification", price: (v.centesimi / 100).toFixed(2), priceCurrency: "EUR", valueAddedTaxIncluded: true } })) },
+  { "@type": "BreadcrumbList", itemListElement: [["Home", `${SITE.url}/`], ["Documenti online", `${SITE.url}/documenti-online`], [d.nome, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
+] };
+---
+<script type="application/ld+json" is:inline set:html={JSON.stringify(dati)} />

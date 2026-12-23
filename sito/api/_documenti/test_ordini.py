@@ -146,8 +146,8 @@ def test_abbinamento_per_telefono_e_pagamento_aperto(ordini):
     assert ordini.paga_da_contatto("diversa@example.com", "+39 339 9999999", "x", "") == o2["codice"]
     # due ordini? ora ne resta uno solo in attesa: un pagamento sconosciuto si abbina a lui
     assert ordini.paga_da_contatto("sconosciuto@example.com", "", "y", "") == o1["codice"]
-    o3, _ = nuovo(ordini, cliente={**CLIENTE, "email": "terzo@example.com", "telefono": ""})
-    nuovo(ordini, cliente={**CLIENTE, "email": "quarto@example.com", "telefono": ""})
+    o3, _ = nuovo(ordini, cliente={**CLIENTE, "email": "terzo@example.com", "telefono": "3391111111"})
+    nuovo(ordini, cliente={**CLIENTE, "email": "quarto@example.com", "telefono": "3392222222"})
     assert ordini.paga_da_contatto("pagante@example.com", "", "z", "") is None   # due in attesa: resta aperto
     assert ordini.reclama(ordini.carica(o3["codice"]), "pagante@example.com")["stato"] == "pronto"
 
@@ -218,6 +218,37 @@ def test_token_openapi_rifiutato(ordini, monkeypatch):
     assert chiamate.count(("docuengine", "/documents")) <= 2 and chiamate.count(("visengine", "/visure")) <= 2
     o, errore = nuovo(ordini)
     assert o is None and "WhatsApp" in errore
+
+
+def test_email_diversa_da_quella_del_contatto(ordini, monkeypatch):
+    """23/12/2026: ordine con un indirizzo, contatto GHL (trovato dal telefono) con un altro. L'email parte verso
+    tutti e due (anche se GHL ne rifiuta uno) e la pagina si apre con tutti e due."""
+    vera, inviate = ordini.crm._api, []
+
+    def finta(metodo, percorso, corpo=None, *a, **k):
+        if percorso == "/contacts/upsert":
+            return {"contact": {"id": "cli1", "email": "altro@example.com"}}
+        if percorso == "/conversations/messages":
+            inviate.append(corpo.get("emailTo"))
+            if corpo.get("emailTo"):
+                raise ordini.crm.urllib.error.HTTPError("http://x", 400, "no", {}, None)
+        return vera(metodo, percorso, corpo, *a, **k)
+    monkeypatch.setattr(ordini.crm, "_api", finta)
+    o, _ = nuovo(ordini)
+    ordini.paga(o["codice"], "prova")
+    o = ordini.carica(o["codice"])
+    ordini.aggiorna(o)
+    o = ordini.carica(o["codice"])
+    assert inviate == [None, "mario.rossi@example.com"] and o["email_inviata"]
+    assert ordini.stesso_cliente(o, "Mario.Rossi@example.com") and ordini.stesso_cliente(o, "altro@example.com")
+    assert not ordini.stesso_cliente(o, "terzo@example.com") and not ordini.stesso_cliente(o, "")
+    assert ordini.email_velata(o) == "m•••@example.com"
+
+
+def test_telefono_obbligatorio(ordini):
+    dati = {"documento": "catasto-visura-soggetto", "valori": VALORI, "cliente": {**CLIENTE, "telefono": ""}, "consensi": CONSENSI, "firma": "Mario Rossi"}
+    o, errore = ordini.crea(dati, "https://x")
+    assert o is None and "cellulare" in errore
 
 
 def test_codici_e_campi_docuengine(ordini, monkeypatch):

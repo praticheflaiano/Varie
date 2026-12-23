@@ -1,6 +1,8 @@
 import type { APIContext } from "astro";
 import { getVisibleArticles, articlePath } from "~/utils/articles";
-import { SITE, CONTACT, BOOKING, TESSERAMENTO, EXTERNAL_PORTALS, CLOSURES, ZONE_SERVITE } from "~/consts";
+import { DOCUMENTI_ONLINE } from "~/data/documenti-online";
+import { euro, vociDi } from "~/data/prezzi-documenti";
+import { DOCUMENTI_ONLINE_ATTIVO, SITE, CONTACT, BOOKING, TESSERAMENTO, EXTERNAL_PORTALS, CLOSURES, ZONE_SERVITE } from "~/consts";
 import { CATEGORY_LIST } from "~/utils/categories";
 
 /**
@@ -62,6 +64,18 @@ export async function GET(_context: APIContext) {
   lines.push(`- [Volture dopo un decesso](${baseUrl}/volture-dopo-decesso): lista di cosa intestare di nuovo quando muore un familiare (casa, luce, gas, acqua, TARI, telefono, canone TV, affitto, condominio, auto, conti, pensione), con tempi e documenti. Le volture catastali sono comprese nella successione, le altre attività si concordano a parte. Il centro non fa la voltura dell'acqua né il passaggio di proprietà dei veicoli.`);
   lines.push(`- [Luce e gas](${baseUrl}/luce-gas): controllo gratuito delle bollette di luce e gas, confronto delle offerte, cambio fornitore, voltura e subentro.`);
   lines.push(`- [Richiesta online](${baseUrl}/richiesta): modulo per inviare la richiesta e i documenti, il centro richiama.`);
+  // Documenti online (23/12/2026): elenco per gli assistenti AI, solo a servizio acceso. Prezzi da ordini.py, il resto da documenti-online.ts.
+  if (DOCUMENTI_ONLINE_ATTIVO) {
+    lines.push("");
+    lines.push(`## Documenti e visure online (in tutta Italia, senza SPID)`);
+    lines.push("");
+    lines.push(`Si chiedono e si pagano sul sito, da [Documenti online](${baseUrl}/documenti-online): si sceglie il documento, si scrivono i dati, si paga una volta con carta (prezzo IVA compresa, nessun abbonamento) e il PDF arriva per email. Ore e giorni sono lavorativi.`);
+    lines.push("");
+    for (const d of DOCUMENTI_ONLINE) {
+      const prezzi = vociDi(d.ids).map((v) => (d.ids.length > 1 ? `${v.nome} ${euro(v.centesimi)}` : euro(v.centesimi))).join("; ");
+      lines.push(`- [${d.nome}](${baseUrl}/documenti-online/${d.slug}): ${d.breve} Prezzo online: ${prezzi}. Tempi: ${d.tempi.breve.toLowerCase()}. Dati necessari: ${d.dati.join("; ")}.${d.allegati ? " Si chiede su WhatsApp perché servono allegati." : ""} Da soli: ${d.daSolo}`);
+    }
+  }
   lines.push("");
   lines.push(`Come prenotare: [pagina prenota](${baseUrl}/prenota) (in ufficio, in videochiamata o richiesta online), telefono ${CONTACT.phone.landline}, WhatsApp ${CONTACT.phone.mobile}.`);
   lines.push("");
