@@ -3,7 +3,7 @@ title: "Voto fuori sede 2027: domanda entro il 31 dicembre per studenti, lavorat
 seo_title: "Voto fuori sede 2027: domanda entro il 31 dicembre"
 slug: "voto-fuori-sede-2027-domanda-31-dicembre-studenti-lavoratori-caregiver"
 date: 2026-12-18
-last_updated: 2026-12-18
+last_updated: 2026-12-23
 deadline: 2026-12-31
 category: "invalidita-civile"
 tags: ["voto fuori sede", "elezioni", "caregiver", "studenti", "roma", "scadenza"]
@@ -22,7 +22,7 @@ image_alt: "Voto fuori sede 2027: domanda entro il 31 dicembre"
 
 # Voto fuori sede 2027: domanda entro il 31 dicembre per studenti, lavoratori e caregiver fuori regione
 
-**Ultimo aggiornamento: 18 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Studi o lavori in un'altra regione e sei iscritto nelle liste elettorali del tuo Comune di origine? Dal 2027 puoi votare **dove vivi**, senza tornare a casa, ma devi chiederlo **entro il 31 dicembre 2026**. Lo prevede la legge 180/2026. Ti spieghiamo chi può farlo, a chi si fa la domanda e cosa cambia per chi abita a Roma, anche per chi si cura o assiste un familiare in un ospedale o in un'altra struttura sanitaria fuori regione.
 
@@ -37,7 +37,9 @@ Studi o lavori in un'altra regione e sei iscritto nelle liste elettorali del tuo
 | **Cure e caregiver** | chi si cura o assiste un familiare in una struttura fuori regione per almeno 3 mesi in cui cade il voto: domanda **entro il 45° giorno prima del voto** |
 | **Vale** | **un anno**: per l'anno dopo serve una domanda nuova |
 
-> [Prenota: ti aiutiamo con domanda e autocertificazione](/prenota): nel nostro ufficio a Roma Vigne Nuove.
+**Il nostro ufficio è chiuso per le feste dal 24 dicembre al 10 gennaio.** Se devi rispettare il 31 dicembre, fai la domanda da solo online o via PEC: trovi i canali più sotto.
+
+> [Prenota: ti aiutiamo con le domande dopo le feste](/prenota): per cure, caregiver e chi diventa fuori sede nel 2027, a Roma Vigne Nuove.
 
 ## Chi può votare fuori sede?
 
@@ -104,7 +106,7 @@ Voti per le liste e i candidati del **collegio dove si trova il Comune di domici
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
-Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne Nuove**, nel Municipio III di **Roma**, vicino a Tufello, Conca d'Oro, Bufalotta e Porta di Roma. La domanda di voto fuori sede la decide il Comune, ma possiamo darti una mano:
+Siamo **CAF UNSIC** e **Patronato ENASC** nel Centro Acquisti Flaiano di **Vigne Nuove**, nel Municipio III di **Roma**, vicino a Tufello, Conca d'Oro, Bufalotta e Porta di Roma. La domanda di voto fuori sede la decide il Comune, ma dall'11 gennaio, quando riapriamo, possiamo darti una mano se sei ancora nei termini:
 
 - controlliamo se rientri in una delle categorie;
 - ti aiutiamo a compilare la **domanda** e l'**autocertificazione**;

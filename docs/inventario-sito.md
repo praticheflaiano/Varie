@@ -122,7 +122,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (138, status published o ready)
+## Articoli online (142, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -131,7 +131,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/guida-730-2026-documenti-scadenze — Dichiarazione dei Redditi 730/2026: Guida Completa con Documenti e Scadenze (agg. 2026-11-28)
 - /blog/precompilata-2026-30-aprile-14-maggio — 730 Precompilato 2026: 30 aprile e 14 maggio (agg. 2026-04-28)
 - /blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari — Scadenze 30 novembre 2026: acconto IRPEF, TARI Roma, rottamazione e APE sociale (agg. 2026-12-15)
-- /blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai — Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità (agg. 2026-12-21)
+- /blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai — Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità (agg. 2026-12-23)
 
 ### assegno-unico
 - /blog/assegno-maternita-comune-2026-roma — Assegno di maternità dei Comuni 2026: chi può averlo, soglia ISEE, importo e come fare domanda a Roma (agg. 2026-11-27)
@@ -154,6 +154,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/canone-rai-2027-esenzione-over-75-non-detenzione — Esenzione canone RAI 2027: over 75, dichiarazione di non detenzione, scadenze e costo (agg. 2026-11-26)
 - /blog/carta-acquisti-2026-80-euro-differenza-carta-dedicata-a-te — Carta Acquisti 2026: 80 euro ogni due mesi, chi la prende e differenza con Carta Dedicata a te e Carta di inclusione (agg. 2026-11-27)
 - /blog/carta-dedicata-a-te-2026-2027-scadenza-16-dicembre — Carta Dedicata a te 2026-2027: 500 euro, primo acquisto entro il 16 dicembre (agg. 2026-11-26)
+- /blog/case-popolari-roma-nuovo-bando-2027-cosa-cambia — Case popolari Roma: nuovo bando a gennaio 2027, cosa cambia e come prepararsi alla domanda (agg. 2026-12-21)
 - /blog/ebit-lazio-welfare-2026-rimborsi-libri-tasse-universitarie-trasporti — EBIT Lazio 2026: rimborsi per libri, tasse universitarie, trasporti e sport (agg. 2026-11-26)
 - /blog/fermo-amministrativo-auto-come-verificare-targa — Fermo amministrativo auto: verifica con la targa, come toglierlo e vendita (agg. 2026-12-22)
 - /blog/legge-di-bilancio-2027-novita-famiglie-pensionati — Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati (agg. 2026-12-22)
@@ -168,11 +169,12 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/spese-detraibili-entro-31-dicembre-2026-730-2027 — Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027 (agg. 2026-11-24)
 
 ### imu-tributi-locali
+- /blog/addizionale-comunale-irpef-roma-2027-aliquote-esenzione — Addizionale comunale IRPEF Roma 2027: aliquote 0,6% e 0,8%, esenzione fino a 14.000 € e quanto risparmi (agg. 2026-12-22)
 - /blog/centrale-rischi-banca-italia-come-richiederla-gratis — Centrale Rischi Banca d'Italia: come richiederla gratis, leggere le segnalazioni e correggere gli errori (agg. 2026-12-22)
 - /blog/definizione-agevolata-roma-capitale-imu-tari-30-novembre-2026 — Definizione agevolata Roma Capitale: IMU, TASI e TARI senza sanzioni entro il 30 novembre 2026 (agg. 2026-12-19)
 - /blog/foglio-particella-subalterno-dove-trovarli-rendita — Foglio, particella e subalterno: dove trovarli, rendita catastale e categorie A2, A3, A4 (agg. 2026-12-22)
 - /blog/imu-acconto-16-giugno-2026 — IMU Acconto 16 giugno 2026: chi paga, calcolo e F24 (agg. 2026-11-08)
-- /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-12-21)
+- /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-12-23)
 - /blog/rateizzazione-cartelle-2027-96-rate — Rateizzazione cartelle 2027: fino a 96 rate senza documenti dal 1° gennaio, cosa cambia (agg. 2026-12-19)
 - /blog/rottamazione-quater-rate-2027-scadenze — Rottamazione quater 2027: le ultime 4 rate, scadenze con i 5 giorni di tolleranza e cosa succede se ne salti una (agg. 2026-12-10)
 - /blog/rottamazione-quinquies-2026 — Rottamazione quinquies 2026: come funziona, rate, scadenze e decadenza (agg. 2026-11-26)
@@ -207,6 +209,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/protesi-anca-ginocchio-percentuale-invalidita — Percentuale di invalidità con protesi all'anca o al ginocchio: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-12-23)
 - /blog/trasporto-disabili-roma-lista-attesa-2027-domanda — Trasporto disabili Roma: domanda per la lista d'attesa 2027 entro il 15 gennaio (agg. 2026-11-23)
+- /blog/voto-fuori-sede-2027-domanda-31-dicembre-studenti-lavoratori-caregiver — Voto fuori sede 2027: domanda entro il 31 dicembre per studenti, lavoratori e caregiver fuori regione (agg. 2026-12-23)
 
 ### isee-dsu
 - /blog/assegno-di-inclusione-2027-isee-rinnovo — Assegno di inclusione 2027: rinnovo dell'ISEE, rinnovo senza mese di stop e prima rata al 50% (agg. 2026-11-28)
@@ -216,6 +219,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico — ISEE 2027 e Assegno Unico: entro quando farlo per avere gli arretrati (agg. 2026-12-23)
 - /blog/isee-2027-documenti-quando-rinnovare-roma — ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma (agg. 2026-12-23)
 - /blog/isee-corrente-quando-conviene-roma — ISEE corrente: quando conviene se hai perso il lavoro o guadagni meno (agg. 2026-12-19)
+- /blog/isee-quando-non-conviene-farlo — ISEE: quando non conviene farlo e quando invece senza perdi soldi (regole 2026, ISEE 2027) (agg. 2026-12-17)
 - /blog/tipi-di-isee-differenze-quale-serve — Tipi di ISEE: ordinario, minorenni, università, sociosanitario, corrente. Quale ti serve (agg. 2026-11-28)
 
 ### iva
@@ -246,22 +250,22 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/malattia-durante-naspi-sospensione-60-giorni — Malattia durante la NASpI: quando si sospende, la regola dei 60 giorni e quando riprende (agg. 2026-11-28)
 - /blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa — NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF (agg. 2026-11-28)
 - /blog/naspi-malattia-fine-rapporto-lavoro — In malattia l'ultimo giorno di lavoro: continuare la malattia o chiedere la NASpI? Il certificato di capacità lavorativa (agg. 2026-11-28)
-- /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quanto è e arretrati (agg. 2026-12-21)
+- /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quanto è e arretrati (agg. 2026-12-22)
 - /blog/stipendio-conto-cointestato-2027-cosa-cambia — Stipendio sul conto cointestato: cosa cambia dal 2027, chi deve cambiare IBAN e chi è escluso (agg. 2026-12-22)
 
 ### pensioni
 - /blog/ape-sociale-2026-ultima-scadenza-30-novembre — APE sociale 2026: domande chiuse il 30 novembre. E nel 2027? (agg. 2026-12-15)
 - /blog/assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027 — Assegno ordinario di invalidità e lavoro dipendente: quanto si riduce e quanto trattiene l'azienda (messaggio INPS 4111) (agg. 2026-12-10)
-- /blog/assegno-sociale-2026-importo-requisiti-domanda — Assegno sociale 2026: importo, requisiti, limiti di reddito anche per i coniugi e come fare domanda (agg. 2026-11-27)
-- /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma il 19 e 20 dicembre (agg. 2026-12-16)
+- /blog/assegno-sociale-2026-importo-requisiti-domanda — Assegno sociale 2026: importo, requisiti, limiti di reddito anche per i coniugi e come fare domanda (agg. 2026-12-19)
+- /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma dal 9 gennaio (agg. 2026-12-23)
 - /blog/casa-albergo-monteporzio-inps-bando-2026-domanda — Casa Albergo INPS Monteporzio: bando 2026 per pensionati ex dipendenti pubblici, domanda entro il 20 dicembre (agg. 2026-11-19)
-- /blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo — Cedolino pensione dicembre 2026: pagamento il 1° dicembre, tredicesima, 154,94 € e trattenute (agg. 2026-12-15)
+- /blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo — Cedolino pensione dicembre 2026: pagamento il 1° dicembre, tredicesima, 154,94 € e trattenute (agg. 2026-12-19)
 - /blog/contributi-figurativi-maternita-fuori-rapporto-lavoro-domanda — Contributi per la maternità avuta quando non lavoravi: come averli per la pensione (circolare INPS 120/2026) (agg. 2026-12-10)
 - /blog/falsa-app-inps-mobile-sms-truffa-come-difendersi — Falsa app INPS Mobile via SMS: la truffa segnalata dall'INPS e come difendersi (agg. 2026-11-27)
 - /blog/importo-aggiuntivo-154-euro-pensione-dicembre-2026 — Bonus 154,94 euro sulla pensione di dicembre 2026: a chi spetta e limiti di reddito (agg. 2026-12-15)
 - /blog/importo-aggiuntivo-tredicesima-non-arrivati-cosa-fare — Importo aggiuntivo di 154,94 € o tredicesima non arrivati o più bassi: perché succede e cosa fare (agg. 2026-11-28)
 - /blog/indebiti-inps-send-notifica-digitale-2027-messaggio-3801 — Indebiti INPS dal 2027 con SEND: le lettere di restituzione arrivano in digitale (messaggio 3801) (agg. 2026-12-19)
-- /blog/pensione-gennaio-2027-data-pagamento-cedolino — Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel cedolino (agg. 2026-12-15)
+- /blog/pensione-gennaio-2027-data-pagamento-cedolino — Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel cedolino (agg. 2026-12-19)
 - /blog/pensione-minima-2027-quanto-aumenta — Pensione minima 2027: importo, quanto aumenta con il 3,2% e l'aumento extra dell'1,3% (agg. 2026-12-10)
 - /blog/pensione-reversibilita-quanto-spetta-domanda — Pensione di reversibilità: quanto spetta, a chi e come fare domanda (agg. 2026-12-07)
 - /blog/quota-64-pensione-anticipata-2027-requisiti — Quota 64 nel 2027: pensione anticipata a 64 anni con 38 o 39 anni di contributi (agg. 2026-12-20)
