@@ -1,0 +1,166 @@
+---
+// Guida per l'ISEE: saldo, giacenza media e mutuo residuo banca per banca, con riquadri apribili (<details>) e ricerca. Dati: data/banche-isee.ts.
+// Richiesta di Antonio, 23/12/2026. Il calcolo e le regole generali restano nell'articolo sulla giacenza media.
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import Breadcrumb from "~/components/layout/Breadcrumb.astro";
+import JsonLdFaq from "~/components/seo/JsonLdFaq.astro";
+import FaqList from "~/components/ui/FaqList.astro";
+import PageAside from "~/components/layout/PageAside.astro";
+import { BANCHE_ISEE, RICHIESTA_BANCA } from "~/data/banche-isee";
+
+const AGG = "23 dicembre 2026";
+const faq = [
+  { question: "Quale anno serve per l'ISEE 2027?", answer: "Il 2025: saldo al 31 dicembre 2025, giacenza media del 2025 e debito residuo del mutuo al 31 dicembre 2025. Se sul documento c'è scritto un altro anno, non va bene." },
+  { question: "Potete chiedere voi i documenti alla mia banca?", answer: "No, i documenti della banca devi chiederli tu. Se non riesci a trovarli scrivici: ti aiutiamo a capire quale documento scaricare. Non ti chiediamo mai password o codici." },
+  { question: "Dove trovo il mutuo residuo?", answer: "Di solito nel documento per l'ISEE o nella certificazione degli interessi del mutuo. Se non c'è, guarda il piano di ammortamento: è il debito che resta dopo l'ultima rata pagata entro il 31 dicembre 2025. Conta il mutuo fatto per comprare o costruire la casa." },
+  { question: "Ho chiuso il conto nel 2025: serve lo stesso?", answer: "Sì, va dichiarato anche un conto chiuso o aperto durante il 2025. Ci servono anche le date di apertura o chiusura. Se non entri più nell'home banking, chiedi il documento alla banca con il messaggio pronto che trovi in questa pagina." },
+  { question: "Il conto è cointestato: quale cifra porto?", answer: "Porta il documento così com'è. Nella DSU si scrive solo la tua quota, per esempio metà se siete in due: la calcoliamo noi." },
+  { question: "Va bene la giacenza media scritta nell'estratto conto?", answer: "Solo se è quella annuale per l'ISEE. Alcuni estratti conto riportano una media diversa, usata per l'imposta di bollo: se hai un dubbio, mandaci il documento." },
+];
+const toc = [
+  { slug: "cosa-serve", text: "Cosa ti serve" },
+  { slug: "banche", text: "Scegli la tua banca" },
+  { slug: "messaggio", text: "Messaggio per la banca" },
+  { slug: "domande", text: "Domande frequenti" },
+];
+---
+<BaseLayout
+  title="Saldo, giacenza media e mutuo per ISEE: banca per banca"
+  description={`Dove scaricare saldo, giacenza media e mutuo residuo per l'ISEE 2027: i passi per ${BANCHE_ISEE.length} banche, da Poste a Revolut. ISEE gratis a Roma.`}
+>
+  <JsonLdFaq slot="head" items={faq} />
+
+  <section class="bg-mesh-brand">
+    <div class="container-wide pt-10 pb-12 md:pt-12">
+      <Breadcrumb items={[{ name: "ISEE", href: "/isee" }, { name: "Documenti della banca", href: "/saldo-giacenza-mutuo-isee" }]} />
+      <h1 class="mt-4 font-display text-4xl font-extrabold text-[var(--color-ink)] sm:text-5xl">Saldo, giacenza media e mutuo per l'ISEE: banca per banca</h1>
+      <p class="mt-4 max-w-2xl text-lg text-[var(--color-ink-soft)]">Apri il riquadro della tua banca e segui i passi. Vengono dalle pagine ufficiali di {BANCHE_ISEE.length} istituti.</p>
+      <p class="mt-3 text-sm text-[var(--color-ink-soft)]">Ultimo aggiornamento: {AGG}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container-narrow pl">
+      <div class="pl-main">
+        <h2 id="cosa-serve" class="bi-h2">Cosa ti serve per l'ISEE 2027</h2>
+        <ul class="bi-serve">
+          <li><strong>Saldo</strong><span>al 31 dicembre 2025</span></li>
+          <li><strong>Giacenza media</strong><span>di tutto il 2025</span></li>
+          <li><strong>Mutuo residuo</strong><span>al 31 dicembre 2025, se hai un mutuo per la casa</span></li>
+        </ul>
+        <p class="bi-p">Servono per ogni conto, libretto e carta con IBAN di tutta la famiglia. Per le prepagate senza IBAN basta il saldo al 31 dicembre 2025. Prima di mandarci il documento, <strong>controlla che ci sia scritto 2025</strong>: è l'errore più comune.</p>
+
+        <h2 id="banche" class="bi-h2">Scegli la tua banca</h2>
+        <div class="bi-cerca" hidden>
+          <label for="bi-q">Cerca la banca</label>
+          <input id="bi-q" type="search" autocomplete="off" placeholder="Per esempio: Intesa" />
+          <p id="bi-esito" role="status"></p>
+        </div>
+        <div class="bi-lista">
+          {BANCHE_ISEE.map((b) => (
+            <details class="bi" id={b.id} data-nome={`${b.nome} ${b.alias ?? ""}`.toLowerCase()}>
+              <summary><h3>{b.nome}</h3><svg viewBox="0 0 20 20" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.5l5 5 5-5" /></svg></summary>
+              <div class="bi-c">
+                <p><strong>Documento da cercare:</strong> {b.documento}</p>
+                <h4>Saldo e giacenza media</h4>
+                <ol>{b.passi.map((p) => <li>{p}</li>)}</ol>
+                <h4>Mutuo residuo</h4>
+                <p>{b.mutuo ?? "La pagina della banca non indica un percorso. Cerca tra i documenti la certificazione degli interessi del mutuo o il piano di ammortamento, oppure chiedi alla banca."}</p>
+                {b.nota && <p class="bi-nota">{b.nota}</p>}
+                <p class="bi-fonte">Fonte: {b.fonti.map((f, i) => <>{i > 0 && "; "}<a href={f.u} target="_blank" rel="noopener">{f.t}</a> (letta il {f.letta})</>)}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+        <p class="bi-p">Le banche cambiano spesso i menu. Se una voce non c'è più, cerca "ISEE" o "giacenza" tra i documenti. Entra sempre dall'app o scrivendo tu l'indirizzo della banca, mai da link ricevuti per SMS o email.</p>
+
+        <h2 id="messaggio" class="bi-h2">La tua banca non c'è o non trovi il documento?</h2>
+        <p class="bi-p">Manda questo messaggio all'assistenza della banca o portalo in filiale.</p>
+        <div class="bi-msg">
+          <p id="bi-testo">{RICHIESTA_BANCA}</p>
+          <button type="button" id="bi-copia" hidden>Copia il messaggio</button>
+          <p id="bi-copiato" role="status"></p>
+        </div>
+
+        <p class="cta-tool-wrap" style="margin:32px 0">
+          <a class="cta-tool" href="/prenota-isee">
+            <span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" /><path d="M3 10h18M8 3v4M16 3v4" /></svg></span>
+            <span class="cta-tool-txt"><span class="cta-tool-t">Hai i documenti? Prenota l'ISEE</span><span class="cta-tool-s">È gratis, in ufficio a Roma Vigne Nuove</span></span>
+            <svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </p>
+
+        <h2 id="domande" class="bi-h2">Domande frequenti</h2>
+        <FaqList items={faq} />
+        <p class="bi-p" style="margin-top:28px">Vuoi sapere come si calcola? Leggi <a href="/blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla">la guida alla giacenza media</a>. Per gli altri documenti guarda <a href="/cosa-portare#isee">cosa portare per l'ISEE</a>.</p>
+        <p class="bi-fonte">Regole: <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.consiglio.ministri:decreto:2013-12-05;159~art5!vig=" target="_blank" rel="noopener">DPCM 159/2013, art. 5</a> (saldo, giacenza media, mutuo) e <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2017-09-15;147~art10!vig=" target="_blank" rel="noopener">D.Lgs. 147/2017, art. 10</a> (anno del patrimonio), <a href="https://www.lavoro.gov.it/strumenti-e-servizi/isee-istruzioni-2026" target="_blank" rel="noopener">Istruzioni DSU 2026</a> (conti chiusi, cointestati, mutuo). I nomi delle banche sono dei rispettivi titolari: non siamo collegati a loro.</p>
+      </div>
+      <PageAside toc={toc} isee tocTitle="In questa pagina" />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .bi-h2 { margin: 44px 0 16px; font-family: var(--font-display); font-size: clamp(24px, 4vw, 32px); line-height: 1.15; font-weight: 800; color: var(--color-ink); scroll-margin-top: 6rem; }
+  .bi-h2:first-child { margin-top: 0; }
+  .bi-p { margin: 16px 0; line-height: 1.6; color: var(--color-ink-soft); max-width: 75ch; }
+  .bi-serve { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  .bi-serve li { background: #F1EEFF; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px; }
+  .bi-serve strong { font-size: 19px; color: var(--color-ink); }
+  .bi-cerca label { display: block; font-weight: 700; margin-bottom: 6px; }
+  .bi-cerca input { width: 100%; min-height: 52px; padding: 0 18px; font-size: 17px; border: 2px solid #6B6B85; border-radius: 14px; background: #fff; color: var(--color-ink); }
+  .bi-cerca p { margin: 8px 0 12px; min-height: 24px; color: var(--color-ink-soft); }
+  .bi-lista { display: flex; flex-direction: column; gap: 10px; }
+  .bi { background: #F7F7FB; border-radius: 18px; scroll-margin-top: 6rem; }
+  .bi[open] { background: #F1EEFF; }
+  .bi summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; padding: 14px 20px; }
+  .bi summary::-webkit-details-marker { display: none; }
+  .bi summary svg { flex: none; color: #4B2FE0; transition: transform .2s; }
+  .bi[open] summary svg { transform: rotate(180deg); }
+  .bi h3 { margin: 0; font-size: 19px; font-weight: 700; color: var(--color-ink); }
+  .bi h4 { margin: 18px 0 6px; font-size: 16px; font-weight: 700; color: var(--color-ink); }
+  .bi-c { padding: 0 20px 20px; line-height: 1.6; color: var(--color-ink-soft); }
+  .bi-c p { margin: 0; }
+  .bi-c ol { margin: 0; padding-left: 22px; list-style: decimal; }
+  .bi-c li { margin-bottom: 6px; }
+  .bi-c .bi-nota { margin-top: 16px; background: #fff; border-radius: 12px; padding: 12px 16px; }
+  .bi-fonte { font-size: 14px; line-height: 1.5; color: #5B5B72; }
+  .bi-c .bi-fonte { margin-top: 16px; }
+  .bi-fonte a, .bi-p a { color: #4B2FE0; text-decoration: underline; }
+  .bi-msg { background: #F7F7FB; border-radius: 18px; padding: 20px; }
+  #bi-testo { margin: 0; white-space: pre-line; line-height: 1.6; }
+  #bi-copia { margin-top: 16px; min-height: 48px; padding: 0 24px; border: 0; border-radius: 999px; background: #5B3DF5; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+  #bi-copiato { margin: 8px 0 0; }
+  .bi-cerca[hidden], .bi[hidden], #bi-copia[hidden] { display: none; }
+  @media (prefers-reduced-motion: reduce) { .bi summary svg { transition: none; } }
+</style>
+
+<script>
+  const box = document.querySelector<HTMLElement>(".bi-cerca");
+  const q = document.querySelector<HTMLInputElement>("#bi-q");
+  const esito = document.querySelector<HTMLElement>("#bi-esito");
+  const banche = [...document.querySelectorAll<HTMLDetailsElement>(".bi")];
+  const pulito = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+  if (box && q && esito) {
+    box.hidden = false;
+    q.addEventListener("input", () => {
+      const t = pulito(q.value);
+      let n = 0;
+      banche.forEach((b) => { const si = pulito(b.dataset.nome ?? "").includes(t); b.hidden = !si; if (si) n++; });
+      esito.textContent = !t ? "" : n === 0 ? "Non c'è ancora: usa il messaggio pronto più sotto." : n === 1 ? "1 banca trovata" : `${n} banche trovate`;
+    });
+  }
+  // Un link con il nome della banca (es. #ing) apre il suo riquadro.
+  const apri = () => { const b = banche.find((x) => x.id === location.hash.slice(1)); if (b) { b.open = true; b.scrollIntoView(); } };
+  apri();
+  addEventListener("hashchange", apri);
+  const copia = document.querySelector<HTMLButtonElement>("#bi-copia");
+  const ok = document.querySelector<HTMLElement>("#bi-copiato");
+  if (copia && ok && navigator.clipboard) {
+    copia.hidden = false;
+    copia.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(document.querySelector("#bi-testo")?.textContent ?? ""); ok.textContent = "Copiato: incollalo nella chat o nell'email della banca."; }
+      catch { ok.textContent = "Non riesco a copiarlo: tieni premuto sul testo per selezionarlo."; }
+    });
+  }
+</script>

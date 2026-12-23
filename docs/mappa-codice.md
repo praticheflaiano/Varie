@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-23. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-283 file, 4 senza descrizione.
+285 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -110,6 +110,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/zone/ZonaPage.astro` — Struttura comune delle pagine "zona servita".
 
 ## sito/src/data/
+- `sito/src/data/banche-isee.ts` — Guida "Saldo e giacenza media, banca per banca" (/saldo-giacenza-mutuo-isee), richiesta da Antonio il 23/12/2026.
 - `sito/src/data/bonus.json` — Scopri cosa ti spetta - catalogo misure (Roma e Lazio)
 - `sito/src/data/calcolatori.ts` — Calcolatori e test gratuiti del sito (27/11/2026).
 - `sito/src/data/dacasa.ts` — Dati del blocco "Fallo da casa" (componente ui/DaCasa.astro), 14/11/2026.
@@ -231,6 +232,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/red-invciv.astro` — Pagina servizio RED, ICRIC, ICLAV e ACC.AS/PS (ServiceLanding).
 - `sito/src/pages/richiesta.astro` — Modulo di richiesta online (noindex): frammento richiesta.html con il modulo GHL.
 - `sito/src/pages/rss.xml.ts` — Feed RSS del blog (/rss.xml) dagli articoli visibili.
+- `sito/src/pages/saldo-giacenza-mutuo-isee.astro` — Guida per l'ISEE: saldo, giacenza media e mutuo residuo banca per banca, con riquadri apribili (<details>) e ricerca.
 - `sito/src/pages/scadenze.astro` — Scadenze del mese.
 - `sito/src/pages/siisl.astro` — SIISL per chi prende NASpI o DIS-COLL.
 - `sito/src/pages/stima-pensione.astro` — Servizio a pagamento "Stima e Calcolo della pensione".
