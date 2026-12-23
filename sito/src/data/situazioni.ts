@@ -297,6 +297,7 @@ export const SITUAZIONI: Situazione[] = [
       { t: "Colf e badanti", d: "Se c'era una badante: chiusura del rapporto, TFR e comunicazione INPS.", href: "/colf-badanti" },
     ],
     strumenti: [
+      { t: "Ti serve la successione?", s: "Poche domande: se serve, entro quando e cosa portare", href: "/successioni#verifica" },
       { t: "Calcola le imposte di successione", s: "Quanto si paga in base a parentela e immobili", href: "/calcolo-imposte-successione" },
       { t: "Calcola l'assegno di vedovanza", s: "L'aggiunta sulla reversibilità: scopri se ti spetta", href: "/assegno-vedovanza" },
       { t: "Calcola il TFR della badante", s: "Se il rapporto di lavoro domestico si chiude", href: "/calcolo-tfr-colf-badanti" },
@@ -304,6 +305,8 @@ export const SITUAZIONI: Situazione[] = [
     guide: [
       "dichiarazione-successione-roma-documenti-tempi-costi",
       "successione-solo-conto-corrente-esonero-banca",
+      "successione-piu-eredi-chi-la-presenta-chi-paga",
+      "rinuncia-eredita-come-si-fa-costi-tempi",
       "dichiarazione-redditi-defunto-730-eredi-2026",
       "pensione-reversibilita-quanto-spetta-domanda",
       "badante-morte-assistito-ape-sociale-precoci-messaggio-inps-3694",

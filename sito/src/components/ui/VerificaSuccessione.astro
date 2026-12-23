@@ -1,0 +1,120 @@
+---
+// Verifica veloce "Ti serve la successione?" (22/12/2026): al massimo 6 domande, una per volta, poi esito, scadenza,
+// documenti, spesa e messaggio WhatsApp già scritto. Usata in /successioni (#verifica) e /situazioni/lutto-in-famiglia.
+// Regole (D.Lgs. 346/1990): esonero art. 28 c. 7 (solo coniuge e linea retta, fino a 100.000 €, nessun immobile);
+// 12 mesi dal decesso art. 31. Tasse minime con immobili: 200 + 200 + 120 + 85 € (istruzioni AdE, Fascicolo 1, quadro EF).
+// Prezzo: 600 € come in /prezzi. Le risposte restano nel telefono: partono solo se la persona preme WhatsApp.
+import { CONTACT } from "~/consts";
+---
+<div class="vs ps-tool" id="vs-app" data-wa={CONTACT.whatsapp.number.replace("+", "")}>
+  <noscript><p>La verifica ha bisogno di JavaScript. Scrivici su WhatsApp o chiamaci: ti diciamo noi se la dichiarazione serve.</p></noscript>
+  <div id="vs-corpo"></div>
+</div>
+
+<script>
+  import { DOMANDE, valuta, scadenza, dataIt, messaggio, type Risposte } from "~/data/verifica-successione";
+  const root = document.getElementById("vs-app");
+  const corpo = document.getElementById("vs-corpo");
+  if (root && corpo) {
+    let r: Risposte = {};
+    let storia: string[] = [];
+    let iniziato = false;
+    const el = (tag: string, cls = "", testo = "") => { const e = document.createElement(tag); if (cls) e.className = cls; if (testo) e.textContent = testo; return e; };
+    const conta = (nome: string) => { try { (window as any).va("pageview", { route: "/_ordine/" + nome, path: "/_ordine/" + nome + location.pathname }); } catch { /* statistiche spente */ } };
+    const prossima = () => DOMANDE.find((d) => !(d.id in r) && (!d.se || d.se(r)));
+    const mostra = () => { const d = prossima(); if (d) domanda(d); else esito(); };
+    const avanti = (id: string, v: string | string[]) => {
+      if (!iniziato) { iniziato = true; conta("verifica-successione-inizio"); }
+      (r as any)[id] = v; storia.push(id); mostra();
+    };
+    const titolo = (testo: string) => { const h = el("h3", "vs-t", testo); h.tabIndex = -1; return h; };
+    const indietro = () => { const u = storia.pop(); if (u) { delete (r as any)[u]; mostra(); } };
+
+    function domanda(d: (typeof DOMANDE)[number]) {
+      const n = storia.length + 1;
+      corpo!.replaceChildren();
+      corpo!.append(el("p", "vs-n", `Domanda ${n}`));
+      const h = titolo(d.t); h.id = "vs-h"; corpo!.append(h);
+      if (d.nota) corpo!.append(el("p", "vs-nota", d.nota));
+      const box = el("div", "vs-opz"); box.setAttribute("role", "group"); box.setAttribute("aria-labelledby", "vs-h");
+      if (d.tipo === "data") {
+        const l = el("label", "vs-campo", "Data del decesso") as HTMLLabelElement;
+        const i = document.createElement("input"); i.type = "date"; i.id = "vs-data";
+        const oggi = new Date(); i.max = `${oggi.getFullYear()}-${String(oggi.getMonth() + 1).padStart(2, "0")}-${String(oggi.getDate()).padStart(2, "0")}`; i.min = "1900-01-01";
+        l.append(i); box.append(l);
+        const err = el("p", "vs-err"); err.setAttribute("role", "alert");
+        const b = el("button", "vs-btn", "Avanti") as HTMLButtonElement; b.type = "button";
+        b.onclick = () => { if (!i.value || i.value > i.max || i.value < i.min) { err.textContent = "Scegli una data già passata, oppure tocca \"Non la ricordo\"."; i.focus(); return; } avanti(d.id, i.value); };
+        const s = el("button", "vs-op", "Non la ricordo") as HTMLButtonElement; s.type = "button"; s.onclick = () => avanti(d.id, "nonso");
+        box.append(err, b, s);
+      } else if (d.tipo === "piu") {
+        d.op!.forEach(([v, t]) => { const l = el("label", "vs-chk"); const c = document.createElement("input"); c.type = "checkbox"; c.value = v; l.append(c, el("span", "", t)); box.append(l); });
+        const b = el("button", "vs-btn", "Vedi il risultato") as HTMLButtonElement; b.type = "button";
+        b.onclick = () => avanti(d.id, [...box.querySelectorAll<HTMLInputElement>("input:checked")].map((c) => c.value));
+        box.append(b);
+      } else {
+        d.op!.forEach(([v, t]) => { const b = el("button", "vs-op", t) as HTMLButtonElement; b.type = "button"; b.onclick = () => avanti(d.id, v); box.append(b); });
+      }
+      corpo!.append(box);
+      if (storia.length) { const b = el("button", "vs-back", "← Torna indietro") as HTMLButtonElement; b.type = "button"; b.onclick = indietro; corpo!.append(b); }
+      if (iniziato) h.focus({ preventScroll: false });
+    }
+
+    function esito() {
+      const e = valuta(r);
+      conta("verifica-successione-" + e.tipo);
+      corpo!.replaceChildren();
+      corpo!.append(el("p", "vs-n", "Il tuo risultato"));
+      const h = titolo(e.titolo); corpo!.append(h, el("p", "vs-p", e.perche));
+      if (e.tipo !== "non-serve" && r.data && r.data !== "nonso") {
+        const s = scadenza(r.data); const passata = s < new Date(new Date().toDateString());
+        const b = el("div", "vs-box" + (passata ? " vs-box--att" : ""));
+        b.append(el("b", "", passata ? `Il termine era il ${dataIt(s)}` : `Da presentare entro il ${dataIt(s)}`),
+          el("span", "", passata ? "Si può presentare ancora, con una sanzione che si riduce se ti metti in regola da solo. La calcoliamo noi prima della firma." : "Sono 12 mesi dal decesso. In alcuni casi, per esempio con il beneficio d'inventario, il termine parte da un'altra data."));
+        corpo!.append(b);
+      }
+      const lista = (t: string, voci: string[]) => { if (!voci.length) return; corpo!.append(el("h4", "vs-h4", t)); const u = el("ul", "vs-ul"); voci.forEach((v) => u.append(el("li", "", v))); corpo!.append(u); };
+      lista("Quanto si spende", e.spesa);
+      lista("Da guardare insieme prima", e.attenzioni);
+      lista("Per iniziare bastano", e.documenti);
+      const a = el("a", "vs-btn", "Mandaci il riepilogo su WhatsApp") as HTMLAnchorElement;
+      a.href = `https://wa.me/${root!.dataset.wa}?text=${encodeURIComponent(messaggio(r, e))}`; a.target = "_blank"; a.rel = "noopener"; a.dataset.compra = "verifica-successione-whatsapp";
+      const p = el("a", "vs-op vs-op--link", "Prenota il primo colloquio") as HTMLAnchorElement;
+      p.href = "https://link.arcanis.it/widget/bookings/successioni-flaiano"; p.target = "_blank"; p.rel = "noopener";
+      const az = el("div", "vs-az"); az.append(a, p); corpo!.append(az);
+      corpo!.append(el("p", "vs-nota", "È una prima indicazione: la confermiamo dopo aver visto i documenti. Le risposte restano sul tuo telefono finché non ce le mandi tu."));
+      const b = el("button", "vs-back", "Ricomincia") as HTMLButtonElement; b.type = "button"; b.onclick = () => { r = {}; storia = []; mostra(); }; corpo!.append(b);
+      h.focus();
+    }
+    mostra();
+  }
+</script>
+
+<style is:global>
+  .vs{background:#fff;border:2px solid #14142B;border-radius:28px;padding:clamp(20px,5vw,36px);color:#14142B}
+  .vs #vs-corpo{display:flex;flex-direction:column;gap:14px;min-height:300px}
+  .vs-n{margin:0;font-weight:800;font-size:15px;color:#4B2FE0}
+  .vs-t{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(25px,5vw,34px);line-height:1.12}
+  .vs-t:focus{outline:none}
+  .vs-h4{margin:6px 0 0;font-size:18px}
+  .vs-p,.vs-ul{margin:0;font-size:17px;line-height:1.5}
+  .vs-ul{padding-left:22px;display:flex;flex-direction:column;gap:6px;list-style:disc}
+  .vs-nota{margin:0;font-size:15px;line-height:1.5;color:#3F3F5A}
+  .vs-opz{display:flex;flex-direction:column;gap:10px}
+  .vs-op,.vs-btn{font:inherit;font-weight:700;font-size:17px;text-align:left;border-radius:18px;padding:15px 18px;cursor:pointer;min-height:54px;line-height:1.3}
+  .vs-op{background:#F1EEFF;border:2px solid #F1EEFF;color:#14142B}
+  .vs-op:hover{border-color:#5B3DF5}
+  .vs-btn{background:#4B2FE0;border:2px solid #4B2FE0;color:#fff;text-align:center;text-decoration:none}
+  .vs-op--link{text-align:center;text-decoration:none}
+  .vs-op:focus-visible,.vs-btn:focus-visible,.vs-back:focus-visible{outline:3px solid #14142B;outline-offset:2px}
+  .vs-back{align-self:flex-start;font:inherit;font-size:15px;font-weight:700;background:none;border:0;padding:10px 0;color:#4B2FE0;text-decoration:underline;cursor:pointer}
+  .vs-campo{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:16px}
+  .vs-campo input{font:inherit;font-size:18px;padding:13px 14px;border:2px solid #14142B;border-radius:14px;background:#fff;color:#14142B;width:100%;box-sizing:border-box}
+  .vs-chk{display:flex;gap:12px;align-items:center;background:#F1EEFF;border-radius:18px;padding:14px 18px;font-size:17px;font-weight:600;cursor:pointer}
+  .vs-chk input{width:22px;height:22px;flex:none;accent-color:#4B2FE0}
+  .vs-err{margin:0;color:#B00020;font-weight:700;font-size:15px}.vs-err:empty{display:none}
+  .vs-box{display:flex;flex-direction:column;gap:4px;background:#D4FF4F;border-radius:18px;padding:16px 18px;font-size:16px;line-height:1.45}
+  .vs-box b{font-size:19px}.vs-box--att{background:#FFE3EC}
+  .vs-az{display:grid;gap:10px;margin-top:6px}
+  @media(min-width:700px){.vs-az{grid-template-columns:1fr 1fr}}
+</style>

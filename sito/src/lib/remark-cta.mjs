@@ -3,8 +3,9 @@
 //   > **Calcola subito:** con il nostro [calcolatore del bollo auto](/calcolo-bollo-auto) scopri se sei esente.
 // Diventa: pulsante viola con il testo del link come titolo e il resto come sottotitolo.
 // Comprende gli strumenti NASpI del sito: /calcolo-naspi (già coperto da /calcolo-*), anticipo, scadenze della domanda, verifica Fondo di garanzia.
+// Dal 22/12/2026 anche /successioni#verifica (verifica "ti serve la successione?").
 // Accetta anche i parametri (30/11/2026), es. /calcolo-percentuale-invalidita?malattia=diabete apre il calcolo con la malattia già scelta.
-const TOOL = /^(\/calcolo-[a-z0-9-]+|\/assegno-vedovanza|\/calcolatore[a-z0-9-]*|\/guide\/[^\s]+\.pdf|\/[^\s]+\.pdf|\/anticipo-naspi|\/naspi\/(domanda|fondo-garanzia-tfr))(\?[^#\s]*)?(#.*)?$/i;
+const TOOL = /^(\/calcolo-[a-z0-9-]+|\/assegno-vedovanza|\/calcolatore[a-z0-9-]*|\/guide\/[^\s]+\.pdf|\/[^\s]+\.pdf|\/anticipo-naspi|\/naspi\/(domanda|fondo-garanzia-tfr)|\/successioni(?=#verifica))(\?[^#\s]*)?(#.*)?$/i;
 
 // 18/12/2026: anche con i parametri utm, per i link diretti a un calendario (es. ISEE 2027 negli articoli ISEE).
 const BOOK = /^(\/prenota(?:-isee)?|https:\/\/link\.arcanis\.it\/widget\/(booking|group)\/[A-Za-z0-9]+)(\?[^#\s]*)?(#.*)?$/i;
@@ -63,7 +64,7 @@ export default function remarkCta() {
             sub = sub.charAt(0).toUpperCase() + sub.slice(1);
             const label = title.charAt(0).toUpperCase() + title.slice(1);
             const attrs = isPdf ? ' download target="_blank" rel="noopener"' : "";
-            const tutti = !isBook && !isPdf && !tuttiMesso;
+            const tutti = !isBook && !isPdf && !tuttiMesso && !l.url.startsWith("/successioni");
             if (tutti) tuttiMesso = true;
             return {
               type: "html",

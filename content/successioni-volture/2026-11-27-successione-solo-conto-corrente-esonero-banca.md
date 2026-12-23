@@ -43,6 +43,8 @@ Un tuo familiare ha lasciato **solo un conto corrente** o un libretto postale, n
 
 > [Prenota: verifichiamo se serve la successione](/prenota): a Roma Vigne Nuove o in videochiamata, con i documenti della banca.
 
+> [Verifica se ti serve la successione](/successioni#verifica): poche domande, un minuto, con la data di scadenza.
+
 ## Se ereditiamo solo un conto corrente serve la dichiarazione di successione?
 
 **Non serve se gli eredi sono coniuge e parenti in linea retta, il totale non supera 100.000 euro e non ci sono immobili.** Lo dice l'art. 28, comma 7, del D.Lgs. 346/1990.

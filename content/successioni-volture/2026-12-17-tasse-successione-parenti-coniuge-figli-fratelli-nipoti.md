@@ -42,6 +42,8 @@ Quanto si paga di tasse di successione dipende soprattutto da **chi eredita**: u
 
 > [Prenota: prepariamo noi la tua successione](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza da tutta Italia.
 
+> [Verifica se ti serve la successione](/successioni#verifica): poche domande, un minuto, con la data di scadenza.
+
 ## Cos'è la franchigia nella successione?
 
 **La franchigia è la parte dell'eredità su cui ogni erede non paga l'imposta.** Si paga solo su quello che la supera, e vale per ciascun erede, non per tutta l'eredità.

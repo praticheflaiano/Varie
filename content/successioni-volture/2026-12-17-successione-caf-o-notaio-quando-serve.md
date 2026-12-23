@@ -43,6 +43,8 @@ Quando viene a mancare un familiare, molti pensano subito al notaio. Per la **di
 
 > [Prenota: prepariamo noi la tua successione](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza da tutta Italia.
 
+> [Verifica se ti serve la successione](/successioni#verifica): poche domande, un minuto, con la data di scadenza.
+
 ## Cos'è la dichiarazione di successione e chi la presenta?
 
 **È una dichiarazione all'Agenzia delle Entrate che dice cosa lasciava il defunto e a chi va.** Si presenta entro **12 mesi** dal decesso e ne basta una per tutti gli eredi.

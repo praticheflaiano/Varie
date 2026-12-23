@@ -259,6 +259,12 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["collocamento mirato", "legge 68", "legge 68 99", "categorie protette", "collocamento obbligatorio", "assunzioni obbligatorie", "iscrizione liste collocamento", "lavoro disabili", "quota disabili azienda", "centro per l impiego invalidi", "graduatoria collocamento mirato", "avviso avviamento disabili", "graduatoria legge 68 roma"], ["Collocamento mirato (legge 68/99)", "/blog/collocamento-mirato-legge-68-come-iscriversi-roma", "guida"]),
 
   // Successioni
+  ...gruppo(["successione in ritardo", "successione scaduta", "successione dopo 12 mesi", "successione tardiva", "sanzione successione", "successione mai fatta"], ["Successione in ritardo: cosa rischi e come rimediare", "/blog/successione-in-ritardo-dopo-12-mesi-sanzioni", "guida"]),
+  ...gruppo(["piu eredi", "eredi non d accordo", "erede non firma", "quote eredita", "casa con piu eredi", "comunione ereditaria"], ["Successione con più eredi: chi la presenta e chi paga", "/blog/successione-piu-eredi-chi-la-presenta-chi-paga", "guida"]),
+  ...gruppo(["vendere casa ereditata", "vendita casa ereditata", "accettazione eredita", "accettazione tacita"], ["Vendere casa ereditata: cosa serve dopo la successione", "/blog/vendere-casa-ereditata-dopo-successione-cosa-serve", "guida"]),
+  ...gruppo(["voltura catastale", "voltura casa", "costo voltura", "casa intestata al nonno"], ["Voltura catastale per successione: costo e come si fa", "/blog/voltura-catastale-successione-costo-come-si-fa", "guida"]),
+  ...gruppo(["rinuncia eredita", "rinunciare all eredita", "eredita con debiti", "beneficio d inventario"], ["Rinuncia all'eredità: come si fa, costi e tempi", "/blog/rinuncia-eredita-come-si-fa-costi-tempi", "guida"]),
+  ...gruppo(["serve la successione", "devo fare la successione", "verifica successione", "esonero successione"], ["Ti serve la successione? Verifica in un minuto", "/successioni#verifica", "calcolatore"]),
   ...gruppo(
     ["successione", "successioni", "eredita", "eredi", "erede", "dichiarazione di successione", "morto un familiare", "e morto", "morto", "morta", "deceduto", "decesso", "defunto", "voltura", "volture", "succesione"],
     ["Successione: ce ne occupiamo noi", "/successioni", "servizio", true],
@@ -271,7 +277,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Calcolo imposte di successione", "/calcolo-imposte-successione", "calcolatore"],
   ),
   ...gruppo(
-    ["successione notaio", "notaio successione", "successione caf o notaio", "serve il notaio", "costo notaio successione", "rinuncia eredita", "testamento olografo", "pubblicazione testamento", "vendere casa ereditata"],
+    ["successione notaio", "notaio successione", "successione caf o notaio", "serve il notaio", "costo notaio successione", "testamento olografo", "pubblicazione testamento"],
     ["Successione: serve il notaio o basta il CAF?", "/blog/successione-caf-o-notaio-quando-serve", "guida"],
     ["Successione: ce ne occupiamo noi", "/successioni", "servizio", true],
   ),
