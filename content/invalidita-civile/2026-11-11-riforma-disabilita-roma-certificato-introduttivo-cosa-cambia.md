@@ -3,7 +3,7 @@ title: "Invalidità civile a Roma: con la riforma basta il certificato del medic
 seo_title: "Invalidità civile a Roma: certificato medico e riforma 2026"
 slug: "riforma-disabilita-roma-certificato-introduttivo-cosa-cambia"
 date: 2026-11-11
-last_updated: 2026-12-10
+last_updated: 2026-12-23
 category: "invalidita-civile"
 tags: ["invalidita", "legge-104", "inps", "guida", "novita"]
 meta_description: "Invalidità civile a Roma: dal 1° marzo 2026 basta il certificato medico introduttivo inviato all'INPS. Chi lo fa, quanto costa con noi, cosa fare dopo."
@@ -27,7 +27,7 @@ image_alt: "Riforma della disabilità a Roma: basta il certificato del medico"
 
 # Invalidità civile a Roma: con la riforma basta il certificato del medico
 
-**Ultimo aggiornamento: 10 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Dal **1° marzo 2026** chi vive a **Roma** chiede l'invalidità civile e gli altri riconoscimenti legati alla disabilità con una procedura nuova: **basta il certificato medico introduttivo**. Non c'è più la domanda da presentare a parte.
 
@@ -43,7 +43,7 @@ Dal **1° marzo 2026** chi vive a **Roma** chiede l'invalidità civile e gli alt
 | **Cosa ricevi** | un **unico certificato finale** al posto del vecchio verbale |
 | **In tutta Italia** | dal **1° gennaio 2027** (messaggio INPS n. 4115/2026) |
 | **Latina, Rieti, Viterbo e altre province non ancora coinvolte** | certificato fatto con il vecchio sistema: **domanda all'INPS entro il 31 dicembre 2026**, anche se i 90 giorni scadono dopo |
-| **Quanto costa con noi** | primo incontro **gratis**; costo del certificato e della pratica detto prima di iniziare |
+| **Quanto costa con noi** | primo incontro **gratis**; certificato del nostro medico **130 €**; costo della pratica detto prima di iniziare |
 
 > [Prenota il primo incontro gratuito](/prenota): il nostro medico certificatore fa il certificato e noi seguiamo la pratica.
 
@@ -113,7 +113,7 @@ Nelle 40 province entrate a marzo, i certificati fatti **fino al 28 febbraio 202
 
 ## Quanto costa il certificato medico per l'invalidità civile?
 
-Da noi il **primo incontro è gratuito**: il costo del **certificato** e della **pratica** te lo diciamo **prima di iniziare**, senza impegno.
+Da noi il certificato del medico in sede costa **130 €**. Il **primo incontro è gratuito** e il costo della **pratica** te lo diciamo **prima di iniziare**, senza impegno. Chi può farlo e cosa portare: [guida al certificato medico](/blog/certificato-medico-invalidita-civile-quanto-costa-chi-lo-fa).
 
 Il certificato lo fa il **medico certificatore in sede**, nello stesso ufficio in cui seguiamo la pratica di patronato. Per un preventivo puoi scriverci su **WhatsApp al 371 623 0690**. Trovi come lavoriamo nella pagina [invalidità civile e legge 104](/invalidita-104).
 
@@ -148,7 +148,7 @@ L'Unità di valutazione di base dell'INPS.
 È l'handicap grave della legge 104 (art. 3, comma 3): la condizione ha ridotto l'autonomia personale, rispetto all'età, al punto da richiedere un intervento assistenziale permanente, continuativo e globale. Con la riforma la legge parla di "sostegno intensivo".
 
 ### Quanto costa la pratica di invalidità o 104 al patronato?
-Da noi il primo incontro è gratuito e i costi del certificato e della pratica te li diciamo prima di iniziare. Chiedi il preventivo su WhatsApp al 371 623 0690.
+Da noi il primo incontro è gratuito, il certificato del medico in sede costa 130 € e il costo della pratica te lo diciamo prima di iniziare. Chiedi il preventivo su WhatsApp al 371 623 0690.
 
 ### Ci sono aumenti per l'invalidità civile nel 2027?
 Gli importi 2027 di pensione di invalidità, assegno mensile e accompagnamento l'INPS non li ha ancora comunicati: arrivano con la circolare annuale sul rinnovo delle pensioni e delle prestazioni assistenziali, e aggiorneremo la pagina. Per le pensioni in generale leggi la guida sulla [rivalutazione delle pensioni 2027](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce).

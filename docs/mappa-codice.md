@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-23. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-282 file, 4 senza descrizione.
+283 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -86,6 +86,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/tools/AltriCalcolatori.astro` — Riquadro "Altri calcolatori gratuiti" (27/11/2026) da mettere in fondo alle pagine, dopo il testo.
 - `sito/src/components/tools/InvaliditaPercorso.svelte` — Calcolo della percentuale di invalidità a 3 passi (Malattie con la chat, Domande, Risultato) nello slot "tool" di /calcolo-percentuale-invalidita, montato con client:load.
 - `sito/src/components/tools/ProssimoPasso.astro` — "Passo successivo" sotto un calcolatore (7/12/2026, piano conversioni approvato da Antonio): dopo il risultato chi ha fatto il calcolo trova subito Prenota e un WhatsApp con il messaggio già scritto …
+- `sito/src/components/tools/RichiestaInvalidita.astro` — "Fai domanda con noi": 4 domande che preparano il messaggio WhatsApp per una pratica di invalidità o 104 (23/12/2026, richiesta di Antonio: più persone che presentano la domanda di invalidità con noi).
 
 ## sito/src/components/ui/
 - `sito/src/components/ui/Accordion.svelte` — Vecchie FAQ apribili in Svelte, sostituite da FaqList.astro (27/11/2026): nessun import, non usare.
@@ -132,7 +133,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/fragments/730.html` — Frammento HTML grezzo incollato in `sito/src/pages/730.astro`.
 - `sito/src/fragments/assegno-unico.html` — Frammento HTML grezzo incollato in `sito/src/pages/assegno-unico.astro`.
 - `sito/src/fragments/grazie.html` — Frammento HTML grezzo incollato in `sito/src/pages/grazie.astro`.
-- `sito/src/fragments/invalidita-104.html` — Frammento HTML grezzo incollato in `sito/src/pages/invalidita-104.astro`.
+- `sito/src/fragments/invalidita-104.html` — Frammento HTML grezzo incollato in `sito/src/consts.ts`, `sito/src/pages/invalidita-104.astro`.
 - `sito/src/fragments/isee.html` — Frammento HTML grezzo incollato in `sito/src/pages/isee.astro`.
 - `sito/src/fragments/naspi.html` — Frammento HTML grezzo incollato in `sito/src/pages/naspi.astro`.
 - `sito/src/fragments/richiesta.html` — Frammento HTML grezzo incollato in `sito/src/pages/richiesta.astro`.
