@@ -11,6 +11,7 @@ import Breadcrumb from "~/components/layout/Breadcrumb.astro";
 import { BOOKING, CONTACT } from "~/consts";
 import { PAG_MESE } from "~/data/pagamenti";
 import DomandeMomento from "~/components/home/DomandeMomento.astro";
+import PraticheFamiglia from "~/components/ui/PraticheFamiglia.astro";
 
 const MESE = PAG_MESE; // il mese si cambia in ~/data/pagamenti.ts (vale anche per il banner)
 const AGGIORNATO = "19 dicembre 2026";
@@ -244,6 +245,8 @@ const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPa
 
     <!-- Le domande del momento (28/11/2026): senza Assegno Unico e cedolino, che hanno già la loro domanda frequente qui sopra -->
     <DomandeMomento classe="c46" escludi={["/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento", "/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo"]} />
+
+    <PraticheFamiglia classe="c46" />
   </div></div>
   <script is:inline>
     (function () {
