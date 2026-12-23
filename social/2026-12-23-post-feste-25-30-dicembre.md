@@ -1,4 +1,6 @@
-# Post delle feste, 25-30 dicembre 2026 (DA APPROVARE da Antonio)
+# Post delle feste, 25-30 dicembre 2026
+
+Approvati da Antonio il 23/12/2026 e programmati in GHL lo stesso giorno (12 post). Le immagini in GHL puntano al commit 3ca4041: non riscrivere la storia di questo ramo prima del 31/12.
 
 Facebook ore 10:00 (link nel primo commento), Instagram ore 18:30. Immagini in `sito/public/social/feste-2026-12-*.jpg`. Sostituisce i post 1 e 3-6 del piano del 21/12 (PR #182) e il post voto del radar 18/12. Il post di auguri del 24/12 è già programmato.
 
