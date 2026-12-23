@@ -299,6 +299,10 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Carta d'identità cartacea: cosa cambia", "/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma", "guida"],
   ),
   ...gruppo(
+    ["voto fuori sede", "fuori sede", "votare fuori sede", "elettori fuori sede", "voto studenti fuori sede", "votare dove vivo", "voto caregiver", "elezioni 2027"],
+    ["Voto fuori sede 2027: domanda entro il 31 dicembre", "/blog/voto-fuori-sede-2027-domanda-31-dicembre-studenti-lavoratori-caregiver", "guida"],
+  ),
+  ...gruppo(
     ["send", "raccomandata", "avviso send", "notifica digitale", "raccomandata online", "avviso di giacenza", "raccomandata send"],
     ["Raccomandata SEND: la ritiriamo noi", "/raccomandata-send", "servizio", true],
   ),
