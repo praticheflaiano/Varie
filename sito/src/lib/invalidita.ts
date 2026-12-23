@@ -8,15 +8,19 @@
  * - infermità plurime che interessano organi o apparati diversi (coesistenti): calcolo riduzionistico
  *   IT = IP1 + IP2 - (IP1 x IP2), in decimali, ripetuto per ogni menomazione in più (punto 3);
  * - menomazioni dello stesso organo o apparato (concorrenti): "valutazione complessiva", che di norma non è la somma
- *   ma un valore proporzionale alla perdita totale dell'organo o apparato. Non c'è una formula: qui si usa lo
- *   stesso calcolo riduzionistico e la pagina lo dice come stima;
+ *   ma un valore proporzionale alla perdita totale dell'organo o apparato. Il DM non dà una formula; la danno le linee guida INPS
+ *   (p. 7): IT = (ST + FP) / 2, metà strada tra la somma e il calcolo riduzionistico. Dal 23/12/2026 si usa questa: prima si
+ *   uniscono le voci dello stesso apparato, poi si combinano gli apparati con il calcolo riduzionistico. Tumori, malattie congenite,
+ *   immunitarie e sistemiche non sono un apparato: tra loro si combinano come coesistenti. Due semplificazioni: il limite "mai più
+ *   della perdita totale dell'apparato" (p. 7) non si applica (il totale si ferma a 100) e gli organi "strettamente sinergici"
+ *   (p. 6) si trattano come apparati diversi;
  * - minorazioni tra 0 e 10% non contano nella valutazione complessiva, se non concorrono tra loro o con altre minorazioni
  *   (art. 5 D.Lgs. 509/1988, citato nel punto 3): qui, quando le voci sono più di una, una voce fino al 10% conta solo se
  *   c'è un'altra voce dello stesso apparato; una voce unica conta sempre (il testo non dice di azzerarla);
  * - la commissione può aumentare fino a 5 punti (incidenza sulle occupazioni confacenti e sulla capacità specifica)
  *   o ridurre fino a 5 punti (nessuna incidenza) (punto 1); protesi ben tollerate possono ridurre la percentuale (punto 4).
  *   La stima non applica queste variazioni: la pagina le spiega.
- * Il risultato si arrotonda all'intero più vicino, una volta alla fine: è una scelta del calcolatore, il DM rimanda alla
+ * Il risultato si arrotonda all'intero più vicino alla fine (0,1 nei passaggi): è una scelta del calcolatore, il DM rimanda alla
  * "tavola di calcolo combinato" senza regole di arrotondamento.
  */
 import dati from "~/data/invalidita-dm-1992.json";
@@ -29,13 +33,17 @@ export interface Voce {
   hi: number;
   nota?: string;
   speciale?: boolean;
+  /** Voce delle linee guida INPS (src/data/invalidita-inps.ts), usata solo dove il DM non ha una voce. */
+  inps?: boolean;
 }
 
 export const GRUPPI: string[] = dati.gruppi;
 export const VOCI: Voce[] = dati.voci as Voce[];
 
 /** Apparato per il concorso: "Apparato locomotore: arto superiore" → "Apparato locomotore". */
-export const apparato = (g: number) => GRUPPI[g]?.split(":")[0] ?? "";
+export const apparato = (g: number) => (g === -1 ? "Pelle" : GRUPPI[g]?.split(":")[0] ?? "");
+/** Gruppi del DM che non sono un organo o apparato: due voci qui dentro non sono "concorrenti". */
+const NON_APPARATO = /^Patologia/;
 
 /** Tabella per la valutazione dei deficit visivi binoculari (PRIMA PARTE del DM 1992): visus di un occhio e dell'altro. */
 export const VISUS_ETICHETTE = ["da 9/10 a 8/10", "da 7/10 a 6/10", "da 5/10 a 4/10", "3/10", "2/10", "1/10", "1/20", "meno di 1/20"];
@@ -71,19 +79,29 @@ function riduzionistico(valori: number[]): number {
   return Math.round((1 - resto) * 1000) / 10;
 }
 
-export function stima(scelte: Scelta[]): Risultato {
-  const perApp = new Map<string, number>();
-  for (const s of scelte) perApp.set(apparato(s.voce.g), (perApp.get(apparato(s.voce.g)) ?? 0) + 1);
-  const conta = (v: number, s: Scelta) => scelte.length === 1 || v > 10 || (perApp.get(apparato(s.voce.g)) ?? 0) > 1;
-  const escluse = scelte.filter((s) => !conta(s.valore ?? s.voce.hi, s)).map((s) => s.voce);
+/** Voci dello stesso apparato: formula delle linee guida INPS (p. 7), metà tra somma e calcolo riduzionistico. */
+function concorrenti(valori: number[]): number {
+  if (valori.length === 1) return valori[0];
+  const somma = valori.reduce((a, b) => a + b, 0);
+  return Math.min(100, (somma + riduzionistico(valori)) / 2);
+}
+
+/** `quante`: numero di voci di tutto il conto, quando si calcola una parte (la regola del 10% dipende dal totale). */
+export function stima(scelte: Scelta[], quante = scelte.length): Risultato {
+  const chiave = (s: Scelta, i: number) => { const a = apparato(s.voce.g); return NON_APPARATO.test(a) ? `${a}#${i}` : a; };
+  const gruppi = new Map<string, Scelta[]>();
+  scelte.forEach((s, i) => { const k = chiave(s, i); gruppi.set(k, [...(gruppi.get(k) ?? []), s]); });
+  const conta = (v: number, n: number) => quante === 1 || v > 10 || n > 1;
+  const escluse = [...gruppi.values()].flatMap((g) => g.filter((s) => !conta(s.valore ?? s.voce.hi, g.length)).map((s) => s.voce));
   const calcola = (quale: "lo" | "hi") => {
-    const vals = scelte
-      .map((s) => ({ s, v: s.valore ?? s.voce[quale] }))
-      .filter(({ s, v }) => conta(v, s))
-      .map(({ v }) => v);
-    return Math.min(100, Math.round(riduzionistico(vals)));
+    const perApparato: number[] = [];
+    for (const g of gruppi.values()) {
+      const vals = g.map((s) => s.valore ?? s.voce[quale]).filter((v) => conta(v, g.length));
+      if (vals.length) perApparato.push(concorrenti(vals));
+    }
+    return Math.min(100, Math.round(riduzionistico(perApparato)));
   };
-  const concorso = [...perApp.entries()].filter(([, n]) => n > 1).map(([a]) => a);
+  const concorso = [...gruppi.entries()].filter(([, g]) => g.length > 1).map(([a]) => a);
   return { min: calcola("lo"), max: calcola("hi"), escluse, concorso };
 }
 

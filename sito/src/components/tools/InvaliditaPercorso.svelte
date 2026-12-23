@@ -1,14 +1,15 @@
 <script lang="ts">
   /**
-   * Calcolo della percentuale di invalidità a 4 passi (Per chi è, Malattie con la chat, Gravità, Risultato) nello slot "tool"
-   * di /calcolo-percentuale-invalidita, montato con client:load. Prototipo approvato da Antonio il 29/11/2026.
+   * Calcolo della percentuale di invalidità a 3 passi (Malattie con la chat, Domande, Risultato) nello slot "tool"
+   * di /calcolo-percentuale-invalidita, montato con client:load. Prototipo del 29/11/2026; dal 23/12/2026 si parte dalle malattie,
+   * le domande vanno avanti da sole e quelle a cui ha già risposto la chat si saltano (si cambiano dal risultato).
    * Logica e testi solo da src/lib/invalidita-percorso.ts (percentuali di stima(), fatti di src/data/invalidita-stati.ts):
    * qui solo interfaccia. Il testo della chat si mostra come testo, mai come HTML. Niente salvataggi (né server né browser).
    * Progetto: docs/superpowers/specs/2026-11-29-calcolo-invalidita-percorso-design.md.
    */
   import { tick, onMount } from "svelte";
   import {
-    aggiungi, togli, propostaDi, perProfilo, proposteDaChat, proposteDaArea, proposteDaRicerca, chiaviDaRicerca, domandeDi, risultato, testoWhatsApp, testoWhatsAppSenzaVoce, messaggiPerChat,
+    aggiungi, togli, propostaDi, perProfilo, proposteDaChat, proposteDaArea, proposteDaRicerca, chiaviDaRicerca, domandeDi, domandePercorso, risposto, daChat as leggiChat, risultato, testoWhatsApp, testoWhatsAppSenzaVoce, messaggiPerChat,
     type Eta, type Profilo, type Chiave, type Proposta, type Domanda, type Gradino,
   } from "~/lib/invalidita-percorso";
   import { chiediVoci, CHAT_AVVISO, CHAT_MAX_CARATTERI, CHAT_MAX_MESSAGGI, type MessaggioChat } from "~/lib/invalidita-chat";
@@ -21,22 +22,13 @@
   }
   let { chatAttiva = true }: Props = $props();
 
-  const PASSI = ["Per chi è", "Malattie", "Gravità", "Risultato"];
-  const ETA: { id: Eta; t: string }[] = [
-    { id: "minore", t: "Meno di 18 anni" },
-    { id: "adulto", t: "Da 18 a 67 anni" },
-    { id: "oltre67", t: "Più di 67 anni" },
+  const PASSI = ["Malattie", "Domande", "Risultato"];
+  /** Le malattie più comuni, da toccare al volo. */
+  const COMUNI: [Chiave, string][] = [
+    ["c:pressione", "Pressione alta"], ["c:diabete", "Diabete"], ["c:coronarie", "Infarto, coronarie"], ["c:tumore", "Tumore"],
+    ["c:ernia-disco", "Ernia, mal di schiena"], ["c:artrosi", "Artrosi"], ["c:protesi-gamba", "Protesi anca o ginocchio"], ["c:depressione", "Depressione"],
+    ["c:bpco", "BPCO, enfisema"], ["c:tiroide", "Tiroide"], ["udito", "Sento poco"], ["vista", "Vedo poco"],
   ];
-  /** Frasi della prova della chat del 29/11/2026 (reviews/2026-11-29-prova-chat-invalidita.md, n. 1, 2, 3, 8, 11, 14). */
-  const ESEMPI = [
-    "Ho avuto un infarto due anni fa, adesso se faccio le scale mi manca il fiato",
-    "Diabete con l'insulina, la glicata è sempre sopra 8",
-    "Mi hanno messo la protesi all'anca destra",
-    "Tumore al seno operato, adesso faccio la chemio",
-    "Sono cieco da un occhio",
-    "Sono sordo, porto l'apparecchio acustico",
-  ];
-  const SALUTO = "Ciao! Scrivimi le malattie con parole tue, anche più di una. Oppure tocca un esempio qui sotto.";
   const ERRORE_CHAT = "Il servizio non risponde: usa la ricerca o le parti del corpo qui sotto.";
   const NESSUNA_PROPOSTA = "Non ho voci da proporti per questo messaggio: prova a dirlo con altre parole, oppure usa la ricerca o le parti del corpo qui sotto.";
   const CERCO = "Sto cercando nella tabella…";
@@ -53,20 +45,23 @@
   for (let i = 0; i < AREE.length; i += 2) RIGHE_AREE.push(AREE.slice(i, i + 2));
 
   /** fuori: la chat ha risposto "fuori tabella" (elenco vuoto = malattia non riconosciuta, riquadro generico). */
-  interface Bolla { id: number; chi: "tu" | "ai"; testo: string; domanda?: string; proposte: Proposta[]; nota?: string; fuori?: SenzaVoce[] }
+  interface Bolla { id: number; chi: "tu" | "ai"; testo: string; domanda?: string; proposte: Proposta[]; messe?: Proposta[]; nota?: string; fuori?: SenzaVoce[] }
 
   let passo = $state(1);
-  let eta = $state<Eta | null>(null);
-  let roma = $state<boolean | null>(null);
   let scelte = $state<Chiave[]>([]);
   /** Malattie aggiunte dal link diretto (?malattia=, ?voce=): al passo 1 se ne legge il nome. */
   let daLink = $state<Chiave[]>([]);
   let risposte = $state<Record<string, string>>({});
   /** Risposte scelte dalla chat (chiave → codice), per la nota "l'ha scelta la chat". */
   let daChat = $state<Record<string, string>>({});
+  /** Domande riaperte con "Cambia" dal risultato e domande saltate con "Non lo so". */
+  let riaperte = $state<Record<string, boolean>>({});
+  let saltate = $state<Record<string, boolean>>({});
+  /** Dopo "Cambia" la risposta riporta subito al risultato. */
+  let ritorno = $state<string | null>(null);
   let q = $state(0);
 
-  let bolle = $state<Bolla[]>([{ id: 0, chi: "ai", testo: SALUTO, proposte: [] }]);
+  let bolle = $state<Bolla[]>([]);
   let storia: MessaggioChat[] = [];
   let inviati = $state(0);
   let testo = $state("");
@@ -90,21 +85,23 @@
   let radice: HTMLDivElement;
   let contatore = $state<HTMLButtonElement | null>(null);
 
-  const profilo: Profilo = $derived({ eta: eta ?? "adulto", roma: roma === true });
-  const domande = $derived(domandeDi(scelte, profilo, risposte));
+  const eta = $derived((risposte.eta as Eta | undefined) ?? null);
+  const profilo: Profilo = $derived({ eta: eta ?? "adulto", roma: risposte.roma === "si" });
+  const domande = $derived(domandePercorso(scelte, profilo, risposte).filter((d) => riaperte[d.id] || daChat[d.id] === undefined || risposte[d.id] !== daChat[d.id]));
   const qi = $derived(Math.min(q, Math.max(0, domande.length - 1)));
   const dom = $derived<Domanda | undefined>(domande[qi]);
   const sceltaOpz = $derived(dom?.opzioni.find((o) => o.id === risposte[dom.id]));
-  const ris = $derived(passo === 4 ? risultato(scelte, profilo, risposte) : null);
+  const ris = $derived(passo === 3 ? risultato(scelte, profilo, risposte) : null);
   const adulto = $derived(profilo.eta === "adulto");
   const chatFinita = $derived(inviati >= CHAT_MAX_MESSAGGI);
-  const esempi = $derived(ESEMPI.filter((e) => !bolle.some((b) => b.chi === "tu" && b.testo === e)));
   const parole = $derived(cerca.trim().length >= 2);
   const trovate = $derived(parole ? proposteDaRicerca(cerca) : []);
   const senzaVoce = $derived(parole ? senzaVoceTrovate(cerca) : []);
   const svt = $derived(parole ? senzaVoceDiTesto(cerca) : []);
   const ultima = $derived(domande.length === 0 || qi >= domande.length - 1);
-  const avantiOk = $derived(passo === 1 ? eta !== null && roma !== null : passo === 2 ? scelte.length > 0 && !attesa : passo === 3 ? !dom || risposto(dom) : false);
+  /** Testo scritto e non ancora inviato: il pulsante in basso prima lo manda alla chat. */
+  const daInviare = $derived(chatAttiva && testo.trim().length > 0);
+  const avantiOk = $derived(passo === 1 ? !attesa && (scelte.length > 0 || (daInviare && !chatFinita)) : passo === 2 ? !dom || risposto(dom, risposte) || !!saltate[dom.id] : false);
   const nomiDaLink = $derived(daLink.filter((k) => scelte.includes(k)).map((k) => propostaDi(k).nome));
   const waHref = $derived(ris ? `${CONTACT.whatsapp.link}?text=${encodeURIComponent(testoWhatsApp(scelte, profilo, ris))}` : CONTACT.whatsapp.link);
 
@@ -123,14 +120,17 @@
     return { da: Math.min(ris.min, 100 - largo), largo };
   });
 
-  function risposto(d: Domanda) {
-    return d.tipo === "visus" ? risposte["vista-dx"] !== undefined && risposte["vista-sx"] !== undefined : risposte[d.id] !== undefined;
-  }
-
   function aiuto(p: Proposta) {
     const n = domandeDi([p.chiave], profilo, {}).length;
-    if (n > 0) return "Al passo 3 ti chiedo quanto è grave.";
+    if (n > 0) return "Poi ti chiedo quanto è grave.";
     return p.chiave.startsWith("dm94:") ? "Senza domande: nella tabella del 1992 non ha una voce propria." : "Voce unica, senza domande.";
+  }
+
+  /** Gravità già letta dalla chat, a parole (per la scheda verde). */
+  function letta(k: Chiave): string {
+    if (daChat[k] === undefined || risposte[k] !== daChat[k]) return "";
+    const d = domandeDi([k], profilo, risposte).find((x) => x.id === k);
+    return d ? daChat[k].split(",").map((id) => d.opzioni.find((o) => o.id === id)?.testo ?? "").filter(Boolean).join(", ") : "";
   }
 
   const etichettaStato = (titolo: string) => (/cieco/i.test(titolo) ? "Cecità civile: uno stato a parte" : "Sordità civile");
@@ -139,7 +139,8 @@
     if (g.stato === "raggiunta") return "Ci arrivi";
     if (g.stato === "forse") return "Ci arrivi solo con il valore più alto";
     if (g.stato === "superata") return "Superata: al tuo livello spetta di più";
-    return g.mancano === 1 ? "Ti manca 1 punto" : `Ti mancano ${g.mancano} punti`;
+    const punti = g.mancano === 1 ? "Ti manca 1 punto" : `Ti mancano ${g.mancano} punti`;
+    return g.mancano <= 5 ? `${punti}: la commissione può aggiungerne fino a 5` : punti;
   }
 
   onMount(() => {
@@ -149,13 +150,14 @@
     scelte = k.reduce(aggiungi, scelte);
   });
 
-  /** Misura senza cookie: pagina virtuale in Vercel Web Analytics (come /_contatto/ di Analytics.astro), una volta per caricamento, nessun dato personale. */
-  let misurato = false;
+  /** Misura senza cookie: pagine virtuali in Vercel Web Analytics (come /_contatto/ di Analytics.astro), una volta per caricamento, nessun dato personale. */
+  const misurati = new Set<string>();
   $effect(() => {
-    if (passo !== 4 || misurato) return;
-    misurato = true;
+    const e = passo === 2 ? "domande" : passo === 3 ? "risultato" : "";
+    if (!e || misurati.has(e)) return;
+    misurati.add(e);
     try {
-      (window as unknown as { va?: (...a: unknown[]) => void }).va?.("pageview", { route: "/_evento/calcolo-invalidita/risultato", path: "/_evento/calcolo-invalidita/risultato" });
+      (window as unknown as { va?: (...a: unknown[]) => void }).va?.("pageview", { route: `/_evento/calcolo-invalidita/${e}`, path: `/_evento/calcolo-invalidita/${e}` });
     } catch {}
   });
 
@@ -280,35 +282,72 @@
   }
   function avanti() {
     if (!avantiOk) return;
-    if (passo === 3 && !ultima) {
+    if (passo === 1 && daInviare && !chatFinita) {
+      manda(testo);
+      return;
+    }
+    clearTimeout(salto);
+    if (passo === 2 && ritorno) {
+      // "Cambia": prima le eventuali domande della stessa malattia, poi di nuovo il risultato
+      const prossima = domande[qi + 1];
+      if (!prossima || prossima.chiave !== dom?.chiave || risposto(prossima, risposte)) {
+        ritorno = null;
+        vaiAlPasso(3);
+        return;
+      }
+    }
+    if (passo === 2 && !ultima) {
       q = qi + 1;
       chiudiAvviso();
       mostraTitolo();
       return;
     }
-    if (passo === 2) q = 0;
-    if (passo === 3) aperta = null;
+    if (passo === 1) q = Math.max(0, domande.findIndex((d) => !risposto(d, risposte)));
+    if (passo === 2) aperta = null;
     vaiAlPasso(passo + 1);
   }
   function indietro() {
-    if (passo === 3 && qi > 0) {
+    clearTimeout(salto);
+    if (passo === 2 && ritorno) {
+      ritorno = null;
+      vaiAlPasso(3);
+      return;
+    }
+    if (passo === 2 && qi > 0) {
       q = qi - 1;
       chiudiAvviso();
       mostraTitolo();
       return;
     }
+    if (passo === 3) q = Math.max(0, domande.length - 1);
     if (passo > 1) vaiAlPasso(passo - 1);
+  }
+  /** Dal risultato: riapre la domanda di una malattia. */
+  function cambia(id: string) {
+    riaperte = { ...riaperte, [id]: true };
+    ritorno = id;
+    q = Math.max(0, domande.findIndex((d) => d.id === id));
+    vaiAlPasso(2);
+  }
+  function salta() {
+    if (!dom) return;
+    saltate = { ...saltate, [dom.id]: true };
+    const nuove = { ...risposte };
+    delete nuove[dom.id];
+    risposte = nuove;
+    avanti();
   }
   function ricomincia() {
     giro += 1;
-    eta = null;
-    roma = null;
     scelte = [];
     daLink = [];
     risposte = {};
     daChat = {};
+    riaperte = {};
+    saltate = {};
+    ritorno = null;
     q = 0;
-    bolle = [{ id: 0, chi: "ai", testo: SALUTO, proposte: [] }];
+    bolle = [];
     storia = [];
     inviati = 0;
     testo = "";
@@ -363,35 +402,46 @@
     if (r.top < 90 || r.top > window.innerHeight * 0.45) el.scrollIntoView({ block: "start" });
     if (fuoco) el.focus({ preventScroll: true });
   }
-  async function manda(t: string, daEsempio = false) {
+  async function manda(t: string) {
     const msg = t.trim().slice(0, CHAT_MAX_CARATTERI);
     if (!msg || attesa || chatFinita) return;
     const mio = giro;
     const id = ++nBolle;
     bolle = [...bolle, { id, chi: "tu", testo: msg, proposte: [] }];
-    if (!daEsempio) testo = "";
+    testo = "";
     attesa = true;
     annuncio = CERCO;
     const messaggi = messaggiPerChat(storia, msg);
     await tick();
-    vediBolla(id, daEsempio);
+    vediBolla(id, false);
     try {
       const r = await chiediVoci(messaggi);
       if (mio !== giro) return;
-      const proposte = proposteDaChat(r, msg);
-      const codici = r.voci.map((v) => v.codice).join(", ");
+      let proposte: Proposta[];
+      let messe: Proposta[] = [];
+      if (r.malattie) {
+        const l = leggiChat(r, msg);
+        proposte = l.forse;
+        messe = l.sicure;
+        const nuove = Object.fromEntries(Object.entries(l.risposte).filter(([k]) => risposte[k] === undefined));
+        scelte = l.sicure.map((x) => x.chiave).reduce(aggiungi, scelte);
+        risposte = { ...risposte, ...nuove };
+        daChat = { ...daChat, ...nuove };
+      } else proposte = proposteDaChat(r, msg);
+      const codici = r.malattie ? r.malattie.map((m) => m.id).join(", ") : r.voci.map((v) => v.codice).join(", ");
       storia = [...messaggi, { ruolo: "ai", testo: [r.risposta, codici, r.domanda ?? ""].filter(Boolean).join(" ").slice(0, CHAT_MAX_CARATTERI) }];
       inviati += 1;
-      const fuori = r.fuori_tabella ? senzaVoceDiTesto(msg) : undefined;
-      bolle = [...bolle, { id: ++nBolle, chi: "ai", testo: r.risposta, domanda: r.domanda, proposte, fuori, nota: proposte.length || fuori ? undefined : NESSUNA_PROPOSTA }];
+      const conBox = r.malattie ? [...messe, ...proposte].filter((x) => x.chiave.startsWith("s:")).map((x) => x.chiave) : [];
+      const fuori = r.malattie ? (r.fuori_tabella && !conBox.length ? senzaVoceDiTesto(msg) : undefined) : r.fuori_tabella ? senzaVoceDiTesto(msg) : undefined;
+      bolle = [...bolle, { id: ++nBolle, chi: "ai", testo: r.risposta, domanda: r.domanda, proposte, messe, fuori, nota: proposte.length || messe.length || fuori ? undefined : NESSUNA_PROPOSTA }];
       const quante = proposte.length === 1 ? "una voce" : `${proposte.length} voci`;
-      annuncio = [r.risposta, r.domanda ?? "", proposte.length ? `Ti propongo ${quante}: tocca «Sì, ce l'ho» su quelle che hai.` : fuori ? "Questa malattia non ha una voce propria nella tabella: leggi il riquadro qui sotto." : NESSUNA_PROPOSTA].filter(Boolean).join(" ");
+      annuncio = [r.risposta, r.domanda ?? "", messe.length ? `Ho aggiunto ${messe.length === 1 ? "una malattia" : `${messe.length} malattie`}: controlla che siano giuste.` : proposte.length ? `Ti propongo ${quante}: tocca «Sì, ce l'ho» su quelle che hai.` : fuori ? "Questa malattia non ha una voce propria nella tabella: leggi il riquadro qui sotto." : NESSUNA_PROPOSTA].filter(Boolean).join(" ");
     } catch {
       if (mio !== giro) return;
       bolle = [...bolle, { id: ++nBolle, chi: "ai", testo: ERRORE_CHAT, proposte: [] }];
       annuncio = ERRORE_CHAT;
       sfoglia = true;
-      if (!daEsempio && !testo) testo = msg;
+      if (!testo) testo = msg;
     } finally {
       if (mio === giro) attesa = false;
     }
@@ -405,12 +455,25 @@
     }
   }
 
-  // Gravità
+  // Domande
+  /** Tocco recente su una risposta: solo allora si va avanti da soli (con la tastiera le frecce cambiano risposta e non devono saltare). */
+  let tocco = 0;
+  let salto: ReturnType<typeof setTimeout> | undefined;
   function rispondi(chiave: string, valore: string) {
     const nuove = { ...risposte, [chiave]: valore };
     if (valore === "") delete nuove[chiave];
     risposte = nuove;
   }
+  function scegli(d: Domanda, id: string, nota?: string) {
+    rispondi(d.id, id);
+    clearTimeout(salto);
+    if (!nota && Date.now() - tocco < 800) salto = setTimeout(avanti, 260);
+  }
+  function spuntaOpz(d: Domanda, id: string) {
+    const ora = (risposte[d.id] ?? "").split(",").filter(Boolean);
+    rispondi(d.id, (ora.includes(id) ? ora.filter((x) => x !== id) : [...ora, id]).join(","));
+  }
+  $effect(() => () => clearTimeout(salto));
 </script>
 
 {#snippet spunta()}
@@ -425,7 +488,8 @@
       <div class="ip-carta-testo">
         <strong id={chiave} class="ip-carta-nome">{p.nome}</strong>
         {#if p.nota}<span class="ip-piccolo">{p.nota}</span>{/if}
-        <span class="ip-piccolo">{aiuto(p)}</span>
+        {#if dentro && letta(p.chiave)}<span class="ip-piccolo">Gravità letta da quello che hai scritto: <strong>{letta(p.chiave)}</strong>. La puoi cambiare alla fine.</span>
+        {:else}<span class="ip-piccolo">{aiuto(p)}</span>{/if}
       </div>
       {#if p.fascia}<span class="ip-chip">{p.fascia}</span>{/if}
     </div>
@@ -451,19 +515,43 @@
         {/each}
       </div>
       <p class="ip-piccolo">Si usano i decimi con la correzione migliore (occhiali o lenti), come nella tabella dei deficit visivi binoculari del 1992.</p>
+    {:else if d.tipo === "udito"}
+      {#each [["dx", "Orecchio destro"], ["sx", "Orecchio sinistro"]] as [lato, nome]}
+        <div class="ip-orecchio" role="group" aria-label={nome}>
+          <strong>{nome}</strong>
+          <div class="ip-hz">
+            {#each ["500", "1000", "2000"] as hz}
+              <label for="ip-udito-{lato}-{hz}">{hz} Hz
+                <input id="ip-udito-{lato}-{hz}" type="text" inputmode="numeric" maxlength="3" autocomplete="off" placeholder="dB" value={risposte[`udito-${lato}-${hz}`] ?? ""} oninput={(e) => rispondi(`udito-${lato}-${hz}`, e.currentTarget.value.replace(/\D/g, ""))} />
+              </label>
+            {/each}
+          </div>
+        </div>
+      {/each}
+      <p class="ip-piccolo">Nell'audiogramma guarda la linea di ogni orecchio sotto 500, 1000 e 2000: il numero a sinistra sono i dB.</p>
+    {:else if d.tipo === "multi"}
+      <div class="ip-opzioni">
+        {#each d.opzioni as o (o.id)}
+          {@const si = (risposte[d.id] ?? "").split(",").includes(o.id)}
+          <label class="ip-opz" class:ip-scelta={si}>
+            <input type="checkbox" checked={si} onchange={() => spuntaOpz(d, o.id)} />
+            <span class="ip-opz-testo"><span>{o.testo}</span>{#if o.fascia}<span class="ip-opz-fascia">{o.fascia}</span>{/if}</span>
+          </label>
+        {/each}
+      </div>
     {:else}
       <div class="ip-opzioni">
         {#each d.opzioni as o (o.id)}
-          <label class="ip-opz" class:ip-scelta={risposte[d.id] === o.id}>
-            <input type="radio" name="ip-{d.id}" value={o.id} checked={risposte[d.id] === o.id} onchange={() => rispondi(d.id, o.id)} />
+          <label class="ip-opz" class:ip-scelta={risposte[d.id] === o.id} onpointerup={() => (tocco = Date.now())}>
+            <input type="radio" name="ip-{d.id}" value={o.id} checked={risposte[d.id] === o.id} onchange={() => scegli(d, o.id, o.nota)} />
             <span class="ip-opz-testo"><span>{o.testo}</span>{#if o.fascia}<span class="ip-opz-fascia">{o.fascia}</span>{/if}</span>
           </label>
         {/each}
       </div>
       {#if sceltaOpz?.nota}<p class="ip-nota">{sceltaOpz.nota}</p>{/if}
-      {#if daChat[d.id] !== undefined && risposte[d.id] === daChat[d.id]}
-        <p class="ip-nota">Questa risposta l'ha scelta la chat da quello che hai scritto: controlla che sia giusta.</p>
-      {/if}
+    {/if}
+    {#if !["eta", "roma", "autonomia"].includes(d.id)}
+      <button type="button" class="ip-nonso" onclick={salta}>Non lo so, salta</button>
     {/if}
     <div class="ip-spiega">
       {#if d.semplice}
@@ -471,6 +559,9 @@
       {/if}
       {#if d.commissione}
         <details><summary>Cosa guarda la commissione</summary><p>{d.commissione}</p></details>
+      {/if}
+      {#if d.inps}
+        <details><summary>Cosa dicono le linee guida INPS</summary><p>{d.inps}</p></details>
       {/if}
     </div>
   </fieldset>
@@ -489,7 +580,7 @@
       </button>
     {/if}
     <div class="ip-contatto-bt">
-      {#if profilo.roma}<a class="ip-prenota" href={PRENOTA}>Prenota</a>{/if}
+      {#if risposte.roma !== "no"}<a class="ip-prenota" href={PRENOTA}>Prenota</a>{/if}
       <a class="ip-wa" href={`${CONTACT.whatsapp.link}?text=${encodeURIComponent(testoWhatsAppSenzaVoce(sv ? sv.nome : null, profilo))}`} target="_blank" rel="noopener" aria-label={sv ? `Scrivici su WhatsApp: ${sv.nome}` : "Scrivici su WhatsApp"}>Scrivici su WhatsApp</a>
     </div>
   </div>
@@ -501,7 +592,7 @@
   <li class="ip-riga" class:ip-dentro={dentro}>
     <span class="ip-riga-testo">
       <strong id={chiave}>{p.nome}</strong>
-      <span class="ip-piccolo">{[p.fascia, p.nota].filter(Boolean).join(" · ")}</span>
+      <span class="ip-piccolo">{dentro && letta(p.chiave) ? `Ho letto: ${letta(p.chiave)}` : [p.fascia, p.nota].filter(Boolean).join(" · ")}</span>
     </span>
     <button type="button" class="ip-agg" aria-pressed={dentro} aria-describedby={chiave} onclick={() => alterna(prop)}>
       {#if dentro}{@render spunta()}Aggiunta{:else}Aggiungi{/if}
@@ -520,7 +611,7 @@
         </button>
       {/if}
       <span class="ip-testa-nome" class:ip-centro={passo > 1}>Calcolo invalidità</span>
-      <span class="ip-testa-passo">Passo {passo} di 4</span>
+      <span class="ip-testa-passo">Passo {passo} di 3</span>
     </div>
     <ol class="ip-passi" aria-label="Passi del percorso">
       {#each PASSI as nome, i}
@@ -534,46 +625,18 @@
   <div class="ip-corpo">
     {#if passo === 1}
       <div class="ip-intro">
-        <h2 class="ip-h2" tabindex="-1" data-titolo>Stima la percentuale di invalidità</h2>
-        <p>4 passi, circa 3 minuti, senza registrarti. Prima due domande su chi deve essere valutato.</p>
-        {#if nomiDaLink.length}<p class="ip-piccolo">Hai già aggiunto: {nomiDaLink.join(", ")}</p>{/if}
-      </div>
-      <fieldset class="ip-box">
-        <legend class="ip-legend">Quanti anni ha la persona da valutare?</legend>
-        <div class="ip-opzioni">
-          {#each ETA as o}
-            <label class="ip-opz" class:ip-scelta={eta === o.id}>
-              <input type="radio" name="ip-eta" value={o.id} checked={eta === o.id} onchange={() => (eta = o.id)} />
-              <span>{o.t}</span>
-            </label>
-          {/each}
-        </div>
-        <p class="ip-piccolo">Te lo chiediamo perché sotto i 18 anni e dopo i 67 la commissione non guarda la capacità di lavoro, ma le difficoltà a fare le cose della propria età.</p>
-      </fieldset>
-      <fieldset class="ip-box">
-        <legend class="ip-legend">Vive a Roma o in provincia di Roma?</legend>
-        <div class="ip-opzioni ip-due">
-          {#each [true, false] as v}
-            <label class="ip-opz" class:ip-scelta={roma === v}>
-              <input type="radio" name="ip-roma" value={v ? "si" : "no"} checked={roma === v} onchange={() => (roma = v)} />
-              <span>{v ? "Sì" : "No"}</span>
-            </label>
-          {/each}
-        </div>
-        <p class="ip-piccolo">A Roma dal 1 marzo 2026 c'è la riforma della disabilità: il certificato del medico vale come domanda e per alcune malattie i criteri sono nuovi. Vivi in un'altra provincia dove la riforma è già partita? Le regole sono le stesse: puoi rispondere «Sì».</p>
-      </fieldset>
-    {:else if passo === 2}
-      <div class="ip-intro">
         {#if chatAttiva}
-          <h2 class="ip-h2" tabindex="-1" data-titolo>Raccontaci le malattie</h2>
-          <p>Scrivi come lo diresti al medico. Trovo io le voci della tabella: tu tocchi <strong>Sì, ce l'ho</strong>.</p>
+          <h2 class="ip-h2" tabindex="-1" data-titolo>Che malattie hai?</h2>
+          <p>Scrivile tutte insieme, come le diresti al medico, oppure tocca quelle qui sotto. Circa 2 minuti, senza registrarti.</p>
         {:else}
           <h2 class="ip-h2" tabindex="-1" data-titolo>Scegli le malattie</h2>
-          <p>Cerca una malattia per nome o scegli la parte del corpo: tu tocchi <strong>Aggiungi</strong>.</p>
+          <p>Tocca quelle qui sotto, cerca per nome o scegli la parte del corpo.</p>
         {/if}
+        {#if nomiDaLink.length}<p class="ip-piccolo">Hai già aggiunto: {nomiDaLink.join(", ")}</p>{/if}
       </div>
 
       {#if chatAttiva}
+      {#if bolle.length}
       <div class="ip-chat">
         {#each bolle as b (b.id)}
           <div class="ip-msg" class:ip-tu={b.chi === "tu"}>
@@ -585,6 +648,12 @@
               </div>
             {/if}
             {#if b.nota}<p class="ip-bolla ip-bolla-nota">{b.nota}</p>{/if}
+            {#if b.messe?.length}
+              <ul class="ip-righe ip-messe" aria-label="Malattie aggiunte">
+                {#each b.messe as p, i (p.chiave)}{@render riga(p, `ip-m-${b.id}-${i}`)}{/each}
+              </ul>
+              <p class="ip-piccolo">Sono giuste? Tocca «Aggiunta» per togliere quelle sbagliate, poi vai Avanti.</p>
+            {/if}
             {#each b.proposte as p, i (p.chiave)}
               {@render scheda(p, `ip-p-${b.id}-${i}`)}
             {/each}
@@ -601,25 +670,15 @@
           <div class="ip-msg"><div class="ip-bolla ip-attesa">{CERCO}</div></div>
         {/if}
       </div>
-
-      {#if esempi.length && !chatFinita}
-        <div class="ip-esempi">
-          <span class="ip-piccolo ip-forte">{esempi.length < ESEMPI.length ? "Altri esempi" : "Esempi: tocca per provarli"}</span>
-          <div class="ip-esempi-lista">
-            {#each esempi as e (e)}
-              <button type="button" class="ip-esempio" onclick={() => manda(e, true)}>{e}</button>
-            {/each}
-          </div>
-        </div>
       {/if}
 
       <div class="ip-scrivi">
-        <label for="ip-chat-testo" class="ip-forte">Scrivi qui le malattie</label>
+        <label for="ip-chat-testo" class="ip-forte">{bolle.length ? "Ne hai altre? Scrivile qui" : "Scrivi qui le malattie"}</label>
         <textarea
           id="ip-chat-testo"
           rows="3"
           maxlength={CHAT_MAX_CARATTERI}
-          placeholder="Per esempio: ho il diabete con l'insulina e mi hanno operato al ginocchio"
+          placeholder="Per esempio: diabete con l'insulina, protesi a un ginocchio, soffro di depressione da 5 anni"
           aria-describedby="ip-chat-avviso"
           disabled={chatFinita}
           bind:value={testo}
@@ -635,10 +694,19 @@
       {#if chatFinita}
         <p class="ip-avviso">Hai scritto {CHAT_MAX_MESSAGGI} messaggi, il massimo per questa chat. Per aggiungere altre malattie usa la ricerca o le parti del corpo qui sotto.</p>
       {/if}
-      <p id="ip-chat-avviso" class="ip-piccolo">{CHAT_AVVISO}</p>
 
+      {/if}
+      <p class="ip-forte">Oppure tocca le più comuni</p>
+      <div class="ip-comuni" role="group" aria-label="Le malattie più comuni">
+        {#each COMUNI as [k, t] (k)}
+          {@const dentro = scelte.includes(k)}
+          <button type="button" class="ip-comune" aria-pressed={dentro} onclick={() => alterna(propostaDi(k))}>{#if dentro}{@render spunta()}{/if}{t}</button>
+        {/each}
+      </div>
+      {#if chatAttiva}
+      <p id="ip-chat-avviso" class="ip-piccolo">{CHAT_AVVISO}</p>
       <button type="button" class="ip-sfoglia" aria-expanded={sfoglia} aria-controls="ip-sfoglia" onclick={() => (sfoglia = !sfoglia)}>
-        Preferisci scegliere da solo? Sfoglia
+        Non la trovi? Cerca tra tutte le malattie
         <svg class:ip-giu={sfoglia} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
       </button>
       {/if}
@@ -687,10 +755,10 @@
           {/each}
         </div>
       </div>
-    {:else if passo === 3}
+    {:else if passo === 2}
       <div class="ip-intro">
-        <h2 class="ip-h2" tabindex="-1" data-titolo>Quanto è grave?{#if domande.length}<span class="ip-sr"> Domanda {qi + 1} di {domande.length}</span>{/if}</h2>
-        <p>{dom ? "Scegli la risposta più vicina: se non sei sicuro, va bene lo stesso. Puoi sempre tornare indietro." : "Nessuna domanda in più."}</p>
+        <h2 class="ip-h2" tabindex="-1" data-titolo>{dom?.chiave === "profilo" ? "Per chi è?" : dom?.chiave === "autonomia" ? "Ultima domanda" : "Quanto è grave?"}{#if domande.length}<span class="ip-sr"> Domanda {qi + 1} di {domande.length}</span>{/if}</h2>
+        <p>{dom ? dom.tipo === "scelta" ? "Tocca la risposta più vicina: si passa da soli alla domanda dopo." : "Rispondi e tocca Avanti." : "Nessuna domanda in più."}</p>
       </div>
       {#if dom}
         {#key dom.id}
@@ -724,13 +792,21 @@
         {/if}
         <p class="ip-stima-sotto">
           {#if adulto}
-            {#if ris.min === null}Per le malattie che hai scelto questa stima non trova una percentuale: le trovi spiegate qui sotto.{:else if ris.dm94.length}Stima con la tabella del 1992 e, per {elencoDm94}, con i criteri del DM 94/2025. La percentuale la decide la commissione dopo la visita: può aggiungere o togliere fino a 5 punti.{:else}Stima con la tabella del DM Sanità 5/2/1992. La percentuale la decide la commissione dopo la visita: può aggiungere o togliere fino a 5 punti.{/if}
+            {#if ris.min === null}Per le malattie che hai scelto questa stima non trova una percentuale: le trovi spiegate qui sotto.{:else if ris.dm94.length}Stima con la tabella del 1992 e, per {elencoDm94}, con i criteri del DM 94/2025. La percentuale la decide la commissione dopo la visita: può aggiungere o togliere fino a 5 punti.{:else}Stima con la tabella del DM Sanità 5/2/1992{ris.righe.some((x) => /linee guida INPS/.test(x.spiega)) ? " e, per le malattie che non ha, con le linee guida INPS" : ""}. La percentuale la decide la commissione dopo la visita: può aggiungere o togliere fino a 5 punti.{/if}
           {:else}
             Per {profilo.eta === "minore" ? "i minori" : "chi ha più di 67 anni"} la commissione non guarda la capacità di lavoro, ma le difficoltà persistenti a fare le cose della propria età.
             {#if ris.min !== null && ris.max !== null}Con la tabella del 1992 le malattie peserebbero {pct(ris.min, ris.max)}: serve solo a capire quanto contano.{/if}
           {/if}
         </p>
       </div>
+
+      {#if ris.autonomia}
+        <div class="ip-stato">
+          <p class="ip-stato-etichetta">Accompagnamento</p>
+          <strong class="ip-stato-titolo">{ris.autonomia.titolo}</strong>
+          <p>{ris.autonomia.testo}</p>
+        </div>
+      {/if}
 
       <div class="ip-contatto">
         {#if profilo.roma}
@@ -797,7 +873,7 @@
         </div>
       {/each}
 
-      {#if ris.righe.length}
+      {#if ris.righe.length && profilo.eta !== "minore"}
         <div class="ip-box">
           <h3 id="ip-conto-titolo" class="ip-h3">{adulto ? "Come abbiamo fatto il conto" : "Quanto pesano le malattie con la tabella"}</h3>
           {#if conPct.length}
@@ -807,7 +883,7 @@
                 {#if r.largo > 0}<span class="ip-conto-pezzo" style="left:{r.da}%;width:{r.largo}%;background:{COLORI[i % COLORI.length]}"></span>{/if}
               {/each}
             </div>
-            {#if ris.concorso.length}<p class="ip-avviso">Più malattie della stessa parte del corpo: la commissione le valuta insieme, quindi qui il conto è solo un'approssimazione.</p>{/if}
+            {#if ris.concorso.length}<p class="ip-avviso">Più malattie della stessa parte del corpo: la commissione le valuta insieme. Qui usiamo la formula delle linee guida INPS (p. 7): metà strada tra la somma e il calcolo sul resto.</p>{/if}
             <ul class="ip-legenda">
               {#each conPct as r, i}
                 <li>
@@ -815,6 +891,8 @@
                   <span class="ip-legenda-testo">
                     <span class="ip-forte">{r.nome} <span class="ip-viola">{r.valore}</span></span>
                     <span class="ip-piccolo">{r.spiega} {r.largo > 0 ? `Aggiunge ${r.largo} ${r.largo === 1 ? "punto" : "punti"}.` : "Non aggiunge punti."}</span>
+                    {#if r.inps}<span class="ip-piccolo">{r.inps}</span>{/if}
+                    {#if r.domanda}<button type="button" class="ip-cambia" aria-label="Cambia la risposta: {r.nome}" onclick={() => cambia(r.domanda!)}>Cambia risposta</button>{/if}
                   </span>
                 </li>
               {/each}
@@ -826,7 +904,7 @@
               {#each senzaPct as r}
                 <li>
                   <span class="ip-legenda-colore ip-grigio"></span>
-                  <span class="ip-legenda-testo"><span class="ip-forte">{r.nome}</span><span class="ip-piccolo">{r.spiega}</span></span>
+                  <span class="ip-legenda-testo"><span class="ip-forte">{r.nome}</span><span class="ip-piccolo">{r.spiega}</span>{#if r.domanda}<button type="button" class="ip-cambia" aria-label="Rispondi: {r.nome}" onclick={() => cambia(r.domanda!)}>Rispondi alla domanda</button>{/if}</span>
                 </li>
               {/each}
             </ul>
@@ -866,7 +944,7 @@
         </div>
       {/key}
     {/if}
-    {#if passo === 2}
+    {#if passo === 1}
       <div id="ip-lista" class="ip-lista" hidden={!(lista && scelte.length)}>
         <strong>Le malattie che hai scelto</strong>
         <ul>
@@ -878,14 +956,14 @@
       </div>
     {/if}
 
-    {#if passo === 4}
+    {#if passo === 3}
       <div class="ip-barra-due">
         <a class="ip-wa" href={waHref} target="_blank" rel="noopener">Riepilogo su WhatsApp</a>
         <a class="ip-prenota" href={PRENOTA}>Prenota una consulenza</a>
       </div>
     {:else}
       <div class="ip-barra-riga">
-        {#if passo === 2}
+        {#if passo === 1}
           {#if scelte.length}
             <button type="button" class="ip-conta" bind:this={contatore} aria-expanded={lista} aria-controls="ip-lista" onclick={() => (lista = !lista)}>
               <span class="ip-conta-n">{scelte.length}</span>{scelte.length === 1 ? "malattia scelta" : "malattie scelte"}
@@ -894,11 +972,11 @@
           {:else}
             <span class="ip-conta ip-conta-vuoto">Nessuna malattia scelta</span>
           {/if}
-        {:else if passo === 3 && domande.length}
+        {:else if passo === 2 && domande.length}
           <span class="ip-progresso">Domanda {qi + 1} di {domande.length}</span>
         {/if}
-        <button type="button" class="ip-avanti" class:ip-largo={passo === 1} disabled={!avantiOk} onclick={avanti}>
-          {passo === 1 ? "Inizia" : passo === 3 && ultima ? "Vedi il risultato" : "Avanti"}
+        <button type="button" class="ip-avanti" disabled={!avantiOk} onclick={avanti}>
+          {passo === 2 && (ultima || ritorno) ? "Vedi il risultato" : passo === 1 && daInviare && !chatFinita ? "Trova le malattie" : "Avanti"}
         </button>
       </div>
     {/if}
@@ -937,7 +1015,7 @@
     .ip-testa-nome.ip-centro { visibility: hidden; }
   }
   .ip-testa-passo { font-size: 13px; color: #5a5a72; font-weight: 600; white-space: nowrap; }
-  .ip-passi { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .ip-passi { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
   .ip-passi li { display: flex; flex-direction: column; gap: 5px; margin: 0; padding: 0; }
   .ip-passi-barra { display: block; height: 5px; border-radius: 3px; background: #e4e4ee; }
   .ip-fatto .ip-passi-barra { background: #5b3df5; }
@@ -994,9 +1072,15 @@
   .ip-chip { flex: none; max-width: 45%; font-size: 13px; font-weight: 700; color: #3a20c0; background: #f1eeff; border-radius: 999px; padding: 4px 10px; text-align: center; }
   .ip-si { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 12px; border: 2px solid #5b3df5; background: #fff; color: #3a20c0; font-size: 16px; font-weight: 700; cursor: pointer; }
   .ip-si[aria-pressed="true"] { background: #1a7f45; border-color: #1a7f45; color: #fff; }
-  .ip-esempi { display: flex; flex-direction: column; gap: 8px; }
-  .ip-esempi-lista { display: flex; flex-wrap: wrap; gap: 8px; }
-  .ip-esempio { min-height: 44px; padding: 8px 12px; border-radius: 22px; border: 1px solid #cfc5ff; background: #fff; color: #3a20c0; font-size: 14px; font-weight: 600; text-align: left; cursor: pointer; }
+  .ip-comuni { display: flex; flex-wrap: wrap; gap: 8px; }
+  .ip-comune { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 14px; border-radius: 22px; border: 2px solid #cfc5ff; background: #fff; color: #3a20c0; font-size: 15px; font-weight: 700; cursor: pointer; }
+  .ip-comune[aria-pressed="true"] { background: #1a7f45; border-color: #1a7f45; color: #fff; }
+  .ip-nonso, .ip-cambia { align-self: flex-start; min-height: 44px; padding: 0; border: 0; background: transparent; color: #4b2fe0; font-size: 15px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .ip-cambia { font-size: 14px; }
+  .ip-orecchio { display: flex; flex-direction: column; gap: 8px; }
+  .ip-hz { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .ip-hz label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; font-weight: 700; }
+  .ip-hz input { border: 2px solid #14142b; border-radius: 12px; padding: 10px; font-size: 16px; min-height: 48px; width: 100%; box-sizing: border-box; background: #fff; color: #14142b; font-family: inherit; }
   .ip-scrivi { background: #fff; border: 2px solid #5b3df5; border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; }
   .ip-scrivi label { font-size: 14px; }
   .ip-scrivi textarea { border: 0; resize: vertical; font-size: 16px; line-height: 1.4; color: #14142b; padding: 4px 0; font-family: inherit; background: transparent; min-height: 66px; }
@@ -1013,6 +1097,7 @@
   .ip-righe { list-style: none; margin: 0; padding: 4px 14px; background: #fff; border: 1px solid #e4e4ee; border-radius: 14px; }
   .ip-riga { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid #e4e4ee; margin: 0; }
   .ip-riga:last-child { border-bottom: 0; }
+  .ip-messe { width: 100%; box-sizing: border-box; overflow: hidden; }
   .ip-riga.ip-dentro { background: #eaf7ef; margin: 0 -14px; padding: 10px 14px; }
   .ip-riga-testo { display: flex; flex-direction: column; gap: 2px; min-width: 0; font-size: 15px; line-height: 1.35; }
   .ip-agg { flex: none; display: flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 14px; border-radius: 10px; border: 2px solid #5b3df5; background: #fff; color: #3a20c0; font-size: 14px; font-weight: 700; cursor: pointer; }
@@ -1081,7 +1166,6 @@
   .ip-barra-riga { display: flex; align-items: center; gap: 10px; }
   .ip-barra-due { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .ip-avanti { flex: none; min-height: 52px; padding: 0 22px; border-radius: 14px; border: 0; background: #5b3df5; color: #fff; font-size: 16px; font-weight: 800; cursor: pointer; margin-left: auto; }
-  .ip-avanti.ip-largo { flex: 1; }
   .ip-avanti:disabled { background: #e4e4ee; color: #5a5a72; cursor: default; }
   .ip-conta { flex: 1; display: flex; align-items: center; gap: 8px; min-height: 48px; border: 0; background: transparent; color: #14142b; font-size: 15px; font-weight: 700; text-align: left; padding: 0; cursor: pointer; }
   .ip-conta-vuoto { color: #5a5a72; cursor: default; }

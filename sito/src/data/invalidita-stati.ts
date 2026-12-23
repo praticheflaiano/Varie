@@ -84,6 +84,7 @@ const F = {
     t: "INPS, messaggio 1750 del 27/5/2026 (PDF)",
     url: "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/05/Circolare_15269/Allegati/16790_Messaggio-numero-1750-del-27-05-2026.pdf",
   },
+  msg4115: { t: "INPS, messaggio n. 4115 del 9 dicembre 2026 (riforma in tutta Italia dal 1° gennaio 2027)", url: "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html" },
   msg1750: { t: "INPS, Disabilità over 70: le novità dal 1° giugno (messaggio n. 1750 del 27 maggio 2026)", url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.05.disabilit-over-70-le-novit-dal-1-giugno.html" },
   msg4465: {
     t: "INPS, messaggio 4465 del 27/12/2024, allegato 1",
@@ -279,9 +280,10 @@ export const INFO: Record<IdInfo, Scheda & { paragrafi: string[] }> = {
       "Fuori dalle province in cui la riforma è già partita, fino al 31 dicembre 2026 vale la procedura di prima: certificato medico e domanda all'INPS. Dal 1 gennaio 2027 la riforma parte in tutta Italia.",
     paragrafi: [
       "Fino al 31 dicembre 2026, se non sei in una provincia della riforma, il medico manda il certificato introduttivo e tu devi presentare anche la domanda amministrativa all'INPS, entro 90 giorni dal certificato.",
+      "Se hai già un certificato fatto con il vecchio sistema, la domanda va inviata entro il 31 dicembre 2026, anche se i 90 giorni finiscono dopo: altrimenti il certificato non vale più e ne serve uno nuovo.",
       "Dal 1 gennaio 2027 l'accertamento passa all'INPS in tutta Italia, con la valutazione di base: il certificato del medico diventerà l'unica richiesta, come già oggi a Roma.",
     ],
-    fonti: [F.inpsAccertamento, F.inpsAccInv, F.msg637, F.msg1750, F.msg1750pdf],
+    fonti: [F.msg4115, F.inpsAccertamento, F.inpsAccInv, F.msg637, F.msg1750, F.msg1750pdf],
   },
   over70: {
     titolo: "Se hai 70 anni o più",
