@@ -3,7 +3,7 @@ title: "Giacenza media ISEE 2027: cos'è, come si calcola e dove trovarla"
 slug: "giacenza-media-isee-2027-come-calcolarla-dove-trovarla"
 seo_title: "Giacenza media ISEE 2027: come si calcola e dove trovarla"
 date: 2026-11-26
-last_updated: 2026-12-10
+last_updated: 2026-12-23
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "guida"]
 meta_description: "Per l'ISEE 2027 servono saldo e giacenza media 2025. Dove trovarli banca per banca, con i link ufficiali, e il caso Poste. ISEE gratis a Roma."
@@ -30,7 +30,7 @@ image_alt: "Giacenza media per l'ISEE 2027: come calcolarla e dove trovarla"
 
 # Giacenza media ISEE 2027: cos'è, come si calcola e dove trovarla
 
-**Ultimo aggiornamento: 10 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Per l'**ISEE 2027** ti servono, per ogni conto, due numeri: il **saldo al 31 dicembre 2025** e la **giacenza media 2025**. Non devi calcolare niente: **ogni banca te li dà già pronti** in un documento, ognuna con il suo percorso. Qui trovi il link ufficiale delle banche principali e delle Poste. Siamo il CAF di **Vigne Nuove, a Roma**: l'ISEE da noi è gratis.
 
@@ -71,6 +71,8 @@ Prima di portarci il documento, **controlla che ci sia scritto 2025**. È l'erro
 | **Fineco** | Il mio conto, Documenti e contratti: "Sintesi conto per ISEE" | [Help Fineco](https://help.finecobank.com/it/il-conto-fineco/Documenti-contratti-ed-estratto-conto.html) |
 | **ING** | Area riservata: Conto Corrente, Altre azioni, Giacenza media (oppure Documenti, Documenti calcolo ISEE) | [FAQ ING](https://www.ing.it/faq/conto-corrente-arancio/dove-trovo-giacenza-media-mio-conto-corrente-arancio.html) |
 | **Poste Italiane** | Area personale di poste.it: leggi sotto, c'è una differenza importante | [Certificazione Poste](https://www.poste.it/prodotti/rilascio-certificazione-ai-fini-isee.html) |
+
+Per i **passi uno per uno**, il **mutuo residuo** e altre banche (BNL, Crédit Agricole, Credem, Sella, BCC, Revolut, N26, HYPE) apri la guida [saldo, giacenza e mutuo banca per banca](/saldo-giacenza-mutuo-isee).
 
 Hai un'**altra banca**? Il percorso è quasi sempre simile: **Documenti** o **Comunicazioni**, poi la voce ISEE. Se non lo trovi, chiedi in filiale il documento con "saldo al 31/12/2025 e giacenza media 2025". Le **carte prepagate con IBAN** (per esempio Postepay Evolution) si dichiarano come i conti: serve anche per loro.
 

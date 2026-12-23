@@ -24,7 +24,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (95)
+## Pagine (96)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -95,6 +95,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /red-invciv — Modello RED 2026, ICRIC, ICLAV e ACC.AS/PS a Roma
 - /richiesta — Richiesta online
 - /riservata/report-persona — Documenti Openapi - area riservata
+- /saldo-giacenza-mutuo-isee — Saldo, giacenza media e mutuo per ISEE: banca per banca
 - /scadenze — Scadenze fiscali e INPS: dicembre-marzo
 - /servizi — CAF e patronato a Roma: tutti i servizi a Vigne Nuove
 - /servizi/caf — CAF a Roma Vigne Nuove: 730, ISEE, IMU e successioni
@@ -210,7 +211,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 ### isee-dsu
 - /blog/assegno-di-inclusione-2027-isee-rinnovo — Assegno di inclusione 2027: rinnovo dell'ISEE, rinnovo senza mese di stop e prima rata al 50% (agg. 2026-11-28)
 - /blog/bonus-bollette-2027-isee-luce-gas-acqua — Bonus bollette 2027: soglie ISEE, importi e cosa fare se il bonus sociale luce e gas non arriva (agg. 2026-11-27)
-- /blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla — Giacenza media ISEE 2027: cos'è, come si calcola e dove trovarla (agg. 2026-12-10)
+- /blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla — Giacenza media ISEE 2027: cos'è, come si calcola e dove trovarla (agg. 2026-12-23)
 - /blog/giacenza-media-poste-italiane-isee-2027-come-richiederla — Giacenza media Poste Italiane per l'ISEE 2027: come richiederla online o all'ufficio postale (agg. 2026-12-10)
 - /blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico — ISEE 2027 e Assegno Unico: entro quando farlo per avere gli arretrati (agg. 2026-12-23)
 - /blog/isee-2027-documenti-quando-rinnovare-roma — ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma (agg. 2026-12-23)

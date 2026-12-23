@@ -138,7 +138,8 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   ...gruppo(["isee corrente", "isee aggiornato", "isee dopo licenziamento"], ["ISEE corrente: quando conviene", "/blog/isee-corrente-quando-conviene-roma", "guida"], ["ISEE gratis: lo facciamo noi", "/isee", "servizio", true]),
   ...gruppo(["giacenza poste", "giacenza media poste", "certificazione isee poste", "bancoposta isee", "libretto postale isee", "postepay isee"], ["Giacenza media Poste per l'ISEE: come richiederla", "/blog/giacenza-media-poste-italiane-isee-2027-come-richiederla", "guida"]),
-  ...gruppo(["giacenza media", "saldo e giacenza", "giacenza"], ["Giacenza media ISEE: come si calcola", "/blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla", "guida"]),
+  ...gruppo(["mutuo residuo", "debito residuo mutuo", "capitale residuo", "documenti banca isee", "giacenza media banca", "giacenza media intesa", "giacenza media unicredit", "giacenza media bnl", "giacenza media ing", "giacenza media revolut", "saldo 31 dicembre"], ["Saldo, giacenza e mutuo per l'ISEE: banca per banca", "/saldo-giacenza-mutuo-isee", "guida", true]),
+  ...gruppo(["giacenza media", "saldo e giacenza", "giacenza"], ["Saldo, giacenza e mutuo: banca per banca", "/saldo-giacenza-mutuo-isee", "guida", true], ["Giacenza media ISEE: come si calcola", "/blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla", "guida"]),
 
   // Famiglia
   ...gruppo(

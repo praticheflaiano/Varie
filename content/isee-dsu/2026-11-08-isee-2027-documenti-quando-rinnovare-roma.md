@@ -149,6 +149,10 @@ Per l'ISEE 2027 servono i documenti di **tutta la famiglia**, i **redditi 2025**
 
 > [Scarica la lista documenti ISEE 2027 in PDF](/guide/isee-2027-documenti-centro-pratiche-flaiano.pdf): 3 pagine da stampare o tenere sul telefono.
 
+### Dove trovo saldo, giacenza media e mutuo residuo?
+
+**Nell'app o nell'home banking, tra i documenti per l'ISEE.** I passi per 20 banche sono nella guida [saldo, giacenza e mutuo banca per banca](/saldo-giacenza-mutuo-isee).
+
 ### Devo portare il 730 o la CU per l'ISEE 2027?
 
 **Di solito no**: il reddito complessivo che trovi nel 730 e nella CU l'INPS lo prende **in automatico dall'Agenzia delle Entrate**, insieme alle prestazioni pagate dall'INPS. Nella DSU si scrivono solo i redditi che lì non ci sono, come quelli esenti o esteri (istruzioni della DSU, decreto n. 3 del 2 marzo 2026).
