@@ -408,6 +408,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["visura camerale", "camera di commercio", "registro imprese", "visura ditta"], ["Visura camerale: ordinaria, storica e quando è gratis", "/blog/visura-camerale-ordinaria-storica-differenza-gratis", "guida"]),
   ...gruppo(["case popolari", "casa popolare", "bando case popolari", "alloggi popolari", "erp roma", "bando erp", "graduatoria case popolari"], ["Case popolari Roma: nuovo bando a gennaio 2027", "/blog/case-popolari-roma-nuovo-bando-2027-cosa-cambia", "guida"]),
 
+  ...gruppo(
     ["addizionale comunale", "addizionale comunale roma", "addizionale irpef roma", "addizionale comunale 2027", "addizionale irpef comunale"],
     ["Addizionale comunale IRPEF Roma 2027: aliquote ed esenzione", "/blog/addizionale-comunale-irpef-roma-2027-aliquote-esenzione", "guida"],
   ),

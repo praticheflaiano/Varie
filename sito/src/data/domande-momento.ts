@@ -33,7 +33,7 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
     domanda: "Pensione di gennaio 2027: quando si paga?",
     risposta:
-      "Il **secondo giorno bancabile** di gennaio. L'INPS non ha ancora comunicato la data: secondo il nostro calcolo, non ufficiale, **lunedì 4 gennaio** alle Poste e **martedì 5 gennaio** in banca.",
+      "**Lunedì 4 gennaio** alle Poste e **martedì 5 gennaio** in banca: lo ha comunicato l'INPS il 18 dicembre 2026 (salvo modifiche della legge di bilancio 2027), con l'aumento provvisorio del 3,2%.",
     href: "/blog/pensione-gennaio-2027-data-pagamento-cedolino",
   },
   {
