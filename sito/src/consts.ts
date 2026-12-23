@@ -220,6 +220,7 @@ export const NAV = [
       { label: "Assegno Unico", href: "/assegno-unico" },
       { label: "Invalidità e 104", href: "/invalidita-104" },
       { label: "Successioni", href: "/successioni" },
+      { label: "Volture dopo un decesso", href: "/volture-dopo-decesso" },
       { label: "Pensioni", href: "/pensioni" },
       { label: "ADI e SFL", href: "/adi-sfl" },
       { label: "Dimissioni online", href: "/dimissioni-online" },

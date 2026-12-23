@@ -4,7 +4,7 @@
  * Solo i prezzi già pubblicati nelle pagine servizio e confermati da Antonio (regola del 26/11/2026:
  * "Naspi a parte, per tutto il resto se credi sia gratis o non sai non mettere"). Fonti interne:
  * /isee (gratis), /naspi (gratis), /pensioni (domanda gratis, Antonio 15/11/2026), /disability-card (15 €, 10 € tesserati, Antonio 10/11/2026), /anticipo-naspi (gratis, confermato da Antonio il 28/11/2026), /invalidita-104 (1° incontro gratis), /730 (30 € ufficio, 35 € online),
- * /assegno-unico (15 €, 10 € con tessera), /dimissioni-online (prezzi del 9/11/2026), /successioni (600 € tutto compreso),
+ * /assegno-unico (15 €, 10 € con tessera), /dimissioni-online (prezzi del 9/11/2026), /successioni (350 € senza immobili, 600 € con immobili, Antonio 23/12/2026),
  * /siisl e /naspi (SIISL fatto da noi 25 €, 20 € con tessera, compresa la redazione del curriculum online; da solo con SPID/CIE è gratis;
  * Antonio 10/11/2026), /stima-pensione e FAQ di /pensioni (stima della pensione online 60 €, consulenza con operatore compresa,
  * +5 € se l'estratto conto lo richiediamo noi; prezzo deciso da Antonio). Voci SIISL e stima aggiunte il 28/11/2026.
@@ -28,7 +28,7 @@ import { CONTACT, TESSERAMENTO } from "~/consts";
 import { DOCUMENTI_ONLINE } from "~/data/documenti-online";
 import { euro, prezzoBreve, testoUfficio, vociDi } from "~/data/prezzi-documenti";
 
-const AGG = "21 dicembre 2026";
+const AGG = "23 dicembre 2026";
 const documentiAttivi = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
 const documenti = DOCUMENTI_ONLINE.map((d) => ({ nome: d.nome, href: `/documenti-online/${d.slug}`, prezzo: prezzoBreve(d.ids), voci: vociDi(d.ids), ufficio: testoUfficio(d.ids).replace(/^Se invece vieni in ufficio e la richiesta la facciamo noi per te[:,] ?/, "") }));
 const T = TESSERAMENTO.annual.price;
@@ -45,7 +45,8 @@ const prezzi = [
   { nome: "Modello 730", prezzo: "da 30 €", nota: "In ufficio da 30 €, online da casa da 35 €, in base alla tua situazione.", href: "/730" },
   { nome: "Assegno Unico", prezzo: "15 €", nota: `In ufficio 15 € (10 € con la tessera); online 19 € (15 € con la tessera). Domanda, rinnovo o variazione.`, href: "/assegno-unico" },
   { nome: "Dimissioni online", prezzo: "da 15 €", nota: "In ufficio con il tuo SPID 15 € con la tessera, 20 € senza. Senza SPID o online 20 € con la tessera, 25 € senza. Revoca entro 7 giorni: 5 €.", href: "/dimissioni-online" },
-  { nome: "Successione", prezzo: "600 €", nota: "Tutto compreso: dichiarazione, volture e documenti per la banca. Imposte e bolli a parte.", href: "/successioni" },
+  { nome: "Successione senza immobili", prezzo: "350 €", nota: "Solo conti, libretti, investimenti o altri beni. Tutto compreso: dichiarazione e documenti per la banca. Imposte e bolli a parte.", href: "/successioni" },
+  { nome: "Successione con immobili", prezzo: "600 €", nota: "Con case, box o terreni, anche solo una quota. Tutto compreso: dichiarazione, volture catastali e documenti per la banca. Imposte e bolli a parte.", href: "/successioni" },
   { nome: "Domanda di pensione", prezzo: "Gratis", nota: "Anche la reversibilità. Si pagano solo il calcolo approfondito e la stima per chi esce più avanti (online 60 €): costo detto prima.", href: "/pensioni" },
   { nome: "Stima della pensione online", prezzo: "60 €", nota: "Per chi andrà in pensione più avanti: dal tuo estratto conto INPS un prospetto in PDF con tutte le strade di uscita, date e importi stimati e alternative a confronto. Stima indicativa. Consulenza con un operatore compresa. Se l'estratto lo richiediamo noi, 5 € in più.", href: "/stima-pensione" },
   { nome: "Disability Card", prezzo: "15 €", nota: "10 € con la tessera. La Carta in sé è gratuita: paghi solo il nostro servizio.", href: "/disability-card" },
@@ -58,7 +59,7 @@ const faq = [
   { question: "Quanto costa il 730 al CAF?", answer: "<strong>In ufficio da 30 €, online da casa da 35 €</strong>, in base alla tua situazione. <a href='/730'>Tutto sul 730</a>." },
   { question: "Quanto costa la domanda di disoccupazione NASpI al patronato?", answer: "<strong>La domanda NASpI da noi è gratis.</strong> La presenta il Patronato ENASC, anche a distanza. <a href='/naspi'>Tutto sulla NASpI</a>." },
   { question: "Quanto costa la domanda di Assegno Unico?", answer: "<strong>In ufficio 15 € (10 € con la tessera), online 19 € (15 € con la tessera).</strong> L'ISEE che serve per l'importo giusto lo facciamo gratis." },
-  { question: "Quanto costa una dichiarazione di successione?", answer: "<strong>600 € tutto compreso</strong>: dichiarazione, volture e documenti per la banca. Imposte e bolli si pagano a parte. <a href='/successioni'>Tutto sulla successione</a>." },
+  { question: "Quanto costa una dichiarazione di successione?", answer: "<strong>350 € se non ci sono immobili, 600 € se ci sono case o terreni</strong>, tutto compreso: dichiarazione, volture catastali e documenti per la banca. Imposte e bolli si pagano a parte. <a href='/successioni'>Tutto sulla successione</a>." },
   { question: "Quanto costa la domanda di pensione al patronato?", answer: "<strong>Niente: la domanda di pensione con il nostro patronato è gratuita</strong>, anche la reversibilità. Si pagano solo il calcolo approfondito con tutte le possibilità di uscita e la stima per chi andrà in pensione più avanti (<a href='/stima-pensione'>online 60 €</a>): il costo te lo diciamo prima. <a href='/pensioni'>Tutto sulle pensioni</a>." },
   { question: "Devo fare la tessera per avere i vostri servizi?", answer: `<strong>No, la tessera non è obbligatoria.</strong> Costa ${T} € l'anno per tutto il nucleo familiare e dà sconti su alcune pratiche, come l'Assegno Unico e le dimissioni. <a href='/tesseramento'>Vedi la tessera</a>.` },
   { question: "Quanto costano le altre pratiche?", answer: "<strong>Ti diciamo il costo prima di iniziare.</strong> Per il calcolo della pensione, RED, colf e badanti, IMU e TARI, contratti d'affitto o cartelle scrivici su WhatsApp: ti rispondiamo con un preventivo, senza impegno." },
@@ -67,7 +68,7 @@ const faq = [
 
 <BaseLayout
   title="Prezzi CAF e Patronato a Roma: ISEE gratis, 730 da 30 €"
-  description="Prezzi del CAF e Patronato a Roma Vigne Nuove: ISEE e NASpI gratis, 730 da 30 €, Assegno Unico 15 €, successione 600 €. Per il resto preventivo prima."
+  description="Prezzi del CAF e Patronato a Roma Vigne Nuove: ISEE e NASpI gratis, 730 da 30 €, Assegno Unico 15 €, successione da 350 €. Per il resto preventivo prima."
 >
   <JsonLdFaq slot="head" items={faq} />
 

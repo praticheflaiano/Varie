@@ -3,7 +3,7 @@ title: "Voltura catastale per successione: quanto costa, come si fa e come contr
 seo_title: "Voltura catastale per successione: costo e come si fa"
 slug: "voltura-catastale-successione-costo-come-si-fa"
 date: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 category: "successioni-volture"
 tags: ["voltura catastale", "successione", "catasto", "eredi", "visura catastale", "guida"]
 meta_description: "Voltura catastale per successione: parte con la dichiarazione telematica. Costi, casi a parte e controllo in visura. Guida per eredi, anche a Roma."
@@ -24,7 +24,7 @@ image_alt: "Voltura catastale per successione: costo, procedura e controllo"
 
 # Voltura catastale per successione: quanto costa, come si fa e come controllarla
 
-**Ultimo aggiornamento: 22 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Dopo un lutto la casa va intestata agli eredi anche al catasto. Questo passaggio si chiama **voltura**. Qui trovi quanto costa, quando parte da sola e come controllare il risultato, ovunque si trovi l'immobile.
 
@@ -40,7 +40,7 @@ Dopo un lutto la casa va intestata agli eredi anche al catasto. Questo passaggio
 | **Casi a parte** | per esempio zone con **sistema tavolare** ed eredità giacente |
 | **Voltura a parte, su carta** | **70 €** di tasse + **16 €** di bollo ogni 4 pagine |
 | **Come si controlla** | con una **visura catastale** |
-| **Da noi** | compresa nei **600 €** della successione, imposte a parte |
+| **Da noi** | compresa nei **600 €** della successione con immobili, imposte a parte |
 
 > [Prenota: successione e volture insieme](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza da tutta Italia.
 
@@ -75,7 +75,7 @@ Queste somme **non sono tutto il conto**. Con gli immobili ci sono anche le impo
 
 > [calcolatore delle imposte di successione](/calcolo-imposte-successione): fai una prima stima di tutte le imposte, erede per erede.
 
-Il nostro compenso per la successione è di **600 € tutto compreso**, volture incluse. Le imposte e i bolli sono a parte.
+Il nostro compenso per la successione con immobili è di **600 € tutto compreso**, volture incluse. Le imposte e i bolli sono a parte.
 
 ## Quando la voltura va chiesta a parte?
 

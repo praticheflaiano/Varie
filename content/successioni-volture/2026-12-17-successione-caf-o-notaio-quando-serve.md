@@ -3,7 +3,7 @@ title: "Successione: serve il notaio o basta il CAF? Cosa fa ciascuno e quando i
 seo_title: "Successione: CAF o notaio? Quando serve il notaio"
 slug: "successione-caf-o-notaio-quando-serve"
 date: 2026-12-17
-last_updated: 2026-12-17
+last_updated: 2026-12-23
 category: "successioni-volture"
 tags: ["successione", "dichiarazione-di-successione", "notaio", "caf", "eredita", "testamento", "successione-roma"]
 meta_description: "Successione al CAF o dal notaio? La dichiarazione non richiede il notaio; serve per testamento a mano, rinuncia e vendita della casa. Guida e aiuto a Roma."
@@ -14,8 +14,8 @@ sources:
   - "Agenzia delle Entrate, Dichiarazione di successione precompilata (web): dati già caricati e calcolo automatico delle imposte - https://www.agenziaentrate.gov.it/portale/successione-precompilata-web"
   - "Codice civile, artt. 476 (accettazione tacita), 480 (10 anni per accettare), 484 (beneficio d'inventario davanti a notaio o cancelliere del tribunale), 519 (rinuncia davanti a notaio o cancelliere del tribunale), 620 (pubblicazione del testamento olografo dal notaio) 2648 e 2650 (trascrizione dell'accettazione dell'eredità e continuità delle trascrizioni) e 2657 (titoli per la trascrizione: atto pubblico o scrittura autenticata) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262"
   - "Decreto-legge 24 gennaio 2012, n. 1, art. 9, commi 1 e 4 (tariffe professionali abrogate; preventivo obbligatorio in forma scritta o digitale) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2012-01-24;1~art9"
-  - "Centro Pratiche Flaiano, pagina Successioni (600 euro tutto compreso con volture e documenti per la banca; di solito consegna in 30 giorni lavorativi) - https://praticheflaiano.it/successioni"
-  - "Centro Pratiche Flaiano, pagina Prezzi (successione 600 euro tutto compreso, imposte e bolli a parte) - https://praticheflaiano.it/prezzi"
+  - "Centro Pratiche Flaiano, pagina Successioni (350 euro senza immobili, 600 euro con immobili, tutto compreso, con volture e documenti per la banca; di solito consegna in 30 giorni lavorativi) - https://praticheflaiano.it/successioni"
+  - "Centro Pratiche Flaiano, pagina Prezzi (successione 350 euro senza immobili, 600 euro con immobili, tutto compreso, imposte e bolli a parte) - https://praticheflaiano.it/prezzi"
 status: published
 type: guida
 image: "/og/successione-caf-o-notaio-quando-serve.jpg"
@@ -24,7 +24,7 @@ image_alt: "Successione al CAF o dal notaio: quando serve il notaio e quando no"
 
 # Successione: serve il notaio o basta il CAF? Cosa fa ciascuno e quando il notaio è obbligatorio
 
-**Ultimo aggiornamento: 17 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Quando viene a mancare un familiare, molti pensano subito al notaio. Per la **dichiarazione di successione**, però, il notaio non è obbligatorio: la possono fare gli eredi da soli, un CAF o un altro professionista abilitato. In questa guida vediamo quando il notaio serve davvero e cosa possiamo fare noi a Roma, nel nostro ufficio di Vigne Nuove.
 
@@ -39,7 +39,7 @@ Quando viene a mancare un familiare, molti pensano subito al notaio. Per la **di
 | Rinuncia all'eredità | **notaio o cancelleria del tribunale** |
 | Vendere la casa ereditata | **atto dal notaio** |
 | Imposte di successione | **uguali** con il CAF o con il notaio: le stabilisce la legge |
-| Da noi | **600 € tutto compreso**, con volture e documenti per la banca |
+| Da noi | **350 € senza immobili, 600 € con immobili**, tutto compreso, con volture e documenti per la banca |
 
 > [Prenota: prepariamo noi la tua successione](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza da tutta Italia.
 
@@ -90,7 +90,7 @@ Le **imposte** (di successione, ipotecaria, catastale, bolli) invece sono **le s
 
 > [calcolatore delle imposte di successione](/calcolo-imposte-successione): quanto paga ogni erede, con ipotecaria e catastale.
 
-Da noi la successione costa **600 € tutto compreso**: dichiarazione, volture delle case e documenti per la banca. Imposte e bolli si pagano a parte.
+Da noi la successione costa **350 € senza immobili, 600 € con immobili**, tutto compreso: dichiarazione, volture delle case e documenti per la banca. Imposte e bolli si pagano a parte.
 
 ## Posso fare la successione da solo?
 
@@ -112,7 +112,7 @@ Se c'è un testamento scritto a mano o qualcuno vuole rinunciare, te lo diciamo 
 ## Domande frequenti
 
 ### La dichiarazione di successione si può fare al CAF?
-Sì. L'Agenzia delle Entrate dice che si può presentare tramite un intermediario abilitato, "per esempio, professionisti o CAF". Da noi costa 600 € tutto compreso.
+Sì. L'Agenzia delle Entrate dice che si può presentare tramite un intermediario abilitato, "per esempio, professionisti o CAF". Da noi costa 350 € senza immobili, 600 € con immobili, tutto compreso.
 
 ### Serve il notaio se c'è un testamento?
 Se il testamento è scritto a mano, sì: va pubblicato da un notaio prima della successione. Se è un testamento pubblico, l'ha già fatto un notaio e basta chiedergli la copia.

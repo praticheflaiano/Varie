@@ -3,7 +3,7 @@ title: "Vendere casa ereditata: cosa serve dopo la successione, passo per passo"
 seo_title: "Vendere casa ereditata: cosa serve dopo la successione"
 slug: "vendere-casa-ereditata-dopo-successione-cosa-serve"
 date: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 category: "successioni-volture"
 tags: ["successione", "casa ereditata", "vendita", "accettazione eredita", "notaio", "prima casa", "guida"]
 meta_description: "Vendere casa ereditata: la successione non basta. Accettazione trascritta, prima casa, più eredi e documenti, in ordine. Guida per eredi a Roma."
@@ -24,7 +24,7 @@ image_alt: "Cosa serve per vendere una casa ereditata dopo la successione"
 
 # Vendere casa ereditata: cosa serve dopo la successione, passo per passo
 
-**Ultimo aggiornamento: 22 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Hai fatto la successione, o la stai per fare, e vuoi vendere la casa. La dichiarazione di successione **da sola non basta**. Serve anche che l'accettazione dell'eredità risulti nei registri immobiliari. Qui trovi l'ordine giusto, anche se gli eredi vivono in città diverse.
 
@@ -146,7 +146,7 @@ Prepara per il notaio:
 
 ## Quanto costa preparare la successione?
 
-**Da noi la successione costa 600 € tutto compreso, con volture e documenti per la banca; imposte e bolli sono a parte.**
+**Da noi la successione con immobili costa 600 € tutto compreso, con volture e documenti per la banca; imposte e bolli sono a parte.**
 
 L'atto di vendita e l'accettazione dell'eredità li fa il notaio, con un suo compenso: chiedigli un preventivo scritto. Le imposte della successione puoi stimarle subito.
 

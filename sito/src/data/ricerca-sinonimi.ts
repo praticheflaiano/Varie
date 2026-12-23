@@ -264,10 +264,12 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["vendere casa ereditata", "vendita casa ereditata", "accettazione eredita", "accettazione tacita"], ["Vendere casa ereditata: cosa serve dopo la successione", "/blog/vendere-casa-ereditata-dopo-successione-cosa-serve", "guida"]),
   ...gruppo(["voltura catastale", "voltura casa", "costo voltura", "casa intestata al nonno"], ["Voltura catastale per successione: costo e come si fa", "/blog/voltura-catastale-successione-costo-come-si-fa", "guida"]),
   ...gruppo(["rinuncia eredita", "rinunciare all eredita", "eredita con debiti", "beneficio d inventario"], ["Rinuncia all'eredità: come si fa, costi e tempi", "/blog/rinuncia-eredita-come-si-fa-costi-tempi", "guida"]),
+  ...gruppo(["volture decesso", "voltura decesso", "voltura per morte", "volture dopo morte", "voltura luce decesso", "voltura gas decesso", "voltura acqua decesso", "intestare bollette", "cambio intestazione bollette", "cambio intestatario", "tari defunto", "tari decesso", "auto defunto", "auto ereditata", "passaggio auto eredi", "cosa fare dopo un decesso", "pratiche dopo un decesso"], ["Volture dopo un decesso: la lista completa", "/volture-dopo-decesso", "servizio"]),
   ...gruppo(["serve la successione", "devo fare la successione", "verifica successione", "esonero successione"], ["Ti serve la successione? Verifica in un minuto", "/successioni#verifica", "calcolatore"]),
   ...gruppo(
     ["successione", "successioni", "eredita", "eredi", "erede", "dichiarazione di successione", "morto un familiare", "e morto", "morto", "morta", "deceduto", "decesso", "defunto", "voltura", "volture", "succesione"],
     ["Successione: ce ne occupiamo noi", "/successioni", "servizio", true],
+    ["Volture dopo un decesso: la lista completa", "/volture-dopo-decesso", "servizio"],
     ["Calcolo imposte di successione", "/calcolo-imposte-successione", "calcolatore"],
   ),
   ...gruppo(["calcolo successione", "calcolo imposte successione", "imposte di successione", "tasse di successione", "imposta di successione", "calcolatore successione"], ["Calcolo imposte di successione", "/calcolo-imposte-successione", "calcolatore"]),

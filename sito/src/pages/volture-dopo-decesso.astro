@@ -1,0 +1,217 @@
+---
+// Vademecum "Volture dopo un decesso" (Antonio, 23/12/2026): cosa cambiare di nome, chi lo fa, entro quando, cosa portare.
+// Scelta delle voci, messaggio WhatsApp e stampa funzionano nel telefono: non si invia niente finché la persona non preme.
+// Dati e fonti in ~/data/volture-decesso.ts. Acqua e veicoli: l'ufficio NON li fa.
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import JsonLdService from "~/components/seo/JsonLdService.astro";
+import FaqList from "~/components/ui/FaqList.astro";
+import { CONTACT } from "~/consts";
+import { VOCI, FAQ, FONTI } from "~/data/volture-decesso";
+
+const wa = CONTACT.whatsapp.number.replace("+", "");
+const waBase = `https://wa.me/${wa}?text=${encodeURIComponent("Ciao, è mancato un mio familiare e vorrei aiuto con le volture.")}`;
+const BOOK = "https://link.arcanis.it/widget/bookings/successioni-flaiano";
+const togli = (s: string) => s.replace(/<[^>]+>/g, "");
+const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: togli(f.answer) } })) });
+const tempi = [
+  ["Nei primi giorni", "Avvisa banca, assicurazione dell'auto e, se c'era, la colf o la badante. Chiedi la reversibilità."],
+  ["Entro 60 giorni", "Comunica la variazione all'amministratore di condominio."],
+  ["Entro 90 giorni", "Sistema la TARI con AMA."],
+  ["Entro 12 mesi", "Presenta la successione, con le volture della casa."],
+];
+---
+
+<BaseLayout title="Volture dopo un decesso: cosa fare a Roma e chi lo fa" description="Volture dopo la morte di un familiare: casa, luce, gas, acqua, TARI, affitto, auto. Cosa fare, entro quando e cosa portare. Ti aiutiamo a Roma Vigne Nuove.">
+  <JsonLdService slot="head" slug="volture-dopo-decesso" name="Volture dopo un decesso" description="Volture e cambi di intestazione dopo la morte di un familiare: Catasto, luce, gas, TARI, affitto, telefono e canone TV." serviceType="Assistenza fiscale - successioni e volture" onlineUrl="/successioni#verifica" />
+  <script slot="head" type="application/ld+json" set:html={faqLd} />
+
+  <div class="vd">
+    <header class="vd-hero">
+      <div class="vd-in">
+        <p class="vd-luogo">In ufficio a Roma Vigne Nuove, {CONTACT.address.street}<span class="vd-carta"> · Tel. {CONTACT.phone.landline} · WhatsApp {CONTACT.phone.mobile}</span></p>
+        <h1>Volture dopo un decesso: cosa va cambiato di nome</h1>
+        <p class="vd-lead">Ci dispiace per la tua perdita. Qui trovi tutto quello che va intestato di nuovo, con i tempi e i documenti. Quasi tutto lo facciamo noi: acqua e veicoli no, ma ti diciamo come fare.</p>
+        <div class="vd-az vd-no">
+          <a class="vd-btn vd-lime" href="#lista">Prepara la tua lista</a>
+          <a class="vd-btn vd-chiaro" href={waBase} target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="vd-in vd-sez" id="lista">
+      <h2>Cosa era intestato a chi è mancato?</h2>
+      <p class="vd-p vd-no">Tocca le voci che ti riguardano. Sotto restano solo quelle, da stampare o da mandarci.</p>
+      <div class="vd-chips vd-no" role="group" aria-label="Cosa era intestato a chi è mancato">
+        {VOCI.map((v) => <button type="button" class="vd-chip" data-id={v.id} aria-pressed="false">{v.chip}</button>)}
+      </div>
+      <p class="vd-conta" id="vd-conta" role="status">Tutte le {VOCI.length} voci</p>
+
+      <div class="vd-lista">
+        {VOCI.map((v) => (
+          <article class:list={["vd-voce", !v.noi && "vd-tu"]} data-voce={v.id} data-noi={v.noi ? "1" : "0"} data-nome={v.chip}>
+            <div class="vd-testa">
+              <span class="vd-casella" aria-hidden="true"></span>
+              <h3>{v.t}</h3>
+              <span class="vd-chi">{v.noi ? "Lo facciamo noi" : "Lo fai tu"}</span>
+            </div>
+            <p class="vd-quando"><b>Quando:</b> {v.quando}</p>
+            <p class="vd-p">{v.cosa}</p>
+            <details open>
+              <summary>Cosa serve</summary>
+              <ul>{v.serve.map((s) => <li>{s}</li>)}</ul>
+            </details>
+            {v.link && <a class="vd-link vd-no" href={v.link[0]}>{v.link[1]} →</a>}
+          </article>
+        ))}
+      </div>
+
+      <div class="vd-az vd-no">
+        <a class="vd-btn vd-viola" id="vd-wa" href={waBase} data-wa={wa} data-compra="volture-decesso-whatsapp" target="_blank" rel="noopener">Mandaci la lista su WhatsApp</a>
+        <button type="button" class="vd-btn vd-bordo" id="vd-stampa">Stampa la lista</button>
+      </div>
+    </section>
+
+    <section class="vd-tempi">
+      <div class="vd-in vd-sez">
+        <h2>In che ordine farle</h2>
+        <ol>{tempi.map(([t, d]) => <li><b>{t}</b><span>{d}</span></li>)}</ol>
+        <p class="vd-p"><b>Ci sono debiti, o pensi di rinunciare all'eredità?</b> Parlane con noi prima di intestarti qualcosa: alcuni atti possono valere come accettazione.</p>
+      </div>
+    </section>
+
+    <section class="vd-in vd-sez">
+      <h2>Quanto costa farlo fare a noi</h2>
+      <dl class="vd-prezzi">
+        <div><dt>Successione senza immobili</dt><dd>350 €</dd><dd class="vd-nota">Dichiarazione e documenti per la banca.</dd></div>
+        <div><dt>Successione con immobili</dt><dd>600 €</dd><dd class="vd-nota">Comprese le volture al Catasto.</dd></div>
+        <div><dt>Domanda di reversibilità</dt><dd>Gratis</dd><dd class="vd-nota">La presenta il Patronato ENASC.</dd></div>
+        <div><dt>Luce, gas, TARI e il resto</dt><dd>Costo detto prima</dd><dd class="vd-nota">Ci mandi la lista e ti rispondiamo con il prezzo.</dd></div>
+      </dl>
+      <p class="vd-p">Imposte e bolli dello Stato e costi dei fornitori sono a parte. <a href="/prezzi">Tutti i prezzi</a></p>
+      <div class="vd-az vd-no">
+        <a class="vd-btn vd-viola" href="/successioni#verifica">Ti serve la successione?</a>
+        <a class="vd-btn vd-bordo" href={BOOK} target="_blank" rel="noopener">Prenota il primo colloquio</a>
+      </div>
+    </section>
+
+    <section class="vd-in vd-sez">
+      <h2>Da controllare anche</h2>
+      <ul class="vd-altro">
+        <li><b>Polizze vita.</b> Se non sai se c'era un'assicurazione, l'ANIA offre una <a href="https://www.ania.it/servizi/ricerca-polizze-vita/" target="_blank" rel="noopener">ricerca gratuita</a>.</li>
+        <li><b>730 di chi è mancato.</b> Può esserci un rimborso per gli eredi. <a href="/blog/dichiarazione-redditi-defunto-730-eredi-2026">Come si presenta</a>.</li>
+        <li><b>IMU.</b> Dopo il decesso cambia chi la deve pagare. <a href="/imu-tari">La calcoliamo noi</a>.</li>
+        <li><b>Tutto il resto.</b> <a href="/situazioni/lutto-in-famiglia">È morto un familiare: la guida completa</a>.</li>
+      </ul>
+    </section>
+
+    <section class="vd-in vd-sez vd-no">
+      <h2>Domande frequenti</h2>
+      <FaqList items={FAQ} />
+    </section>
+
+    <section class="vd-in vd-sez vd-fonti">
+      <h2>Fonti</h2>
+      <p>Controllate il 23 dicembre 2026.</p>
+      <ul>{FONTI.map(([t, u]) => <li><a href={u} target="_blank" rel="noopener">{t}</a></li>)}</ul>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  const chips = [...document.querySelectorAll<HTMLButtonElement>(".vd-chip")];
+  const voci = [...document.querySelectorAll<HTMLElement>(".vd-voce")];
+  const conta = document.getElementById("vd-conta");
+  const wa = document.getElementById("vd-wa") as HTMLAnchorElement | null;
+  const base = wa?.href ?? "";
+  const scelte = new Set<string>();
+  let contato = false;
+  const aggiorna = () => {
+    const tutte = scelte.size === 0;
+    voci.forEach((v) => { v.hidden = !tutte && !scelte.has(v.dataset.voce!); });
+    if (conta) conta.textContent = tutte ? `Tutte le ${voci.length} voci` : scelte.size === 1 ? "1 voce scelta" : `${scelte.size} voci scelte`;
+    if (!wa) return;
+    if (tutte) { wa.href = base; return; }
+    const attive = voci.filter((v) => !v.hidden);
+    const nomi = (noi: string) => attive.filter((v) => v.dataset.noi === noi).map((v) => `- ${v.dataset.nome}`);
+    const righe = ["Ciao, è mancato un mio familiare e devo cambiare intestazione a:", ...nomi("1")];
+    if (nomi("0").length) righe.push("", "So che queste le faccio io:", ...nomi("0"));
+    righe.push("", "Quanto costa e cosa vi mando?");
+    wa.href = `https://wa.me/${wa.dataset.wa}?text=${encodeURIComponent(righe.join("\n"))}`;
+  };
+  chips.forEach((c) => c.addEventListener("click", () => {
+    const id = c.dataset.id!;
+    if (scelte.has(id)) scelte.delete(id); else scelte.add(id);
+    c.setAttribute("aria-pressed", String(scelte.has(id)));
+    if (!contato) { contato = true; try { (window as any).va("pageview", { route: "/_ordine/volture-decesso-inizio", path: "/_ordine/volture-decesso-inizio" + location.pathname }); } catch { /* statistiche spente */ } }
+    aggiorna();
+  }));
+  document.getElementById("vd-stampa")?.addEventListener("click", () => window.print());
+</script>
+
+<style>
+  .vd{color:#14142B;font-size:17px;line-height:1.55}
+  .vd-in{max-width:1080px;margin:0 auto;padding-inline:20px}
+  .vd-sez{padding-block:clamp(36px,6vw,64px);display:flex;flex-direction:column;gap:18px}
+  .vd h1,.vd h2,.vd h3{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;text-wrap:balance}
+  .vd h1{font-size:clamp(36px,7vw,64px);line-height:1.02;max-width:15em}
+  .vd h2{font-size:clamp(28px,4.6vw,42px);line-height:1.08}
+  .vd h3{font-size:22px;line-height:1.2}
+  .vd p{margin:0}
+  .vd-hero{background:#2A1A8A;color:#fff}.vd .vd-hero h1,.vd .vd-tempi h2{color:#fff}
+  .vd-hero .vd-in{padding-block:clamp(40px,7vw,84px);display:flex;flex-direction:column;gap:20px}
+  .vd-luogo{font-weight:700;font-size:16px;color:#D9D2FF}
+  .vd-carta{display:none}
+  .vd-lead{font-size:clamp(18px,2.4vw,21px);max-width:38em;color:#F1EEFF}
+  .vd-p{max-width:44em}
+  .vd-az{display:flex;flex-wrap:wrap;gap:12px}
+  .vd-btn{font:inherit;font-weight:800;min-height:54px;padding:14px 24px;border-radius:999px;border:2px solid transparent;text-decoration:none;text-align:center;cursor:pointer}
+  .vd-lime{background:#D4FF4F;color:#14142B}.vd-chiaro{border-color:#fff;color:#fff}
+  .vd-viola{background:#4B2FE0;color:#fff}.vd-bordo{background:#fff;border-color:#14142B;color:#14142B}
+  .vd-btn:focus-visible,.vd-chip:focus-visible,.vd summary:focus-visible{outline:3px solid #14142B;outline-offset:3px}
+  .vd-hero .vd-btn:focus-visible{outline-color:#fff}
+  #lista{scroll-margin-top:80px}
+  .vd-chips{display:flex;flex-wrap:wrap;gap:10px}
+  .vd-chip{font:inherit;font-weight:700;min-height:48px;padding:10px 18px;border-radius:999px;border:2px solid #C9C0FF;background:#fff;color:#14142B;cursor:pointer}
+  .vd-chip:hover{border-color:#4B2FE0}
+  .vd-chip[aria-pressed="true"]{background:#4B2FE0;border-color:#4B2FE0;color:#fff}
+  .vd-conta{font-weight:700;color:#3F3F5A}
+  .vd-lista{display:grid;gap:16px;align-items:start}
+  @media(min-width:820px){.vd-lista{grid-template-columns:1fr 1fr}}
+  .vd-voce{background:#F1EEFF;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:10px}
+  .vd-voce[hidden]{display:none}
+  .vd-tu{background:#FFF1D6}
+  .vd-testa{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:8px}
+  .vd-casella{display:none}
+  .vd-chi{font-weight:800;font-size:15px;border-radius:999px;padding:4px 12px;background:#4B2FE0;color:#fff}
+  .vd-tu .vd-chi{background:#14142B}
+  .vd summary{font-weight:800;cursor:pointer;padding:6px 0}
+  .vd-voce ul{margin:0;padding-left:20px;list-style:disc}
+  .vd-link{font-weight:800;color:#3B22C4;padding:6px 0}
+  .vd-tempi{background:#14142B;color:#fff}
+  .vd-tempi ol{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+  .vd-tempi li{display:grid;gap:4px;border-top:2px solid #5B5B78;padding-top:14px}
+  .vd-tempi li b{font-size:21px;color:#D4FF4F}
+  @media(min-width:820px){.vd-tempi ol{grid-template-columns:repeat(4,1fr);gap:24px}}
+  .vd-prezzi{margin:0;display:grid}
+  .vd-prezzi div{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:16px 0;border-top:1px solid #C9C0FF}
+  .vd-prezzi dt{font-weight:700;font-size:19px}.vd-prezzi dd{margin:0;font-weight:800;font-size:19px;text-align:right}
+  .vd-prezzi .vd-nota{grid-column:1/-1;color:#3F3F5A;font-weight:400;font-size:16px;text-align:left}
+  .vd-altro{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+  .vd-sez a:not(.vd-btn){color:#3B22C4;font-weight:700;text-decoration:underline}
+  .vd-fonti{font-size:15px}.vd-fonti h2{font-size:24px}.vd-fonti ul{margin:0;padding-left:20px;list-style:disc}
+  .vd-fonti a{display:inline-block;padding:4px 0}
+  @media print{
+    :global(.site-header),:global(.site-footer),:global(.whatsapp-fab),:global(.mab),:global(#closure-notice),:global(.share),:global(#pf-cookie),.vd-no,.vd-fonti{display:none!important}
+    .vd-carta{display:inline}
+    .vd{font-size:11pt;line-height:1.35}
+    .vd-hero,.vd-tempi{background:none;color:#000}.vd-hero .vd-in,.vd-sez{padding:6pt 0;gap:6pt}
+    .vd-lead,.vd-luogo,.vd-tempi li b,.vd .vd-hero h1,.vd .vd-tempi h2{color:#000}
+    .vd h1{font-size:20pt}.vd h2{font-size:15pt}.vd h3{font-size:12.5pt}
+    .vd-lista{display:block}
+    .vd-voce{break-inside:avoid;background:none;border:1px solid #000;border-radius:6pt;padding:8pt;margin-bottom:7pt;gap:3pt}
+    .vd-testa{flex-direction:row;align-items:center}.vd-testa h3{flex:1}
+    .vd-casella{display:block;width:13pt;height:13pt;border:1.5pt solid #000;flex:none}
+    .vd-chi,.vd-tu .vd-chi{background:none;color:#000;padding:0}
+    .vd-tempi ol{display:block}.vd-tempi li{border:0;padding:2pt 0}
+  }
+</style>

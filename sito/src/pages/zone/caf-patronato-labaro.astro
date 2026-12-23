@@ -2,7 +2,7 @@
 // Pagina zona Labaro (ZonaPage). Antonio, 19/12/2026: "per cose come la successione, gestione delle badanti, penso che potrebbero
 // anche venire da noi". Labaro è nel Municipio XV (fonte: turismoroma.it, Roma Capitale), non nel III: a Labaro non abbiamo uno sportello.
 // Niente linee bus, tempi o distanze (non verificati): per arrivare c'è il pulsante "Calcola il percorso" di ZonaPage.
-// Prezzi solo come in /prezzi (successione "600 € tutto compreso"); colf e badanti senza prezzo, preventivo su WhatsApp.
+// Prezzi solo come in /prezzi (successione 350 € senza immobili, 600 € con immobili); colf e badanti senza prezzo, preventivo su WhatsApp.
 import ZonaPage from "~/components/zone/ZonaPage.astro";
 import { CONTACT } from "~/consts";
 
@@ -17,7 +17,7 @@ const quartieri = [
   {
     id: "successioni-colf-a-distanza",
     title: "Successioni e colf e badanti, anche a distanza",
-    html: `<strong>Successione:</strong> la dichiarazione costa <strong>600 € tutto compreso</strong> (dichiarazione, volture e documenti per la banca; imposte e bolli a parte) e la puoi seguire anche a distanza. Scopri come funziona nella <a href="/successioni">pagina successioni</a>.<br /><br /><strong>Colf e badanti:</strong> contratto, comunicazioni INPS, prospetti paga, contributi trimestrali, TFR e cessazione, anche a distanza. Il costo non è fisso: scrivici su WhatsApp e ti mandiamo un preventivo. Tutto nella <a href="/colf-badanti">pagina colf e badanti</a>.`,
+    html: `<strong>Successione:</strong> la dichiarazione costa <strong>350 € senza immobili, 600 € con immobili</strong>, tutto compreso (dichiarazione, volture e documenti per la banca; imposte e bolli a parte) e la puoi seguire anche a distanza. Scopri come funziona nella <a href="/successioni">pagina successioni</a>.<br /><br /><strong>Colf e badanti:</strong> contratto, comunicazioni INPS, prospetti paga, contributi trimestrali, TFR e cessazione, anche a distanza. Il costo non è fisso: scrivici su WhatsApp e ti mandiamo un preventivo. Tutto nella <a href="/colf-badanti">pagina colf e badanti</a>.`,
   },
   {
     id: "altre-pratiche-a-distanza",
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     question: "Posso fare la successione da Labaro senza venire in ufficio?",
-    answer: `<strong>Sì, la successione si può seguire anche a distanza.</strong> Costa 600 € tutto compreso: dichiarazione, volture e documenti per la banca. Imposte e bolli si pagano a parte. Scrivici su WhatsApp al ${CONTACT.phone.mobile}. Tutto nella <a href="/successioni">pagina successioni</a>.`,
+    answer: `<strong>Sì, la successione si può seguire anche a distanza.</strong> Costa 350 € se non ci sono immobili, 600 € se ci sono, tutto compreso: dichiarazione, volture e documenti per la banca. Imposte e bolli si pagano a parte. Scrivici su WhatsApp al ${CONTACT.phone.mobile}. Tutto nella <a href="/successioni">pagina successioni</a>.`,
   },
   {
     question: "Fate i contratti per colf e badanti per chi abita a Labaro?",
