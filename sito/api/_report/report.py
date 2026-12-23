@@ -604,10 +604,18 @@ def _leggi_visengine():
     return [_voce_visengine(d) for d in dettagli if d and d.get("hash_visura")]
 
 
+_cataloghi_falliti = {}         # (ambiente, token) -> (quando, errore) dell'ultima lettura non riuscita
+CATALOGO_RIPROVA_SECONDI = 60
+
+
 def _catalogo_servizio(servizio, etichetta, percorso, leggi, rinnova):
     """Catalogo di un servizio, letto da Openapi e tenuto in archivio per 6 ore. Restituisce (voci, letto, errore)."""
     salvato, errore = _leggi_json(percorso) or {}, None
     fresco = salvato.get("base") == _base(servizio) and salvato.get("letto", "") > iso(adesso() - timedelta(hours=CATALOGO_ORE))
+    chiave = (_base(servizio), _impronta())
+    fallita = _cataloghi_falliti.get(chiave)
+    if fallita and not rinnova and time.time() - fallita[0] < CATALOGO_RIPROVA_SECONDI:
+        errore, fresco = fallita[1], True   # appena fallito: non ripetere la stessa richiesta per ogni voce
     if _token() and (rinnova or not fresco):
         try:
             voci = leggi()
@@ -620,6 +628,10 @@ def _catalogo_servizio(servizio, etichetta, percorso, leggi, rinnova):
             errore = f"{etichetta}: catalogo non letto. " + _motivo(e)
         except Exception as e:
             errore = f"{etichetta}: catalogo non letto ({type(e).__name__})."
+        if errore:
+            _cataloghi_falliti[chiave] = (time.time(), errore)
+        else:
+            _cataloghi_falliti.pop(chiave, None)
     stessa = salvato.get("base") == _base(servizio)
     return ((salvato.get("voci") or []) if stessa else []), (salvato.get("letto") if stessa else None), errore
 
