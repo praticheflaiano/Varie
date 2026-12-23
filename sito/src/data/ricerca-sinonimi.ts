@@ -242,8 +242,11 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(
     ["caregiver", "caregiver familiare", "care giver", "assisto un familiare", "assistere un familiare", "familiare disabile"],
     ["Caregiver familiare: permessi e aiuti", "/caregiver", "servizio", true],
-    ["Legge sul caregiver familiare", "/blog/legge-caregiver-familiare-ddl-senato-contributo", "guida"],
+    ["Legge caregiver 2027: cosa prevede", "/blog/legge-caregiver-familiare-ddl-senato-contributo", "guida"],
+    ["Contributo caregiver 2027: ti spetta?", "/calcolo-contributo-caregiver", "calcolatore"],
   ),
+  ...gruppo(["contributo caregiver", "bonus caregiver", "caregiver 400 euro", "caregiver 1200 euro", "caregiver 91 ore", "caregiver prevalente", "domanda caregiver inps", "piattaforma caregiver", "requisiti caregiver", "calcolo contributo caregiver"], ["Contributo caregiver 2027: ti spetta?", "/calcolo-contributo-caregiver", "calcolatore"], ["Legge caregiver 2027: cosa prevede", "/blog/legge-caregiver-familiare-ddl-senato-contributo", "guida"]),
+  ...gruppo(["legge caregiver", "legge caregiver approvata", "legge caregiver 2027", "ddl caregiver", "caregiver senato", "riconoscimento caregiver"], ["Legge caregiver 2027: cosa prevede", "/blog/legge-caregiver-familiare-ddl-senato-contributo", "guida"], ["Contributo caregiver 2027: ti spetta?", "/calcolo-contributo-caregiver", "calcolatore"]),
   ...gruppo(["buoni servizio", "buono servizio", "buoni servizio regione lazio", "non autosufficienti", "non autosufficienza", "familylazio", "family lazio", "700 euro badante", "bonus 700 euro", "contributo badante regione lazio", "buoni non autosufficienti"], ["Buoni servizio Lazio 2027 per non autosufficienti: fino a 700 € al mese", "/blog/buoni-servizio-non-autosufficienti-lazio-2027-700-euro", "guida"]),
   ...gruppo(
     ["cude", "contrassegno", "contrassegno disabili", "pass disabili", "tagliando disabili", "parcheggio disabili", "permesso disabili"],

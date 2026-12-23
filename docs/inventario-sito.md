@@ -3,7 +3,7 @@
 Generato da `node sito/scripts/inventario.mjs` il 2026-12-23. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
-## Calcolatori (19)
+## Calcolatori (20)
 - /calcolo-naspi — Calcolo NASpI
 - /calcolo-somma-aggiuntiva-naspi — Somma aggiuntiva NASpI
 - /anticipo-naspi — Anticipo NASpI
@@ -15,6 +15,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /assegno-vedovanza — Assegno di vedovanza
 - /stima-pensione — Stima e calcolo della pensione
 - /calcolo-percentuale-invalidita — Percentuale di invalidità civile
+- /calcolo-contributo-caregiver — Contributo caregiver 2027
 - /calcolo-bollo-auto — Bollo auto Lazio
 - /calcolo-ravvedimento-operoso — Ravvedimento IMU e TARI
 - /calcolo-imposte-successione — Imposte di successione
@@ -24,7 +25,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (96)
+## Pagine (97)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -42,6 +43,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-assegno-unico — Assegno Unico 2026: quanto spetta per figlio, calcolo INPS
 - /calcolo-bollo-auto — Calcolo bollo auto Lazio 2026: quanto paghi con la tua auto
 - /calcolo-congedo-parentale — Calcolo congedo parentale: mesi e quanto ti pagano
+- /calcolo-contributo-caregiver — Contributo caregiver 2027: ti spetta? Calcolo e requisiti
 - /calcolo-costo-colf-badante — Calcolo costo colf e badante 2026: contributi e festività
 - /calcolo-imposte-successione — Tasse di successione 2026: quanto si paga, calcolo ed esempi
 - /calcolo-maternita-congedi — Calcolo maternità e congedi: date e importi
@@ -201,7 +203,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/invalidita-2026-cosa-spetta-34-46-67-74-100 — Invalidità civile 2026: cosa spetta con il 34, 46, 67, 74 e 100% (agg. 2026-11-30)
 - /blog/invalidita-civile-respinta-percentuale-bassa-ricorso-cosa-fare — Invalidità civile respinta o percentuale troppo bassa: ricorso, tempi e cosa fare (agg. 2026-12-23)
 - /blog/legge-104-comma-1-comma-3-differenza-benefici — Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà (agg. 2026-11-29)
-- /blog/legge-caregiver-familiare-ddl-senato-contributo — Legge sul caregiver familiare: cosa prevede il testo ora al Senato (agg. 2026-12-01)
+- /blog/legge-caregiver-familiare-ddl-senato-contributo — Legge caregiver approvata: cosa prevede, a chi spetta il contributo e cosa fare adesso (agg. 2026-12-23)
 - /blog/percentuale-invalidita-cuore-infarto-tabella-punti — Percentuale di invalidità per infarto e malattie del cuore: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta — Percentuale di invalidità per depressione e ansia: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-diabete-tabella-punti — Percentuale di invalidità per il diabete: tabella, punti e cosa spetta (agg. 2026-11-30)
