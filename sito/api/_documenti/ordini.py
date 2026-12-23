@@ -399,6 +399,8 @@ def crea(dati, sito, ip=""):
         return None, "Documento non disponibile."
     if not prezzo_coerente(ident):
         return None, "Stiamo aggiornando il prezzo di questo documento: riprova tra poco o scrivici su WhatsApp."
+    if accesso_openapi(servizio_di(ident)) in ("rifiutato", "manca"):
+        return None, "Questo documento per ora non si può ordinare online: scrivici su WhatsApp."   # mai far pagare un documento che non può partire
     c = dati.get("cliente") if isinstance(dati.get("cliente"), dict) else {}
     cliente = {"nome": _pulito(c.get("nome"), 60), "cognome": _pulito(c.get("cognome"), 60), "email": _pulito(c.get("email"), 120).lower(),
                "telefono": re.sub(r"[^\d+]", "", str(c.get("telefono") or ""))[:16]}
@@ -683,6 +685,35 @@ def prezzo_coerente(ident):
     return not (esito["stato"] == "diversi" and any(d["id"] == ident for d in esito["diversi"]))
 
 
+_accesso_openapi = {}
+LETTURE_OPENAPI = {"catasto": "/territorio?tipo_catasto=F", "docuengine": "/documents", "visengine": "/visure"}   # letture senza documenti
+
+
+def servizio_di(ident):
+    """Il servizio Openapi da cui passa una voce di PREZZI."""
+    return "catasto" if ident.startswith("catasto-") else "visengine" if ident.startswith("ve-") else "docuengine"
+
+
+def accesso_openapi(servizio):
+    """ok / rifiutato (token scaduto o senza il permesso) / irraggiungibile / manca. Ricordato 10 minuti.
+    Il 23/12/2026 lo stato diceva "vero" con un token che Openapi rifiutava ovunque (401): il nome dell'ambiente non basta."""
+    if not report._token():
+        return "manca"
+    chiave = (servizio, report._base(servizio), report._impronta())
+    ricordato = _accesso_openapi.get(chiave)
+    if ricordato and ricordato[0] > time.time() - 600:
+        return ricordato[1]
+    try:
+        report._openapi(servizio, "GET", LETTURE_OPENAPI[servizio], attesa=30)
+        stato = "ok"
+    except crm.urllib.error.HTTPError as e:
+        stato = "rifiutato" if e.code in (401, 403) else "irraggiungibile"
+    except Exception:
+        stato = "irraggiungibile"
+    _accesso_openapi[chiave] = (time.time(), stato)
+    return stato
+
+
 def salute():
     """Stato del servizio per il controllo giornaliero: nessun dato dei clienti, solo conteggi."""
     conti = {"in_attesa_pagamento": 0, "da_verificare": 0, "fermi": 0, "crm_in_attesa": 0}
@@ -698,6 +729,8 @@ def salute():
     conti["in_attesa_pagamento"] = len(_in_attesa())
     return {"quando": iso(), "attivo": attivo(), "ghl": _ghl_stato(),
             "openapi": "manca" if not report._token() else ("prova" if report.in_prova() else "vero"),
+            "accesso_openapi": {s: accesso_openapi(s) for s in LETTURE_OPENAPI},
+            "non_in_vendita": [NOMI[i] for i in ORDINE_VOCI if not vendibile(i, report.voce(i))],
             "link_pagamento": all(link_pagamento(p, i) for i, p in PREZZI.items()), "prezzi_ghl": controllo_prezzi_ghl(), **conti}
 
 

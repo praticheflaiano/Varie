@@ -3,7 +3,7 @@ title: "Procedura: documenti online (visure catastali e ispezioni ipotecarie ven
 type: procedura
 tags: [openapi, documenti-online, catasto, ghl, servizio-a-pagamento]
 created: 2026-12-19
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Documenti online (`/visure-catastali`)
@@ -44,6 +44,24 @@ documento arriva da solo, per email e dalla pagina dell'ordine.
      link di pagamento con il nome del documento (telefono obbligatorio, coupon ammessi, ritorno a
      `/visure-catastali/ordine`), già in `DOCUMENTI_LINK_PAGAMENTO` (produzione e anteprime). Se cambiano i prezzi
      cambiano anche prezzi e link in GHL e la variabile.
+
+## Accensione: ordine dei passi (23/12/2026, Antonio ha caricato il credito)
+
+Il 23/12/2026 Openapi rifiutava `OPENAPI_TOKEN` (401) su Catasto, DocuEngine e VisEngine, in produzione e in prova: il
+credito non basta, serve un token nuovo. L'automazione GHL dell'avviso di pagamento risulta pubblicata.
+1. Antonio, console Openapi: attivare Catasto, DocuEngine, VisEngine (e Risk, che serve alla pagina riservata) in
+   produzione e creare un token di PRODUZIONE con i permessi di tutti e quattro, senza limite di IP (Vercel cambia
+   indirizzo) e con un tetto di spesa. Claude non scrive né legge il token.
+2. Antonio, Vercel `praticheflaiano-sito`: valore nuovo di `OPENAPI_TOKEN`; poi Claude fa il deploy.
+3. `GET /api/documenti/ordine`: `accesso_openapi` ok per i tre servizi; `non_in_vendita` deve contenere solo Planimetria
+   e Centrale Rischi (allegati, via WhatsApp). Altre voci lì dentro = identificativo assente dal catalogo dell'account o
+   prezzo da rivedere.
+4. Ok finale di Antonio su condizioni e privacy.
+5. `DOCUMENTI_ATTIVO=1` e deploy delle funzioni, pagine ancora `noindex`: un ordine vero pagato da Antonio (visura
+   catastale), dall'ordine all'email con il PDF.
+6. `PUBLIC_DOCUMENTI_ATTIVO=1` su `info-praticheflaiano` e deploy: menu, ricerca, sitemap; poi IndexNow.
+Dal 23/12/2026 un ordine non parte se Openapi rifiuta il token (`accesso_openapi`): nessuno paga un documento che non può
+arrivare.
 
 ## Catalogo completo `/documenti-online` (20/12/2026)
 

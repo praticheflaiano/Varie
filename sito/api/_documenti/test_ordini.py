@@ -201,6 +201,25 @@ def test_salute_senza_dati_personali(ordini):
     assert s["in_attesa_pagamento"] == 1 and "mario" not in json.dumps(s).lower()
 
 
+def test_token_openapi_rifiutato(ordini, monkeypatch):
+    """23/12/2026: token rifiutato ovunque (401). Lo stato lo dice, nessun ordine parte e il catalogo non si richiede per ogni voce."""
+    assert ordini.salute()["accesso_openapi"]["catasto"] == "ok"
+    chiamate = []
+
+    def rifiuta(servizio, metodo, percorso, *a, **k):
+        chiamate.append((servizio, percorso))
+        raise ordini.crm.urllib.error.HTTPError("http://x", 401, "no", {}, None)
+    ordini._accesso_openapi.clear()
+    monkeypatch.setenv("OPENAPI_TOKEN", "scaduto")
+    monkeypatch.setattr(ordini.report, "_openapi", rifiuta)
+    monkeypatch.setattr(ordini.report, "CATALOGO_ORE", -1)
+    s = ordini.salute()
+    assert set(s["accesso_openapi"].values()) == {"rifiutato"}
+    assert chiamate.count(("docuengine", "/documents")) <= 2 and chiamate.count(("visengine", "/visure")) <= 2
+    o, errore = nuovo(ordini)
+    assert o is None and "WhatsApp" in errore
+
+
 def test_ordini_di_prova_separati_dalla_produzione(ordini, monkeypatch):
     """Anteprime e produzione usano lo stesso archivio: un ordine di prova non va mai lavorato, contato o
     abbinato a un pagamento vero dalla produzione (19/12/2026: un ordine di prova finiva tra i "da verificare")."""
