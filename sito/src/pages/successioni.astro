@@ -10,7 +10,7 @@ import VerificaSuccessione from "~/components/ui/VerificaSuccessione.astro";
 
 /*
  * Fonti (verificate il 10/11/2026):
- * - Pagina del titolare praticheflaiano.it/successioni (aggiornata al 18/10/2026): prezzo 600 € tutto compreso,
+ * - Pagina del titolare praticheflaiano.it/successioni (aggiornata al 18/10/2026): prezzo allora 600 € tutto compreso; dal 23/12/2026 350 € senza immobili e 600 € con immobili (Antonio),
  *   acconto 150 €, rimborso meno 49 €, 30 giorni lavorativi, esonero, volture, IMU, FAQ, moduli GHL.
  * - Elenco documenti fornito dal titolare il 10/11/2026.
  * - D.Lgs. 346/1990 (TUS): art. 7 (aliquote e franchigie), art. 24 (spese mediche ultimi 6 mesi, funerarie fino a 1.032,91 €),
@@ -21,7 +21,7 @@ import VerificaSuccessione from "~/components/ui/VerificaSuccessione.astro";
  * - Moduli GHL: "Pre-valutazione successione" (ioylPrrDs1drqeYIpnW8), "Documenti successione" (3xkSAVCqTF0Rdqh652QV);
  *   calendario dedicato link.arcanis.it/widget/bookings/successioni-flaiano.
  * - 22/12/2026: verifica in 6 domande (VerificaSuccessione) in alto al posto del modulo GHL lungo, che resta chiuso sotto;
- *   h1 con "Dichiarazione di successione a Roma"; sezione "Cosa c'è nei 600 €".
+ *   h1 con "Dichiarazione di successione a Roma"; sezione "Cosa c'è nel prezzo".
  * - Blocco "Successione da casa" (id da-casa, 14/11/2026): dati in src/data/dacasa.ts; acconto 150 € alla consegna dei documenti,
  *   se la pratica non si può fare acconto restituito meno 49 € (decisione di Antonio, 14/11/2026).
  */
@@ -77,8 +77,8 @@ const docGroups = [
 ];
 
 const faqs = [
-  { q: "Quanto costa la successione al CAF a Roma?", a: "Da noi <strong>600 € tutto compreso</strong>: dichiarazione, volture e documenti per la banca. Il prezzo non cambia con il valore dell'eredità. Imposte e bolli dello Stato sono a parte e te li diciamo prima della firma. Solo per casi particolari, con molte proprietà, facciamo un preventivo scritto. Siamo a Roma Vigne Nuove, nel Municipio III, e lavoriamo anche a distanza. <a href='/prezzi'>Tutti i prezzi</a> · <a href='/blog/dichiarazione-successione-roma-documenti-tempi-costi'>Guida ai costi della successione</a>." },
-  { q: "Successione: meglio il CAF o il notaio?", a: "Per la dichiarazione di successione il notaio non serve: la presentano gli eredi online o tramite un CAF. Il notaio serve per altri atti: pubblicare un testamento scritto a mano, rinunciare all'eredità (si può anche in cancelleria del tribunale) o vendere la casa. Le imposte sono le stesse con il CAF o con il notaio, perché le stabilisce la legge. Da noi 600 € tutto compreso. <a href='/blog/successione-caf-o-notaio-quando-serve'>CAF o notaio: la guida</a>." },
+  { q: "Quanto costa la successione al CAF a Roma?", a: "Da noi <strong>350 € se non ci sono immobili, 600 € se ci sono case o terreni</strong>. Tutto compreso: dichiarazione, volture e documenti per la banca. Il prezzo non cambia con il valore dell'eredità. Imposte e bolli dello Stato sono a parte e te li diciamo prima della firma. Solo per casi particolari, con molte proprietà, facciamo un preventivo scritto. Siamo a Roma Vigne Nuove, nel Municipio III, e lavoriamo anche a distanza. <a href='/prezzi'>Tutti i prezzi</a> · <a href='/blog/dichiarazione-successione-roma-documenti-tempi-costi'>Guida ai costi della successione</a>." },
+  { q: "Successione: meglio il CAF o il notaio?", a: "Per la dichiarazione di successione il notaio non serve: la presentano gli eredi online o tramite un CAF. Il notaio serve per altri atti: pubblicare un testamento scritto a mano, rinunciare all'eredità (si può anche in cancelleria del tribunale) o vendere la casa. Le imposte sono le stesse con il CAF o con il notaio, perché le stabilisce la legge. Da noi 350 € senza immobili, 600 € con immobili, tutto compreso. <a href='/blog/successione-caf-o-notaio-quando-serve'>CAF o notaio: la guida</a>." },
   { q: "Entro quando va presentata la dichiarazione di successione?", a: "Entro 12 mesi dalla data del decesso. Se il termine è scaduto si può presentare lo stesso, con una sanzione che con il ravvedimento si riduce: prima lo fai, meno paghi. La calcoliamo noi." },
   { q: "Quando non serve?", a: "Quando ci sono insieme tre condizioni: eredi solo coniuge e parenti in linea retta (figli, nipoti, genitori, nonni), eredità fino a 100.000 € e nessuna casa, terreno o diritto su immobili. In quel caso prepariamo la dichiarazione di esonero per la banca. Se dopo spunta un immobile, la dichiarazione diventa obbligatoria." },
   { q: "Chi deve presentarla?", a: "I chiamati all'eredità (per legge o per testamento) e i legatari. Se gli eredi sono più di uno, ne basta una sola per tutti, firmata da uno di loro. Chi ha rinunciato all'eredità non deve presentarla." },
@@ -93,7 +93,7 @@ const props = {
   eyebrow: "Successione · a Roma o a distanza da tutta Italia",
   title: "Dichiarazione di successione a Roma.",
   highlight: "Le carte lasciale a noi.",
-  lead: "È un momento difficile: alla pratica pensiamo noi. 600 € tutto compreso, con dichiarazione, volture delle case e documenti per la banca. Imposte e bolli dello Stato a parte. In ufficio a Vigne Nuove, Municipio III, o a distanza, anche con eredi in città diverse.",
+  lead: "È un momento difficile: alla pratica pensiamo noi. 350 € se non ci sono immobili, 600 € se ci sono: tutto compreso, con dichiarazione, volture delle case e documenti per la banca. Imposte e bolli dello Stato a parte. In ufficio a Vigne Nuove, Municipio III, o a distanza, anche con eredi in città diverse.",
   bookingHref: BOOK,
   heroCta: { label: "Ti serve? Scoprilo in un minuto", href: "#verifica" },
   daCasa: true,
@@ -103,8 +103,8 @@ const props = {
     a: "Ci vediamo anche in video: ti mandiamo la lista dei documenti, le visure le facciamo noi.",
     done: "Successione presentata, volture fatte",
   },
-  sticker: "600 € tutto compreso",
-  strip: ["Un solo referente", "Prezzo chiaro: 600 €", "Volture e banca comprese", "Anche a distanza"],
+  sticker: "Da 350 €, tutto compreso",
+  strip: ["Un solo referente", "350 € o 600 €: prezzo chiaro", "Volture e banca comprese", "Anche a distanza"],
   needTitle: "Da dove partire",
   needs: [
     { t: "C'è una casa", d: "Va dichiarata e intestata agli eredi con la voltura. Calcoliamo le imposte e verifichiamo l'agevolazione prima casa." },
@@ -126,9 +126,9 @@ const props = {
   ],
   docsNote: "Non hai tutto? Non importa: partiamo e ti diciamo cosa recuperare. Qui sotto trovi l'elenco completo, con dove si trova ogni documento.",
   price: {
-    value: "600 €",
+    value: "350 € o 600 €",
     badge: "Tutto compreso",
-    text: "Dichiarazione di successione, <b>volture catastali</b> e <b>documenti per lo svincolo in banca</b>. Solo per casi particolari con molte proprietà facciamo un preventivo scritto. Imposte e bolli dello Stato a parte, calcolati e mostrati prima della firma. Acconto di 150 € alla consegna dei documenti, saldo alla consegna della pratica. Se la pratica non si può fare, l'acconto ti viene restituito meno 49 € di spese di gestione.",
+    text: "<b>350 €</b> se non ci sono immobili, <b>600 €</b> se ci sono case, box o terreni. Dichiarazione di successione, <b>volture catastali</b> e <b>documenti per lo svincolo in banca</b>. Solo per casi particolari con molte proprietà facciamo un preventivo scritto. Imposte e bolli dello Stato a parte, calcolati e mostrati prima della firma. Acconto di 150 € alla consegna dei documenti, saldo alla consegna della pratica. Se la pratica non si può fare, l'acconto ti viene restituito meno 49 € di spese di gestione.",
     cta: { label: "Fissa il primo colloquio →", href: BOOK },
   },
   faqs,
@@ -138,6 +138,7 @@ const props = {
     { label: "Successione in ritardo: cosa rischi", href: "/blog/successione-in-ritardo-dopo-12-mesi-sanzioni" },
     { label: "Successione con più eredi", href: "/blog/successione-piu-eredi-chi-la-presenta-chi-paga" },
     { label: "Vendere la casa ereditata", href: "/blog/vendere-casa-ereditata-dopo-successione-cosa-serve" },
+    { label: "Volture dopo un decesso: luce, gas, TARI, auto", href: "/volture-dopo-decesso" },
     { label: "Voltura catastale per successione", href: "/blog/voltura-catastale-successione-costo-come-si-fa" },
     { label: "Rinuncia all'eredità", href: "/blog/rinuncia-eredita-come-si-fa-costi-tempi" },
     { label: "Calcolo imposte di successione", href: "/calcolo-imposte-successione" },
@@ -161,16 +162,16 @@ const th = "text-align:left;padding:14px 16px;font-size:15px;background:#14142B;
 const td = "padding:14px 16px;font-size:16px;line-height:1.45;border-top:1px solid #E4E0FF;vertical-align:top";
 ---
 
-<BaseLayout title="Successione a Roma al CAF: 600 € tutto compreso" description="Quanto costa la successione al CAF a Roma: 600 € tutto compreso con volture e documenti per la banca, imposte a parte. Il notaio non serve. Vigne Nuove o a distanza.">
+<BaseLayout title="Successione a Roma al CAF: da 350 € tutto compreso" description="Quanto costa la successione al CAF a Roma: 350 € senza immobili, 600 € con immobili, tutto compreso. Imposte a parte. A Vigne Nuove o a distanza.">
   <link slot="head" rel="stylesheet" href="/landing.css" />
-  <JsonLdService slot="head" slug="successioni" area="italia" name="Dichiarazione di successione" description="Dichiarazione di successione telematica, volture catastali e documenti per lo svincolo dei conti, senza limiti di eredi o immobili." serviceType="Assistenza fiscale - successioni" offers={[{ name: "Dichiarazione di successione tutto compreso (imposte escluse)", price: 600 }]} onlineUrl="#da-casa" />
+  <JsonLdService slot="head" slug="successioni" area="italia" name="Dichiarazione di successione" description="Dichiarazione di successione telematica, volture catastali e documenti per lo svincolo dei conti, senza limiti di eredi o immobili." serviceType="Assistenza fiscale - successioni" offers={[{ name: "Successione senza immobili, tutto compreso (imposte escluse)", price: 350 }, { name: "Successione con immobili, tutto compreso (imposte escluse)", price: 600 }]} onlineUrl="#da-casa" />
   <script slot="head" type="application/ld+json" set:html={faqLd} />
 
   <ServiceLanding {...props}>
     <DaCasa slot="da-casa" slug="successioni" aggiornato="14 novembre 2026" />
     <!-- INDICE RAPIDO -->
     <nav aria-label="In questa pagina" style="max-width:1120px;margin:0 auto;padding:8px 24px 0;display:flex;flex-wrap:wrap;gap:8px">
-      {[["#verifica","Ti serve?"],["#compreso","Cosa c'è nei 600 €"],["#chi","Chi deve presentarla"],["#regole","12 mesi e imposte"],["#calcolo","Calcola le imposte"],["#documenti","Documenti"],["#volture","Volture"],["#tempi","Tempi"],["#prenota","Come prenotare"],["#prezzo","Prezzo"],["#fonti","Fonti"]].map(([h,l]) => (
+      {[["#verifica","Ti serve?"],["#compreso","Cosa c'è nel prezzo"],["#chi","Chi deve presentarla"],["#regole","12 mesi e imposte"],["#calcolo","Calcola le imposte"],["#documenti","Documenti"],["#volture","Volture"],["#tempi","Tempi"],["#prenota","Come prenotare"],["#prezzo","Prezzo"],["#fonti","Fonti"]].map(([h,l]) => (
         <a href={h} style="text-decoration:none;font-weight:800;font-size:15px;color:#14142B;background:#F1EEFF;border-radius:999px;padding:10px 16px">{l}</a>
       ))}
     </nav>
@@ -190,10 +191,10 @@ const td = "padding:14px 16px;font-size:16px;line-height:1.45;border-top:1px sol
       <script is:inline src="https://link.arcanis.it/js/form_embed.js"></script>
     </section>
 
-    <!-- COSA C'È NEI 600 € -->
+    <!-- COSA C'È NEL PREZZO -->
     <section class="c46" id="compreso" style="scroll-margin-top:80px">
-      <h2 class="c1">Cosa c'è nei 600 €</h2>
-      <p style={`${p};font-size:18px;max-width:780px`}>Un prezzo solo per tutta la famiglia: non cambia con il numero degli eredi né con il valore dell'eredità. Se siete in tre, sono 200 € a testa. Solo con molte proprietà facciamo prima un preventivo scritto.</p>
+      <h2 class="c1">350 € o 600 €: cosa c'è nel prezzo</h2>
+      <p style={`${p};font-size:18px;max-width:780px`}><b>350 €</b> se ci sono solo conti, libretti o altri beni. <b>600 €</b> se c'è almeno una casa, un box o un terreno, anche solo una quota. Si paga una volta per tutta la famiglia: il prezzo non cambia con il numero degli eredi né con il valore dell'eredità. Solo con molte proprietà facciamo prima un preventivo scritto.</p>
       <div class="c17">
         <div style={card}><h3 style={h3}>Prima</h3><p style={p}>Colloquio, albero genealogico, visure catastali e lista dei documenti giusta per voi. Con una delega chiediamo noi i saldi alle banche.</p></div>
         <div style={card}><h3 style={h3}>La pratica</h3><p style={p}>Calcolo di quote e imposte voce per voce, richiesta dell'agevolazione prima casa se spetta, invio all'Agenzia delle Entrate e volture delle case.</p></div>
@@ -227,7 +228,7 @@ const td = "padding:14px 16px;font-size:16px;line-height:1.45;border-top:1px sol
       <div style="max-width:1120px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:18px">
         <span style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px">Calcolatore delle tasse, gratuito</span>
         <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(32px,5vw,48px);line-height:1;font-weight:800">Quante tasse si pagano allo Stato?</h2>
-        <p style="margin:0;font-size:18px;line-height:1.5;color:#3F3F5A;max-width:780px">Il nostro servizio costa 600 € tutto compreso. Questo calcolatore serve solo a stimare le imposte dello Stato, non il nostro compenso. Inserisci case, conti ed eredi: il calcolo segue le regole dell'Agenzia delle Entrate per le successioni dal 2025 e ti mostra ogni imposta, chi la paga e quando. Il risultato si aggiorna mentre scrivi. <a href="/calcolo-imposte-successione" style="color:#5B3DF5;font-weight:800">Apri il calcolatore a tutta pagina</a>.</p>
+        <p style="margin:0;font-size:18px;line-height:1.5;color:#3F3F5A;max-width:780px">Il nostro servizio costa 350 € senza immobili, 600 € con immobili, tutto compreso. Questo calcolatore serve solo a stimare le imposte dello Stato, non il nostro compenso. Inserisci case, conti ed eredi: il calcolo segue le regole dell'Agenzia delle Entrate per le successioni dal 2025 e ti mostra ogni imposta, chi la paga e quando. Il risultato si aggiorna mentre scrivi. <a href="/calcolo-imposte-successione" style="color:#5B3DF5;font-weight:800">Apri il calcolatore a tutta pagina</a>.</p>
         <SuccessioniCalc />
       </div>
     </section>

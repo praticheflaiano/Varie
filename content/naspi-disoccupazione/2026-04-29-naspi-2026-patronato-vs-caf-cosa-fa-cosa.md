@@ -95,7 +95,7 @@ In periodo di disoccupazione spesso le **detrazioni** (sanitarie, mutuo, istruzi
 
 ### 4. Bonus fiscali e dichiarazioni accessorie
 
-Bonus ristrutturazione, ecobonus, bonus mobili, IMU, TARI, contratti di affitto, successioni: il CAF segue tutte le dichiarazioni fiscali. Il costo te lo diciamo prima di iniziare (la successione costa 600 € tutto compreso).
+Bonus ristrutturazione, ecobonus, bonus mobili, IMU, TARI, contratti di affitto, successioni: il CAF segue tutte le dichiarazioni fiscali. Il costo te lo diciamo prima di iniziare (la successione costa 350 € senza immobili, 600 € con immobili).
 
 ## Cosa NON facciamo (e dove ti mandiamo)
 

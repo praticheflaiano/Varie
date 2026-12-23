@@ -21,7 +21,7 @@ const { compact = false } = Astro.props;
 ---
 
 <div class="sc-two">
-  <div class="sc-two-a"><span>Il nostro servizio</span><b>600 €</b><small>Prezzo fisso, tutto compreso: dichiarazione, volture e documenti per la banca. Non cambia con il valore dell'eredità.</small></div>
+  <div class="sc-two-a"><span>Il nostro servizio</span><b>350 € o 600 €</b><small>350 € se non ci sono immobili, 600 € se ci sono. Tutto compreso: dichiarazione, volture e documenti per la banca. Non cambia con il valore dell'eredità.</small></div>
   <div class="sc-two-b"><span>Le tasse dello Stato</span><b>dipendono dai beni</b><small>Imposte e bolli vanno allo Stato, non a noi. È quello che calcoli qui sotto.</small></div>
 </div>
 <div class="sc" id="sc-app" data-compact={compact ? "1" : "0"}>
@@ -208,7 +208,7 @@ const { compact = false } = Astro.props;
     h += row('Totale imposta di successione', eur(c.impSucc, true), true);
     if (c.impSucc >= 1000) h += '<tr><td colspan="2"><small>Da 1.000 € in su si può pagare il 20% e il resto in 8 rate trimestrali (12 se oltre 20.000 €).</small></td></tr>';
     h += '</tbody></table>';
-    h += '<div class="sc-tot"><div><span>Tasse allo Stato (stima)</span><b>' + eur(totImp, true) + '</b></div><div><span>Compenso del nostro ufficio: fisso, tutto compreso</span><b>' + (c.esonero ? 'chiedici' : '600 €') + '</b></div><div class="sc-tot-all"><span>Spesa complessiva stimata</span><b>' + (c.esonero ? eur(totImp, true) + ' + esonero' : eur(totImp + 600, true)) + '</b></div></div>';
+    h += '<div class="sc-tot"><div><span>Tasse allo Stato (stima)</span><b>' + eur(totImp, true) + '</b></div><div><span>Compenso del nostro ufficio: fisso, tutto compreso</span><b>' + (c.esonero ? 'chiedici' : (c.hasImm ? '600 €' : '350 €')) + '</b></div><div class="sc-tot-all"><span>Spesa complessiva stimata</span><b>' + (c.esonero ? eur(totImp, true) + ' + esonero' : eur(totImp + (c.hasImm ? 600 : 350), true)) + '</b></div></div>';
     h += '<p class="sc-small">Valore fiscale degli immobili: ' + eur(c.tot.imm) + '. Titoli di Stato esenti: ' + eur(c.bot) + '. Debiti e spese scalati: ' + eur(c.pass) + (num($('sc-funerale').value) > 1032.91 ? ' (funerale ridotto a 1.032,91 €)' : '') + '. Il calcolo segue la guida dell’Agenzia delle Entrate per le successioni aperte dal 2025 e divide beni e debiti secondo le quote. Non considera donazioni fatte in vita, legati, beni all’estero e agevolazioni particolari: li verifichiamo noi.</p>';
     var msg = 'Ciao, ho usato il calcolatore della successione: imposte stimate ' + eur(totImp, true) + ' (' + c.perE.length + ' eredi' + (c.hasImm ? ', ' + imm.length + ' immobili' : '') + '). Vorrei un appuntamento.';
     h += '<div class="sc-cta"><a class="sc-btn sc-btn-main" href="https://link.arcanis.it/widget/bookings/successioni-flaiano" target="_blank" rel="noopener">Fissa il primo colloquio</a><a class="sc-btn sc-btn-dark" href="https://wa.me/393716230690?text=' + encodeURIComponent(msg) + '" target="_blank" rel="noopener">Manda il calcolo su WhatsApp</a></div>';

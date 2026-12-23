@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-22. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-23. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (19)
@@ -24,7 +24,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (94)
+## Pagine (95)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -108,10 +108,11 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /stima-pensione/pratica — La tua stima della pensione
 - /stima-pensione/recupera — Ritrova la tua stima della pensione
 - /stima-pensione/ufficio — Stima pensione - ufficio
-- /successioni — Successione a Roma al CAF: 600 € tutto compreso
+- /successioni — Successione a Roma al CAF: da 350 € tutto compreso
 - /tesseramento — Tessera: 30 € l
 - /visure-catastali — Visure catastali e ispezioni ipotecarie online | Pratiche Flaiano Roma
 - /visure-catastali/ordine — Il tuo ordine di documenti
+- /volture-dopo-decesso — Volture dopo un decesso: cosa fare a Roma e chi lo fa
 - /zone — CAF e patronato Roma Nord: zone servite nel Municipio III
 - /zone/caf-patronato-bufalotta-porta-di-roma — CAF Bufalotta e Porta di Roma: patronato, orari e percorso
 - /zone/caf-patronato-fidene-serpentara-nuovo-salario — CAF Fidene, Nuovo Salario e Serpentara a Roma: patronato
@@ -269,16 +270,16 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/red-icric-iclav-accas-ps-2026-guida — Modello RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli e cosa rischi se li salti (agg. 2026-11-26)
 
 ### successioni-volture
-- /blog/dichiarazione-successione-roma-documenti-tempi-costi — Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti (agg. 2026-12-19)
+- /blog/dichiarazione-successione-roma-documenti-tempi-costi — Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti (agg. 2026-12-23)
 - /blog/immobili-intestati-defunto-come-scoprirli-successione — Immobili intestati a un defunto: come sapere quali case e terreni aveva prima della successione (agg. 2026-12-22)
 - /blog/ipoteca-casa-come-sapere-ispezione-ipotecaria — Come sapere se una casa ha un'ipoteca o un pignoramento: ispezione ipotecaria, costi e cancellazione (agg. 2026-12-22)
 - /blog/planimetria-catastale-come-richiederla-delega — Planimetria catastale: come richiederla gratis online, con delega, e cosa fare se non corrisponde (agg. 2026-12-22)
-- /blog/rinuncia-eredita-come-si-fa-costi-tempi — Rinuncia all'eredità: come si fa, quanto costa, entro quando e chi subentra (agg. 2026-12-22)
-- /blog/successione-caf-o-notaio-quando-serve — Successione: serve il notaio o basta il CAF? Cosa fa ciascuno e quando il notaio è obbligatorio (agg. 2026-12-17)
-- /blog/successione-in-ritardo-dopo-12-mesi-sanzioni — Successione in ritardo dopo 12 mesi: sanzioni, ravvedimento e come rimediare (agg. 2026-12-22)
-- /blog/successione-piu-eredi-chi-la-presenta-chi-paga — Successione con più eredi: chi la presenta, chi paga e come si divide (agg. 2026-12-22)
-- /blog/successione-solo-conto-corrente-esonero-banca — Successione con solo un conto corrente: serve la dichiarazione? Esonero, banca e imposte (agg. 2026-11-28)
-- /blog/tasse-successione-parenti-coniuge-figli-fratelli-nipoti — Tasse di successione per parenti: quanto pagano coniuge, figli, fratelli, nipoti, zii e conviventi (agg. 2026-12-17)
-- /blog/vendere-casa-ereditata-dopo-successione-cosa-serve — Vendere casa ereditata: cosa serve dopo la successione, passo per passo (agg. 2026-12-22)
+- /blog/rinuncia-eredita-come-si-fa-costi-tempi — Rinuncia all'eredità: come si fa, quanto costa, entro quando e chi subentra (agg. 2026-12-23)
+- /blog/successione-caf-o-notaio-quando-serve — Successione: serve il notaio o basta il CAF? Cosa fa ciascuno e quando il notaio è obbligatorio (agg. 2026-12-23)
+- /blog/successione-in-ritardo-dopo-12-mesi-sanzioni — Successione in ritardo dopo 12 mesi: sanzioni, ravvedimento e come rimediare (agg. 2026-12-23)
+- /blog/successione-piu-eredi-chi-la-presenta-chi-paga — Successione con più eredi: chi la presenta, chi paga e come si divide (agg. 2026-12-23)
+- /blog/successione-solo-conto-corrente-esonero-banca — Successione con solo un conto corrente: serve la dichiarazione? Esonero, banca e imposte (agg. 2026-12-23)
+- /blog/tasse-successione-parenti-coniuge-figli-fratelli-nipoti — Tasse di successione per parenti: quanto pagano coniuge, figli, fratelli, nipoti, zii e conviventi (agg. 2026-12-23)
+- /blog/vendere-casa-ereditata-dopo-successione-cosa-serve — Vendere casa ereditata: cosa serve dopo la successione, passo per passo (agg. 2026-12-23)
 - /blog/visura-catastale-gratis-online-come-richiederla — Visura catastale gratis online: come richiederla, anche con il codice fiscale, e come leggerla (agg. 2026-12-22)
-- /blog/voltura-catastale-successione-costo-come-si-fa — Voltura catastale per successione: quanto costa, come si fa e come controllarla (agg. 2026-12-22)
+- /blog/voltura-catastale-successione-costo-come-si-fa — Voltura catastale per successione: quanto costa, come si fa e come controllarla (agg. 2026-12-23)

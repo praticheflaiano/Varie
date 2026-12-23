@@ -42,7 +42,7 @@ const INLINE_CTA = {
   "red-invciv-accas": { t: "Dichiarazioni INPS: le inviamo noi", d: "RED, ICRIC, ICLAV e ACC.AS/PS senza rischiare la pensione.", h: "/pensioni", b: "Patronato pensioni" },
   "pensioni": { t: "Quando puoi andare in pensione?", d: "Controlliamo il tuo estratto contributivo e ti diciamo le strade possibili. Anche a distanza.", h: "/pensioni", b: "Patronato pensioni" },
   "invalidita-civile": { t: "Invalidità e 104 in un solo posto", d: "Medico certificatore e patronato nello stesso ufficio, oppure a distanza. Il primo incontro è gratis.", h: "/invalidita-104", b: "Scopri come funziona" },
-  "successioni-volture": { t: "Successione: ti seguiamo noi", d: "600 € tutto compreso, anche da casa: dichiarazione, volture e pratiche con banche e catasto.", h: "/successioni", b: "Scopri il servizio" },
+  "successioni-volture": { t: "Successione: ti seguiamo noi", d: "350 € senza immobili, 600 € con immobili: tutto compreso, anche da casa: dichiarazione, volture e pratiche con banche e catasto.", h: "/successioni", b: "Scopri il servizio" },
   "lavoro-domestico": { t: "Colf e badanti in regola", d: "Assunzione, contributi e chiusura del rapporto all'INPS, anche a distanza.", h: "/colf-badanti", b: "Scopri il servizio" },
   "iva": { t: "Partita IVA e dichiarazioni", d: "Ti diciamo cosa ti serve e quanto costa prima di iniziare.", h: "/prenota", b: "Prenota un appuntamento" },
 };

@@ -1,7 +1,7 @@
 ---
 // Calcolatore imposte di successione (SuccessioniCalc), impaginazione da calcolatori-larghi.css.
 // 07/12/2026: In breve, sezione e FAQ "successione senza immobili, solo conto corrente" (Search Console), prezzo con la
-// formula di /prezzi ("600 € tutto compreso"). Fonti dell'esonero: D.Lgs. 346/1990 art. 28 c. 7 (come nell'articolo
+// formula di /prezzi (350 € senza immobili, 600 € con immobili). Fonti dell'esonero: D.Lgs. 346/1990 art. 28 c. 7 (come nell'articolo
 // /blog/successione-solo-conto-corrente-esonero-banca).
 import AltriCalcolatori from "~/components/tools/AltriCalcolatori.astro";
 import ProssimoPasso from "~/components/tools/ProssimoPasso.astro";
@@ -18,7 +18,7 @@ const faqs = [
   { q: "Quando si pagano le imposte?", a: "Ipotecaria, catastale, tasse e bollo si pagano quando si presenta la dichiarazione, entro 12 mesi dal decesso. L'imposta di successione, per i decessi dal 2025, entro 90 giorni dalla scadenza della dichiarazione; da 1.000 € in su si può rateizzare." },
   { q: "Successione senza immobili, solo conto corrente: si pagano tasse?", a: "Senza case né terreni non si pagano imposta ipotecaria e catastale. Coniuge e figli non pagano l'imposta di successione fino a 1 milione di euro a testa: con un conto normale, di solito zero imposte. Fratelli e altri parenti hanno franchigie più basse o nessuna." },
   { q: "Con solo un conto corrente serve la dichiarazione di successione?", a: "Non serve se gli eredi sono il coniuge e i parenti in linea retta, il totale non supera 100.000 euro e non ci sono immobili (art. 28, comma 7, D.Lgs. 346/1990). Per sbloccare il conto la banca chiede una dichiarazione scritta degli eredi." },
-  { q: "Quanto costa la dichiarazione di successione al CAF?", a: "Da noi a Roma Vigne Nuove 600 € tutto compreso: dichiarazione, volture e documenti per la banca. Imposte e bolli si pagano a parte." },
+  { q: "Quanto costa la dichiarazione di successione al CAF?", a: "Da noi a Roma Vigne Nuove 350 € se non ci sono immobili, 600 € se ci sono. Tutto compreso: dichiarazione, volture e documenti per la banca. Imposte e bolli si pagano a parte." },
   { q: "I titoli di Stato pagano l'imposta di successione?", a: "No. Titoli di Stato, buoni postali e altri titoli equiparati sono esenti. Sono esclusi anche auto e moto iscritte al PRA e le somme delle polizze vita." },
 ];
 const faqLd = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
@@ -36,10 +36,10 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
       <div class="ps-head cl-head">
       <span style="align-self:flex-start;background:#D4FF4F;color:#14142B;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px">Calcolatore gratuito</span>
       <h1 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(34px,7vw,56px);line-height:1.02;letter-spacing:-1px;color:#14142B">Quante tasse si pagano sulla successione?</h1>
-      <p style="margin:0;font-size:18px;line-height:1.5;color:#34344A;max-width:780px">Questo calcolatore stima solo le imposte dello Stato: la pratica nel nostro ufficio è a parte, 600 € tutto compreso. Inserisci case, conti, debiti ed eredi: ti mostriamo l'imposta di successione di ogni erede, le imposte ipotecaria e catastale, tasse e bollo, e quando si pagano. Il calcolo segue la guida dell'Agenzia delle Entrate per le successioni aperte dal 2025.</p>
+      <p style="margin:0;font-size:18px;line-height:1.5;color:#34344A;max-width:780px">Questo calcolatore stima solo le imposte dello Stato: la pratica nel nostro ufficio è a parte: 350 € senza immobili, 600 € con immobili. Inserisci case, conti, debiti ed eredi: ti mostriamo l'imposta di successione di ogni erede, le imposte ipotecaria e catastale, tasse e bollo, e quando si pagano. Il calcolo segue la guida dell'Agenzia delle Entrate per le successioni aperte dal 2025.</p>
       </div>
       <div class="ps-tool cl-wrap-tool"><SuccessioniCalc /></div>
-      <ProssimoPasso calcolo="il calcolo delle imposte di successione" t="Prenota: la successione la facciamo noi" s="600 € tutto compreso, imposte e bolli a parte. A Roma Vigne Nuove o a distanza" />
+      <ProssimoPasso calcolo="il calcolo delle imposte di successione" t="Prenota: la successione la facciamo noi" s="350 € senza immobili, 600 € con immobili. Tutto compreso, imposte e bolli a parte. A Roma Vigne Nuove o a distanza" />
     </div>
   </section>
 
@@ -79,7 +79,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
       </tbody>
     </table></div>
     <p style="margin:0"><b>L'esempio dell'Agenzia delle Entrate.</b> Due fratelli ereditano due immobili da 250.000 e 150.000 €, 5.000 € in contanti e 1.000 € di debiti. A ciascuno spettano 200.000 € di immobili e 2.500 € di contanti, meno 500 € di debiti: 202.000 €. Tolta la franchigia di 100.000 € restano 102.000 €. Si aggiunge il 10% presunto per denaro, gioielli e arredi, meno i contanti già dichiarati (7.450 €): 109.450 € al 6% fanno 6.567 € a testa. Prova a inserirlo nel calcolatore.</p>
-    <p style="margin:0">Per un calcolo sul tuo caso, con visure, quote e agevolazioni verificate, la dichiarazione la prepariamo noi: <a href="/successioni" style="color:#5B3DF5;font-weight:800">600 € tutto compreso</a>.</p>
+    <p style="margin:0">Per un calcolo sul tuo caso, con visure, quote e agevolazioni verificate, la dichiarazione la prepariamo noi: <a href="/successioni" style="color:#5B3DF5;font-weight:800">350 € senza immobili, 600 € con immobili</a>.</p>
 
     <h2 style="margin:24px 0 0;font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(28px,5vw,40px);line-height:1.05;color:#14142B">Domande frequenti</h2>
     {faqs.map((f) => (

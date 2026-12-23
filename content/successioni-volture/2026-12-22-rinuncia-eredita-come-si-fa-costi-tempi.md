@@ -3,7 +3,7 @@ title: "Rinuncia all'eredità: come si fa, quanto costa, entro quando e chi sube
 seo_title: "Rinuncia all'eredità: come si fa, costi e tempi"
 slug: "rinuncia-eredita-come-si-fa-costi-tempi"
 date: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 category: "successioni-volture"
 tags: ["rinuncia eredita", "successione", "debiti", "tribunale di roma", "beneficio d'inventario", "eredi", "guida"]
 meta_description: "Rinuncia all'eredità: notaio o tribunale, costi, termini, figli che subentrano e minori. Cosa non fare prima. Guida con le regole del Tribunale di Roma."
@@ -22,7 +22,7 @@ image_alt: "Rinuncia all'eredità: come si fa, costi e termini"
 
 # Rinuncia all'eredità: come si fa, quanto costa, entro quando e chi subentra
 
-**Ultimo aggiornamento: 22 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Perdere una persona cara è già difficile. Scoprire che forse ci sono debiti lo rende più pesante. Non devi decidere di fretta e da solo, ma **prima di toccare qualsiasi cosa** conviene capire. Qui trovi le regole e le istruzioni ufficiali.
 
@@ -140,7 +140,7 @@ Ti chiedi cosa succede alla pensione di reversibilità? È un tema diverso dall'
 
 Il CAF **non può ricevere la rinuncia**: serve il notaio o il tribunale. Nel nostro ufficio di **Vigne Nuove** ti aiutiamo a mettere in ordine le carte, a capire chi sono i chiamati e a preparare la successione per gli altri eredi.
 
-La successione costa **600 € tutto compreso**, con imposte e bolli a parte: vedi la pagina [successioni](/successioni). Per gli eredi che accettano, puoi stimare le imposte.
+La successione costa **350 € senza immobili, 600 € con immobili**, tutto compreso, con imposte e bolli a parte: vedi la pagina [successioni](/successioni). Per gli eredi che accettano, puoi stimare le imposte.
 
 > [calcolatore delle imposte di successione](/calcolo-imposte-successione): quanto paga ogni erede.
 

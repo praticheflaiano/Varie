@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-22. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-23. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-277 file, 4 senza descrizione.
+279 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -125,6 +125,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/servizio-collegato.mjs` — Riquadro "servizio collegato" in alto negli articoli più letti (richiesta di Antonio del 17/12/2026).
 - `sito/src/data/situazioni.ts` — Pagine "per situazione di vita" (27/11/2026): per chi non sa come si chiama la pratica ma sa cosa gli è successo.
 - `sito/src/data/verifica-successione.ts` — Domande e regole della verifica "Ti serve la successione?" (componente ui/VerificaSuccessione.astro).
+- `sito/src/data/volture-decesso.ts` — Voci della pagina /volture-dopo-decesso (23/12/2026).
 
 ## sito/src/fragments/
 - `sito/src/fragments/730.html` — Frammento HTML grezzo incollato in `sito/src/pages/730.astro`.
@@ -234,6 +235,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/successioni.astro` — Pagina servizio successioni (ServiceLanding, SuccessioniCalc, DaCasa).
 - `sito/src/pages/tesseramento.astro` — Pagina /tesseramento: tessera associativa, vantaggi pubblicati e domande frequenti.
 - `sito/src/pages/visure-catastali.astro` — Documenti online: visure catastali e ispezioni ipotecarie ordinate e pagate dal sito (checkout GHL), richieste in automatico a Openapi (API Catasto).
+- `sito/src/pages/volture-dopo-decesso.astro` — Vademecum "Volture dopo un decesso" (Antonio, 23/12/2026): cosa cambiare di nome, chi lo fa, entro quando, cosa portare.
 
 ## sito/src/pages/blog/
 - `sito/src/pages/blog/[slug].astro` — Pagina di ogni articolo del blog: percorsi dagli articoli visibili, impaginazione ArticleLayout.

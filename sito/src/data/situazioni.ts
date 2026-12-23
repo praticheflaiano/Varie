@@ -285,18 +285,19 @@ export const SITUAZIONI: Situazione[] = [
       },
       {
         t: "Volture di casa e utenze",
-        d: "Le volture catastali delle case sono parte della pratica di successione. Per luce e gas serve la voltura a nome di chi resta in casa.",
-        fonte: { label: "Luce e gas: voltura e subentro", href: "/luce-gas" },
+        d: "Le volture catastali delle case sono parte della pratica di successione. Poi ci sono luce, gas, acqua, TARI, affitto e auto: qui trovi la lista da spuntare.",
+        fonte: { label: "Volture dopo un decesso: la lista", href: "/volture-dopo-decesso" },
       },
     ],
     pratiche: [
       { t: "Dichiarazione di successione", d: "Dichiarazione, volture e documenti per la banca.", href: "/successioni" },
       { t: "Pensione di reversibilità", d: "La domanda all'INPS la presenta il nostro patronato.", href: "/pensioni" },
       { t: "730 del defunto", d: "La dichiarazione dei redditi che l'erede presenta per il defunto.", href: "/730" },
-      { t: "Volture luce e gas", d: "Voltura e subentro delle forniture.", href: "/luce-gas" },
+      { t: "Volture dopo un decesso", d: "Luce, gas, TARI, affitto, telefono: cambiamo noi il nome.", href: "/volture-dopo-decesso" },
       { t: "Colf e badanti", d: "Se c'era una badante: chiusura del rapporto, TFR e comunicazione INPS.", href: "/colf-badanti" },
     ],
     strumenti: [
+      { t: "Volture: prepara la tua lista", s: "Casa, luce, gas, TARI, auto: chi le fa ed entro quando", href: "/volture-dopo-decesso" },
       { t: "Ti serve la successione?", s: "Poche domande: se serve, entro quando e cosa portare", href: "/successioni#verifica" },
       { t: "Calcola le imposte di successione", s: "Quanto si paga in base a parentela e immobili", href: "/calcolo-imposte-successione" },
       { t: "Calcola l'assegno di vedovanza", s: "L'aggiunta sulla reversibilità: scopri se ti spetta", href: "/assegno-vedovanza" },

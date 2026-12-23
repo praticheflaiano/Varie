@@ -3,7 +3,7 @@ title: "Successione con più eredi: chi la presenta, chi paga e come si divide"
 seo_title: "Successione con più eredi: chi la presenta e chi paga"
 slug: "successione-piu-eredi-chi-la-presenta-chi-paga"
 date: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 category: "successioni-volture"
 tags: ["successione", "eredi", "quote-ereditarie", "coniuge-superstite", "divisione", "guida"]
 meta_description: "Successione con più eredi: basta uno per presentarla. Chi paga, erede che non collabora, quote di coniuge, figli e fratelli. Guida a Roma."
@@ -23,7 +23,7 @@ image_alt: "Successione con più eredi: chi la presenta e chi paga"
 
 # Successione con più eredi: chi la presenta, chi paga e come si divide
 
-**Ultimo aggiornamento: 22 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Quando gli eredi sono tanti, le domande si moltiplicano: chi firma, chi paga, a chi va la casa. Qui trovi le risposte in parole semplici.
 
@@ -151,7 +151,7 @@ Dal **1° gennaio 2027** le regole fiscali delle successioni passano nel testo u
 
 Nel nostro ufficio di **Vigne Nuove**, nel Municipio III, raccogliamo i documenti di tutti gli eredi, calcoliamo quote e imposte, inviamo la dichiarazione e controlliamo le volture. Lavoriamo anche a distanza.
 
-La successione costa **600 € tutto compreso**, anche con più eredi; imposte e bolli sono a parte. Solo per casi particolari, con molte proprietà, facciamo un preventivo scritto. I dettagli sono nella pagina [successioni](/successioni).
+La successione costa **350 € senza immobili, 600 € con immobili**, tutto compreso, anche con più eredi; imposte e bolli sono a parte. Solo per casi particolari, con molte proprietà, facciamo un preventivo scritto. I dettagli sono nella pagina [successioni](/successioni).
 
 ## Domande frequenti
 

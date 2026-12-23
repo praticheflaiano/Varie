@@ -3,7 +3,7 @@ title: "Tasse di successione per parenti: quanto pagano coniuge, figli, fratelli
 seo_title: "Tasse di successione per parenti: figli, fratelli, nipoti"
 slug: "tasse-successione-parenti-coniuge-figli-fratelli-nipoti"
 date: 2026-12-17
-last_updated: 2026-12-17
+last_updated: 2026-12-23
 category: "successioni-volture"
 tags: ["successione", "imposta-di-successione", "franchigia", "aliquote", "eredita", "nipoti", "successione-roma"]
 meta_description: "Tasse di successione per parenti: coniuge e figli 4% oltre 1 milione, fratelli 6% oltre 100.000 €, zii e figli dei fratelli 6%. Esempi a Roma."
@@ -14,7 +14,7 @@ sources:
   - "Agenzia delle Entrate, scheda Dichiarazione di successione - Come pagare le imposte (aliquote, franchigie, franchigia di 1,5 milioni per le persone con disabilità, autoliquidazione, pagamento entro 90 giorni, rate) - https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-di-successione/imposte-dichsucc"
   - "Codice civile, artt. 76 (computo dei gradi di parentela), 78 (affinità) e 565 (chi eredita senza testamento: coniuge, discendenti, ascendenti, collaterali, altri parenti e Stato) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262"
   - "Legge 20 maggio 2016, n. 76, art. 1, comma 20 (le norme che parlano di coniuge valgono anche per le parti dell'unione civile) e commi 42-44 (convivente di fatto: diritto di continuare ad abitare nella casa di comune residenza da 2 a 5 anni, almeno 3 con figli minori o disabili; subentro nell'affitto) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-05-20;76"
-  - "Centro Pratiche Flaiano, pagina Prezzi (successione 600 euro tutto compreso, imposte e bolli a parte) - https://praticheflaiano.it/prezzi"
+  - "Centro Pratiche Flaiano, pagina Prezzi (successione 350 euro senza immobili, 600 euro con immobili, tutto compreso, imposte e bolli a parte) - https://praticheflaiano.it/prezzi"
 status: published
 type: guida
 image: "/og/tasse-successione-parenti-coniuge-figli-fratelli-nipoti.jpg"
@@ -23,7 +23,7 @@ image_alt: "Tasse di successione per grado di parentela: coniuge, figli, fratell
 
 # Tasse di successione per parenti: quanto pagano coniuge, figli, fratelli, nipoti, zii e conviventi
 
-**Ultimo aggiornamento: 17 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Quanto si paga di tasse di successione dipende soprattutto da **chi eredita**: un figlio, un fratello, un nipote o un convivente pagano in modo molto diverso. In questa guida trovi le regole per ogni grado di parentela, con esempi in euro. Se la successione riguarda una persona di Roma, a Vigne Nuove la prepariamo noi, dai documenti all'invio.
 
@@ -133,7 +133,7 @@ Nel nostro ufficio di **Vigne Nuove**, nel Municipio III di Roma, prepariamo la 
 - calcoliamo le imposte di ciascuno, con l'agevolazione prima casa se spetta;
 - inviamo la dichiarazione, facciamo le volture delle case e prepariamo i documenti per la banca.
 
-Il prezzo è **600 € tutto compreso**; le imposte e i bolli si pagano a parte. Seguiamo le successioni a Roma o a distanza da tutta Italia. Tutto sul servizio nella pagina [successioni](/successioni).
+Il prezzo è **350 € senza immobili, 600 € con immobili**, tutto compreso; le imposte e i bolli si pagano a parte. Seguiamo le successioni a Roma o a distanza da tutta Italia. Tutto sul servizio nella pagina [successioni](/successioni).
 
 ## Domande frequenti
 

@@ -42,7 +42,7 @@ const GRUPPI_ACQUISTI = {
     t: "La successione la facciamo noi",
     d: "Dichiarazione, volture e documenti per la banca, tutto compreso. Imposte e bolli sono a parte. In ufficio a Roma o a distanza.",
     link: [{ h: "/calcolo-imposte-successione", b: "Calcola le imposte" }],
-    compra: { h: "/successioni", b: "Fatela voi: 600 €", id: "successioni", voce: "Successione", prezzo: "600 €" },
+    compra: { h: "/successioni", b: "Fatela voi: da 350 €", id: "successioni", voce: "Successione senza immobili", prezzo: "350 €" },
     whatsapp: true,
     categoria: false,
   },

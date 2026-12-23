@@ -1,7 +1,7 @@
 /**
  * Dati del blocco "Fallo da casa" (componente ui/DaCasa.astro), 14/11/2026.
  * Decisioni di Antonio (14/11/2026): si paga DOPO il nostro controllo dei documenti e prima dell'invio
- * (link per pagare con carta); 730 online "a partire da 35 €"; successione 600 € con acconto 150 €.
+ * (link per pagare con carta); 730 online "a partire da 35 €"; successione 350 € senza immobili o 600 € con immobili, con acconto 150 €.
  * Prezzi: SOLO quelli scritti qui. Il blocco, i dati strutturati (JsonLdService) e le FAQ delle pagine
  * leggono da questo file, cosi non possono andare fuori sincrono.
  * Se "moduloUrl" manca, il pulsante "Inizia ora" apre WhatsApp con il testo "Vorrei fare da casa: <servizio>".
@@ -253,9 +253,9 @@ export const DACASA: Record<DaCasaSlug, DaCasaDati> = {
     waNome: "successione",
     lead: "Rispondi alla pre-valutazione, carica i documenti dal telefono e noi pensiamo a dichiarazione, volture e carte per la banca.",
     prezzo: {
-      value: "600 €",
+      value: "350 € o 600 €",
       sotto: "tutto compreso",
-      righe: ["Acconto di 150 € alla consegna dei documenti", "Saldo alla consegna della pratica"],
+      righe: ["350 € se non ci sono immobili", "600 € se ci sono case, box o terreni", "Acconto di 150 € alla consegna dei documenti", "Saldo alla consegna della pratica"],
       nota: "Imposte e bolli dello Stato sono a parte e te li mostriamo prima della firma. Solo per casi particolari, con molte proprietà, facciamo un preventivo scritto.",
     },
     include: [
@@ -274,7 +274,7 @@ export const DACASA: Record<DaCasaSlug, DaCasaDati> = {
     passi: [
       { t: "Fai la verifica", d: "Poche domande: vedi subito se la dichiarazione serve, entro quando e quali documenti preparare. Poi ci mandi il riepilogo su WhatsApp." },
       { t: "Carichi i documenti dal telefono", d: "Foto o PDF nel modulo \"Carica i documenti\", oppure su WhatsApp." },
-      { t: "Controlliamo e ti confermiamo il prezzo", d: "È 600 € tutto compreso; il preventivo scritto serve solo nei casi particolari con molte proprietà." },
+      { t: "Controlliamo e ti confermiamo il prezzo", d: "È 350 € senza immobili o 600 € con immobili, tutto compreso; il preventivo scritto serve solo nei casi particolari con molte proprietà." },
       { t: "Ti mandiamo il link per l'acconto", d: "L'acconto di 150 € si paga con carta, solo dopo il controllo dei documenti." },
       P_FIRMA("Prima della firma ti mostriamo quote e imposte voce per voce. " + FIRMA),
     ],

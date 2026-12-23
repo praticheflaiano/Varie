@@ -42,7 +42,10 @@ export function valuta(r: Risposte): Esito {
   const spesa = tipo === "non-serve"
     ? ["Imposta di successione: niente", "Il nostro aiuto con la dichiarazione per la banca: ti diciamo il costo prima"]
     : [
-        r.case === "molte" ? "Il nostro lavoro: 600 € tutto compreso; se le proprietà sono molte, preventivo scritto prima di iniziare" : "Il nostro lavoro: 600 € tutto compreso, una volta sola anche se gli eredi sono tanti",
+        r.case === "no" ? "Il nostro lavoro: 350 € tutto compreso, perché non ci sono immobili. Si paga una volta sola, anche se gli eredi sono tanti"
+          : r.case === "molte" ? "Il nostro lavoro: 600 € tutto compreso; se le proprietà sono molte, preventivo scritto prima di iniziare"
+          : immobili ? "Il nostro lavoro: 600 € tutto compreso, una volta sola anche se gli eredi sono tanti"
+          : "Il nostro lavoro, tutto compreso: 350 € se non ci sono immobili, 600 € se ci sono",
         ...(immobili ? ["Imposte dello Stato con immobili: di solito almeno 605 €. Il conto preciso te lo mostriamo prima della firma"] : ["Imposte dello Stato: a parte, te le mostriamo prima della firma"]),
         "Acconto di 150 € alla consegna dei documenti, il resto alla consegna della pratica",
       ];

@@ -3,7 +3,7 @@ title: "Successione in ritardo dopo 12 mesi: sanzioni, ravvedimento e come rimed
 seo_title: "Successione in ritardo: cosa rischi dopo i 12 mesi"
 slug: "successione-in-ritardo-dopo-12-mesi-sanzioni"
 date: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 category: "successioni-volture"
 tags: ["successione", "sanzioni", "ravvedimento-operoso", "eredi", "imposta-di-successione", "guida"]
 meta_description: "Successione in ritardo dopo 12 mesi: si può ancora presentare. Sanzioni, ravvedimento, vecchie successioni e conti bloccati. Guida per eredi a Roma."
@@ -25,7 +25,7 @@ image_alt: "Successione presentata in ritardo: sanzioni e come rimediare"
 
 # Successione in ritardo dopo 12 mesi: sanzioni, ravvedimento e come rimediare
 
-**Ultimo aggiornamento: 22 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Sono passati più di 12 mesi dal decesso e la successione non è mai stata fatta? Succede a molte famiglie. Si può rimediare, e conviene farlo presto.
 
@@ -148,7 +148,7 @@ Se invii nel 2027, ti controlliamo articoli e importi sui testi in vigore quel g
 
 Siamo a **Vigne Nuove**, nel Municipio III. Ricostruiamo date ed eredi, calcoliamo imposte e sanzioni, inviamo la dichiarazione e controlliamo le volture. Lavoriamo anche a distanza.
 
-La successione costa **600 € tutto compreso**; imposte, bolli e sanzioni dello Stato sono a parte. Solo per casi particolari, con molte proprietà, facciamo un preventivo scritto. Più successioni arretrate vanno valutate insieme: ti diciamo il costo prima. Tutto nella pagina [successioni](/successioni).
+La successione costa **350 € senza immobili, 600 € con immobili**, tutto compreso; imposte, bolli e sanzioni dello Stato sono a parte. Solo per casi particolari, con molte proprietà, facciamo un preventivo scritto. Più successioni arretrate vanno valutate insieme: ti diciamo il costo prima. Tutto nella pagina [successioni](/successioni).
 
 ## Domande frequenti
 
