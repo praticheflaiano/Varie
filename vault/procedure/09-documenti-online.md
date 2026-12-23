@@ -83,6 +83,25 @@ arrivare.
 - Riquadro "Dietro c'è un ufficio": `AssistenzaUfficio.astro` su tutte le pagine dei documenti e sull'ordine (telefono, WhatsApp, orari
   e chiusure da `consts.ts`).
 
+## Email di attesa (testi approvati da Antonio il 23/12/2026)
+
+Codice: sezione "email di attesa" di `sito/api/_documenti/ordini.py`. Una volta sola per ordine e tipo (blocco in `documenti/avvisi/`).
+
+| Email | Quando |
+|---|---|
+| Richiesta partita, con il giorno previsto e la conferma sul recesso | subito dopo il pagamento, solo documenti con tempi in ore o giorni lavorativi |
+| A che punto è | a metà attesa, solo da 3 giorni lavorativi in su |
+| In ritardo, più un compito all'ufficio | dal giorno dopo quello previsto (documenti immediati: un giorno lavorativo) |
+| Ordine salvato ma non pagato | una volta, tra 2 e 48 ore, solo sull'ordine più recente del cliente; mai se c'è un pagamento da abbinare |
+
+- Giorno previsto = giorni lavorativi di `TEMPI` contati dal pagamento, senza sabati, domeniche e feste nazionali.
+- Solo email. WhatsApp no: per scrivere per primi serve un modello approvato. Tranne la prima, partono tra le 8 e le 20.
+- Queste funzioni non salvano mai l'ordine: un salvataggio con dati vecchi cancellerebbe un pagamento appena arrivato.
+- Giro di ogni ora: `GET /api/report/avviso?giro=ordini`, chiamato dalla GitHub Action `giro-documenti.yml` del repository privato
+  `statistiche-sito` (il piano Vercel permette un cron al giorno). Se si ferma resta il cron di Vercel delle 08:17 UTC: le email
+  partono una volta al giorno.
+- L'email "c'è un problema" e gli ordini dei bilanci restano invariati durante la chiusura 24/12-10/01 (Antonio, 23/12/2026).
+
 ## Barra di ricerca (23/12/2026, richiesta di Antonio)
 
 In cima a `/documenti-online` e `/visure-catastali`: `RicercaDocumenti.astro` + `.svelte`. Le parole che portano a ogni

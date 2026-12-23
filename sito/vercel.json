@@ -217,7 +217,7 @@
   "crons": [
     {
       "path": "/api/report/avviso",
-      "schedule": "17 4 * * *"
+      "schedule": "17 8 * * *"
     },
     {
       "path": "/api/stima/pratica",
