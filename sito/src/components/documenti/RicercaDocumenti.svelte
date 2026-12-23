@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { cerca } from "~/data/ricerca-documenti.mjs";
+  import { cerca, perStatistiche } from "~/data/ricerca-documenti.mjs";
   type Voce = { nome: string; parole: string; prezzo: string; tempi: string; href: string };
   let { voci, whatsapp }: { voci: Voce[]; whatsapp: string } = $props();
   const QUANTE = 6;
@@ -11,6 +11,18 @@
   const messaggio = $derived(!scritto ? "" : !esito.trovate.length ? "Nessun documento trovato."
     : esito.parziale ? "Non c'è un documento con tutte queste parole. I più vicini:"
     : esito.trovate.length === 1 ? "1 documento trovato" : `${esito.trovate.length} documenti trovati`);
+  // Cosa si cerca (Antonio, 23/12/2026): conteggio senza cookie, 1,5 s dopo l'ultima lettera, solo parole di documenti.
+  const contate = new Set<string>();
+  $effect(() => {
+    const parole = testo.trim().length >= 3 ? perStatistiche(testo) : "";
+    const come = !esito.trovate.length ? "nessuno" : esito.parziale ? "parziale" : "trovato";
+    if (!parole || contate.has(parole)) return;
+    const t = setTimeout(() => {
+      contate.add(parole);
+      try { (window as any).va?.("pageview", { route: `/_ordine/cerca-${come}`, path: `/_ordine/cerca-${come}/${parole}` }); } catch {}
+    }, 1500);
+    return () => clearTimeout(t);
+  });
   const esempi = ["visura catastale storica", "targa", "visura camerale srl", "ipoteca"];
 </script>
 

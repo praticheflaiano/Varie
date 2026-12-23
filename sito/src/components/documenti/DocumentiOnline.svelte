@@ -175,6 +175,16 @@
     try { (window as any).va?.("pageview", { route: `/_ordine/${nome}`, path: `/_ordine/${nome}/${scelta?.id ?? "nessuno"}` }); } catch {}
   }
 
+  // Ordine pagato e PDF scaricato (Antonio, 23/12/2026): una volta per ordine e per browser, solo il nome del documento.
+  function tracciaOrdine(nome: "pagato" | "scaricato") {
+    if (!ordine || ordine.prova) return;
+    try { const k = `pf-doc-${nome}-${codice}`; if (localStorage.getItem(k)) return; localStorage.setItem(k, "1"); } catch {}
+    const w = window as any, doc = ordine.titolo.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    try { w.va?.("pageview", { route: `/_ordine/${nome}`, path: `/_ordine/${nome}/${doc}` }); } catch {}
+    try { w.gtag?.("event", `documento_${nome}`, { documento: doc, value: ordine.prezzo / 100, currency: "EUR" }); } catch {}
+    try { if (w.__pfClarity) { w.clarity("event", `documento_${nome}`); w.clarity("upgrade", `documento_${nome}`); } } catch {}
+  }
+
   function manca(c: Campo, testo: string) {
     errore = testo;
     queueMicrotask(() => document.getElementById(`doc-${c.chiave}`)?.focus());
@@ -242,6 +252,7 @@
     caricamento = false;
     if (!ok) { ordine = null; chiediEmail = true; errore = status === 404 ? (dati.suggerimento ? `Questo ordine è stato fatto con un'altra email: ${dati.suggerimento}. Scrivi quella.` : "Ordine non trovato: apri di nuovo il link che ti abbiamo mandato per email.") : "Il servizio non risponde. Riprova tra poco."; return; }
     ordine = dati.ordine; chiediEmail = false; errore = "";
+    if (ordine!.stato !== "attesa_pagamento") tracciaOrdine("pagato");
     try { localStorage.setItem(CHIAVE, JSON.stringify({ o: codice, email })); } catch {}
     if (["attesa_pagamento", "pagato", "in_lavorazione"].includes(ordine!.stato) && controlli < 60) {
       controlli++; timer = setTimeout(leggiOrdine, controlli < 18 ? 10000 : 60000);
@@ -266,6 +277,7 @@
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([byte], { type: dati.tipo }));
     a.download = dati.nome; a.click();
+    tracciaOrdine("scaricato");
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   }
 
@@ -385,13 +397,13 @@
             </ul>
           </div>
           <div class="mt-5 grid gap-4 sm:grid-cols-2">
-            <div><label class={etichetta} for="doc-nome">Nome</label><input id="doc-nome" class={input} bind:value={cliente.nome} autocomplete="given-name" /></div>
-            <div><label class={etichetta} for="doc-cognome">Cognome</label><input id="doc-cognome" class={input} bind:value={cliente.cognome} autocomplete="family-name" /></div>
-            <div><label class={etichetta} for="doc-email">Email</label><input id="doc-email" type="email" class={input} bind:value={cliente.email} autocomplete="email" aria-describedby="doc-email-aiuto" />
+            <div><label class={etichetta} for="doc-nome">Nome</label><input id="doc-nome" name="first_name" class={input} bind:value={cliente.nome} autocomplete="given-name" /></div>
+            <div><label class={etichetta} for="doc-cognome">Cognome</label><input id="doc-cognome" name="last_name" class={input} bind:value={cliente.cognome} autocomplete="family-name" /></div>
+            <div><label class={etichetta} for="doc-email">Email</label><input id="doc-email" name="email" type="email" class={input} bind:value={cliente.email} autocomplete="email" aria-describedby="doc-email-aiuto" />
               <p id="doc-email-aiuto" class="mt-1 text-sm text-[#3F3F5A]">Ti mandiamo qui il documento. Usa la stessa email anche per pagare.</p></div>
             <div><label class={etichetta} for="doc-email-bis">Ripeti l'email</label><input id="doc-email-bis" type="email" class={input} bind:value={emailBis} autocomplete="off" aria-describedby="doc-email-bis-aiuto" />
               <p id="doc-email-bis-aiuto" class="mt-1 text-sm {emailBis && !cliente.email.trim().toLowerCase().startsWith(emailBis.trim().toLowerCase()) ? 'font-bold text-[#B81F56]' : 'text-[#3F3F5A]'}">{emailBis && !cliente.email.trim().toLowerCase().startsWith(emailBis.trim().toLowerCase()) ? "Le due email sono diverse: controllale." : "Serve a evitare errori: il documento arriva lì."}</p></div>
-            <div><label class={etichetta} for="doc-telefono">Cellulare</label><input id="doc-telefono" type="tel" class={input} bind:value={cliente.telefono} autocomplete="tel" aria-describedby="doc-telefono-aiuto" />
+            <div><label class={etichetta} for="doc-telefono">Cellulare</label><input id="doc-telefono" name="phone" type="tel" class={input} bind:value={cliente.telefono} autocomplete="tel" aria-describedby="doc-telefono-aiuto" />
               <p id="doc-telefono-aiuto" class="mt-1 text-sm text-[#3F3F5A]">Lo usiamo solo se c'è un problema con il tuo ordine.</p></div>
           </div>
           <fieldset class="mt-6 space-y-3 text-[#14142B]">
@@ -422,7 +434,7 @@
     {:else if chiediEmail}
       <form onsubmit={apriConEmail} novalidate>
         <label class={etichetta} for="doc-apri-email">Scrivi l'email con cui hai fatto l'ordine</label>
-        <input id="doc-apri-email" type="email" class={input} bind:value={email} autocomplete="email" />
+        <input id="doc-apri-email" name="email" type="email" class={input} bind:value={email} autocomplete="email" />
         {#if errore}<p class="mt-3 font-bold text-[#B81F56]" role="alert">{errore}</p>{/if}
         <button type="submit" class="mt-4 {bottone}">Apri l'ordine</button>
       </form>

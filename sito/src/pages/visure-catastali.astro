@@ -10,6 +10,7 @@ import DocumentiOnline from "~/components/documenti/DocumentiOnline.svelte";
 import { DOCUMENTI_ONLINE } from "~/data/documenti-online";
 import { percorso } from "~/data/percorso-documenti";
 import { CONTACT } from "~/consts";
+import AssistenzaUfficio from "~/components/documenti/AssistenzaUfficio.astro";
 import RicercaDocumenti from "~/components/documenti/RicercaDocumenti.astro";
 import CondizioniDocumenti from "~/components/documenti/CondizioniDocumenti.astro";
 
@@ -46,6 +47,8 @@ const passi = [
     <p class="mb-4 text-[#3F3F5A]">Cerchi la <a href="/documenti-online/planimetria-catastale" class="font-bold" style="text-decoration:underline">planimetria</a>, una visura PRA, una visura camerale o un certificato? Sono tutti nella pagina <a href="/documenti-online" class="font-bold" style="text-decoration:underline">documenti online</a>.</p>
     <DocumentiOnline client:load api={API} modo="ordina" percorsi={CATASTO} whatsapp={CONTACT.whatsapp.link} />
   </section>
+
+  <div class="mx-auto max-w-5xl px-4 pb-10"><AssistenzaUfficio /></div>
 
   <CondizioniDocumenti />
   </div>

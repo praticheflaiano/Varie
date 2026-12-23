@@ -11,6 +11,7 @@ import FaqList from "~/components/ui/FaqList.astro";
 import DocumentiOnline from "~/components/documenti/DocumentiOnline.svelte";
 import EsempioDocumento from "~/components/documenti/EsempioDocumento.astro";
 import CondizioniDocumenti from "~/components/documenti/CondizioniDocumenti.astro";
+import AssistenzaUfficio from "~/components/documenti/AssistenzaUfficio.astro";
 import ComeFunziona from "~/components/documenti/ComeFunziona.astro";
 import TempiDocumento from "~/components/documenti/TempiDocumento.astro";
 import CopertinaDocumento from "~/components/documenti/CopertinaDocumento.astro";
@@ -109,6 +110,8 @@ const schede = [
     </div>
     <p class="mt-4 text-[#3F3F5A]">Non sei sicuro che sia il documento giusto? <a href="/documenti-online#quale-documento">Trova quello che ti serve</a> o <a href={waDubbio} data-wa-pronto target="_blank" rel="noopener">chiedilo a noi su WhatsApp</a>.</p>
   </section>
+
+  <div class="mx-auto max-w-5xl px-4 pb-10"><AssistenzaUfficio /></div>
 
   <section class="mx-auto max-w-5xl px-4 pt-2 pb-10">
     <h2 class="text-3xl font-extrabold text-[#14142B] sm:text-4xl">In breve</h2>
