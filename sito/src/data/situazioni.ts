@@ -293,7 +293,7 @@ export const SITUAZIONI: Situazione[] = [
       { t: "Dichiarazione di successione", d: "Dichiarazione, volture e documenti per la banca.", href: "/successioni" },
       { t: "Pensione di reversibilità", d: "La domanda all'INPS la presenta il nostro patronato.", href: "/pensioni" },
       { t: "730 del defunto", d: "La dichiarazione dei redditi che l'erede presenta per il defunto.", href: "/730" },
-      { t: "Volture dopo un decesso", d: "Luce, gas, TARI, affitto, telefono: cambiamo noi il nome.", href: "/volture-dopo-decesso" },
+      { t: "Volture dopo un decesso", d: "Luce, gas, TARI, affitto, telefono: cosa cambiare e chi può farlo.", href: "/volture-dopo-decesso" },
       { t: "Colf e badanti", d: "Se c'era una badante: chiusura del rapporto, TFR e comunicazione INPS.", href: "/colf-badanti" },
     ],
     strumenti: [

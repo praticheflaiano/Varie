@@ -6,7 +6,7 @@ import BaseLayout from "~/layouts/BaseLayout.astro";
 import JsonLdService from "~/components/seo/JsonLdService.astro";
 import FaqList from "~/components/ui/FaqList.astro";
 import { CONTACT } from "~/consts";
-import { VOCI, FAQ, FONTI } from "~/data/volture-decesso";
+import { VOCI, CHI, FAQ, FONTI } from "~/data/volture-decesso";
 
 const wa = CONTACT.whatsapp.number.replace("+", "");
 const waBase = `https://wa.me/${wa}?text=${encodeURIComponent("Ciao, è mancato un mio familiare e vorrei aiuto con le volture.")}`;
@@ -30,7 +30,7 @@ const tempi = [
       <div class="vd-in">
         <p class="vd-luogo">In ufficio a Roma Vigne Nuove, {CONTACT.address.street}<span class="vd-carta"> · Tel. {CONTACT.phone.landline} · WhatsApp {CONTACT.phone.mobile}</span></p>
         <h1>Volture dopo un decesso: cosa va cambiato di nome</h1>
-        <p class="vd-lead">Ci dispiace per la tua perdita. Qui trovi tutto quello che va intestato di nuovo, con i tempi e i documenti. Quasi tutto lo facciamo noi: acqua e veicoli no, ma ti diciamo come fare.</p>
+        <p class="vd-lead">Ci dispiace per la tua perdita. Qui trovi tutto quello che va intestato di nuovo, con i tempi e i documenti. Le volture della casa sono comprese nella successione. Le altre le concordiamo a parte. Acqua e veicoli li fai tu: ti diciamo come.</p>
         <div class="vd-az vd-no">
           <a class="vd-btn vd-lime" href="#lista">Prepara la tua lista</a>
           <a class="vd-btn vd-chiaro" href={waBase} target="_blank" rel="noopener">Scrivici su WhatsApp</a>
@@ -52,7 +52,7 @@ const tempi = [
             <div class="vd-testa">
               <span class="vd-casella" aria-hidden="true"></span>
               <h3>{v.t}</h3>
-              <span class="vd-chi">{v.noi ? "Lo facciamo noi" : "Lo fai tu"}</span>
+              <span class="vd-chi">{CHI[v.chi]}</span>
             </div>
             <p class="vd-quando"><b>Quando:</b> {v.quando}</p>
             <p class="vd-p">{v.cosa}</p>
@@ -85,7 +85,7 @@ const tempi = [
         <div><dt>Successione senza immobili</dt><dd>350 €</dd><dd class="vd-nota">Dichiarazione e documenti per la banca.</dd></div>
         <div><dt>Successione con immobili</dt><dd>600 €</dd><dd class="vd-nota">Comprese le volture al Catasto.</dd></div>
         <div><dt>Domanda di reversibilità</dt><dd>Gratis</dd><dd class="vd-nota">La presenta il Patronato ENASC.</dd></div>
-        <div><dt>Luce, gas, TARI e il resto</dt><dd>Costo detto prima</dd><dd class="vd-nota">Ci mandi la lista e ti rispondiamo con il prezzo.</dd></div>
+        <div><dt>Luce, gas, TARI e il resto</dt><dd>A parte</dd><dd class="vd-nota">Non sono compresi nella successione. Verifichiamo il tuo caso e concordiamo il costo prima di iniziare.</dd></div>
       </dl>
       <p class="vd-p">Imposte e bolli dello Stato e costi dei fornitori sono a parte. <a href="/prezzi">Tutti i prezzi</a></p>
       <div class="vd-az vd-no">
@@ -135,7 +135,7 @@ const tempi = [
     const nomi = (noi: string) => attive.filter((v) => v.dataset.noi === noi).map((v) => `- ${v.dataset.nome}`);
     const righe = ["Ciao, è mancato un mio familiare e devo cambiare intestazione a:", ...nomi("1")];
     if (nomi("0").length) righe.push("", "So che queste le faccio io:", ...nomi("0"));
-    righe.push("", "Quanto costa e cosa vi mando?");
+    righe.push("", "Potete occuparvene voi? Quanto costa e cosa vi mando?");
     wa.href = `https://wa.me/${wa.dataset.wa}?text=${encodeURIComponent(righe.join("\n"))}`;
   };
   chips.forEach((c) => c.addEventListener("click", () => {
