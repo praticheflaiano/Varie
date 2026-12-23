@@ -26,10 +26,6 @@ class handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         """Stato del servizio per il controllo giornaliero: GHL raggiungibile, Openapi, conteggi. Nessun dato dei clienti."""
-        if "elenco=docuengine" in self.path:   # diagnosi: solo il listino salvato, nessuna chiamata a Openapi
-            s = report._leggi_json("report/catalogo.json") or {}
-            return report.rispondi(self, 200, {"letto": s.get("letto"), "base": s.get("base"), "voci": [
-                {k: v.get(k) for k in ("id", "nome", "categoria", "prezzo", "prezzo_ricerca", "ricerca", "immediato", "allegati", "campi", "opzioni")} for v in s.get("voci") or []]})
         try:
             corpo = ordini.salute() if report.archivio.configurato() else {"errore": "archivio"}
         except Exception as e:

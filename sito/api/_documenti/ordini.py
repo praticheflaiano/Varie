@@ -70,7 +70,8 @@ PREZZI = {
     "catasto-ipoteche-immobile": 2900,
     "catasto-ipoteche-nazionale": 4900,
     # Documenti DocuEngine (catalogo letto da Openapi). PROPOSTA del 20/12/2026 con la stessa regola, sul listino pubblico
-    # DocuEngine letto il 20/12/2026 (console.openapi.com/apis/docuengine/pricing, IVA esclusa); prezzi veri da Antonio.
+    # DocuEngine letto il 20/12/2026 (console.openapi.com/apis/docuengine/pricing, IVA esclusa); costi uguali sul catalogo
+    # dell'account il 23/12/2026; prezzi veri da Antonio.
     # Una voce che il catalogo dell'account non ha (o che chiede allegati) non compare: vedi catalogo().
     "IT-planimetria-catastale": 2500,              # 6,90 €
     "IT-visura-targa-pra": 3500,                   # 16,70 €
@@ -271,6 +272,78 @@ def _togli_attesa(codice):
 
 # ---------- catalogo pubblico ----------
 
+# Identificativi veri del catalogo DocuEngine dell'account (GET /documents letto il 23/12/2026, 53 documenti): Openapi usa
+# codici esadecimali, non i nomi "IT-..." del listino pubblico, che restano i nostri (link di pagamento, pagine, prezzi GHL).
+DOCUENGINE_ID = {
+    "IT-planimetria-catastale": "68adcb047a0be68c265a74ba",
+    "IT-visura-targa-pra": "67d066772cbb7e30d3d93e33",
+    "IT-visura-bolli": "69cfb7cfaf0124ddabce128f",
+    "IT-visura-ordinaria-impresa-individuale": "6671a5719e6f0e447bc2659e",
+    "IT-visura-ordinaria-societa-persone": "6671a5549e6f0e447bc2659d",
+    "IT-visura-ordinaria-societa-capitale": "663df75d19a52195e23e315c",
+    "IT-visura-storica-impresa-individuale": "6671a5d69e6f0e447bc265a1",
+    "IT-visura-storica-societa-persone": "6671a5bf9e6f0e447bc265a0",
+    "IT-visura-storica-societa-capitale": "6671a5a29e6f0e447bc2659f",
+    "IT-certificato-di-iscrizione": "689c99942d09c0a9bcb946e8",
+    "IT-bilancio-ottico": "667443c29e6f0e447bc265aa",
+    "IT-visura-protesti-persona": "69b96b74327b41417c838fb0",
+}
+# Campi DocuEngine come li vede il cliente: nome del campo in Openapi (minuscolo) -> (etichetta, aiuto). None = campo facoltativo
+# che non si mostra (spedizione del certificato cartaceo: non la vendiamo).
+CAMPI_CLIENTE = {
+    "numero rea": ("Numero REA dell'impresa", "Solo le cifre, per esempio 1234567. Lo trovi su una vecchia visura. Se non ce l'hai, scrivici su WhatsApp prima di ordinare."),
+    "cciaa": ("Provincia della Camera di Commercio", "Le due lettere, per esempio RM."),
+    "tipo veicolo": ("Tipo di veicolo", ""),
+    "targa": ("Targa", "Senza spazi, per esempio AB123CD."),
+    "regione": ("Regione di residenza del proprietario", "Per esempio Lazio."),
+    "nome": ("Nome", ""),
+    "cognome": ("Cognome", ""),
+    "codice fiscale": ("Codice fiscale", ""),
+    "indirizzo spedizione": None, "telefono": None, "destinatario spedizione": None, "note": None,
+}
+CODICE_IMPRESA = ("Codice fiscale o partita IVA dell'impresa", "")
+
+
+def voce(ident):
+    """Voce del catalogo Openapi per un nostro identificativo, con nome e campi scritti per il cliente."""
+    v = report.voce(DOCUENGINE_ID.get(ident, ident))
+    if not v or ident not in DOCUENGINE_ID:
+        return v
+    campi = []
+    for c in v["campi"]:
+        chiave = c["nome"].strip().lower()
+        testo = CAMPI_CLIENTE.get(chiave, (c["nome"], c["aiuto"]))
+        if chiave == "codice fiscale" and ident in ("IT-certificato-di-iscrizione", "IT-bilancio-ottico"):
+            testo = CODICE_IMPRESA
+        if testo is None:
+            if not c["obbligatorio"]:
+                continue
+            testo = (c["nome"], c["aiuto"])
+        campi.append({**c, "nome": testo[0], "aiuto": testo[1], "origine": chiave})
+    return {**v, "nome": NOMI[ident], "campi": campi}
+
+
+def controlla_formati(v, valori):
+    """REA, provincia e targa nella forma attesa da Openapi: un errore qui costa al cliente un documento sbagliato.
+    Restituisce (valori sistemati, None) oppure (None, motivo)."""
+    valori = dict(valori)
+    for c in v["campi"]:
+        testo, origine = str(valori.get(c["chiave"]) or "").strip().upper(), c.get("origine")
+        if not testo or origine not in ("numero rea", "cciaa", "targa"):
+            continue
+        testo = re.sub(r"[\s.\-]", "", testo)
+        if origine == "numero rea":
+            testo = re.sub(r"^[A-Z]{2}(?=\d)", "", testo)
+            if not re.fullmatch(r"\d{1,9}", testo):
+                return None, "Numero REA: scrivi solo le cifre, per esempio 1234567."
+        elif origine == "cciaa" and not re.fullmatch(r"[A-Z]{2}", testo):
+            return None, "Provincia della Camera di Commercio: scrivi le due lettere, per esempio RM."
+        elif origine == "targa" and not re.fullmatch(r"[A-Z0-9]{4,8}", testo):
+            return None, "Targa: ricontrollala, per esempio AB123CD."
+        valori[c["chiave"]] = testo
+    return valori, None
+
+
 def vendibile(ident, v):
     """Una voce si vende se c'è nel catalogo, non chiede allegati e il prezzo copre ancora il costo Openapi."""
     if ident not in PREZZI or not v or v.get("allegati") or any(c.get("tipo") == "file" for c in v.get("campi", [])):
@@ -283,7 +356,7 @@ def catalogo():
     """Documenti in vendita, con campi e prezzo di vendita (IVA compresa)."""
     voci = []
     for ident in ORDINE_VOCI:
-        v = report.voce(ident)
+        v = voce(ident)
         if not vendibile(ident, v):
             continue
         voci.append({"id": ident, "nome": v["nome"], "descrizione": v["descrizione"], "tempi": TEMPI.get(ident, v["tempi"]), "prezzo": PREZZI[ident],
@@ -394,7 +467,7 @@ def _pulito(testo, n=80):
 def crea(dati, sito, ip=""):
     """Registra l'ordine prima del pagamento. Restituisce (ordine, None) oppure (None, motivo)."""
     ident = str(dati.get("documento") or "")
-    v = report.voce(ident) if ident in PREZZI else None
+    v = voce(ident) if ident in PREZZI else None
     if not vendibile(ident, v):
         return None, "Documento non disponibile."
     if not prezzo_coerente(ident):
@@ -418,6 +491,9 @@ def crea(dati, sito, ip=""):
     if report.normale(firma) != report.normale(f"{cliente['nome']} {cliente['cognome']}") and report.normale(firma) != report.normale(f"{cliente['cognome']} {cliente['nome']}"):
         return None, "Per firmare scrivi il tuo nome e cognome, uguali a quelli dei tuoi dati."
     valori = dati.get("valori") if isinstance(dati.get("valori"), dict) else {}
+    valori, motivo = controlla_formati(v, valori)
+    if valori is None:
+        return None, motivo
     ricerca, leggibili, _, costo = report.prepara(v, valori, [])
     if ricerca is None:
         return None, leggibili
@@ -517,7 +593,7 @@ def avvia(o):
         if _secondi_da(b.get("quando")) < BLOCCO_SECONDI:
             return o
         _scrivi(blocco, {"quando": iso()})
-    v = report.voce(o["documento"])
+    v = voce(o["documento"])
     if not v or not report._token():
         return _da_verificare(o, "Openapi non è configurato (manca il token) oppure il documento non è più disponibile.")
     c = o["cliente"]
@@ -730,7 +806,7 @@ def salute():
     return {"quando": iso(), "attivo": attivo(), "ghl": _ghl_stato(),
             "openapi": "manca" if not report._token() else ("prova" if report.in_prova() else "vero"),
             "accesso_openapi": {s: accesso_openapi(s) for s in LETTURE_OPENAPI},
-            "non_in_vendita": [NOMI[i] for i in ORDINE_VOCI if not vendibile(i, report.voce(i))],
+            "non_in_vendita": [NOMI[i] for i in ORDINE_VOCI if not vendibile(i, voce(i))],
             "link_pagamento": all(link_pagamento(p, i) for i, p in PREZZI.items()), "prezzi_ghl": controllo_prezzi_ghl(), **conti}
 
 
