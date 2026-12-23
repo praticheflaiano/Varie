@@ -21,6 +21,7 @@ Archivio (Vercel Blob privato, come la stima pensione):
   documenti/attesa/<codice>.json          segnaposto degli ordini in attesa di pagamento (impronte di email e telefono)
   documenti/aperti/<id>.json              pagamenti arrivati senza un ordine da abbinare
   documenti/blocchi/<codice>.json         blocco: la richiesta a Openapi parte una volta sola
+  documenti/avvisi/<codice>-<tipo>.json   blocco: ogni email di attesa parte una volta sola
   I file del documento stanno con la richiesta Openapi: report/file/<richiesta>/<n>.bin
 
 Variabili d'ambiente (progetto Vercel praticheflaiano-sito), oltre a quelle di report.py:
@@ -30,8 +31,8 @@ Variabili d'ambiente (progetto Vercel praticheflaiano-sito), oltre a quelle di r
                             richiesta di Antonio); il prezzo in centesimi resta come riserva
   DOCUMENTI_TOKEN           segreto dell'avviso di pagamento (intestazione x-documenti-token); se manca vale STIMA_PENSIONE_TOKEN
 """
-import hashlib, json, os, re, secrets, sys, time, urllib.parse
-from datetime import datetime, timedelta, timezone
+import hashlib, html, json, os, re, secrets, sys, time, urllib.parse
+from datetime import date, datetime, timedelta, timezone
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(QUI, "..", "_report"))
@@ -618,7 +619,12 @@ def avvia(o):
     o["richiesta"] = r["codice"]
     o["storia"].append({"quando": iso(), "evento": "richiesta inviata a Openapi"})
     salva(o)
-    return _da_richiesta(o, report.allega(r))
+    o = _da_richiesta(o, report.allega(r))
+    try:
+        messaggi_attesa(o)
+    except Exception as e:   # un'email di cortesia non deve mai fermare l'ordine: ci riprova il giro
+        print("documenti: email di attesa non riuscita", type(e).__name__)
+    return o
 
 
 def _da_richiesta(o, r):
@@ -706,14 +712,169 @@ def _da_seguire(o):
 
 
 def aggiorna_tutti():
-    """Per il cron giornaliero: ordini pagati o in lavorazione, consegne e scritture nel CRM in attesa."""
+    """Per il giro di ogni ora e il cron giornaliero: ordini pagati o in lavorazione, consegne, scritture nel CRM in
+    attesa, email di attesa ai clienti e promemoria degli ordini non pagati."""
+    tutti = []
     for codice in _elenco("documenti/ordini"):
         o = carica(codice)
-        if _da_seguire(o):
-            try:
-                aggiorna(o)
-            except Exception as e:
-                print("documenti: aggiornamento non riuscito", type(e).__name__)
+        try:
+            if _da_seguire(o):
+                o = aggiorna(o)
+            if di_questo_ambiente(o):
+                tutti.append(o)
+                messaggi_attesa(o)
+        except Exception as e:
+            print("documenti: aggiornamento non riuscito", type(e).__name__)
+    try:
+        promemoria_non_pagati(tutti)
+    except Exception as e:
+        print("documenti: promemoria non riusciti", type(e).__name__)
+
+
+# ---------- email di attesa (testi approvati da Antonio il 23/12/2026) ----------
+# Quattro messaggi, uno per tipo e per ordine: richiesta partita, metà attesa, ritardo, ordine non pagato.
+# Queste funzioni NON salvano mai l'ordine: tra la lettura e l'invio può arrivare un pagamento o il documento, e un
+# salvataggio con i dati vecchi lo cancellerebbe. La memoria dell'invio è il file di blocco in documenti/avvisi/.
+
+PROMEMORIA_DOPO = 2 * 3600       # ordine non pagato: un solo promemoria, tra 2 ore...
+PROMEMORIA_ENTRO = 48 * 3600     # ...e 2 giorni dopo l'ordine
+GIORNI_SETTIMANA = ("lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica")
+MESI = ("gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre")
+
+
+def _ora_roma(quando=None):
+    """Ora italiana senza dipendere dai fusi orari del server: ora legale dall'ultima domenica di marzo all'ultima di ottobre (01:00 UTC)."""
+    q = quando or adesso()
+
+    def ultima_domenica(mese):
+        g = datetime(q.year, mese, 31, 1, tzinfo=timezone.utc)
+        return g - timedelta(days=(g.weekday() + 1) % 7)
+    return q + timedelta(hours=2 if ultima_domenica(3) <= q < ultima_domenica(10) else 1)
+
+
+def _pasquetta(y):
+    a, b, c = y % 19, y // 100, y % 100
+    h = (19 * a + b - b // 4 - (b - (b + 8) // 25 + 1) // 3 + 15) % 30
+    l = (32 + 2 * (b % 4) + 2 * (c // 4) - h - c % 4) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    n = h + l - 7 * m + 114
+    return date(y, n // 31, n % 31 + 1) + timedelta(days=1)
+
+
+def _lavorativo(g):
+    feste = {(1, 1), (6, 1), (25, 4), (1, 5), (2, 6), (15, 8), (4, 10), (1, 11), (8, 12), (25, 12), (26, 12)}
+    return g.weekday() < 5 and (g.day, g.month) not in feste and g != _pasquetta(g.year)
+
+
+def _piu_lavorativi(g, n):
+    while n > 0:
+        g += timedelta(days=1)
+        n -= _lavorativo(g)
+    return g
+
+
+def giorni_attesa(ident):
+    """Giorni lavorativi di attesa promessi dalla pagina del documento; 0 = arriva subito o in pochi minuti."""
+    t = tempi_di(ident)
+    m = re.search(r"(\d+) giorni lavorativi", t)
+    return int(m.group(1)) if m else 1 if "ore lavorative" in t else 0
+
+
+def previsto(o):
+    """(giorno di metà attesa, giorno previsto) dal pagamento. I documenti immediati valgono un giorno lavorativo."""
+    pagato = (o.get("pagamento") or {}).get("quando")
+    if not pagato:
+        return None, None
+    inizio = _ora_roma(datetime.strptime(pagato, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)).date()
+    while not _lavorativo(inizio):       # pagato di sabato o festivo: si conta dal primo giorno lavorativo
+        inizio += timedelta(days=1)
+    n = giorni_attesa(o.get("documento")) or 1
+    return _piu_lavorativi(inizio, (n + 1) // 2), _piu_lavorativi(inizio, n)
+
+
+def _giorno(g):
+    return f"{GIORNI_SETTIMANA[g.weekday()]} {g.day}{'°' if g.day == 1 else ''} {MESI[g.month - 1]}"
+
+
+def _una_volta(o, tipo, azione):
+    """Scrive nel CRM una volta sola per ordine e tipo. Se GHL non risponde toglie il blocco: ci riprova il giro dopo."""
+    if not crm.configurato():
+        return False
+    blocco = f"documenti/avvisi/{o['codice']}-{tipo}.json"
+    if _leggi(blocco) or not _scrivi(blocco, {"quando": iso()}, False):
+        return False
+    fatto = False
+    try:
+        ident = _contatto(o)
+        if ident and azione["tipo"] == "email":
+            principale, altra = (o.get("crm") or {}).get("email"), o["cliente"]["email"]
+            azione = {**azione, "a": altra if principale and principale != impronta_email(altra) else ""}
+        fatto = bool(ident) and _esegui(ident, azione)
+    finally:
+        if not fatto:
+            report._elimina(blocco)
+    return fatto
+
+
+def _email_attesa(o, tipo, oggetto, *righe):
+    link = f"<a href=\"{link_ordine(o)}\">{link_ordine(o)}</a>"
+    return _una_volta(o, tipo, {"tipo": "email", "oggetto": oggetto,
+                                "righe": [f"Ciao {html.escape(o['cliente']['nome'])},", *(r.replace("[ordine]", link) for r in righe), "Centro Pratiche Flaiano"]})
+
+
+def _di_giorno():
+    return 8 <= _ora_roma().hour < 20
+
+
+def messaggi_attesa(o):
+    """Ordine pagato e in lavorazione: richiesta partita (subito), metà attesa (da 3 giorni lavorativi), ritardo."""
+    if not o or o["stato"] != "in_lavorazione" or not di_questo_ambiente(o):
+        return
+    meta, fine = previsto(o)
+    if not fine:
+        return
+    giorni, oggi, titolo = giorni_attesa(o.get("documento")), _ora_roma().date(), o["titolo"]
+    if giorni and oggi <= fine:
+        _email_attesa(o, "partita", f"Richiesta partita: {titolo}",
+                      f"abbiamo ricevuto il pagamento e la richiesta è partita: <strong>{titolo}</strong>.",
+                      f"Questo documento non è immediato: lo aspettiamo entro <strong>{_giorno(fine)}</strong>. Appena arriva ti mandiamo un'email con il link per scaricarlo. Non devi fare altro.",
+                      "Qui vedi a che punto è: [ordine]", RECESSO)
+    if not _di_giorno():
+        return
+    if giorni >= 3 and meta <= oggi < fine:
+        _email_attesa(o, "meta", f"A che punto è il tuo documento: {titolo}",
+                      f"ti aggiorniamo sul tuo documento, <strong>{titolo}</strong>: la richiesta è in corso e la data prevista resta <strong>{_giorno(fine)}</strong>. Ti scriviamo noi appena è pronto.",
+                      "Qui vedi a che punto è: [ordine]")
+    if oggi > fine:
+        _una_volta(o, "ritardo-ufficio", {"tipo": "compito", "titolo": f"Documenti online: documento in ritardo ({titolo})",
+                   "testo": f"Previsto entro {_giorno(fine)} e non ancora arrivato da Openapi.\nCliente: {o['cliente']['nome']} {o['cliente']['cognome']} - {o['cliente']['email']} {o['cliente']['telefono']}"
+                            f"\nRichiesta nella pagina riservata: {o.get('richiesta') or 'n.d.'}\nPagina dell'ordine: {link_ordine(o)}\nIl cliente è stato avvisato per email del ritardo: va aggiornato appena ci sono notizie."})
+        _email_attesa(o, "ritardo", f"Il tuo documento è in ritardo: {titolo}",
+                      f"il tuo documento, <strong>{titolo}</strong>, doveva arrivare entro {_giorno(fine)} e non è ancora arrivato. Ci dispiace.",
+                      "Lo stiamo seguendo noi e ti aggiorniamo appena abbiamo notizie. Se l'ente non lo rilascia per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo per intero.",
+                      "Il tuo ordine: [ordine]")
+
+
+def promemoria_non_pagati(tutti):
+    """Un solo promemoria per cliente, sull'ordine più recente. Mai se nel frattempo ha pagato un altro ordine o se c'è un
+    pagamento arrivato dopo e non ancora abbinato (potrebbe essere il suo)."""
+    if not _di_giorno() or (in_produzione() and not attivo()):
+        return
+    aperti = [(_leggi(f"documenti/aperti/{i}.json") or {}).get("quando", "") for i in _elenco("documenti/aperti")]
+    for o in tutti:
+        if o["stato"] != "attesa_pagamento" or not PROMEMORIA_DOPO <= _secondi_da(o["creato"]) <= PROMEMORIA_ENTRO:
+            continue
+        chi = {o["cliente"]["email"], impronta_telefono(o["cliente"]["telefono"])}
+        altri = [x for x in tutti if x["codice"] != o["codice"] and chi & {x["cliente"]["email"], impronta_telefono(x["cliente"]["telefono"])}
+                 and _secondi_da(x["creato"]) <= ATTESA_ORE * 3600]
+        if any(x["stato"] != "attesa_pagamento" or (x["creato"], x["codice"]) > (o["creato"], o["codice"]) or _leggi(f"documenti/avvisi/{x['codice']}-promemoria.json") for x in altri):
+            continue
+        if any(q >= o["creato"] for q in aperti) or (carica(o["codice"]) or {}).get("stato") != "attesa_pagamento":   # riletto ora: può aver appena pagato
+            continue
+        _email_attesa(o, "promemoria", f"Il tuo ordine è salvato: {o['titolo']}",
+                      f"il tuo ordine per <strong>{o['titolo']}</strong> è salvato ma non risulta pagato.",
+                      "Se ti serve ancora, riprendi da qui: [ordine]",
+                      "Se hai avuto un problema con il pagamento, rispondi a questa email. Se hai cambiato idea, non devi fare nulla.")
 
 
 _salute = {}

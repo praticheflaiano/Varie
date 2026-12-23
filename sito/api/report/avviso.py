@@ -3,6 +3,8 @@ Report Persona - avvisi e manutenzione, senza accesso dell'utente.
 
 POST ?r=<codice>&k=<segreto>   avviso di Openapi: il report è pronto. Il contenuto dell'avviso non viene
                                usato: serve solo a far partire il controllo, che scarica il PDF da Openapi.
+GET ?giro=ordini               giro di ogni ora (repository statistiche-sito): solo gli ordini dei documenti online,
+                               con le email di attesa e i promemoria ai clienti.
 GET                            manutenzione giornaliera (cron di Vercel): cancella dall'archivio i report più
                                vecchi di 12 mesi e controlla le richieste ancora in lavorazione
                                e gli ordini dei documenti online (consegna ed email al cliente).
@@ -18,6 +20,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import ordini  # noqa: E402  (documenti venduti dal sito: avanzano con lo stesso avviso)
 
 
+ultimo_giro = 0
 ultima_manutenzione = 0   # in memoria: la pagina è pubblica, la manutenzione gira al massimo ogni 10 minuti
 
 
@@ -43,9 +46,13 @@ class handler(BaseHTTPRequestHandler):
         self._fatto()
 
     def do_GET(self):
-        global ultima_manutenzione
+        global ultima_manutenzione, ultimo_giro
         try:
-            if os.environ.get("REPORT_PERSONA_PASSWORD") and report.archivio.configurato() and time.time() - ultima_manutenzione > 600:
+            if (parse_qs(urlparse(self.path).query).get("giro") or [""])[0] == "ordini":
+                if report.archivio.configurato() and time.time() - ultimo_giro > 600:
+                    ultimo_giro = time.time()
+                    ordini.aggiorna_tutti()
+            elif os.environ.get("REPORT_PERSONA_PASSWORD") and report.archivio.configurato() and time.time() - ultima_manutenzione > 600:
                 ultima_manutenzione = time.time()
                 report.pulizia()
                 for r in report.tutte():

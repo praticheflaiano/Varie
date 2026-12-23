@@ -35,7 +35,7 @@ venduto al pubblico. Dietro ci sono due servizi di Openapi:
 | Pagina | `sito/src/pages/riservata/report-persona.astro` |
 | Logica (accesso, Openapi, archivio, CRM) | `sito/api/_report/report.py` |
 | Funzione della pagina | `sito/api/report/persona.py` |
-| Avviso di Openapi e manutenzione giornaliera | `sito/api/report/avviso.py` (cron in `sito/vercel.json`, ogni giorno alle 04:17 UTC) |
+| Avviso di Openapi e manutenzione giornaliera | `sito/api/report/avviso.py` (cron in `sito/vercel.json`, ogni giorno alle 08:17 UTC) |
 | Prove | `sito/api/_report/test_report.py` (Openapi e GHL finti) |
 
 Le funzioni girano nel progetto Vercel `praticheflaiano-sito`, come quelle della stima pensione

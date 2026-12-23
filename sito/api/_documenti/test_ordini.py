@@ -359,3 +359,107 @@ def test_ghl_irraggiungibile_non_blocca_gli_ordini(ordini, monkeypatch):
     assert ordini.controllo_prezzi_ghl(forza=True)["stato"] == "irraggiungibile"
     o, errore = nuovo(ordini)
     assert errore is None and o
+
+
+# ---------- email di attesa (23/12/2026) ----------
+
+def _quando(monkeypatch, ordini, testo):
+    from datetime import datetime, timezone
+    t = datetime.strptime(testo, "%Y-%m-%d %H:%M").replace(tzinfo=timezone.utc)
+    monkeypatch.setattr(ordini, "adesso", lambda: t)
+
+
+def _lento(ordini, monkeypatch, tempi="entro 3 giorni lavorativi"):
+    """Ordine pagato per un documento non immediato, con Openapi che non risponde ancora."""
+    tr.stato["catasto_stato"] = "in_erogazione"
+    monkeypatch.setitem(ordini.TEMPI, "catasto-visura-soggetto", tempi)
+    o, _ = nuovo(ordini)
+    return ordini.paga(o["codice"], "simulato")
+
+
+def test_ora_e_giorni_lavorativi(ordini, monkeypatch):
+    from datetime import date, datetime, timezone
+    u = lambda *a: datetime(*a, tzinfo=timezone.utc)
+    assert ordini._ora_roma(u(2026, 12, 23, 12)).hour == 13 and ordini._ora_roma(u(2027, 7, 1, 12)).hour == 14
+    assert ordini._ora_roma(u(2027, 3, 28, 0, 59)).hour == 1 and ordini._ora_roma(u(2027, 3, 28, 1)).hour == 3
+    assert ordini._pasquetta(2027) == date(2027, 3, 29) and ordini._pasquetta(2026) == date(2026, 4, 6)
+    assert ordini._piu_lavorativi(date(2026, 12, 24), 3) == date(2026, 12, 30)      # salta Natale, sabato e domenica
+    assert [ordini.giorni_attesa(i) for i in ("IT-visura-bolli", "IT-visura-targa-pra", "IT-certificato-di-iscrizione", "IT-bilancio-ottico", "catasto-visura-immobile",
+            "ve-89031e957e9cebc4f6e64948f2353727", "ve-526b6c8415936433f5a217d2bf7d2a72")] == [3, 1, 1, 0, 0, 5, 30]
+    assert ordini.previsto({"documento": "IT-visura-bolli", "pagamento": {"quando": "2026-12-26T10:00:00Z"}})[1] == date(2026, 12, 31)
+
+
+def test_email_di_attesa_una_volta_sola(ordini, monkeypatch):
+    _quando(monkeypatch, ordini, "2026-12-24 21:30")                               # anche di notte: è la conferma dell'ordine
+    o = _lento(ordini, monkeypatch)
+    ogg = lambda: [e["subject"].split(":")[0] for e in tr.stato["email"]]
+    assert ogg() == ["Richiesta partita"] and "mercoledì 30 dicembre" in tr.stato["email"][0]["html"] and "art. 59" in tr.stato["email"][0]["html"]
+    ordini.aggiorna_tutti()
+    assert len(ogg()) == 1
+    _quando(monkeypatch, ordini, "2026-12-29 04:00")                               # metà attesa, ma è notte
+    ordini.aggiorna_tutti()
+    assert len(ogg()) == 1
+    _quando(monkeypatch, ordini, "2026-12-29 09:00")
+    ordini.aggiorna_tutti(); ordini.aggiorna_tutti()
+    assert ogg()[1:] == ["A che punto è il tuo documento"] and not tr.stato["compiti"]
+    _quando(monkeypatch, ordini, "2026-12-30 15:00")                               # ultimo giorno utile: niente
+    ordini.aggiorna_tutti()
+    assert len(ogg()) == 2
+    _quando(monkeypatch, ordini, "2026-12-31 09:00")
+    ordini.aggiorna_tutti(); ordini.aggiorna_tutti()
+    assert ogg()[2:] == ["Il tuo documento è in ritardo"] and len(tr.stato["compiti"]) == 1 and "rimborsiamo" in tr.stato["email"][-1]["html"]
+    tr.stato["catasto_stato"] = "evasa"
+    ordini.aggiorna_tutti()
+    assert ordini.carica(o["codice"])["stato"] == "pronto" and ogg()[3:] == ["Il tuo documento è pronto"]
+
+
+def test_documento_immediato_o_breve_senza_meta_attesa(ordini, monkeypatch):
+    _quando(monkeypatch, ordini, "2027-01-12 09:00")
+    _lento(ordini, monkeypatch, "in pochi minuti")
+    assert not tr.stato["email"]                                                   # immediato: nessuna conferma in più
+    _quando(monkeypatch, ordini, "2027-01-14 09:00")
+    ordini.aggiorna_tutti()
+    assert ["ritardo" in e["subject"] for e in tr.stato["email"]] == [True]
+
+
+def test_promemoria_non_pagato(ordini, monkeypatch):
+    _quando(monkeypatch, ordini, "2027-01-12 09:00")
+    vecchio, _ = nuovo(ordini)
+    _quando(monkeypatch, ordini, "2027-01-12 09:10")
+    o, _ = nuovo(ordini)                                                           # stesso cliente: vale solo il più recente
+    _quando(monkeypatch, ordini, "2027-01-12 10:00")
+    ordini.aggiorna_tutti()
+    assert not tr.stato["email"]
+    _quando(monkeypatch, ordini, "2027-01-12 11:30")
+    ordini.aggiorna_tutti(); ordini.aggiorna_tutti()
+    assert len(tr.stato["email"]) == 1 and o["codice"] in tr.stato["email"][0]["html"] and "non risulta pagato" in tr.stato["email"][0]["html"]
+    assert ordini.carica(o["codice"])["stato"] == "attesa_pagamento" and ordini.paga(o["codice"], "ghl")["stato"] == "pronto"
+    n = len(tr.stato["email"])
+    ordini.aggiorna_tutti()
+    assert len(tr.stato["email"]) == n                                             # ha pagato: niente promemoria sul vecchio
+
+
+def test_promemoria_fermo_se_ce_un_pagamento_da_abbinare_o_e_tardi(ordini, monkeypatch):
+    _quando(monkeypatch, ordini, "2027-01-12 09:00")
+    nuovo(ordini)
+    nuovo(ordini, cliente={**CLIENTE, "email": "altra@example.com", "telefono": "3399999999"})
+    assert ordini.paga_da_contatto("sconosciuto@example.com", "", "z", "") is None
+    _quando(monkeypatch, ordini, "2027-01-12 12:00")
+    ordini.aggiorna_tutti()
+    assert not tr.stato["email"]
+    for i in ordini._elenco("documenti/aperti"):
+        ordini.report._elimina(f"documenti/aperti/{i}.json")
+    _quando(monkeypatch, ordini, "2027-01-14 12:00")
+    ordini.aggiorna_tutti()
+    assert not tr.stato["email"]
+
+
+def test_email_di_attesa_ripetuta_se_ghl_non_risponde(ordini, monkeypatch):
+    _quando(monkeypatch, ordini, "2027-01-12 09:00")
+    vero = ordini._esegui
+    monkeypatch.setattr(ordini, "_esegui", lambda *a: False)
+    _lento(ordini, monkeypatch)
+    assert not tr.stato["email"]
+    monkeypatch.setattr(ordini, "_esegui", vero)
+    ordini.aggiorna_tutti()
+    assert [e["subject"].split(":")[0] for e in tr.stato["email"]] == ["Richiesta partita"]
