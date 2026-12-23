@@ -1,11 +1,119 @@
 ---
-// Modulo di richiesta online (noindex): frammento richiesta.html con il modulo GHL.
+// "Fallo online" (noindex): prima la scelta della pratica, poi il modulo generico solo per ciò che non ha un percorso suo.
+// Richiesta di Antonio, 23/12/2026. Scelte e destinazioni: src/data/richiesta-online.ts.
+// ?servizio=<chiave di SCRIVICI> apre subito il modulo con l'argomento già scritto (dalle pagine servizio).
 import BaseLayout from "~/layouts/BaseLayout.astro";
-import body from "~/fragments/richiesta.html?raw";
-const ld = null;
+import { CONTACT } from "~/consts";
+import { IN_UFFICIO, SCRIVICI, SUBITO } from "~/data/richiesta-online";
+const MODULO = "https://link.arcanis.it/widget/form/ku6WJpaOXROUxESx8lpO";
+const nomi = Object.fromEntries(Object.entries(SCRIVICI).map(([k, v]) => [k, k === "altro" ? "" : v.nome]));
 ---
-<BaseLayout title={"Richiesta online"} description={"Invia la tua richiesta online al Centro Pratiche Flaiano: ti ricontattiamo noi."} noindex={true}>
-  <link slot="head" rel="stylesheet" href="/landing.css" />
-  {ld && <script slot="head" type="application/ld+json" set:html={ld} />}
-  <div class="lp"><Fragment set:html={body} /></div>
+<BaseLayout title="Fallo online: scegli la pratica" description="Scegli cosa ti serve: NASpI, dimissioni, successione e documenti partono subito online. Per il resto scrivi al Centro Pratiche Flaiano di Roma." noindex={true}>
+  <div class="ro">
+    <section class="wrap ro-testa">
+      <h1>Cosa vuoi fare <span class="hl-lime">online?</span></h1>
+      <p>Scegli la tua pratica: ti portiamo subito al punto giusto.</p>
+    </section>
+
+    <div id="scelta" class="wrap ro-scelta">
+      <section aria-labelledby="ro-subito">
+        <h2 id="ro-subito">Parti subito da qui</h2>
+        <ul class="ro-carte">
+          {SUBITO.map((s) => <li><a href={s.href} data-richiesta={s.id}><b>{s.nome}</b><span>{s.testo}</span><i aria-hidden="true">→</i></a></li>)}
+        </ul>
+      </section>
+
+      <section aria-labelledby="ro-altro">
+        <h2 id="ro-altro">Per queste scrivici</h2>
+        <p>Ci lasci nome e telefono e ti rispondiamo in orario d'ufficio.</p>
+        <ul class="ro-voci">
+          {Object.entries(SCRIVICI).filter(([, v]) => v.elenco).map(([k, v]) => <li><a href={`/richiesta?servizio=${k}`} data-richiesta={k} data-modulo={k}>{v.nome}</a></li>)}
+        </ul>
+      </section>
+
+      <section aria-labelledby="ro-ufficio">
+        <h2 id="ro-ufficio">Queste si fanno in ufficio</h2>
+        <ul class="ro-voci ro-uff">
+          {IN_UFFICIO.map((s) => <li><a href={s.href} data-richiesta={s.id}><b>{s.nome}</b><span>{s.testo}</span></a></li>)}
+        </ul>
+        <p>Vuoi solo sapere quanto ti spetta? Usa i <a href="/calcolatori">calcolatori gratuiti</a>.</p>
+      </section>
+    </div>
+
+    <section id="modulo" class="wrap ro-modulo" aria-labelledby="ro-titolo" hidden>
+      <a href="/richiesta" class="ro-indietro" data-indietro>← Cambia pratica</a>
+      <h2 id="ro-titolo" tabindex="-1">Scrivici</h2>
+      <p>Lasciaci i tuoi dati e cosa ti serve. Ti rispondiamo in orario d'ufficio.</p>
+      <p class="ro-nota" id="ro-nota"><b>NASpI, dimissioni o successione?</b> Hanno il loro modulo: <a href="/naspi#richiesta-online">NASpI</a>, <a href="/dimissioni-online#mandato">dimissioni</a>, <a href="/successioni#verifica">successione</a>. Da lì la pratica parte prima.</p>
+      <div class="ro-form"></div>
+      <p>Preferisci parlarne? <a href="/prenota">Prenota</a>, chiama il <a href={`tel:${CONTACT.phone.landlineRaw}`}>{CONTACT.phone.landline}</a> o scrivi su <a href={CONTACT.whatsapp.link} target="_blank" rel="noopener">WhatsApp</a>.</p>
+    </section>
+    <noscript><div class="wrap ro-form"><iframe src={MODULO} title="Modulo di richiesta" height="760"></iframe></div></noscript>
+  </div>
+
+  <script is:inline define:vars={{ nomi, MODULO }}>
+    (function () {
+      var scelta = document.getElementById("scelta"), testa = document.querySelector(".ro-testa"), modulo = document.getElementById("modulo");
+      var titolo = document.getElementById("ro-titolo"), posto = modulo.querySelector(".ro-form"), titoloPagina = document.title;
+      function conta(id) { try { window.va && window.va("pageview", { route: "/_richiesta", path: "/_richiesta/" + id }); } catch (e) {} }
+      function apri(k, fuoco) {
+        var nome = nomi[k];
+        titolo.textContent = nome ? "Scrivici: " + nome : "Scrivici cosa ti serve";
+        document.getElementById("ro-nota").hidden = Boolean(nome);   // solo per "Un'altra cosa": lì si può ancora sbagliare strada
+        document.title = titolo.textContent + " | Pratiche Flaiano";
+        var f = document.createElement("iframe");
+        f.src = MODULO + (nome ? "?messaggio_dal_sito=" + encodeURIComponent(nome + ": ") : "");
+        f.id = "inline-ku6WJpaOXROUxESx8lpO"; f.title = "Modulo di richiesta"; f.height = "760";
+        f.setAttribute("data-form-id", "ku6WJpaOXROUxESx8lpO"); f.setAttribute("data-layout", "{'id':'INLINE'}");
+        posto.replaceChildren(f);
+        var s = document.createElement("script"); s.src = "https://link.arcanis.it/js/form_embed.js"; posto.appendChild(s);
+        scelta.hidden = testa.hidden = true; modulo.hidden = false;
+        if (fuoco) { window.scrollTo(0, 0); titolo.focus({ preventScroll: true }); }
+      }
+      function chiudi(fuoco) {
+        scelta.hidden = testa.hidden = false; modulo.hidden = true; posto.replaceChildren(); document.title = titoloPagina;
+        if (fuoco) window.scrollTo(0, 0);
+      }
+      function daIndirizzo(fuoco) {
+        var k = new URLSearchParams(location.search).get("servizio");
+        if (k && Object.prototype.hasOwnProperty.call(nomi, k)) apri(k, fuoco); else chiudi(fuoco);
+      }
+      document.addEventListener("click", function (e) {
+        var a = e.target.closest && e.target.closest("[data-richiesta],[data-indietro]");
+        if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+        if (a.dataset.richiesta) conta(a.dataset.richiesta);
+        if (a.dataset.modulo || a.hasAttribute("data-indietro")) { e.preventDefault(); history.pushState(null, "", a.getAttribute("href")); daIndirizzo(true); }
+      });
+      addEventListener("popstate", function () { daIndirizzo(true); });
+      daIndirizzo(false);
+    })();
+  </script>
 </BaseLayout>
+
+<style>
+  .ro { background: #F1EEFF; color: #14142B; padding-block: 40px 72px; }
+  .ro [hidden] { display: none !important; }
+  .ro-testa { display: flex; flex-direction: column; gap: 14px; padding-bottom: 28px; }
+  .ro-testa p { font-size: 20px; line-height: 1.5; max-width: 680px; }
+  .ro-scelta { display: flex; flex-direction: column; gap: 40px; }
+  .ro-scelta section { display: flex; flex-direction: column; gap: 14px; }
+  .ro h2 { font-size: clamp(26px, 3.4vw, 34px); }
+  .ro ul { list-style: none; margin: 0; padding: 0; }
+  .ro-carte { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+  .ro-carte a { height: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: start; gap: 6px 14px; background: #fff; border: 2px solid #fff; border-radius: 24px; padding: 20px 22px; color: #14142B; text-decoration: none; }
+  .ro-carte a:hover, .ro-voci a:hover { border-color: #5B3DF5; }
+  .ro-carte b { font-size: 20px; line-height: 1.2; }
+  .ro-carte span { grid-column: 1; font-size: 16px; line-height: 1.45; color: #3F3F5A; }
+  .ro-carte i { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-style: normal; font-weight: 800; font-size: 22px; color: #5B3DF5; }
+  .ro-voci { display: flex; flex-wrap: wrap; gap: 10px; }
+  .ro-voci a { display: flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 999px; background: #fff; border: 2px solid #D9D2FF; color: #14142B; font-weight: 700; text-decoration: none; }
+  .ro-uff a { flex-direction: column; align-items: flex-start; border-radius: 20px; padding: 12px 20px; }
+  .ro-uff span { font-weight: 400; font-size: 15px; color: #3F3F5A; }
+  .ro-modulo { display: flex; flex-direction: column; gap: 14px; max-width: 760px; }
+  .ro-modulo h2:focus { outline: none; }
+  .ro-indietro { align-self: flex-start; font-weight: 700; padding: 10px 0; }
+  .ro-nota { background: #D4FF4F; border-radius: 18px; padding: 14px 18px; line-height: 1.5; }
+  .ro-nota a { color: #14142B; font-weight: 700; text-decoration: underline; }
+  .ro-form { background: #fff; border-radius: 28px; padding: 16px; }
+  .ro-form :global(iframe) { width: 100%; min-height: 760px; border: 0; border-radius: 16px; }
+</style>

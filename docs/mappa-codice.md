@@ -134,6 +134,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/recensioni.ts` — Recensioni lasciate dai clienti sulla scheda Google dell'ufficio, trascritte così come sono (controllo del 10/11/2026: 5,0 su 299 recensioni).
 - `sito/src/data/ricerca-documenti.mjs` — Barra di ricerca dei documenti online (richiesta di Antonio del 23/12/2026): parole con cui le persone chiamano ogni documento.
 - `sito/src/data/ricerca-sinonimi.ts` — Parole comuni → pagine del sito.
+- `sito/src/data/richiesta-online.ts` — Scelte della pagina /richiesta ("Fallo online" della home e di /prenota).
 - `sito/src/data/servizio-collegato.mjs` — Riquadro "servizio collegato" in alto negli articoli più letti (richiesta di Antonio del 17/12/2026).
 - `sito/src/data/situazioni.ts` — Pagine "per situazione di vita" (27/11/2026): per chi non sa come si chiama la pratica ma sa cosa gli è successo.
 - `sito/src/data/verifica-successione.ts` — Domande e regole della verifica "Ti serve la successione?" (componente ui/VerificaSuccessione.astro).
@@ -146,7 +147,6 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/fragments/invalidita-104.html` — Frammento HTML grezzo incollato in `sito/src/consts.ts`, `sito/src/pages/invalidita-104.astro`.
 - `sito/src/fragments/isee.html` — Frammento HTML grezzo incollato in `sito/src/pages/isee.astro`.
 - `sito/src/fragments/naspi.html` — Frammento HTML grezzo incollato in `sito/src/pages/naspi.astro`.
-- `sito/src/fragments/richiesta.html` — Frammento HTML grezzo incollato in `sito/src/pages/richiesta.astro`.
 - `sito/src/fragments/successioni.html` — (senza descrizione) Frammento HTML non importato da nessun file.
 
 ## sito/src/layouts/
@@ -239,7 +239,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/raccomandata-send.astro` — Pagina servizio ritiro raccomandate SEND (ServiceLanding).
 - `sito/src/pages/recensioni.astro` — Pagina /recensioni: le recensioni Google trascritte (GoogleReviews).
 - `sito/src/pages/red-invciv.astro` — Pagina servizio RED, ICRIC, ICLAV e ACC.AS/PS (ServiceLanding).
-- `sito/src/pages/richiesta.astro` — Modulo di richiesta online (noindex): frammento richiesta.html con il modulo GHL.
+- `sito/src/pages/richiesta.astro` — "Fallo online" (noindex): prima la scelta della pratica, poi il modulo generico solo per ciò che non ha un percorso suo.
 - `sito/src/pages/rss.xml.ts` — Feed RSS del blog (/rss.xml) dagli articoli visibili.
 - `sito/src/pages/saldo-giacenza-mutuo-isee.astro` — Guida per l'ISEE: saldo, giacenza media e mutuo residuo banca per banca, con riquadri apribili (<details>) e ricerca.
 - `sito/src/pages/scadenze.astro` — Scadenze del mese.

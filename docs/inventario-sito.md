@@ -93,7 +93,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /raccomandata-send — Raccomandata SEND a Roma: ritiro gratis | Flaiano
 - /recensioni — Recensioni del Centro Pratiche Flaiano
 - /red-invciv — Modello RED 2026, ICRIC, ICLAV e ACC.AS/PS a Roma
-- /richiesta — Richiesta online
+- /richiesta — Fallo online: scegli la pratica
 - /riservata/report-persona — Documenti Openapi - area riservata
 - /saldo-giacenza-mutuo-isee — Saldo, giacenza media e mutuo per ISEE: banca per banca
 - /scadenze — Scadenze fiscali e INPS: dicembre-marzo

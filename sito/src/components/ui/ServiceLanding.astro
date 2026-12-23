@@ -4,6 +4,7 @@
  * Mostrare solo prezzi già pubblicati: se il prezzo non e pubblico, si usa il riquadro "te lo diciamo prima".
  */
 import { BOOKING, CONTACT, REVIEWS } from "~/consts";
+import { SCRIVICI } from "~/data/richiesta-online";
 
 interface Card { t: string; d: string }
 interface Faq { q: string; a: string }
@@ -37,7 +38,10 @@ const {
   eyebrow, title, highlight, lead, bookingHref = BOOKING.arcanisGroup, chat, sticker, strip,
   needTitle = "Ti serve se…", needsLead, needs, steps, docsTitle = "Cosa ti serve", docs = [], docsGroups, docsNote, price, faqs, related, heroCta, online, daCasa = false,
 } = Astro.props;
-const onlineHref = daCasa ? "#da-casa" : (online?.href ?? "/richiesta");
+// Senza un percorso online suo: modulo generico già aperto sul servizio di questa pagina (src/data/richiesta-online.ts).
+const slugPagina = Astro.url.pathname.replace(/\/$/, "").split("/").pop() ?? "";
+const richiestaHref = slugPagina in SCRIVICI ? `/richiesta?servizio=${slugPagina}` : "/richiesta";
+const onlineHref = daCasa ? "#da-casa" : (online?.href ?? richiestaHref);
 
 const needClass = ["c39", "c41", "c40"];
 const check = `<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4FF4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>`;
@@ -58,7 +62,7 @@ const check = `<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24
         ) : (
           <>
             <a href={bookingHref} class="c18">Prenota in 30 secondi</a>
-            <a href={daCasa ? "#da-casa" : "/richiesta"} class="c20">Fai tutto online</a>
+            <a href={daCasa ? "#da-casa" : richiestaHref} class="c20">Fai tutto online</a>
           </>
         )}
       </div>
