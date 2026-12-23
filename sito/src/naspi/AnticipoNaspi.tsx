@@ -94,7 +94,7 @@ const AnticipoNaspi: React.FC = () => {
                     ) : (
                         <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-sm text-slate-800">{r.error}</div>
                     )}
-                    <a href="/naspi#richiesta-online" className="mt-auto bg-slate-900 hover:bg-slate-800 py-3 px-5 rounded-full font-bold text-white flex items-center justify-center gap-2 no-underline">
+                    <a href="/anticipo-naspi#richiesta-anticipo" className="mt-auto bg-slate-900 hover:bg-slate-800 py-3 px-5 rounded-full font-bold text-white flex items-center justify-center gap-2 no-underline">
                         Fai la domanda con noi <ArrowRight className="w-5 h-5" aria-hidden="true" />
                     </a>
                     <p className="text-xs text-slate-700 m-0">Stima indicativa. L'importo esatto è quello del provvedimento INPS.</p>

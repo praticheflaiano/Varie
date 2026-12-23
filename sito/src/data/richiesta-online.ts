@@ -12,7 +12,7 @@ export interface Scelta { id: string; nome: string; testo: string; href: string 
 /** Pratiche con il loro percorso online: si apre la pagina del servizio, già sul punto giusto. */
 export const SUBITO: Scelta[] = [
   { id: "naspi", nome: "Domanda di disoccupazione (NASpI)", testo: "Compili il modulo e carichi i documenti. La domanda è gratis, senza SPID.", href: "/naspi#richiesta-online" },
-  { id: "anticipo-naspi", nome: "Anticipo NASpI", testo: "Per chi apre la partita IVA. Compili il modulo della NASpI, poi ci mandi su WhatsApp i documenti dell'attività.", href: "/naspi#richiesta-online" },
+  { id: "anticipo-naspi", nome: "Anticipo NASpI", testo: "Per chi prende la NASpI e apre un'attività: compili il modulo e carichi la partita IVA. Gratis.", href: "/anticipo-naspi#richiesta-anticipo" },
   { id: "dimissioni", nome: "Dimissioni", testo: "Compili il mandato, paghi con carta e le inviamo noi. Anche senza SPID.", href: "/dimissioni-online#mandato" },
   { id: "successione", nome: "Successione", testo: "Rispondi a poche domande e vedi subito se serve, entro quando e con quali documenti.", href: "/successioni#verifica" },
   ...(DOCUMENTI_ONLINE_ATTIVO ? [{ id: "documenti", nome: "Visure e certificati", testo: "Catasto, ipoteche, PRA, Camera di Commercio: ordini e ricevi il PDF.", href: "/documenti-online" }] : []),
