@@ -299,6 +299,10 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Carta d'identità cartacea: cosa cambia", "/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma", "guida"],
   ),
   ...gruppo(
+    ["voto fuori sede", "fuori sede", "votare fuori sede", "elettori fuori sede", "voto studenti fuori sede", "votare dove vivo", "voto caregiver", "elezioni 2027"],
+    ["Voto fuori sede 2027: domanda entro il 31 dicembre", "/blog/voto-fuori-sede-2027-domanda-31-dicembre-studenti-lavoratori-caregiver", "guida"],
+  ),
+  ...gruppo(
     ["send", "raccomandata", "avviso send", "notifica digitale", "raccomandata online", "avviso di giacenza", "raccomandata send"],
     ["Raccomandata SEND: la ritiriamo noi", "/raccomandata-send", "servizio", true],
   ),
@@ -342,7 +346,8 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["pensione gennaio", "pensione gennaio 2027", "pagamento pensione gennaio", "cedolino gennaio", "cedolino pensione gennaio 2027"], ["Pensione gennaio 2027: data di pagamento, aumento e cedolino", "/blog/pensione-gennaio-2027-data-pagamento-cedolino", "guida"]),
   ...gruppo(["somma aggiuntiva", "somma aggiuntiva naspi", "somma non imponibile", "bonus naspi", "somma aggiuntiva cassa integrazione"], ["Somma aggiuntiva NASpI 2026: quando arriva e quanto è", "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026", "guida"]),
   ...gruppo(["c2 storico", "c2 storico online", "portale lazio lavoro", "sil regione lazio", "certificato stato di disoccupazione"], ["C2 storico online nel Lazio: come richiederlo", "/blog/c2-storico-lazio-come-richiederlo-online", "guida"]),
-  ...gruppo(["isee quando non conviene", "isee 2027 documenti", "documenti isee 2027", "a che anno si riferisce isee", "quando fare isee 2027"], ["ISEE 2027: a che anno si riferisce, quando farlo e documenti", "/blog/isee-2027-documenti-quando-rinnovare-roma", "guida"]),
+  ...gruppo(["isee quando non conviene", "isee non conviene", "isee non obbligatorio", "conviene fare isee", "isee alto", "senza isee"], ["ISEE: quando non conviene farlo", "/blog/isee-quando-non-conviene-farlo", "guida"], ["ISEE gratis: lo facciamo noi", "/isee", "servizio", true]),
+  ...gruppo(["isee 2027 documenti", "documenti isee 2027", "a che anno si riferisce isee", "quando fare isee 2027"], ["ISEE 2027: a che anno si riferisce, quando farlo e documenti", "/blog/isee-2027-documenti-quando-rinnovare-roma", "guida"]),
   ...gruppo(["scadenza tari", "tari 2027", "esenzione tari", "bonus tari", "rate tari roma"], ["TARI Roma: scadenze, esenzione e bonus sociale", "/blog/tari-roma-esenzione-bonus-sociale-riduzioni", "guida"]),
   ...gruppo(["festivita badanti", "festivita colf", "festivi badante", "ferie badante"], ["Badante convivente 2026: orari, riposi, festività", "/blog/badante-convivente-2026-orari-riposi-ferie-vitto-alloggio", "guida"]),
 
@@ -401,6 +406,12 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["protesti", "protestato", "sono protestato", "visura protesti", "cambiale protestata", "assegno protestato"], ["Sono protestato? Come saperlo", "/blog/sono-protestato-come-saperlo-visura-protesti", "guida"]),
   ...gruppo(["centrale rischi", "centrale dei rischi", "segnalazione banca d italia", "cattivo pagatore"], ["Centrale Rischi Banca d'Italia: come richiederla gratis", "/blog/centrale-rischi-banca-italia-come-richiederla-gratis", "guida"]),
   ...gruppo(["visura camerale", "camera di commercio", "registro imprese", "visura ditta"], ["Visura camerale: ordinaria, storica e quando è gratis", "/blog/visura-camerale-ordinaria-storica-differenza-gratis", "guida"]),
+  ...gruppo(["case popolari", "casa popolare", "bando case popolari", "alloggi popolari", "erp roma", "bando erp", "graduatoria case popolari"], ["Case popolari Roma: nuovo bando a gennaio 2027", "/blog/case-popolari-roma-nuovo-bando-2027-cosa-cambia", "guida"]),
+
+  ...gruppo(
+    ["addizionale comunale", "addizionale comunale roma", "addizionale irpef roma", "addizionale comunale 2027", "addizionale irpef comunale"],
+    ["Addizionale comunale IRPEF Roma 2027: aliquote ed esenzione", "/blog/addizionale-comunale-irpef-roma-2027-aliquote-esenzione", "guida"],
+  ),
 
   // Calcolatori: tenere IN FONDO. A parità di punti vince la voce che viene prima, quindi
   // "calcolo naspi" porta a /calcolo-naspi e "calcolo" da solo (o "quanto mi spetta") a /calcolatori.

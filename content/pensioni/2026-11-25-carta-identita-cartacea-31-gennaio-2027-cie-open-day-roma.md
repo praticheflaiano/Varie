@@ -1,14 +1,15 @@
 ---
-title: "Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma il 19 e 20 dicembre"
+title: "Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma dal 9 gennaio"
 seo_title: "Carta d'identità cartacea fino al 31/1/2027: CIE a Roma"
 slug: "carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma"
 date: 2026-11-25
-last_updated: 2026-12-16
+last_updated: 2026-12-23
 category: "pensioni"
 tags: ["carta-identita", "cie", "roma-capitale", "municipio-iii", "pensionati", "scadenze", "roma"]
 meta_description: "Carta d'identità cartacea a Roma: per pensione, INPS, banca e Poste vale fino al 31 gennaio 2027. Come avere la CIE: Agenda CIE o email al Municipio III."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
+  - "Roma Capitale, notizia \"CIE, open day 12 e 13 dicembre\" (ex Punti di Informazione Turistica chiusi dal 26 dicembre al 3 gennaio, aperture straordinarie di nuovo dal 9 e 10 gennaio 2027) - https://www.comune.roma.it/web/it/notizia/cie-open-day-12-13-dicembre-2026.page"
   - "Roma Capitale, notizia del 15 dicembre 2026 \"CIE, open day 19 e 20 dicembre\" - https://www.comune.roma.it/web/it/notizia/cie-open-day-19-20-dicembre-2026.page"
   - "Decreto-legge 26 giugno 2026, n. 108, art. 11 (testo vigente), convertito con modificazioni dalla legge 4 agosto 2026, n. 142 (G.U. n. 182 del 7/8/2026) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-06-26;108~art11!vig="
   - "Roma Capitale, notizia del 9 dicembre 2026 \"CIE, annullato open day del 12 e 13 dicembre\" (fermo nazionale ANPR del 12 dicembre, circolare 73/2026 del Ministero dell'Interno) - https://www.comune.roma.it/web/it/notizia/cie-annullato-open-day-12-13-dicembre-2026.page"
@@ -25,13 +26,13 @@ image: "/og/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma.jpg"
 image_alt: "Carta d'identità cartacea valida fino al 31/1/2027: CIE a Roma"
 ---
 
-# Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma il 19 e 20 dicembre
+# Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma dal 9 gennaio
 
-**Ultimo aggiornamento: 16 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 Hai ancora la **vecchia carta d'identità di carta**, anche se non è scaduta? Allora segnati due date. Per andare all'estero non vale più già dal **3 agosto 2026**, per effetto delle regole europee sui documenti d'identità. Per ritirare la pensione alle Poste, andare in banca, fare pratiche all'INPS o alla ASL puoi usarla ancora, ma **solo fino al 31 gennaio 2027** (art. 11 del decreto-legge n. 108 del 2026). Dopo quella data ti servirà la **Carta d'Identità Elettronica (CIE)** oppure un altro documento di riconoscimento valido, come il passaporto o la patente.
 
-A Roma i tempi per avere la CIE possono essere lunghi. Roma Capitale organizza **open day** nei fine settimana. Il prossimo è **sabato 19 e domenica 20 dicembre 2026**, con prenotazione dalle **ore 9 di venerdì 18 dicembre**: questa volta **il Municipio III non c'è**, ma ci sono i Municipi V e XV, gli ex Punti di Informazione Turistica e via Petroselli. Se abiti nel Municipio III (Vigne Nuove, Tufello, Conca d'Oro) puoi chiedere anche un appuntamento prioritario via email (vedi sotto).
+A Roma i tempi per avere la CIE possono essere lunghi. Roma Capitale organizza **open day** nei fine settimana. Dopo la pausa delle feste riprendono **sabato 9 e domenica 10 gennaio 2027**: sedi e orari Roma Capitale non li ha ancora indicati. Se abiti nel Municipio III (Vigne Nuove, Tufello, Conca d'Oro) puoi chiedere anche un appuntamento prioritario via email (vedi sotto).
 
 ## In breve
 
@@ -40,10 +41,10 @@ A Roma i tempi per avere la CIE possono essere lunghi. Roma Capitale organizza *
 | **Per l'espatrio** | la carta cartacea non vale più dal **3 agosto 2026**, anche se non è scaduta |
 | **Fino al 31 gennaio 2027** | la carta cartacea non scaduta vale ancora per pensione, INPS, sanità, assicurazioni, uffici pubblici, posta e atti giudiziari, banca e Poste |
 | **Contratti firmati entro il 3/8/2026** | per quel contratto la carta resta valida fino alla sua scadenza |
-| **Prossimo open day CIE a Roma** | **sabato 19 e domenica 20 dicembre 2026**: Municipi V e XV (solo sabato), ex Punti di Informazione Turistica e via Petroselli 52; **non** il Municipio III |
-| **Prenotazione** | obbligatoria, sull'Agenda CIE del Ministero dell'Interno: per il 19-20 dicembre **dalle ore 9 di venerdì 18 dicembre**, fino a esaurimento posti |
+| **Prossimo open day CIE a Roma** | le aperture straordinarie riprendono **sabato 9 e domenica 10 gennaio 2027**; sedi e orari non ancora indicati |
+| **Prenotazione** | obbligatoria, sull'Agenda CIE del Ministero dell'Interno, dal giorno indicato da Roma Capitale e fino a esaurimento posti |
 | **Cosa portare** | prenotazione, fototessera, carta di pagamento elettronico, vecchio documento |
-| **Fonte** | art. 11 D.L. 108/2026 (convertito dalla legge 142/2026) per le eccezioni fino al 31/1/2027; notizia Roma Capitale del 15/12/2026 per l'open day |
+| **Fonte** | art. 11 D.L. 108/2026 (convertito dalla legge 142/2026) per le eccezioni fino al 31/1/2027; notizia di Roma Capitale sull'open day del 12 e 13 dicembre per la ripresa di gennaio |
 
 > [Prenota un appuntamento al Centro Pratiche Flaiano](/prenota): se non riesci a prenotare la CIE online, ti aiutiamo noi.
 
@@ -72,14 +73,13 @@ Per i **casi di urgenza**, e fino al 31 dicembre 2027, la legge prevede anche ch
 
 ## Quando c'è il prossimo open day CIE a Roma?
 
-**Sabato 19 e domenica 20 dicembre 2026, con prenotazione dalle ore 9 di venerdì 18 dicembre** (notizia di Roma Capitale del 15 dicembre 2026). Il Municipio III questa volta non è tra le sedi aperte.
+**Le aperture straordinarie riprendono sabato 9 e domenica 10 gennaio 2027** (notizia di Roma Capitale sull'open day del 12 e 13 dicembre). Sedi, orari e giorno di prenotazione non sono ancora stati indicati: di solito escono pochi giorni prima.
 
-- **Municipio V**, via Torre Annunziata 1: sabato 19 dicembre dalle 8:30 alle 15.
-- **Municipio XV**, via Enrico Bassano 10: sabato 19 dicembre dalle 8:30 alle 16.
-- **Sportelli ex Punti di Informazione Turistica** di piazza delle Cinque Lune, piazza Sonnino e piazza Santa Maria Maggiore, e **punto di rilascio di via Petroselli 52**: sabato 19 dalle 8:30 alle 16:30 e domenica 20 dicembre dalle 8:30 alle 12:30.
+Gli sportelli negli ex Punti di Informazione Turistica restano **chiusi dal 26 dicembre al 3 gennaio**.
 
-Gli open day precedenti di dicembre:
+Gli open day di dicembre:
 
+- **19 e 20 dicembre 2026**: Municipi V, XI e XV, ex Punti di Informazione Turistica e via Petroselli 52. Il Municipio III non c'era.
 - **5 e 6 dicembre 2026**: aperture straordinarie anche al **Municipio III, via Fracchia 45** (la sede più vicina per chi abita a Vigne Nuove, Tufello, Conca d'Oro, Bufalotta e Porta di Roma), oltre al Municipio V, agli sportelli ex Punti di Informazione Turistica e al punto di rilascio di via Petroselli (notizia di Roma Capitale del 1° dicembre 2026).
 - **12 e 13 dicembre 2026**: previsto negli ex Punti di Informazione Turistica, in via Petroselli e nei Municipi V, VI, VII, VIII, IX, XI, XIII e XV (non il III). È stato **annullato**: sabato 12 dicembre c'era un fermo programmato del sistema nazionale dell'anagrafe (ANPR) che bloccava l'emissione della CIE (circolare 73/2026 del Ministero dell'Interno), e Roma Capitale ha sospeso per precauzione anche domenica 13 (notizia del 9 dicembre 2026).
 
@@ -128,7 +128,7 @@ No. Dal 3 agosto 2026 la carta cartacea non vale più per l'espatrio, anche se l
 
 ### Quando c'è l'open day CIE al Municipio III di Roma?
 
-L'ultimo al Municipio III è stato sabato 5 e domenica 6 dicembre 2026, in via Fracchia 45. L'open day del 19 e 20 dicembre non comprende il Municipio III: puoi andare nei Municipi V o XV, agli ex Punti di Informazione Turistica o in via Petroselli 52, prenotando dalle 9 di venerdì 18 dicembre. In alternativa puoi chiedere un appuntamento prioritario scrivendo al Municipio III (vedi sopra).
+L'ultimo al Municipio III è stato sabato 5 e domenica 6 dicembre 2026, in via Fracchia 45. Le aperture straordinarie a Roma riprendono il 9 e 10 gennaio 2027, ma le sedi non sono ancora state indicate. Intanto puoi chiedere un appuntamento prioritario scrivendo al Municipio III (vedi sopra).
 
 ### Cosa devo portare per fare la carta d'identità elettronica all'open day?
 

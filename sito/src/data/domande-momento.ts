@@ -33,7 +33,7 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
     domanda: "Pensione di gennaio 2027: quando si paga?",
     risposta:
-      "Il **secondo giorno bancabile** di gennaio. L'INPS non ha ancora comunicato la data: secondo il nostro calcolo, non ufficiale, **lunedì 4 gennaio** alle Poste e **martedì 5 gennaio** in banca.",
+      "**Lunedì 4 gennaio** alle Poste e **martedì 5 gennaio** in banca: lo ha comunicato l'INPS il 18 dicembre 2026 (salvo modifiche della legge di bilancio 2027), con l'aumento provvisorio del 3,2%.",
     href: "/blog/pensione-gennaio-2027-data-pagamento-cedolino",
   },
   {
@@ -45,7 +45,7 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
     domanda: "Somma aggiuntiva NASpI 2026: quando arriva?",
     risposta:
-      "L'INPS la paga in automatico **dopo il 9 dicembre 2026**, con gli arretrati dal 1° gennaio; i primi pagamenti li abbiamo visti disposti dal 18 dicembre, ma non a tutti lo stesso giorno: lo vedi su MyINPS, in \"Stato di un pagamento\".",
+      "L'INPS l'ha pagata **dopo il 9 dicembre 2026**, con gli arretrati dal 1° gennaio: al 18 dicembre a **2.766.944 persone**. Se non ti è arrivata non è persa: se hai i requisiti, la riconosce l'Agenzia delle Entrate con la dichiarazione dei redditi.",
     href: "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026",
   },
   {

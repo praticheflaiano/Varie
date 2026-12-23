@@ -110,7 +110,7 @@ Due esempi con le regole del 2026:
 - **Assegno Unico:** con un ISEE oltre **46.582,71 €** spetta l'importo minimo, lo stesso che prendi senza ISEE (circolare INPS n. 7/2026). La soglia 2027 la pubblicherà l'INPS;
 - **bonus nido:** con un ISEE oltre **40.000 €** spettano **1.500 €** l'anno, come senza ISEE (circolare INPS n. 29/2026).
 
-Prima di rinunciare, però, controlla **tutti** gli aiuti che chiedi: università, mensa, bonus bollette, ADI e molte agevolazioni guardano l'ISEE, ognuna con la sua soglia. E con un ISEE basso conviene sempre farlo subito. Se non sai cosa ti spetta, il test [quale ISEE ti serve](/quale-isee) ti aiuta a capirlo.
+Prima di rinunciare, però, controlla **tutti** gli aiuti che chiedi: università, mensa, bonus bollette, ADI e molte agevolazioni guardano l'ISEE, ognuna con la sua soglia. E con un ISEE basso conviene sempre farlo subito. Se non sai cosa ti spetta, il test [quale ISEE ti serve](/quale-isee) ti aiuta a capirlo. Tutti i casi, con le soglie e i rischi di una DSU sbagliata: [ISEE, quando non conviene farlo](/blog/isee-quando-non-conviene-farlo).
 
 ## Cosa cambia nell'ISEE 2027?
 
