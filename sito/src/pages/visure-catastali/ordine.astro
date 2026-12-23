@@ -2,6 +2,7 @@
 // Pagina dell'ordine dei documenti online: stato, pagamento e download del PDF.
 // Il codice arriva nell'ancora (#o=...) e serve l'email dell'ordine. Sempre noindex.
 import BaseLayout from "~/layouts/BaseLayout.astro";
+import AssistenzaUfficio from "~/components/documenti/AssistenzaUfficio.astro";
 import DocumentiOnline from "~/components/documenti/DocumentiOnline.svelte";
 const API = (import.meta.env.PUBLIC_STIMA_PENSIONE_API ?? "").replace(/\/api\/stima\/invia$/, "");
 ---
@@ -9,6 +10,7 @@ const API = (import.meta.env.PUBLIC_STIMA_PENSIONE_API ?? "").replace(/\/api\/st
   <section class="mx-auto max-w-2xl px-4 py-12" data-pagefind-ignore="all">
     <h1 class="mb-6 text-3xl font-extrabold text-[#14142B] sm:text-4xl">Il tuo ordine</h1>
     <DocumentiOnline client:load api={API} modo="ordine" />
-    <p class="mt-6 text-[#3F3F5A]">Hai bisogno di aiuto? Rispondi all'email che ti abbiamo mandato o <a href="/contatti" class="font-bold">scrivici dai contatti</a>.</p>
+    <AssistenzaUfficio class="mt-8" />
+    <p class="mt-4 text-[#3F3F5A]">Puoi anche rispondere all'email che ti abbiamo mandato.</p>
   </section>
 </BaseLayout>

@@ -72,6 +72,17 @@ non bastano.
 Dal 23/12/2026 un ordine non parte se Openapi rifiuta il token (`accesso_openapi`): nessuno paga un documento che non può
 arrivare.
 
+## Misure e assistenza (23/12/2026, richieste di Antonio)
+
+- Pagine virtuali in Vercel Web Analytics (progetto `info-praticheflaiano`, tutti i visitatori, senza cookie), da leggere con
+  `startswith(requestPath, '/_ordine/')`: `cerca-trovato|parziale|nessuno/<parole>`, `guida/<situazione>`,
+  `dati-completi/<voce>`, `creato/<voce>`, `pagato/<documento>`, `scaricato/<documento>`. Le ricerche contano solo parole di
+  documenti (`perStatistiche` in `ricerca-documenti.mjs`): tutto il resto diventa "altro". Pagato e scaricato si contano quando
+  il cliente apre la pagina dell'ordine, anche con coupon al 100%: per gli incassi fanno fede i pagamenti di GHL.
+- Con il consenso: Google Analytics e Clarity (`documento_pagato`, `documento_scaricato`) e tracciamento visite di GHL.
+- Riquadro "Dietro c'è un ufficio": `AssistenzaUfficio.astro` su tutte le pagine dei documenti e sull'ordine (telefono, WhatsApp, orari
+  e chiusure da `consts.ts`).
+
 ## Barra di ricerca (23/12/2026, richiesta di Antonio)
 
 In cima a `/documenti-online` e `/visure-catastali`: `RicercaDocumenti.astro` + `.svelte`. Le parole che portano a ogni

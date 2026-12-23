@@ -22,7 +22,7 @@ HOURS.forEach((h) => {
 });
 const oggiBuild = new Date().toISOString().slice(0, 10);
 const prossime = CLOSURES.filter((c) => c.to >= oggiBuild);
-const { class: cls = "" } = Astro.props;
+const { class: cls = "", appuntamento = true } = Astro.props;
 ---
 <div class={`orari-breve ${cls}`}>
   <p class="orari-breve-t">
@@ -32,8 +32,7 @@ const { class: cls = "" } = Astro.props;
         <strong>{g.da === g.a ? g.da : `${g.da}-${g.a}`}</strong> {g.orari.replace(/ e /g, " e ")}
       </>
     ))}
-    {chiusi.length > 0 && <> · <strong>{chiusi.join(" e ")}</strong> chiusi</>}
-    . Su appuntamento.
+    {chiusi.length > 0 && <> · <strong>{chiusi.join(" e ")}</strong> chiusi</>}{appuntamento ? ". Su appuntamento." : "."}
   </p>
   {prossime.length > 0 && (
     <p class="orari-breve-c"><strong>Prossime chiusure:</strong> {prossime.map((c) => c.breve).join("; ")}.</p>

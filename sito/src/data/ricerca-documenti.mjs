@@ -56,6 +56,16 @@ function somiglia(cercata, parole) {
   return meglio;
 }
 
+// Parole di documenti che non vendiamo o che stanno altrove nel sito: si contano, così si vede cosa chiedono le persone.
+const ALTRE = "durc statuto fascicolo soci amministratori residenza nascita matrimonio morte stato famiglia cittadinanza casellario giudiziale carichi pendenti isee cu cud unica certificazione pensione inps contributivo estratto conto patente passaporto identita spid pec contratto affitto locazione registrazione testamento donazione eredi atto rogito compravendita agibilita abitabilita ape energetica cila scia condono multe cartelle debiti fiscale cassetto f24 successione voltura";
+const CONTATE = new Set(normale(VOCI.map((v) => `${v.nome} ${v.parole}`).join(" ") + " " + ALTRE).split(" "));
+/** Testo cercato, per le statistiche: restano solo parole di documenti. Nomi, codici fiscali, targhe, indirizzi e parole
+ *  sconosciute diventano "altro", così nessun dato personale finisce nei conteggi. */
+export function perStatistiche(testo) {
+  const p = normale(testo).split(" ").filter((x) => x && !VUOTE.has(x)).map((x) => (CONTATE.has(x) ? x : "altro"));
+  return p.filter((x, i) => p.indexOf(x) === i).slice(0, 6).join("-");
+}
+
 /** Voci che contengono tutte le parole scritte, dalla più vicina. Se nessuna le contiene tutte: quelle che ne contengono
  *  almeno metà ("parziale"). */
 export function cerca(testo, voci = VOCI) {

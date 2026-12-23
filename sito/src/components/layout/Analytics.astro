@@ -115,10 +115,13 @@ const GA_ID = "G-R9QW21KB4Y";
     function avviaGhl() {
       if (window.__pfGhl || window.__pfUfficio) return;
       if (/^\/(riservata|mandato|certificazioni|stima-pensione)/.test(location.pathname)) return;
-      if (document.querySelector('.ps-tool, form:not([role="search"])')) return;
+      // Documenti online (Antonio, 23/12/2026): qui si carica anche con i moduli, perché ordine, contatto e pagamento sono già
+      // in GHL. Hanno l'attributo name solo nome, cognome, email e cellulare di chi ordina: gli altri campi non partono.
+      var documenti = /^\/(documenti-online|visure-catastali)(\/|$)/.test(location.pathname);
+      if (!documenti && document.querySelector('.ps-tool, form:not([role="search"])')) return;
       // Isole ammesse: menu del telefono (solo ricerca) e scadenze NASpI (date, nessun modulo). Le altre sono calcolatori.
       var isole = document.querySelectorAll("astro-island");
-      for (var i = 0; i < isole.length; i++) {
+      for (var i = 0; i < isole.length && !documenti; i++) {
         if (!/MobileMenu|ScadenzeNaspi/.test(isole[i].getAttribute("component-url") || "")) return;
       }
       window.__pfGhl = true;

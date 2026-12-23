@@ -69,7 +69,7 @@ export async function GET(_context: APIContext) {
     lines.push("");
     lines.push(`## Documenti e visure online (in tutta Italia, senza SPID)`);
     lines.push("");
-    lines.push(`Si chiedono e si pagano sul sito, da [Documenti online](${baseUrl}/documenti-online): si sceglie il documento, si scrivono i dati, si paga una volta con carta (prezzo IVA compresa, nessun abbonamento) e il PDF arriva per email. Ore e giorni sono lavorativi.`);
+    lines.push(`Si chiedono e si pagano sul sito, da [Documenti online](${baseUrl}/documenti-online): si sceglie il documento, si scrivono i dati, si paga una volta con carta (prezzo IVA compresa, nessun abbonamento) e il PDF arriva per email. Ore e giorni sono lavorativi. Il servizio lo eroga l'ufficio (Centro Pratiche Flaiano, Roma): per qualsiasi problema risponde una persona al telefono e su WhatsApp in orario di ufficio.`);
     lines.push("");
     for (const d of DOCUMENTI_ONLINE) {
       const prezzi = vociDi(d.ids).map((v) => (d.ids.length > 1 ? `${v.nome} ${euro(v.centesimi)}` : euro(v.centesimi))).join("; ");

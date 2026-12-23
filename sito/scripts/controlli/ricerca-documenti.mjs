@@ -1,5 +1,5 @@
 // Prove della barra di ricerca dei documenti online: node scripts/controlli/ricerca-documenti.mjs (da sito/).
-import { cerca, VOCI } from "../../src/data/ricerca-documenti.mjs";
+import { cerca, perStatistiche, VOCI } from "../../src/data/ricerca-documenti.mjs";
 const prove = [
   ["visura catastale storica", "Visura catastale storica di un immobile"], ["visure catastali", "Visura catastale di un immobile"],
   ["VISURA CATASTLE", "Visura catastale di un immobile"], ["mi serve la planimetria", "Planimetria catastale"], ["piantina casa", "Planimetria catastale"],
@@ -14,5 +14,8 @@ for (const [t, atteso] of prove) {
   if (r[0] !== atteso) { errori++; console.log(`NO  "${t}": ${r.slice(0, 3).join(" | ") || "niente"} (atteso: ${atteso})`); }
 }
 if (cerca("passaporto").trovate.length || cerca("   ").trovate.length) { errori++; console.log("NO  una parola estranea trova qualcosa"); }
+for (const [t, atteso] of [["visura catastale RSSMRA80A01H501U", "visura-catastale-altro"], ["mario rossi via roma 12", "altro"], ["AB123CD", "altro"], ["durc", "durc"], ["mario.rossi@example.com", "altro"]]) {
+  if (perStatistiche(t) !== atteso) { errori++; console.log(`NO  statistiche "${t}": ${perStatistiche(t)} (atteso: ${atteso})`); }
+}
 console.log(errori ? `${errori} errori` : `Ricerca documenti: OK (${prove.length + 1} prove, ${VOCI.length} voci)`);
 process.exit(errori ? 1 : 0);

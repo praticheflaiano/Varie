@@ -11,6 +11,7 @@ import { prezzoBreve } from "~/data/prezzi-documenti";
 import { CONTACT } from "~/consts";
 import TempiDocumento from "~/components/documenti/TempiDocumento.astro";
 import CopertinaDocumento from "~/components/documenti/CopertinaDocumento.astro";
+import AssistenzaUfficio from "~/components/documenti/AssistenzaUfficio.astro";
 import GuidaDocumenti from "~/components/documenti/GuidaDocumenti.astro";
 import IconaDocumento from "~/components/documenti/IconaDocumento.astro";
 import RicercaDocumenti from "~/components/documenti/RicercaDocumenti.astro";
@@ -43,6 +44,7 @@ const faq = [
   { question: "Posso averli gratis da solo?", answer: "Alcuni sì, se hai SPID o CIE e il documento riguarda te: per ognuno ti diciamo dove trovarlo. Da noi paghi la comodità: scegli, paghi e il PDF ti arriva per email." },
   { question: "Quanto tempo ci vuole?", answer: `Dipende dal documento. ${tempiTesto}Le ore e i giorni sono lavorativi: sabato, domenica e festivi non contano. Il tempo di ogni documento è scritto sulla sua scheda e nella sua pagina.` },
   { question: "E se il documento non arriva?", answer: "Se l'ente non rilascia il documento per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo per intero. Le condizioni complete sono in fondo a ogni pagina." },
+  { question: "È tutto automatico o c'è qualcuno che risponde?", answer: `C'è un ufficio: il servizio lo eroga il Centro Pratiche Flaiano, a Roma Vigne Nuove. L'ordine parte da solo, ma per qualsiasi problema in orario di ufficio ti risponde una persona allo <a href="tel:${CONTACT.phone.landlineRaw}">${CONTACT.phone.landline}</a> o su <a href="${CONTACT.whatsapp.link}">WhatsApp</a>. Orari e chiusure sono nella pagina <a href='/contatti'>contatti</a>.` },
   { question: "Mi serve aiuto per capire quale documento chiedere?", answer: `Scrivici su <a href="${CONTACT.whatsapp.link}">WhatsApp</a> o vieni nel nostro ufficio a Roma Vigne Nuove: ti diciamo quale documento serve per la tua pratica.` },
 ];
 // Dati strutturati: elenco dei documenti con il loro indirizzo (il prezzo è nella pagina di ognuno, JsonLdDocumento).
@@ -99,6 +101,7 @@ const elencoLd = JSON.stringify({ "@context": "https://schema.org", "@graph": [
 
   <div class="pl do-pl">
   <div class="pl-main">
+  <div class="mx-auto max-w-5xl px-4 pt-12"><AssistenzaUfficio /></div>
   {gruppi.map((g) => (
     <section class="mx-auto max-w-5xl px-4 pt-12" id={g.id}>
       <div class="flex items-center gap-4">

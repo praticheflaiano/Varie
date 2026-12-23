@@ -1,0 +1,30 @@
+---
+// "C'è un ufficio vero" (Antonio, 23/12/2026): i documenti online li eroga l'ufficio, per qualsiasi problema risponde una
+// persona al telefono in orario di ufficio. Su tutte le pagine dei documenti e sulla pagina dell'ordine. Contatti e orari
+// da consts.ts (OrariBreve), mai scritti a mano.
+import { Icon } from "astro-icon/components";
+import OrariBreve from "~/components/home/OrariBreve.astro";
+import { CONTACT } from "~/consts";
+const { class: cls = "" } = Astro.props;
+---
+<section class:list={["au", cls]} aria-labelledby="au-titolo">
+  <span class="au-icona" aria-hidden="true"><Icon name="lucide:headset" /></span>
+  <div class="au-testo">
+    <h2 id="au-titolo" class="au-titolo">Dietro c'è un ufficio, non solo un computer</h2>
+    <p>Il servizio lo eroga il nostro ufficio: Centro Pratiche Flaiano, {CONTACT.address.street}, Roma. Se hai un dubbio o qualcosa non va, prima o dopo l'ordine, chiamaci: in orario di ufficio ti risponde uno di noi.</p>
+    <p class="au-azioni">
+      <a class="btn btn-dark" href={`tel:${CONTACT.phone.landlineRaw}`}>Chiama lo {CONTACT.phone.landline}</a>
+      <a class="btn btn-ghost" href={CONTACT.whatsapp.link} target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+    </p>
+    <OrariBreve appuntamento={false} />
+  </div>
+</section>
+<style>
+  .au { display: flex; flex-wrap: wrap; gap: 18px; padding: 24px; border-radius: 26px; background: #F1EEFF; color: #14142B; }
+  .au-icona { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 18px; background: #5B3DF5; color: #fff; }
+  .au-icona :global(svg) { width: 30px; height: 30px; }
+  .au-testo { flex: 1 1 300px; min-width: 0; display: grid; gap: 12px; }
+  .au-testo p { margin: 0; line-height: 1.5; }
+  .au-titolo { font-size: 1.5rem; line-height: 1.15; font-weight: 800; }
+  .au-azioni { display: flex; flex-wrap: wrap; gap: 10px; }
+</style>
