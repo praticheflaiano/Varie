@@ -92,7 +92,7 @@ export const SITUAZIONI: Situazione[] = [
     pratiche: [
       { t: "Domanda NASpI", d: "La presenta il nostro Patronato ENASC, gratis. Anche a distanza.", href: "/naspi" },
       { t: "SIISL dopo la NASpI", d: "Curriculum e Patto di attivazione digitale: lo facciamo insieme.", href: "/siisl" },
-      { t: "ISEE e ISEE corrente", d: "Gratis. Redditi e CU li recuperiamo noi.", href: "/isee" },
+      { t: "ISEE e ISEE corrente", d: "Gratis. I redditi italiani li recuperiamo noi.", href: "/isee" },
       { t: "Dimissioni online", d: "Anche senza SPID. Valutiamo con te giusta causa e NASpI.", href: "/dimissioni-online" },
       { t: "ADI e SFL", d: "Requisiti, domanda INPS e iscrizione SIISL.", href: "/adi-sfl" },
       { t: "TFR non pagato: Fondo di garanzia", d: "Se l'azienda non paga TFR e ultimi stipendi.", href: "/naspi/fondo-garanzia-tfr" },
@@ -504,7 +504,7 @@ export const SITUAZIONI: Situazione[] = [
     ],
     faq: [
       // /prezzi
-      { question: "Quanto costa fare l'ISEE?", answer: "<strong>Da noi l'ISEE è gratis</strong>, anche l'ISEE corrente. Redditi e CU li recuperiamo noi online." },
+      { question: "Quanto costa fare l'ISEE?", answer: "<strong>Da noi l'ISEE è gratis</strong>, anche l'ISEE corrente. I redditi italiani li recuperiamo noi, senza portare la CU." },
       // articolo bonus bollette 2027
       { question: "Il bonus bollette va chiesto?", answer: "No. Arriva in automatico se presenti la DSU e l'ISEE è entro la soglia. Non c'è un modulo da compilare." },
       // articolo Carta Acquisti

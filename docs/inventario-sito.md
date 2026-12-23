@@ -212,8 +212,8 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/bonus-bollette-2027-isee-luce-gas-acqua — Bonus bollette 2027: soglie ISEE, importi e cosa fare se il bonus sociale luce e gas non arriva (agg. 2026-11-27)
 - /blog/giacenza-media-isee-2027-come-calcolarla-dove-trovarla — Giacenza media ISEE 2027: cos'è, come si calcola e dove trovarla (agg. 2026-12-10)
 - /blog/giacenza-media-poste-italiane-isee-2027-come-richiederla — Giacenza media Poste Italiane per l'ISEE 2027: come richiederla online o all'ufficio postale (agg. 2026-12-10)
-- /blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico — ISEE 2027 e Assegno Unico: entro quando farlo per avere gli arretrati (agg. 2026-12-21)
-- /blog/isee-2027-documenti-quando-rinnovare-roma — ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma (agg. 2026-12-18)
+- /blog/isee-2026-dsu-30-giugno-arretrati-assegno-unico — ISEE 2027 e Assegno Unico: entro quando farlo per avere gli arretrati (agg. 2026-12-23)
+- /blog/isee-2027-documenti-quando-rinnovare-roma — ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma (agg. 2026-12-23)
 - /blog/isee-corrente-quando-conviene-roma — ISEE corrente: quando conviene se hai perso il lavoro o guadagni meno (agg. 2026-12-19)
 - /blog/tipi-di-isee-differenze-quale-serve — Tipi di ISEE: ordinario, minorenni, università, sociosanitario, corrente. Quale ti serve (agg. 2026-11-28)
 

@@ -3,7 +3,7 @@ title: "ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servo
 slug: "isee-2027-documenti-quando-rinnovare-roma"
 seo_title: "ISEE 2027: a che anno si riferisce, quando farlo e documenti"
 date: 2026-11-08
-last_updated: 2026-12-18
+last_updated: 2026-12-23
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "assegno-unico", "guida"]
 meta_description: "ISEE 2027 si riferisce al 2025: redditi 2025 e patrimonio al 31/12/2025. Si fa dal 1° gennaio 2027, entro febbraio per l'Assegno Unico. Gratis a Roma."
@@ -29,7 +29,7 @@ image_alt: "ISEE 2027 a Roma: documenti e scadenze"
 
 # ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma
 
-**Ultimo aggiornamento: 18 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 L'**ISEE 2026 scade il 31 dicembre 2026**: dal 1° gennaio 2027 serve una nuova DSU (Dichiarazione Sostitutiva Unica, il modulo da cui l'INPS calcola l'ISEE) per Assegno Unico, bonus nido, Assegno di inclusione e sconti sulle tariffe. Qui trovi a che anno si riferisce, quando farlo e i documenti per le famiglie di **Roma**.
 
@@ -179,7 +179,7 @@ Per il cittadino la **prima presentazione dell'ISEE dell'anno al CAF è gratuita
 
 Siamo un **CAF UNSIC** e **Patronato ENASC** a **Roma Nord**, nel Centro Acquisti Flaiano di **Vigne Nuove** (Municipio III). Seguiamo le famiglie di Tufello, Conca d'Oro, Bufalotta, Porta di Roma e di tutta Roma.
 
-Rinnovi l'ISEE senza pensieri: recuperiamo noi redditi e CU, controlliamo che la franchigia per la casa e le maggiorazioni per i figli siano applicate, inviamo noi la DSU all'INPS e ti consegniamo l'attestazione pronta. Come lavoriamo e cosa portare: [ISEE gratis a Roma](/isee).
+Rinnovi l'ISEE senza pensieri: recuperiamo noi i redditi italiani, controlliamo che la franchigia per la casa e le maggiorazioni per i figli siano applicate, inviamo noi la DSU all'INPS e ti consegniamo l'attestazione pronta. Come lavoriamo e cosa portare: [ISEE gratis a Roma](/isee).
 
 ## Domande frequenti
 
