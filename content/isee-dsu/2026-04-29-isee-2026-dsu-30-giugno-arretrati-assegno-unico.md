@@ -3,7 +3,7 @@ title: "ISEE 2027 e Assegno Unico: entro quando farlo per avere gli arretrati"
 seo_title: "ISEE 2027 entro il 30 giugno: arretrati Assegno Unico"
 slug: "isee-2026-dsu-30-giugno-arretrati-assegno-unico"
 date: 2026-04-29
-last_updated: 2026-12-21
+last_updated: 2026-12-23
 category: "isee-dsu"
 tags: ["isee", "scadenza", "assegno-unico", "faq", "famiglie", "inps"]
 meta_description: "ISEE 2027 per l'Assegno Unico: entro febbraio per l'importo pieno da marzo, entro il 30 giugno per gli arretrati. Date e documenti, gratis al CAF a Roma."
@@ -23,7 +23,7 @@ image_alt: "ISEE 2027 e arretrati dell'Assegno Unico: le date da ricordare"
 
 # ISEE 2027 e Assegno Unico: entro quando farlo per avere gli arretrati
 
-**Ultimo aggiornamento: 21 dicembre 2026**
+**Ultimo aggiornamento: 23 dicembre 2026**
 
 L'**ISEE 2026 scade il 31 dicembre 2026**. Se prendi l'Assegno Unico, nel 2027 non devi rifare la domanda: devi solo rinnovare l'ISEE. Qui trovi le date, cosa succede se arrivi tardi e come farlo gratis a **Roma**.
 
@@ -71,11 +71,11 @@ Contano i **redditi del 2025** e il patrimonio al **31 dicembre 2025**. Prepara:
 - buoni postali, titoli, fondi e polizze vita;
 - contratto d'affitto registrato (o foglio del canone per le case ATER), oppure dati della casa e mutuo residuo al 31/12/2025;
 - dati di altre case e terreni, anche all'estero;
-- redditi particolari del 2025: NASpI, DIS-COLL, lavoro autonomo, redditi esteri, assegni di mantenimento;
+- solo se li hai avuti nel 2025: redditi esteri e assegni di mantenimento per coniuge o figli;
 - targhe di auto e moto da 500 cc in su, ed eventuali barche;
 - verbale di invalidità o disabilità, se c'è.
 
-Di solito **730 e CU non servono**: i redditi li recuperiamo noi.
+**730 e CU non devi portarli**: i redditi italiani li recuperiamo noi.
 
 > [Lista completa dei documenti ISEE 2027](/guide/isee-2027-documenti-centro-pratiche-flaiano.pdf): il PDF da controllare prima di venire.
 

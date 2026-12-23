@@ -82,11 +82,11 @@ export const DACASA: Record<DaCasaSlug, DaCasaDati> = {
     titolo: "ISEE 2027 da casa",
     waNome: "ISEE 2027",
     badge: "Dal 1° gennaio 2027",
-    lead: "Modulo e documenti dal telefono, senza code. Redditi e CU li recuperiamo noi. Puoi scriverci già adesso: ti diciamo cosa preparare e partiamo dal 1° gennaio 2027.",
+    lead: "Modulo e documenti dal telefono, senza code. I redditi italiani li recuperiamo noi. Puoi scriverci già adesso: ti diciamo cosa preparare e partiamo dal 1° gennaio 2027.",
     prezzo: { value: "Gratis", nota: "Nessun pagamento online. Se la DSU va rifatta perché mancavano dati importanti, valgono le regole scritte nelle domande frequenti." },
     include: [
       "Controllo dei documenti prima di iniziare",
-      "Recupero di redditi e CU da parte nostra",
+      "Recupero dei redditi italiani da parte nostra",
       "Compilazione della DSU e invio all'INPS",
       "Avviso su WhatsApp quando l'ISEE è pronto",
     ],
