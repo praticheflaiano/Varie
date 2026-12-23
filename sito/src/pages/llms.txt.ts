@@ -19,7 +19,7 @@ export async function GET(_context: APIContext) {
   lines.push(`> ${SITE.tagline}`);
   lines.push("");
   lines.push(
-    `${SITE.name} (Pratiche Flaiano) è un CAF (Centro di Assistenza Fiscale) UNSIC e un Patronato ENASC con sede a Roma, ${CONTACT.address.street}, ${CONTACT.address.postalCode} ${CONTACT.address.locality} (quartiere Vigne Nuove, Municipio III). Telefono: ${CONTACT.phone.landline}. WhatsApp: ${CONTACT.phone.mobile}. Email: ${CONTACT.email}. Prenotazioni online: ${BOOKING.arcanisGroup}. Tessera: ${TESSERAMENTO.annual.price} EUR all'anno per nucleo familiare.`,
+    `${SITE.name} (Pratiche Flaiano) è un CAF (Centro di Assistenza Fiscale) UNSIC e un Patronato ENASC con sede a Roma, ${CONTACT.address.street}, ${CONTACT.address.postalCode} ${CONTACT.address.locality} (quartiere Vigne Nuove, Municipio III). Telefono: ${CONTACT.phone.landline}. WhatsApp: ${CONTACT.phone.mobile}. Email: ${CONTACT.email}. Prenotazioni online: ${BOOKING.arcanisGroup}. Tessera: ${TESSERAMENTO.annual.price} EUR all'anno per nucleo familiare, valida ${TESSERAMENTO.annual.validity}.`,
   );
   lines.push("");
   lines.push(`## Servizi principali e prezzi`);

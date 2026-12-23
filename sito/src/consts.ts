@@ -153,8 +153,10 @@ export const ZONE_SERVITE = [
   { name: "Labaro", primary: false, municipio: "XV" },
 ] as const;
 
+/* La tessera vale per l'anno solare, non per 12 mesi dal pagamento (Antonio, 23/12/2026; uguale al prodotto GHL
+   "Tessera annuale 2027"). A dicembre 2027 cambiare anno: riga in docs/aggiornamenti-programmati.md. */
 export const TESSERAMENTO = {
-  annual: { price: 30, label: "Annuale", validity: "12 mesi", recommended: true },
+  annual: { price: 30, label: "Annuale", year: 2027, validity: "dal 1° gennaio al 31 dicembre 2027", recommended: true },
   /* Non pubblicizzata (decisione di Antonio 19/11/2026): possibile promozione da settembre 2027. */
   semester: { price: 20, label: "Semestrale", validity: "6 mesi", recommended: false },
   scope: "Per tutto il nucleo familiare",
