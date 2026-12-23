@@ -1,0 +1,47 @@
+---
+/**
+ * "Serve anche una di queste pratiche?" (23/12/2026, ok di Antonio: spingere successioni, affitti, colf e invalidità).
+ * Quattro card verso i servizi che rendono di più e che ricevono poche visite, nelle pagine molto lette che non parlano già di loro.
+ * Testi: solo fatti già scritti nelle quattro pagine; nessun prezzo (sta in /prezzi).
+ * Prop `classe`: classe del contenitore (default "wrap"; in /pagamenti-inps "c46" come le altre sezioni).
+ */
+interface Props { classe?: string }
+const { classe = "wrap" } = Astro.props;
+const VOCI = [
+  { q: "È mancata una persona cara", a: "Dichiarazione di successione, volture e documenti per la banca: facciamo tutto noi.", h: "/successioni", b: "Vai alle successioni" },
+  { q: "Hai una colf o una badante", a: "Assunzione, buste paga, contributi INPS e fine del rapporto.", h: "/colf-badanti", b: "Vai a colf e badanti" },
+  { q: "Dai o prendi casa in affitto", a: "Registrazione del contratto, cedolare secca, proroghe e chiusura anticipata.", h: "/contratti-affitto", b: "Vai ai contratti d'affitto" },
+  { q: "Hai problemi di salute", a: "Domanda di invalidità civile e legge 104, con medico e patronato nello stesso ufficio.", h: "/invalidita-104", b: "Vai a invalidità e 104" },
+];
+---
+
+<section class={`${classe} pf-fam`} aria-labelledby="pf-fam-titolo">
+  <div class="pf-fam-head">
+    <h2 id="pf-fam-titolo" class="pf-fam-h2">Ti serve anche una di queste pratiche?</h2>
+    <p class="pf-fam-sub">Le seguiamo in ufficio a Roma Vigne Nuove oppure a distanza. Ti diciamo il costo prima di iniziare.</p>
+  </div>
+  <ul class="pf-fam-grid">
+    {VOCI.map((v) => (
+      <li class="pf-fam-card">
+        <p class="pf-fam-q">{v.q}</p>
+        <p class="pf-fam-a">{v.a}</p>
+        <a class="pf-fam-link" href={v.h}>{v.b} →</a>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  .pf-fam { padding-bottom: 40px; gap: 0; }
+  .pf-fam-head { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+  .pf-fam-h2 { margin: 0; font-size: clamp(1.7rem, 3vw, 2.3rem); }
+  .pf-fam-sub { margin: 0; font-size: 16px; line-height: 1.5; color: #3F3F5A; }
+  .pf-fam-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: 1fr; }
+  .pf-fam-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; background: #EFEBFF; border-radius: 22px; padding: 18px 20px; }
+  .pf-fam-q { margin: 0; font-weight: 800; font-size: 18px; line-height: 1.3; color: #14142B; }
+  .pf-fam-a { margin: 0; font-size: 15px; line-height: 1.5; color: #3F3F5A; }
+  .pf-fam-link { margin-top: auto; align-self: flex-start; display: inline-block; padding: 4px 0; font-weight: 800; font-size: 16px; color: #4B2FE0; text-decoration: underline; text-underline-offset: 2px; }
+  .pf-fam-link:hover, .pf-fam-link:focus-visible { color: #14142B; }
+  @media (min-width: 640px) { .pf-fam-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1024px) { .pf-fam-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+</style>

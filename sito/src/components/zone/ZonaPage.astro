@@ -45,7 +45,7 @@ interface Props {
 }
 
 const p = Astro.props;
-const SERVIZI = ["/isee", "/730", "/pensioni", "/invalidita-104", "/naspi", "/successioni", "/assegno-unico", "/colf-badanti", "/imu-tari", "/adi-sfl"];
+const SERVIZI = ["/isee", "/730", "/pensioni", "/invalidita-104", "/naspi", "/successioni", "/assegno-unico", "/colf-badanti", "/contratti-affitto", "/imu-tari", "/adi-sfl"];
 const servizi = SERVIZI.map((href) => {
   const l = LANDING.find((x) => x.href === href);
   return l ? { label: l.label, href, tag: l.tag } : { label: href, href, tag: "" };
