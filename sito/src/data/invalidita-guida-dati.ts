@@ -7,9 +7,11 @@
  * Fonti dei testi:
  * - DM Sanità 5/2/1992, Prima parte, "Indicazioni per la valutazione dei deficit funzionali" (vault/riferimenti/dm-5-2-1992/).
  * - Linee guida INPS per l'accertamento degli stati invalidanti (vault/riferimenti/linee-guida-inps-invalidita/): usate solo
- *   per i criteri e per "Cosa portare alla visita", mai per le percentuali (le loro tabelle non sono quelle di legge).
+ *   per i criteri e per "Cosa portare alla visita"; le loro percentuali stanno solo in src/data/invalidita-inps.ts, per le malattie senza voce nel DM.
+ * Le malattie che il DM non ha usano le voci delle linee guida INPS (src/data/invalidita-inps.ts, dal 23/12/2026), unite in fondo a CONDIZIONI.
  * Progetto: docs/superpowers/specs/2026-11-29-calcolo-invalidita-guidato-design.md.
  */
+import { CONDIZIONI_INPS } from "~/data/invalidita-inps";
 
 export interface Spiegazione {
   /** In parole semplici. */
@@ -37,9 +39,14 @@ export interface Area {
 
 export interface Opzione {
   testo: string;
-  /** Codice della voce del DM; manca se per quel livello la tabella non ha una voce. */
+  /** Codice della voce del DM (o INPS, "I-…"); manca se per quel livello la tabella non ha una voce. */
   codice?: string;
   nota?: string;
+  /** Quando il tipo non è scritto nei referti: la fascia va dal minimo di `codice` al massimo di `fino`; `nome` è il nome nel conto. */
+  fino?: string;
+  nome?: string;
+  /** Nelle condizioni `multi` (e con `fino`): distingue due opzioni con lo stesso codice ("destra", "sinistra"). */
+  id?: string;
 }
 
 export interface Condizione {
@@ -52,6 +59,8 @@ export interface Condizione {
   opzioni: Opzione[];
   spieg?: Spiegazione;
   avviso?: string;
+  /** Si può scegliere più di una risposta (due protesi, più dita): ogni scelta è una voce nel conto. */
+  multi?: boolean;
 }
 
 const DM = (sez: string) => `DM Sanità 5/2/1992, Prima parte, Indicazioni per la valutazione dei deficit funzionali: ${sez}`;
@@ -92,6 +101,7 @@ export interface SenzaVoce {
  * nessuna ricorrenza come malattia. Scartata l'endometriosi: le linee guida INPS hanno una loro tabella (stadi ASRM), quindi non si può
  * dire che "non ha una voce". Regola: una malattia entra qui solo se è verificata assente dalla tabella; controllaGuida() ferma la build
  * se una parola coincide con quelle di una voce vera o se un id si ripete.
+ * Aggiunte il 23/12/2026 emicrania/cefalea, SLA e osteoporosi, cercate negli stessi tre testi (compaiono solo come sintomo di altre malattie).
  * Per i minori in pratica la domanda riguarda spesso l'indennità di frequenza (legge 289/1990, art. 1), non una percentuale.
  */
 export const SENZA_VOCE: SenzaVoce[] = [
@@ -109,6 +119,9 @@ export const SENZA_VOCE: SenzaVoce[] = [
     id: "fatica-cronica", nome: "Sindrome da fatica cronica", titolo: "La sindrome da fatica cronica non ha",
     parole: ["sindrome da fatica cronica", "fatica cronica", "encefalomielite mialgica"],
   },
+  { id: "emicrania", nome: "Emicrania e cefalea", titolo: "L'emicrania non ha", parole: ["emicrania", "cefalea", "cefalea cronica", "mal di testa"] },
+  { id: "sla", nome: "SLA (sclerosi laterale amiotrofica)", titolo: "La SLA non ha", parole: ["sla", "sclerosi laterale amiotrofica", "malattia del motoneurone"] },
+  { id: "osteoporosi", nome: "Osteoporosi", titolo: "L'osteoporosi non ha", parole: ["osteoporosi"] },
 ];
 
 // Domande ripetute: stessi livelli della tabella del 1992 per più condizioni.
@@ -170,7 +183,6 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparato cardiocircolatorio"), LG("pp. 9-11")],
     },
-    senzaVoce: ["pressione alta (ipertensione)", "fibrillazione atriale"],
   },
   {
     id: "respiro",
@@ -187,7 +199,6 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparato respiratorio"), LG("p. 31")],
     },
-    senzaVoce: ["apnee notturne"],
   },
   {
     id: "digerente",
@@ -204,7 +215,6 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparato digerente"), LG("pp. 34-35")],
     },
-    senzaVoce: ["celiachia (se c'è malassorbimento con stato generale compromesso, vedi quella voce)", "reflusso gastroesofageo"],
   },
   {
     id: "reni",
@@ -220,7 +230,6 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparato urinario"), LG("p. 39")],
     },
-    senzaVoce: ["insufficienza renale cronica senza dialisi, se non è dovuta a sindrome nefrosica o glomerulonefrite"],
   },
   {
     id: "ormoni",
@@ -242,7 +251,7 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparato endocrino"), LG("pp. 44-46")],
     },
-    senzaVoce: ["ipotiroidismo e ipertiroidismo (tranne la forma grave con disabilità intellettiva)", "obesità senza artrosi", "gotta senza grave danno ai reni"],
+    senzaVoce: ["gotta senza grave danno ai reni"],
   },
   {
     id: "gambe",
@@ -259,7 +268,7 @@ export const AREE: Area[] = [
       ],
       fonti: [LG("p. 53")],
     },
-    senzaVoce: ["artrosi", "lesioni del menisco o dei legamenti (se il ginocchio resta rigido o instabile, vedi 'Ginocchio bloccato o rigido')"],
+    senzaVoce: ["lesioni del menisco (se il ginocchio resta rigido o instabile, vedi 'Ginocchio bloccato o rigido')"],
   },
   {
     id: "braccia",
@@ -276,7 +285,7 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparato locomotore"), LG("p. 53")],
     },
-    senzaVoce: ["artrosi", "tendinite della spalla"],
+    senzaVoce: ["tendinite della spalla"],
     avviso: "Se è il braccio dell'altra mano, la commissione toglie da 1 a 5 punti alla percentuale fissa: qui la stima usa il valore pieno.",
   },
   {
@@ -293,7 +302,6 @@ export const AREE: Area[] = [
       ],
       fonti: [LG("p. 53")],
     },
-    senzaVoce: ["ernia del disco", "artrosi della colonna", "mal di schiena e sciatica"],
   },
   {
     id: "cervello",
@@ -310,7 +318,7 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparati nervoso e psichico"), LG("pp. 63, 66-67")],
     },
-    senzaVoce: ["sclerosi multipla", "SLA (sclerosi laterale amiotrofica)", "emicrania"],
+    senzaVoce: ["sclerosi multipla"],
     avviso: "Sclerosi multipla: nelle province della riforma della disabilità (Roma compresa) la valutazione di base usa i criteri del DM 94/2025, non questa tabella.",
   },
   {
@@ -345,7 +353,7 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("apparati nervoso e psichico"), LG("p. 74")],
     },
-    senzaVoce: ["disturbo bipolare", "disturbi alimentari", "disturbi di personalità", "autismo"],
+    senzaVoce: ["autismo"],
     avviso: "Autismo: nelle province della riforma della disabilità (Roma compresa) la valutazione di base usa i criteri del DM 94/2025, non questa tabella.",
   },
   {
@@ -355,7 +363,7 @@ export const AREE: Area[] = [
     gruppi: [11, 12],
     spieg: {
       semplice: "La sordità e gli altri problemi delle orecchie, gli acufeni (fischi e ronzii), le vertigini e i disturbi dell'equilibrio.",
-      commissione: "Per la sordità conta la somma delle perdite in decibel a 500, 1000 e 2000 Hz, misurata senza apparecchio acustico. La tabella che trasforma i decibel in percentuale nella Gazzetta Ufficiale è solo un'immagine: per questo qui la sordità non si calcola. Per le sordità che cambiano nel tempo servono almeno 3 esami fatti ogni 3-4 mesi in almeno un anno; per le vertigini la tabella raccomanda due esami a distanza di almeno 12 mesi.",
+      commissione: "Per la sordità conta la somma delle perdite in decibel a 500, 1000 e 2000 Hz, misurata senza apparecchio acustico. Qui la percentuale si legge nella tabella dell'udito delle linee guida INPS (p. 94). Per le sordità che cambiano nel tempo servono almeno 3 esami fatti ogni 3-4 mesi in almeno un anno; per le vertigini la tabella raccomanda due esami a distanza di almeno 12 mesi.",
       portare: [
         "Esame audiometrico tonale, fatto senza apparecchio acustico e con l'impianto cocleare spento",
         "Esame impedenzometrico, se l'hai fatto",
@@ -438,7 +446,7 @@ export const AREE: Area[] = [
       ],
       fonti: [DM("patologie immunitaria e sistemica"), LG("pp. 134-135")],
     },
-    senzaVoce: ["fibromialgia", "artrite psoriasica", "talassemia minor (portatore sano)"],
+    senzaVoce: ["fibromialgia", "talassemia minor (portatore sano)"],
   },
   {
     id: "nascita",
@@ -452,9 +460,21 @@ export const AREE: Area[] = [
       fonti: [LG("p. 111")],
     },
   },
+  {
+    id: "pelle",
+    nome: "Pelle",
+    esempi: "Psoriasi, artrite psoriasica, dermatite",
+    gruppi: [],
+    spieg: {
+      semplice: "Le malattie croniche della pelle, come psoriasi e dermatiti. La tabella del 1992 non le ha: qui ci sono le percentuali delle linee guida INPS.",
+      commissione: "Le linee guida INPS guardano quanta pelle è colpita, la forma della malattia e gli effetti delle cure.",
+      portare: ["Visita del dermatologo con l'estensione della malattia", "Elenco delle cure fatte"],
+      fonti: [LG("pp. 145-147")],
+    },
+  },
 ];
 
-export const CONDIZIONI: Condizione[] = [
+const CONDIZIONI_DM: Condizione[] = [
   // Cuore
   {
     id: "scompenso", area: "cuore", nome: "Scompenso da malattia del muscolo o delle valvole del cuore",
@@ -575,7 +595,9 @@ export const CONDIZIONI: Condizione[] = [
     opzioni: [
       { testo: "Ipertensione portale", codice: "6412" },
       { testo: "Encefalopatia epatica a fasi (disturbi della personalità dovuti al fegato)", codice: "6411" },
-      { testo: "Cirrosi senza queste complicanze", nota: NON_IN_TABELLA },
+      { testo: "Nessuna delle due: c'è scritto Child-Pugh A (cirrosi compensata)", codice: "I-cirr-a" },
+      { testo: "Nessuna delle due: c'è scritto Child-Pugh B", codice: "I-cirr-b" },
+      { testo: "Nessuna delle due: c'è scritto Child-Pugh C", codice: "I-cirr-c" },
     ],
   },
   {
@@ -675,10 +697,13 @@ export const CONDIZIONI: Condizione[] = [
   {
     id: "protesi-gamba", area: "gambe", nome: "Protesi d'anca o di ginocchio",
     parole: ["protesi anca", "protesi ginocchio", "protesi d'anca", "endoprotesi", "artroprotesi"],
-    domanda: "Dove hai la protesi?",
+    domanda: "Dove hai la protesi? Puoi scegliere più di una risposta.",
+    multi: true,
     opzioni: [
-      { testo: "All'anca", codice: "7223" },
-      { testo: "Al ginocchio", codice: "7221" },
+      { testo: "Anca destra", codice: "7223", id: "anca-dx" },
+      { testo: "Anca sinistra", codice: "7223", id: "anca-sx" },
+      { testo: "Ginocchio destro", codice: "7221", id: "ginocchio-dx" },
+      { testo: "Ginocchio sinistro", codice: "7221", id: "ginocchio-sx" },
     ],
   },
   {
@@ -744,10 +769,13 @@ export const CONDIZIONI: Condizione[] = [
   {
     id: "protesi-braccio", area: "braccia", nome: "Protesi di spalla o di gomito",
     parole: ["protesi spalla", "protesi gomito", "endoprotesi", "artroprotesi"],
-    domanda: "Dove hai la protesi?",
+    domanda: "Dove hai la protesi? Puoi scegliere più di una risposta.",
+    multi: true,
     opzioni: [
-      { testo: "Alla spalla", codice: "7224" },
-      { testo: "Al gomito", codice: "7222" },
+      { testo: "Spalla destra", codice: "7224", id: "spalla-dx" },
+      { testo: "Spalla sinistra", codice: "7224", id: "spalla-sx" },
+      { testo: "Gomito destro", codice: "7222", id: "gomito-dx" },
+      { testo: "Gomito sinistro", codice: "7222", id: "gomito-sx" },
     ],
   },
   {
@@ -791,7 +819,8 @@ export const CONDIZIONI: Condizione[] = [
   {
     id: "amputazione-braccio", area: "braccia", nome: "Amputazione o perdita di dita, mano o braccio",
     parole: ["amputazione", "amputato", "dito amputato", "mano amputata", "pollice"],
-    domanda: "Cosa hai perso?",
+    domanda: "Cosa hai perso? Puoi scegliere più di una risposta.",
+    multi: true,
     opzioni: [
       { testo: "Il mignolo", codice: "7405" },
       { testo: "L'anulare", codice: "7404" },
@@ -980,14 +1009,17 @@ export const CONDIZIONI: Condizione[] = [
   {
     id: "depressione", area: "mente", nome: "Depressione",
     parole: ["depressione", "depresso", "disturbo depressivo", "sindrome depressiva"],
-    domanda: "Che tipo e che gravità ci sono scritti nei referti dello specialista? Se non lo sai, scegli quella che ti sembra più vicina.",
+    domanda: "Quanto è grave la depressione, secondo i referti dello specialista?",
     opzioni: [
-      { testo: "Endoreattiva (legata anche a eventi della vita), lieve", codice: "2204" },
-      { testo: "Endoreattiva (legata anche a eventi della vita), media", codice: "2205" },
-      { testo: "Endoreattiva (legata anche a eventi della vita), grave", codice: "2206" },
-      { testo: "Endogena, lieve", codice: "2208" },
-      { testo: "Endogena, media", codice: "2209" },
-      { testo: "Endogena, grave", codice: "2210" },
+      { testo: "Lieve", codice: "2204", fino: "2208", id: "dep-lieve", nome: "Depressione lieve, tipo non indicato" },
+      { testo: "Media (moderata)", codice: "2205", fino: "2209", id: "dep-media", nome: "Depressione media, tipo non indicato" },
+      { testo: "Grave", codice: "2206", fino: "2210", id: "dep-grave", nome: "Depressione grave, tipo non indicato" },
+      { testo: "C'è scritto: endoreattiva (legata anche a eventi della vita), lieve", codice: "2204" },
+      { testo: "C'è scritto: endoreattiva, media", codice: "2205" },
+      { testo: "C'è scritto: endoreattiva, grave", codice: "2206" },
+      { testo: "C'è scritto: endogena, lieve", codice: "2208" },
+      { testo: "C'è scritto: endogena, media", codice: "2209" },
+      { testo: "C'è scritto: endogena, grave", codice: "2210" },
     ],
   },
   {
@@ -1041,9 +1073,10 @@ export const CONDIZIONI: Condizione[] = [
   },
   {
     id: "demenza", area: "mente", nome: "Demenza",
-    parole: ["demenza", "alzheimer", "demenza vascolare", "demenza senile"],
+    parole: ["demenza", "alzheimer", "demenza vascolare", "demenza senile", "decadimento cognitivo", "deterioramento cognitivo"],
     domanda: "In che fase è?",
     opzioni: [
+      { testo: "Decadimento cognitivo lieve: non è ancora demenza", codice: "I-mci" },
       { testo: "Iniziale", codice: "1002" },
       { testo: "Grave: la persona dipende da altri per le necessità di ogni giorno", codice: "1003" },
     ],
@@ -1086,7 +1119,7 @@ export const CONDIZIONI: Condizione[] = [
     parole: ["sordità", "sordo", "ipoacusia", "udito", "apparecchio acustico", "sente poco"],
     domanda: "Cosa descrive meglio la situazione?",
     opzioni: [
-      { testo: "Perdita dell'udito misurata con l'audiometria", nota: "La tabella che trasforma i decibel in percentuale è solo un'immagine nella Gazzetta Ufficiale: questa stima non la calcola. Portaci l'audiometria e la guardiamo insieme." },
+      { testo: "Perdita dell'udito misurata con l'audiometria", nota: "La percentuale si calcola con i decibel dei due orecchi (linee guida INPS, p. 94)." },
       { testo: "Sordità grave delle due orecchie: oltre 275 dB sull'orecchio migliore", codice: "4004" },
       { testo: "Sordità grave delle due orecchie, dalla nascita o comparsa da bambino, che ha reso difficile imparare a parlare (sordità prelinguale)", codice: "4008" },
     ],
@@ -1322,6 +1355,9 @@ export const CONDIZIONI: Condizione[] = [
     ],
   },
 ];
+
+/** Prima le condizioni della tabella di legge (DM 1992), poi quelle con le sole voci INPS. */
+export const CONDIZIONI: Condizione[] = [...CONDIZIONI_DM, ...CONDIZIONI_INPS];
 
 /** Nome semplice di ognuna delle 428 voci del DM 1992 (il nome ufficiale resta visibile accanto). */
 export const NOMI: Record<string, string> = {
@@ -1804,7 +1840,7 @@ export const PAROLE: Record<string, string[]> = {
   "7322": ["sciatico popliteo esterno", "nervo peroneo", "piede cadente"],
   "7310": ["nervo crurale", "nervo femorale"],
   "9101": ["cauda equina"],
-  "2207": ["ansia", "disturbo d'ansia", "nevrosi ansiosa"],
+  "2207": ["ansia", "attacchi di panico", "panico", "disturbo d'ansia", "nevrosi ansiosa"],
   "4001": ["acufeni", "fischi alle orecchie", "ronzii"],
   "5004": ["cecità totale", "non vedente", "cieco"],
   "5108": ["occhio secco"],

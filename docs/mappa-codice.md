@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-23. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-279 file, 4 senza descrizione.
+282 file, 4 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -84,7 +84,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
 ## sito/src/components/tools/
 - `sito/src/components/tools/AltriCalcolatori.astro` — Riquadro "Altri calcolatori gratuiti" (27/11/2026) da mettere in fondo alle pagine, dopo il testo.
-- `sito/src/components/tools/InvaliditaPercorso.svelte` — Calcolo della percentuale di invalidità a 4 passi (Per chi è, Malattie con la chat, Gravità, Risultato) nello slot "tool" di /calcolo-percentuale-invalidita, montato con client:load.
+- `sito/src/components/tools/InvaliditaPercorso.svelte` — Calcolo della percentuale di invalidità a 3 passi (Malattie con la chat, Domande, Risultato) nello slot "tool" di /calcolo-percentuale-invalidita, montato con client:load.
 - `sito/src/components/tools/ProssimoPasso.astro` — "Passo successivo" sotto un calcolatore (7/12/2026, piano conversioni approvato da Antonio): dopo il risultato chi ha fatto il calcolo trova subito Prenota e un WhatsApp con il messaggio già scritto …
 
 ## sito/src/components/ui/
@@ -117,6 +117,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/guida-documenti.ts` — "Quale documento ti serve?" su /documenti-online: dalla situazione della persona ai documenti giusti, in ordine (Antonio, 22/12/2026: renderlo facile).
 - `sito/src/data/invalidita-dm-1992.json` — (senza descrizione)
 - `sito/src/data/invalidita-guida-dati.ts` — Percorso guidato di /calcolo-percentuale-invalidita (29/11/2026, richiesta di Antonio): parti del corpo (aree), condizioni con una domanda facile sulla gravità, nome semplice di ognuna delle 428 voci del DM 5/2/1992.
+- `sito/src/data/invalidita-inps.ts` — Voci delle Linee guida INPS per l'accertamento degli stati invalidanti usate da /calcolo-percentuale-invalidita per le malattie che la tabella del DM Sanità 5/2/1992 non ha (pressione alta, artrosi, …
 - `sito/src/data/invalidita-stati.ts` — Fatti verificati per il percorso guidato di /calcolo-percentuale-invalidita: cecità, sordità, minori, over 67, criteri del DM 94/2025 (diabete di tipo 2, autismo, sclerosi multipla), domanda a Roma, over 70, legge 104.
 - `sito/src/data/pagamenti.ts` — Banner "Prossimi pagamenti INPS" (home e articoli) e mese principale della pagina /pagamenti-inps.
 - `sito/src/data/prezzi-documenti.ts` — Prezzi dei documenti online (IVA compresa), letti alla build da sito/api/_documenti/ordini.py (PREZZI e NOMI): è la stessa fonte del modulo d'ordine e del controllo con GHL (controllo_prezzi_ghl), …
@@ -149,7 +150,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/lib/invalidita-benefici.ts` — Cosa spetta in base alla percentuale di invalidità civile (adulti in età da lavoro), usato da /calcolo-percentuale-invalidita.
 - `sito/src/lib/invalidita-chat.ts` — Chat di /calcolo-percentuale-invalidita (29/11/2026): la persona racconta le sue malattie, la funzione api/trova-invalidita (repo domande-disoccupazione-web, chiave OpenRouter già lì) propone codici …
 - `sito/src/lib/invalidita-guida.ts` — Percorso guidato di /calcolo-percentuale-invalidita: aree, condizioni, nomi semplici, ricerca e "cosa portare".
-- `sito/src/lib/invalidita-percorso.ts` — Logica del percorso a passi di /calcolo-percentuale-invalidita (Per chi è, Malattie, Gravità, Risultato), senza interfaccia.
+- `sito/src/lib/invalidita-percorso.ts` — Logica del percorso a passi di /calcolo-percentuale-invalidita (Malattie, Domande, Risultato), senza interfaccia.
 - `sito/src/lib/invalidita.ts` — Stima della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (pagina /calcolo-percentuale-invalidita).
 - `sito/src/lib/ravvedimento.ts` — Ravvedimento operoso per omesso o tardivo versamento di IMU, TARI e altri tributi senza dichiarazione periodica (pagina /calcolo-ravvedimento-operoso, 21/12/2026; richiesta di Antonio: "tutti i calcolatori che servono").
 - `sito/src/lib/rehype-a11y.mjs` — Accessibilita degli articoli (regola del 24/11/2026): vale per tutto il markdown.
@@ -248,6 +249,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/blog/tag/[tag].astro` — Elenco degli articoli di un tag; noindex sotto 3 articoli, sempre fuori dalla sitemap.
 
 ## sito/src/pages/data/
+- `sito/src/pages/data/invalidita-malattie.json.ts` — Elenco delle malattie del percorso di /calcolo-percentuale-invalidita con parole comuni e livelli di gravità, senza percentuali (23/12/2026).
 - `sito/src/pages/data/invalidita-voci.json.ts` — Elenco delle voci del DM 5/2/1992 con nome semplice e parole comuni, senza percentuali (29/11/2026).
 
 ## sito/src/pages/documenti-online/
@@ -360,6 +362,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
 ## sito/scripts/
 - `sito/scripts/controllo-conoscenza.mjs` — Controllo della conoscenza scritta (regola di Antonio del 28/11/2026): segnala riferimenti a file che non esistono più, CLAUDE.md troppo lungo e regole per cartella i cui `paths` non trovano nessun file.
+- `sito/scripts/controllo-invalidita-inps.py` — Controlla che ogni voce di sito/src/data/invalidita-inps.ts corrisponda alla riga delle Linee guida INPS (vault/riferimenti/linee-guida-inps-invalidita/testo.txt): pagina, codice ICD-9, minimo e …
 - `sito/scripts/esperienza.py` — Tabella "esperienza degli utenti" per pagina (skill esperienza-utenti).
 - `sito/scripts/genera-og-card.py` — Genera le immagini OG 1200x630 degli articoli con lo stesso stile delle schede già pubblicate (fondo viola o blu notte, etichetta categoria verde lime, badge rosa del tipo, titolo bianco).
 - `sito/scripts/generate-og-via-openrouter.py` — Genera immagini OG (Open Graph) per gli articoli del blog via OpenRouter + Google Gemini 2.5 Flash Image (Nano Banana).

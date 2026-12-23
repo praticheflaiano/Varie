@@ -4,12 +4,18 @@
  * All'import controlla che i dati siano coerenti con la tabella del DM: se no lancia un errore e la build si ferma.
  */
 import { VOCI, GRUPPI, normalizza, type Voce } from "~/lib/invalidita";
+import { VOCI_INPS, NOTE_INPS } from "~/data/invalidita-inps";
 import { AREE, CONDIZIONI, NOMI, PAROLE, PORTARE_SEMPRE, NON_IN_TABELLA, SENZA_VOCE, type Area, type Condizione, type Spiegazione, type SenzaVoce } from "~/data/invalidita-guida-dati";
 
 export { AREE, CONDIZIONI, PORTARE_SEMPRE, NON_IN_TABELLA, SENZA_VOCE };
 export type { Area, Condizione, Spiegazione, SenzaVoce };
 
-const perCodice = new Map(VOCI.map((v) => [v.c, v]));
+const INPS = new Map(VOCI_INPS.map((v) => [v.c, v]));
+/** Voci della tabella di legge più quelle INPS (inps: true) per le malattie che la tabella non ha. */
+const perCodice = new Map<string, Voce>([...VOCI.map((v) => [v.c, v] as const), ...VOCI_INPS.map((v) => [v.c, { c: v.c, t: v.t, g: v.g, lo: v.lo, hi: v.hi, inps: true }] as const)]);
+export const voceDi = (codice: string): Voce | undefined => perCodice.get(codice);
+export const paginaInps = (codice: string) => INPS.get(codice)?.p;
+export { NOTE_INPS };
 const condPerCodice = new Map<string, Condizione>();
 for (const c of CONDIZIONI) for (const o of c.opzioni) if (o.codice) condPerCodice.set(o.codice, c);
 
@@ -40,17 +46,21 @@ export function controllaGuida(): string[] {
       if (!v) { err.push(`condizione ${c.id}: codice ${o.codice} inesistente`); continue; }
       gruppi.add(v.g);
       const area = AREE.find((a) => a.id === c.area);
-      if (area && !area.gruppi.includes(v.g)) err.push(`condizione ${c.id}: codice ${o.codice} fuori dall'area ${c.area}`);
+      if (area && !v.inps && !area.gruppi.includes(v.g)) err.push(`condizione ${c.id}: codice ${o.codice} fuori dall'area ${c.area}`);
     }
     if (gruppi.size > 1) err.push(`condizione ${c.id}: codici di gruppi diversi`);
   }
   for (const v of VOCI) if (!NOMI[v.c]) err.push(`voce ${v.c} senza nome semplice`);
+  for (const v of VOCI_INPS) {
+    if (v.lo > v.hi || v.lo < 0 || v.hi > 100) err.push(`voce INPS ${v.c}: valori sbagliati`);
+    if (!condPerCodice.has(v.c) && !v.c.startsWith("I-sm-")) err.push(`voce INPS ${v.c} mai usata`);
+  }
   for (const c of Object.keys(NOMI)) if (!perCodice.has(c)) err.push(`nome semplice per il codice inesistente ${c}`);
   for (const c of Object.keys(PAROLE)) if (!perCodice.has(c)) err.push(`parole per il codice inesistente ${c}`);
   // Malattie senza voce: id unici e nessuna parola in comune con una voce vera (se ha una voce, non va in SENZA_VOCE).
   const idSenza = new Set<string>();
   const paroleSenza = new Map<string, string>();
-  const paroleVere = VOCI.flatMap((v) => paroleDi(v.c).map((w) => ({ c: v.c, w: normalizza(w) })));
+  const paroleVere = [...perCodice.values()].flatMap((v) => paroleDi(v.c).map((w) => ({ c: v.c, w: normalizza(w) })));
   for (const s of SENZA_VOCE) {
     if (!/^[a-z0-9-]+$/.test(s.id)) err.push(`senza voce ${s.id}: id non valido`);
     if (idSenza.has(s.id)) err.push(`senza voce doppia: ${s.id}`);
@@ -72,7 +82,7 @@ export function controllaGuida(): string[] {
 const errori = controllaGuida();
 if (errori.length) throw new Error(`Dati del calcolo invalidità guidato non coerenti:\n- ${errori.join("\n- ")}`);
 
-export const nomeSemplice = (codice: string) => NOMI[codice] ?? perCodice.get(codice)?.t ?? codice;
+export const nomeSemplice = (codice: string) => NOMI[codice] ?? INPS.get(codice)?.s ?? perCodice.get(codice)?.t ?? codice;
 export const areaDiGruppo = (g: number): Area => AREE.find((a) => a.gruppi.includes(g))!;
 export const condizioneDi = (codice: string) => condPerCodice.get(codice);
 export const condizioniDi = (area: string) => CONDIZIONI.filter((c) => c.area === area);
@@ -92,6 +102,7 @@ export function paroleDi(codice: string): string[] {
 export function spiegazioneDi(codice: string): Spiegazione {
   const c = condPerCodice.get(codice);
   if (c?.spieg) return c.spieg;
+  if (c && INPS.has(codice)) return AREE.find((a) => a.id === c.area)!.spieg;
   const v = perCodice.get(codice);
   return areaDiGruppo(v ? v.g : 0).spieg;
 }
@@ -104,10 +115,10 @@ export function portarePer(codici: string[]): string[] {
   return [...PORTARE_SEMPRE.portare, ...out];
 }
 
-const indice = VOCI.filter((v) => !v.speciale || v.c === "5031").map((v) => {
+const indice = [...perCodice.values()].filter((v) => (!v.speciale || v.c === "5031") && !v.c.startsWith("I-sm-")).map((v) => {
   const parole = paroleDi(v.c).map(normalizza);
   const semplice = normalizza([nomeSemplice(v.c), ...parole].join(" "));
-  return { v, parole, semplice, tutto: normalizza(`${semplice} ${v.t} ${v.c} ${GRUPPI[v.g]}`) };
+  return { v, parole, semplice, tutto: normalizza(`${semplice} ${v.t} ${v.inps ? "" : v.c} ${GRUPPI[v.g] ?? ""}`) };
 });
 
 const VUOTE = new Set(["al", "allo", "alla", "ai", "agli", "alle", "di", "da", "del", "dello", "della", "dei", "degli", "delle", "il", "lo", "la", "le", "gli", "un", "uno", "una", "con", "per", "in", "nel", "nella", "su", "sul", "sulla", "ho", "ha", "mi", "ed", "che", "non", "sono", "mio", "mia"]);
