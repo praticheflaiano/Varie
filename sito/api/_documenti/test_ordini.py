@@ -220,6 +220,26 @@ def test_token_openapi_rifiutato(ordini, monkeypatch):
     assert o is None and "WhatsApp" in errore
 
 
+def test_codici_e_campi_docuengine(ordini, monkeypatch):
+    """23/12/2026: nel catalogo vero gli id sono esadecimali; visura camerale = REA + provincia."""
+    ident = "IT-visura-ordinaria-societa-capitale"
+    def campo(n, nome, obbligatorio=True):
+        return {"chiave": f"field{n}", "nome": nome, "tipo": "rea" if "rea" in nome else "string", "obbligatorio": obbligatorio, "aiuto": "", "scelte": []}
+    base = {"servizio": "docuengine", "nome": "Visura Camerale Ordinaria - Societa' Di Capitale", "descrizione": "", "tempi": "", "immediato": False, "ricerca": False,
+            "prezzo": 490, "opzioni": [], "allegati": False, "campi": [campo(0, "numero rea"), campo(1, "cciaa"), campo(2, "note", False)]}
+    vera = ordini.report.voce
+    monkeypatch.setattr(ordini.report, "voce", lambda i: {**base, "id": i} if i == ordini.DOCUENGINE_ID[ident] else vera(i))
+    v = ordini.voce(ident)
+    assert v["id"] == "663df75d19a52195e23e315c" and v["nome"] == ordini.NOMI[ident] and [c["chiave"] for c in v["campi"]] == ["field0", "field1"]
+    assert ident in [x["id"] for x in ordini.catalogo()]
+    dati = {"documento": ident, "valori": {"field0": "RM - 1234567", "field1": "rm"}, "cliente": CLIENTE, "consensi": CONSENSI, "firma": "Mario Rossi"}
+    o, errore = ordini.crea(dati, "https://x")
+    assert errore is None and o["ricerca"] == {"field0": "1234567", "field1": "RM"} and o["documento"] == ident
+    o, errore = ordini.crea({**dati, "valori": {"field0": "ROSSI SRL", "field1": "RM"}}, "https://x")
+    assert o is None and "REA" in errore
+    assert set(ordini.DOCUENGINE_ID) == {i for i in ordini.PREZZI if i.startswith("IT-")}
+
+
 def test_ordini_di_prova_separati_dalla_produzione(ordini, monkeypatch):
     """Anteprime e produzione usano lo stesso archivio: un ordine di prova non va mai lavorato, contato o
     abbinato a un pagamento vero dalla produzione (19/12/2026: un ordine di prova finiva tra i "da verificare")."""

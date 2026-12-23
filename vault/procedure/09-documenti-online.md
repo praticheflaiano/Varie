@@ -60,6 +60,12 @@ credito non basta, serve un token nuovo. L'automazione GHL dell'avviso di pagame
 5. `DOCUMENTI_ATTIVO=1` e deploy delle funzioni, pagine ancora `noindex`: un ordine vero pagato da Antonio (visura
    catastale), dall'ordine all'email con il PDF.
 6. `PUBLIC_DOCUMENTI_ATTIVO=1` su `info-praticheflaiano` e deploy: menu, ricerca, sitemap; poi IndexNow.
+Fatto il 23/12/2026: token nuovo accettato dai tre servizi (passi 1-3). Il catalogo vero di DocuEngine usa codici
+esadecimali: la corrispondenza con i nostri `IT-...` è in `DOCUENGINE_ID` di `ordini.py`, le etichette per il cliente in
+`CAMPI_CLIENTE`. Le visure camerali chiedono numero REA e provincia della Camera di Commercio (non la partita IVA).
+Il bilancio passa da una ricerca: se Openapi trova più bilanci, l'ordine va "da verificare" e si sceglie dalla pagina riservata.
+La produzione di `praticheflaiano-sito` si crea a mano (`gitSource` del ramo, `target: production`): unione e variabili nuove
+non bastano.
 Dal 23/12/2026 un ordine non parte se Openapi rifiuta il token (`accesso_openapi`): nessuno paga un documento che non può
 arrivare.
 
