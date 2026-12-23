@@ -75,7 +75,7 @@ const homeFaq = [
   },
   {
     question: "Posso fare tutto senza venire in ufficio?",
-    answer: "Sì, per molte pratiche. Puoi prenotare una videochiamata oppure mandarci una <a href='/richiesta'>richiesta online</a> con i documenti: ti richiamiamo noi.",
+    answer: "Sì, per molte pratiche. Puoi prenotare una videochiamata oppure <a href='/richiesta'>farla online</a>: scegli la pratica e parti subito dal suo modulo.",
   },
   {
     question: "Quanto costa il 730?",
@@ -104,7 +104,7 @@ const homeFaq = [
         </p>
         <div class="flex flex-wrap gap-3">
           <a class="btn btn-primary btn-lg" href="/prenota">Prenota un appuntamento</a>
-          <a class="btn btn-ghost btn-lg" href={GHL.richiesta}>Richiesta online</a>
+          <a class="btn btn-ghost btn-lg" href={GHL.richiesta}>Fallo online</a>
         </div>
         <OrariBreve />
         <SearchBox id="home-q" label="Oppure cerca quello che ti serve" />
@@ -115,7 +115,7 @@ const homeFaq = [
           {[
             ["1", "In ufficio", "Ti accogliamo, prendiamo i documenti, ti spieghiamo tutto."],
             ["2", "In videochiamata", "Dal divano, con i documenti via WhatsApp o email."],
-            ["3", "Online", "Mandi la richiesta, ti richiamiamo noi."],
+            ["3", "Online", "Scegli la pratica e mandi tutto dal telefono."],
           ].map(([n, t, d]) => (
             <div class="flex gap-3 items-start">
               <span style="flex:none;width:36px;height:36px;border-radius:12px;background:#D4FF4F;color:#14142B;display:grid;place-items:center;font-weight:800">{n}</span>

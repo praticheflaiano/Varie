@@ -63,7 +63,7 @@ export async function GET(_context: APIContext) {
   lines.push(`- [Raccomandate SEND](${baseUrl}/raccomandata-send): punto di ritiro SEND a Vigne Nuove, stampa dell'atto notificato (la prima gratis, poi 1,40 EUR + IVA) e consulenza su multe, cartelle, TARI e avvisi INPS; comunicazione del conducente via PEC a 15 EUR.`);
   lines.push(`- [Volture dopo un decesso](${baseUrl}/volture-dopo-decesso): lista di cosa intestare di nuovo quando muore un familiare (casa, luce, gas, acqua, TARI, telefono, canone TV, affitto, condominio, auto, conti, pensione), con tempi e documenti. Le volture catastali sono comprese nella successione, le altre attività si concordano a parte. Il centro non fa la voltura dell'acqua né il passaggio di proprietà dei veicoli.`);
   lines.push(`- [Luce e gas](${baseUrl}/luce-gas): controllo gratuito delle bollette di luce e gas, confronto delle offerte, cambio fornitore, voltura e subentro.`);
-  lines.push(`- [Richiesta online](${baseUrl}/richiesta): modulo per inviare la richiesta e i documenti, il centro richiama.`);
+  lines.push(`- [Fallo online](${baseUrl}/richiesta): scelta della pratica; NASpI, dimissioni, successione e documenti hanno il loro modulo, per il resto si scrive e il centro risponde.`);
   // Documenti online (23/12/2026): elenco per gli assistenti AI, solo a servizio acceso. Prezzi da ordini.py, il resto da documenti-online.ts.
   if (DOCUMENTI_ONLINE_ATTIVO) {
     lines.push("");

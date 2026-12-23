@@ -191,11 +191,11 @@ export const LANDING = [
   { label: "Caregiver familiare", href: "/caregiver", tag: "", area: "patronato" },
 ] as const;
 
-/** Richiesta online (form GHL) e calendario generale GHL sul dominio principale. */
+/** "Fallo online" (/richiesta: scelta della pratica, poi modulo generico solo se non c'è un percorso suo) e calendario generale GHL sul dominio principale. */
 export const GHL = {
   richiesta: "/richiesta",
   prenotazioniFunnel: "https://praticheflaiano.it/prenotazioni918656",
-  tesseraFunnel: "/richiesta",
+  tesseraFunnel: "/richiesta?servizio=tessera",
 } as const;
 
 /** Acquisti online (22/12/2026, ok di Antonio): SIISL pagato dal sito e pulsanti "Fatelo voi" negli articoli.
