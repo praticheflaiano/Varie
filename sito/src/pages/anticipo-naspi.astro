@@ -9,6 +9,8 @@
 import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
 import PortaleNaspi from "~/components/blog/PortaleNaspi.astro";
 import AnticipoNaspi from "~/naspi/AnticipoNaspi";
+// Modulo GHL "Richiesta Anticipo Naspi": dal 23/12/2026 avvia la stessa automazione della NASpI ("Domende naspi crea opportunità").
+const MODULO = "https://link.arcanis.it/widget/survey/EYbHdr9ktQI562e3nWrV";
 const WA = "https://wa.me/393716230690?text=" + encodeURIComponent("Ciao, vorrei fare la domanda di anticipo NASpI.");
 
 const faq = [
@@ -68,12 +70,23 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(24px,4vw,30px);line-height:1.1;color:#ffffff">Fatto il calcolo? La domanda la facciamo noi, gratis</h2>
     <p style="margin:0;font-size:17px;line-height:1.5;color:#F1EEFF">Controlliamo requisiti e date e la carichiamo subito, appena riceviamo i documenti. Senza SPID, in ufficio a Roma o a distanza da tutta Italia.</p>
     <div style="display:flex;flex-wrap:wrap;gap:10px">
-      <a href="/prenota" style="display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:#D4FF4F;color:#14142B;font-weight:800;text-decoration:none">Prenota per l'anticipo</a>
+      <a href="#richiesta-anticipo" style="display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:#D4FF4F;color:#14142B;font-weight:800;text-decoration:none">Fai la domanda online</a>
+      <a href="/prenota" style="display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:#ffffff;color:#14142B;font-weight:800;text-decoration:none">Prenota per l'anticipo</a>
       <a href={WA} target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:#25D366;color:#14142B;font-weight:800;text-decoration:none">Scrivici su WhatsApp</a>
     </div>
   </div>
 
-  <p><strong>Ultimo aggiornamento: 8 dicembre 2026.</strong></p>
+  <section id="richiesta-anticipo" class="not-prose" aria-labelledby="richiesta-anticipo-titolo" style="background:#F1EEFF;border-radius:28px;padding:24px 16px;margin:0 0 28px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:90px">
+    <h2 id="richiesta-anticipo-titolo" style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(24px,4vw,32px);line-height:1.1;color:#14142B">Richiedi l'anticipo NASpI online</h2>
+    <p style="margin:0;font-size:17px;line-height:1.5;color:#34344A">Compila il modulo e carica i documenti, compresa l'attribuzione della partita IVA. Poi ti arriva il mandato da firmare e presentiamo noi la domanda. Gratis e senza SPID.</p>
+    <p style="margin:0;font-size:17px;line-height:1.5;color:#34344A">Non hai ancora chiesto la NASpI? Prima serve quella: <a href="/naspi#richiesta-online" style="font-weight:800;color:#14142B;text-decoration:underline">fai la domanda NASpI</a>.</p>
+    <div style="background:#fff;border:2px solid #14142B;border-radius:24px;padding:12px;min-width:0">
+      <iframe src={MODULO} loading="lazy" style="width:100%;min-height:680px;border:none;border-radius:16px" id="EYbHdr9ktQI562e3nWrV" scrolling="no" title="Richiesta anticipo NASpI"></iframe>
+    </div>
+  </section>
+  <script is:inline src="https://link.arcanis.it/js/form_embed.js"></script>
+
+  <p><strong>Ultimo aggiornamento: 23 dicembre 2026.</strong></p>
 
   <h2>Chi può chiedere l'anticipo NASpI?</h2>
   <p>Chi ha diritto alla NASpI e vuole:</p>

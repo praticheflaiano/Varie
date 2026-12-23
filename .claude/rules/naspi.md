@@ -20,6 +20,7 @@ Si carica quando lavori su: strumenti React di `sito/src/naspi/`, guide `/naspi/
 
 ## Codice
 - React solo in `sito/src/naspi/` (unico punto del sito), sempre dentro un contenitore `class="nz"` (colori e raggi in fondo a `global.css`).
+- Anticipo NASpI (23/12/2026, ok di Antonio): modulo GHL dedicato `EYbHdr9ktQI562e3nWrV` in `/anticipo-naspi#richiesta-anticipo`, con il campo per la partita IVA. Avvia la stessa automazione GHL della NASpI ("Domende naspi crea opportunità"): un modulo nuovo va prima aggiunto lì, altrimenti le richieste non avvisano nessuno.
 - `/calcolo-naspi` e `/anticipo-naspi` usano `ToolGuideLayout`: lo strumento va nello slot `tool` dentro `<div class="nz">` (il layout non lo mette) e non ha un suo h1.
 - Guide `/naspi/*`: `NaspiGuideLayout.astro` (slot `intro`, `tool` già dentro `.nz`, testo). Esempio da copiare: `sito/src/pages/naspi/ricorso.astro`.
 - Regole di calcolo nei commenti di `sito/src/naspi/calculations.ts` (verificate il 26/11/2026: riduzione del 3% dal 151° giorno, dal 211° con 55 anni alla domanda, circ. INPS 2/2022). Importi nei campi: `type="text" inputMode="decimal"` letti con `parseItNumber`.
