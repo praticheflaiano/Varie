@@ -126,7 +126,7 @@ async function main() {
       out = out.replace(/^## [^\n]*$/gm, (h) => {
         if (fatto) return h;
         if (dopoInBreve) { fatto = true; return `${servizio}\n\n${h}`; }
-        if (/^## In breve\b/i.test(h)) dopoInBreve = true;
+        if (/^## (?:In breve\b|La scadenza in breve\b)/i.test(h)) dopoInBreve = true;
         return h;
       });
       if (!fatto) console.warn(`[sync-content] AVVISO: "${slug}" senza "## In breve" seguito da un'altra sezione, riquadro servizio non inserito`);
