@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-23. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-24. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (20)
@@ -143,7 +143,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/assegno-unico-gennaio-2027-pagamento-importo-isee — Assegno unico gennaio 2027: quando arriva, quanto prendi e cosa succede con l'ISEE scaduto (agg. 2026-12-15)
 - /blog/bonus-figli-2027-aiuti-nascita-cosa-spetta — Bonus figli 2027: gli aiuti per chi ha un bambino, cosa c'è già e cosa arriva (agg. 2026-12-07)
 - /blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni — Bonus nuovi nati: 1.000 euro per ogni figlio, domanda entro 120 giorni (agg. 2026-12-15)
-- /blog/congedo-parentale-guida-mesi-80-per-cento-domanda — Congedo parentale: quanti mesi spettano, quanto è pagato e come si chiede (agg. 2026-11-24)
+- /blog/congedo-parentale-guida-mesi-80-per-cento-domanda — Congedo parentale: quanti mesi spettano, quanto è pagato e come si chiede (agg. 2026-12-24)
 - /blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps — Fondo Valore nuovi nati 2027: il \"salvadanaio\" INPS da 100 euro l'anno per i bambini, cosa sappiamo (agg. 2026-12-20)
 - /blog/maternita-obbligatoria-5-mesi-gravidanza-a-rischio-lavori-pericolosi — Maternità obbligatoria: i 5 mesi, la gravidanza a rischio e i lavori pericolosi (agg. 2026-11-24)
 - /blog/nuovo-bonus-mamme-2026-domanda-inps-31-dicembre — Nuovo bonus mamme 2026: fino a 720 euro, domanda INPS entro il 31 dicembre (agg. 2026-12-21)
@@ -277,7 +277,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### red-invciv-accas
 - /blog/red-2026-scadenza-28-febbraio-2027-messaggio-inps-3568 — Modello RED 2026: scadenza 1° marzo 2027, chi deve farlo e quando si fa il RED 2027 (agg. 2026-12-19)
-- /blog/red-icric-iclav-accas-ps-2026-guida — Modello RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli e cosa rischi se li salti (agg. 2026-11-26)
+- /blog/red-icric-iclav-accas-ps-2026-guida — Modello RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli e cosa rischi se li salti (agg. 2026-12-24)
 
 ### successioni-volture
 - /blog/dichiarazione-successione-roma-documenti-tempi-costi — Dichiarazione di successione a Roma: costi al CAF, imposte, tempi e documenti (agg. 2026-12-23)
