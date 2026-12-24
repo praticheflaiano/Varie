@@ -20,7 +20,7 @@ Flusso in uso dal 28/11/2026. Dettagli copiabili (chiamata di deploy, IndexNow, 
    git switch -c claude/<tema>-AAAA-MM-GG origin/nuova-grafica-info
    ```
    Lavoro grande in parallelo: skill `squadra-agenti`.
-2. Build (dalla cartella `sito/`): `npm run build`. Il `prebuild` rigenera `docs/inventario-sito.md` e `docs/mappa-codice.md` ed esegue il controllo della conoscenza in modalità avvisi: non ferma mai la build. Se hai cambiato un plugin markdown (`sito/src/lib/remark-cta.mjs`, `rehype-a11y.mjs`, `rehype-faq.mjs`): prima `rm -rf node_modules/.astro`.
+2. Build (dalla cartella `sito/`): `npm run build`. Il `prebuild` rigenera `sito/src/data/date-pagine.json` (date della sitemap: va nel commit), `docs/inventario-sito.md` e `docs/mappa-codice.md` ed esegue il controllo della conoscenza in modalità avvisi: non ferma mai la build. Se hai cambiato un plugin markdown (`sito/src/lib/remark-cta.mjs`, `rehype-a11y.mjs`, `rehype-faq.mjs`): prima `rm -rf node_modules/.astro`.
 3. Controlli sulla build (porta libera a scelta):
    ```bash
    python3 -m http.server 4411 -d dist >/dev/null 2>&1 &
