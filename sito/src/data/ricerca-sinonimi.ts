@@ -172,6 +172,8 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   // 22/12/2026: novità della legge di bilancio 2027
   ...gruppo(["bonus 300 euro", "300 euro", "over 75", "salute 75", "carta over 75", "bonus anziani", "carta 300 euro"], ["Bonus 300 euro over 75", "/blog/bonus-300-euro-over-75-salute-domanda-inps", "guida"]),
+  // 24/12/2026: card del Comune per gli anziani (Farmacap)
+  ...gruppo(["rome for senior", "roma for senior", "card 150 euro", "150 euro", "card anziani", "farmacap", "card farmacia", "carta anziani roma"], ["Rome for Senior: card da 150 euro", "/blog/rome-for-senior-card-150-euro-anziani-farmacap", "guida"]),
   ...gruppo(["conto cointestato", "stipendio cointestato", "iban stipendio", "stipendio conto", "pensione cointestato", "pensione conto cointestato"], ["Stipendio sul conto cointestato", "/blog/stipendio-conto-cointestato-2027-cosa-cambia", "guida"]),
   // 3/12/2026: Fondo "Valore nuovi nati" (legge di bilancio 2027, art. 58)
   ...gruppo(
