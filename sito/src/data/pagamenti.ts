@@ -5,17 +5,15 @@
  * Il banner mostra da solo le prime 3 date non ancora passate (si ricalcola nel browser del visitatore ogni giorno):
  * se tutte le date sono passate, mostra solo l'invito alla pagina. Così non resta mai una data vecchia.
  */
-export const PAG_MESE = "dicembre 2026";
+export const PAG_MESE = "gennaio 2027";
 
 /** da = giorno usato per l'ordine; fino = ultimo giorno in cui la voce è utile (AAAA-MM-GG). */
 export const PAG_DATE: { cosa: string; quando: string; da: string; fino: string }[] = [
-  { cosa: "Assegno Unico, nuove domande", quando: "ultima settimana di novembre", da: "2026-11-23", fino: "2026-11-30" },
-  { cosa: "ADI ricariche", quando: "27 novembre", da: "2026-11-27", fino: "2026-11-27" },
-  { cosa: "Pensioni", quando: "1° dicembre", da: "2026-12-01", fino: "2026-12-01" },
-  { cosa: "ADI primi pagamenti", quando: "15 dicembre", da: "2026-12-15", fino: "2026-12-15" },
-  { cosa: "Assegno Unico", quando: "16 e 17 dicembre", da: "2026-12-16", fino: "2026-12-17" },
-  { cosa: "ADI ricariche", quando: "23 dicembre", da: "2026-12-23", fino: "2026-12-23" },
   { cosa: "Assegno Unico, nuove domande", quando: "ultima settimana di dicembre", da: "2026-12-24", fino: "2026-12-31" },
+  { cosa: "Pensioni (Poste)", quando: "4 gennaio", da: "2027-01-04", fino: "2027-01-04" },
+  { cosa: "Pensioni (banche)", quando: "5 gennaio", da: "2027-01-05", fino: "2027-01-05" },
+  { cosa: "Assegno Unico, nuove domande", quando: "ultima settimana di gennaio", da: "2027-01-25", fino: "2027-01-31" },
+  { cosa: "Pensioni", quando: "1° febbraio", da: "2027-02-01", fino: "2027-02-01" },
 ];
 
 /** Categorie degli articoli in cui compare il banner compatto. */
