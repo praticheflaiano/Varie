@@ -6,9 +6,10 @@ import Breadcrumb from "~/components/layout/Breadcrumb.astro";
 import JsonLdFaq from "~/components/seo/JsonLdFaq.astro";
 import FaqList from "~/components/ui/FaqList.astro";
 import PageAside from "~/components/layout/PageAside.astro";
+import { DOCUMENTI_ONLINE_ATTIVO } from "~/consts";
 import { BANCHE_ISEE, RICHIESTA_BANCA } from "~/data/banche-isee";
 
-const AGG = "23 dicembre 2026";
+const AGG = "24 dicembre 2026";
 const faq = [
   { question: "Quale anno serve per l'ISEE 2027?", answer: "Il 2025: saldo al 31 dicembre 2025, giacenza media del 2025 e debito residuo del mutuo al 31 dicembre 2025. Se sul documento c'è scritto un altro anno, non va bene." },
   { question: "Potete chiedere voi i documenti alla mia banca?", answer: "No, i documenti della banca devi chiederli tu. Se non riesci a trovarli scrivici: ti aiutiamo a capire quale documento scaricare. Non ti chiediamo mai password o codici." },
@@ -49,6 +50,7 @@ const toc = [
           <li><strong>Mutuo residuo</strong><span>al 31 dicembre 2025, se hai un mutuo per la casa</span></li>
         </ul>
         <p class="bi-p">Servono per ogni conto, libretto e carta con IBAN di tutta la famiglia. Per le prepagate senza IBAN basta il saldo al 31 dicembre 2025. Prima di mandarci il documento, <strong>controlla che ci sia scritto 2025</strong>: è l'errore più comune.</p>
+        {DOCUMENTI_ONLINE_ATTIVO && <p class="bi-p">Hai una casa o un terreno? Servono anche i <strong>dati catastali</strong>, che non dà la banca: sono nella visura. La scarichi gratis con SPID o CIE (<a href="/blog/visura-catastale-gratis-online-come-richiederla">guida alla visura gratis</a>) oppure puoi <a href="/documenti-online/visura-catastale">chiederla a noi online</a>, senza SPID.</p>}
 
         <h2 id="banche" class="bi-h2">Scegli la tua banca</h2>
         <div class="bi-cerca" hidden>

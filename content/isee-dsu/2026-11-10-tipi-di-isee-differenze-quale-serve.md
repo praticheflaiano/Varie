@@ -3,7 +3,7 @@ title: "Tipi di ISEE: ordinario, minorenni, università, sociosanitario, corrent
 seo_title: "Tipi di ISEE: quanti sono, differenze e quale ti serve"
 slug: "tipi-di-isee-differenze-quale-serve"
 date: 2026-11-10
-last_updated: 2026-11-28
+last_updated: 2026-12-24
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "disabilita", "universita", "bonus"]
 meta_description: "Quanti tipi di ISEE ci sono: ordinario, minorenni, università, sociosanitario, residenze, corrente e ISEE famiglie. Quale ti serve, gratis al CAF a Roma."
@@ -29,7 +29,7 @@ image_alt: "Tipi di ISEE: differenze e quale ti serve"
 
 # Tipi di ISEE: ordinario, minorenni, università, sociosanitario, corrente. Quale ti serve
 
-**Ultimo aggiornamento: 28 novembre 2026**
+**Ultimo aggiornamento: 24 dicembre 2026**
 
 L'ISEE non è uno solo. Con la stessa dichiarazione (la **DSU**) l'INPS calcola valori diversi, perché ogni aiuto guarda una famiglia diversa: per un bonus per i figli può contare anche il genitore che non vive con loro, per l'università può contare la famiglia d'origine, per una RSA contano anche i figli che vivono altrove.
 
@@ -207,7 +207,7 @@ Il bando o la pagina INPS dell'aiuto indicano sempre quale ISEE serve: se c'è s
 - [ ] Documento e codice fiscale di **tutti i componenti** del nucleo
 - [ ] **Redditi** del secondo anno precedente (730, Redditi PF, CU)
 - [ ] **Saldi e giacenze medie** di conti, carte prepagate e libretti al 31 dicembre del secondo anno precedente
-- [ ] **Immobili**: visure o dati catastali, mutuo residuo
+- [ ] **Immobili**: visure o dati catastali, mutuo residuo. Se non li hai, puoi [chiedere la visura catastale online](/documenti-online/visura-catastale)
 - [ ] **Contratto d'affitto** registrato, se sei in affitto
 - [ ] **Targhe** di auto e moto
 - [ ] Per **disabilità**: verbale di invalidità o di handicap e spese per l'assistenza

@@ -3,7 +3,7 @@
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import LandingArticles from "~/components/blog/LandingArticles.astro";
 import JsonLdService from "~/components/seo/JsonLdService.astro";
-import { BOOKING, CONTACT, HOURS, CLOSURES } from "~/consts";
+import { BOOKING, CONTACT, HOURS, CLOSURES, DOCUMENTI_ONLINE_ATTIVO } from "~/consts";
 import DaCasa from "~/components/ui/DaCasa.astro";
 import rawBody from "~/fragments/isee.html?raw";
 
@@ -19,7 +19,7 @@ import rawBody from "~/fragments/isee.html?raw";
  * e si sostituisce la vecchia sezione FAQ con quella generata da faqs (stessa fonte per HTML e JSON-LD).
  */
 
-const AGGIORNATO = "18 dicembre 2026";
+const AGGIORNATO = "24 dicembre 2026";
 
 /* Blocco "ISEE 2027 da casa" (id da-casa, dati in src/data/dacasa.ts): i pulsanti "Fai tutto online" puntano a #da-casa. */
 const DACASA_SOSTITUZIONI: [string, string][] = [
@@ -71,6 +71,8 @@ const faqs = [
   { q: "Fate anche l'ISEE corrente?", a: "Sì, con lo stesso appuntamento del calendario ISEE 2027. Lo facciamo se l'ISEE ordinario l'hai fatto da noi; altrimenti possiamo presentarlo per te con il tuo SPID. Scrivici su WhatsApp prima di prenotare: ti spieghiamo come funziona nel tuo caso. Guida: <a href='/blog/isee-corrente-quando-conviene-roma'>quando conviene l'ISEE corrente</a>." },
   { q: "E se dimentico un conto o un reddito?", a: "Va presentata una nuova DSU. Se la rifacciamo perché mancavano dati importanti, nello stesso anno e per la stessa famiglia, chiediamo 25 € di servizio. Non li paghi se cambia la famiglia, per l'ISEE corrente o se l'errore è nostro. Per questo conviene controllare la lista documenti prima di venire." },
   { q: "Ho una casa di proprietà a Roma: cosa cambia?", a: "Per Assegno Unico, bonus nido, bonus nuovi nati, ADI e SFL la casa in cui vivi pesa meno: nei capoluoghi di città metropolitana, come Roma, è esclusa fino a 120.000 €, più 2.500 € per ogni figlio convivente dopo il primo (legge 199/2025)." },
+  // 24/12/2026, Antonio: "per l'ISEE servono i dati catastali"
+  { q: "Ho una casa o un terreno: dove trovo i dati catastali per l'ISEE?", a: `Nella visura catastale: ci sono rendita, categoria, foglio, particella e subalterno. La scarichi gratis dal sito dell'Agenzia delle Entrate con SPID o CIE: segui la <a href='/blog/visura-catastale-gratis-online-come-richiederla'>guida alla visura gratis</a>.${DOCUMENTI_ONLINE_ATTIVO ? " Se non hai lo SPID o preferisci riceverla per email, puoi <a href='/documenti-online/visura-catastale'>chiedere la visura catastale online</a> a noi: vedi il prezzo prima di pagare." : ""}` },
   { q: "Ho buoni postali o titoli di Stato: contano?", a: "Titoli di Stato, buoni e libretti postali sono esclusi dal calcolo fino a 50.000 € per famiglia. Diccelo comunque: verifichiamo noi come vanno indicati." },
   { q: "Ricevo o pago l'assegno di mantenimento: va dichiarato nell'ISEE?", a: "Sì, con gli importi del 2025 per l'ISEE 2027. Se lo ricevi per i figli, va dichiarato; quello che ricevi per te come ex coniuge è già nel reddito che l'INPS prende dall'Agenzia delle Entrate. Se lo paghi all'ex coniuge (anche la parte per i figli), si indica l'importo stabilito dal giudice ed effettivamente pagato; se non eravate sposati, quanto hai pagato davvero per i figli che vivono con l'altro genitore. Si sottrae dal tuo reddito, quindi di solito il tuo ISEE scende. Porta la sentenza o l'accordo di separazione o divorzio, se c'è, e la prova dei pagamenti del 2025 (bonifici, ricevute o una dichiarazione di chi paga). Tutto nella <a href='/blog/isee-2027-documenti-quando-rinnovare-roma'>guida all'ISEE 2027</a>." },
   { q: "Devo portare il 730 o la CU? Posso fare tutto da casa?", a: "Di solito no: il reddito del 730 e della CU l'INPS lo prende in automatico dall'Agenzia delle Entrate. Porta invece i redditi che lì non ci sono, come l'assegno di mantenimento per i figli o i redditi esteri. Puoi mandarci prima le foto dei documenti su WhatsApp, dal telefono (<a href='#da-casa'>ISEE 2027 da casa</a>). La DSU la firma il dichiarante, cioè tu: la firmi in ufficio, in pochi minuti. L'ISEE lo facciamo in ufficio: se per un motivo particolare non puoi venire, scrivici e vediamo insieme come fare." },
