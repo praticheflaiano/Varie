@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-23. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-24. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-298 file, 5 senza descrizione.
+300 file, 6 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -122,6 +122,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/bonus.json` — Scopri cosa ti spetta - catalogo misure (Roma e Lazio)
 - `sito/src/data/calcolatori.ts` — Calcolatori e test gratuiti del sito (27/11/2026).
 - `sito/src/data/dacasa.ts` — Dati del blocco "Fallo da casa" (componente ui/DaCasa.astro), 14/11/2026.
+- `sito/src/data/date-pagine.json` — (senza descrizione)
 - `sito/src/data/documenti-online.ts` — Catalogo dei documenti online venduti dal sito (pagine /documenti-online e /documenti-online/<slug>).
 - `sito/src/data/domande-momento.ts` — "Le domande del momento" (28/11/2026): riquadro in home e in fondo a /pagamenti-inps (componente src/components/home/DomandeMomento.astro).
 - `sito/src/data/guida-documenti.ts` — "Quale documento ti serve?" su /documenti-online: dalla situazione della persona ai documenti giusti, in ordine (Antonio, 22/12/2026: renderlo facile).
@@ -378,6 +379,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/scripts/
 - `sito/scripts/controllo-conoscenza.mjs` — Controllo della conoscenza scritta (regola di Antonio del 28/11/2026): segnala riferimenti a file che non esistono più, CLAUDE.md troppo lungo e regole per cartella i cui `paths` non trovano nessun file.
 - `sito/scripts/controllo-invalidita-inps.py` — Controlla che ogni voce di sito/src/data/invalidita-inps.ts corrisponda alla riga delle Linee guida INPS (vault/riferimenti/linee-guida-inps-invalidita/testo.txt): pagina, codice ICD-9, minimo e …
+- `sito/scripts/date-pagine.mjs` — Date vere di ultima modifica delle pagine, per il lastmod della sitemap (astro.config.mjs).
 - `sito/scripts/esperienza.py` — Tabella "esperienza degli utenti" per pagina (skill esperienza-utenti).
 - `sito/scripts/genera-og-card.py` — Genera le immagini OG 1200x630 degli articoli con lo stesso stile delle schede già pubblicate (fondo viola o blu notte, etichetta categoria verde lime, badge rosa del tipo, titolo bianco).
 - `sito/scripts/generate-og-via-openrouter.py` — Genera immagini OG (Open Graph) per gli articoli del blog via OpenRouter + Google Gemini 2.5 Flash Image (Nano Banana).
