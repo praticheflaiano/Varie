@@ -110,6 +110,9 @@ GRUPPI.domanda = {
 // successiva compaiono da soli i link alle pagine dei documenti. `extra`: articoli già online, riquadro solo a servizio acceso.
 const D = "/documenti-online";
 const DOCUMENTI_ACCESI = typeof process !== "undefined" && process.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
+const PER_SUCCESSIONE = [`${D}#per-successione`, "I documenti per la successione"];
+const T_SUCCESSIONE = "Ti mancano i documenti per la successione?";
+const T_RENDITA = "Non sai la rendita catastale della casa?";
 const DOCUMENTI = {
   "visura-catastale-gratis-online-come-richiederla": { link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"], [`${D}/ricerca-immobili`, "Ricerca immobili di una persona"]] },
   "foglio-particella-subalterno-dove-trovarli-rendita": { link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"], [`${D}/elaborato-planimetrico`, "Elaborato planimetrico"]] },
@@ -122,18 +125,35 @@ const DOCUMENTI = {
   "visura-camerale-ordinaria-storica-differenza-gratis": { link: [[`${D}/visura-camerale`, "Richiedi la visura camerale"], [`${D}/certificato-camerale`, "Certificato camerale"], [`${D}/bilancio-impresa`, "Bilancio di un'impresa"]] },
   "dichiarazione-successione-roma-documenti-tempi-costi": { extra: true, link: [[`${D}#per-successione`, "I documenti per la successione"]] },
   "bollo-auto-2027-esenzione-80-kw-legge-209-2026": { extra: true, link: [[`${D}/visura-bolli-auto`, "Visura bolli auto"], [`${D}/visura-pra`, "Visura PRA per targa"]] },
+  // 24/12/2026, Antonio: "collega il servizio a tutti gli articoli inerenti". `t` = domanda del riquadro, legata all'articolo.
+  "voltura-catastale-successione-costo-come-si-fa": { extra: true, t: "Ti serve la visura catastale per la voltura?", link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"], PER_SUCCESSIONE] },
+  "vendere-casa-ereditata-dopo-successione-cosa-serve": { extra: true, t: "Ti servono i documenti della casa da vendere?", link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"], [`${D}/ispezione-ipotecaria`, "Richiedi l'ispezione ipotecaria"]] },
+  "successione-piu-eredi-chi-la-presenta-chi-paga": { extra: true, t: T_SUCCESSIONE, link: [[`${D}/ricerca-immobili`, "Richiedi la ricerca immobili"], PER_SUCCESSIONE] },
+  "successione-in-ritardo-dopo-12-mesi-sanzioni": { extra: true, t: T_SUCCESSIONE, link: [[`${D}/ricerca-immobili`, "Richiedi la ricerca immobili"], PER_SUCCESSIONE] },
+  "successione-caf-o-notaio-quando-serve": { extra: true, t: T_SUCCESSIONE, link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"], PER_SUCCESSIONE] },
+  "tasse-successione-parenti-coniuge-figli-fratelli-nipoti": { extra: true, t: T_SUCCESSIONE, link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"], PER_SUCCESSIONE] },
+  "rinuncia-eredita-come-si-fa-costi-tempi": { extra: true, t: "Vuoi sapere quali immobili ci sono nell'eredità?", link: [[`${D}/ricerca-immobili`, "Richiedi la ricerca immobili"], [`${D}/ispezione-ipotecaria`, "Richiedi l'ispezione ipotecaria"]] },
+  "successione-solo-conto-corrente-esonero-banca": { extra: true, t: "Non sei sicuro che non ci siano immobili?", link: [[`${D}/ricerca-immobili`, "Richiedi la ricerca immobili"], PER_SUCCESSIONE] },
+  "imu-saldo-16-dicembre-2026-roma": { extra: true, t: T_RENDITA, link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"]] },
+  "imu-acconto-16-giugno-2026": { extra: true, t: T_RENDITA, link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"]] },
+  "tari-roma-esenzione-bonus-sociale-riduzioni": { extra: true, t: "Ti serve solo la visura catastale della casa?", link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"]] },
+  "bonus-ristrutturazione-convivente-2026-detrazione": { extra: true, t: "Ti servono i dati catastali della casa per il 730?", link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"]] },
+  "esenzione-bollo-auto-disabili-lazio-requisiti-domanda": { extra: true, t: "Vuoi vedere quali bolli risultano pagati?", link: [[`${D}/visura-bolli-auto`, "Richiedi la visura bolli auto"], [`${D}/visura-pra`, "Visura PRA per targa"]] },
+  "rottamazione-quinquies-rate-2027-scadenze": { extra: true, t: "Vuoi sapere se sulla tua auto c'è un fermo?", link: [[`${D}/visura-pra`, "Richiedi la visura PRA per targa"]] },
 };
 for (const [slug, d] of Object.entries(DOCUMENTI)) {
   if (d.extra && !DOCUMENTI_ACCESI) continue;
   GRUPPI[`doc:${slug}`] = {
-    t: DOCUMENTI_ACCESI && !d.allegati ? "Preferisci riceverlo per email, senza SPID?" : "Non riesci a farlo da solo?",
-    d: DOCUMENTI_ACCESI && !d.allegati ? "Lo chiedi online in pochi minuti: prezzo unico scritto prima, nessun abbonamento, PDF per email." : "Scrivici su WhatsApp quale documento ti serve: lo chiediamo noi per te e ti diciamo il costo prima.",
+    t: d.t ?? (DOCUMENTI_ACCESI && !d.allegati ? "Preferisci riceverlo per email, senza SPID?" : "Non riesci a farlo da solo?"),
+    d: DOCUMENTI_ACCESI && !d.allegati ? d.t ? "Il documento lo chiedi online in pochi minuti, senza SPID: prezzo unico scritto prima, nessun abbonamento, PDF per email." : "Lo chiedi online in pochi minuti: prezzo unico scritto prima, nessun abbonamento, PDF per email." : "Scrivici su WhatsApp quale documento ti serve: lo chiediamo noi per te e ti diciamo il costo prima.",
     link: DOCUMENTI_ACCESI ? d.link.map(([h, b]) => ({ h, b })) : [],
     whatsapp: true,
     // successioni: resta anche il riquadro di categoria; negli altri (ISEE, IMU, partita IVA) non c'entra
     categoria: Boolean(d.extra) || slug.includes("defunto"),
   };
 }
+
+if (GRUPPI.successioni && DOCUMENTI_ACCESI) GRUPPI.successioni.link.push({ h: PER_SUCCESSIONE[0], b: PER_SUCCESSIONE[1] });
 
 // slug dell'articolo (o percorso della pagina) -> gruppo
 export const PAGINE = {
@@ -166,6 +186,8 @@ export const PAGINE = {
   "adhd-invalidita-civile-indennita-frequenza-104": "domanda",
   "ciechi-sordi-civili-2026-importi-requisiti": "domanda",
   "esenzione-ticket-invalidita-104-lazio-codici": "domanda",
+  // prima degli acquisti: quando sono accesi, negli articoli sulle successioni vince il gruppo "successioni" (che ha anche il link ai documenti)
+  ...Object.fromEntries(Object.keys(DOCUMENTI).filter((s) => GRUPPI[`doc:${s}`]).map((s) => [s, `doc:${s}`])),
   ...(ACQUISTI_ACCESI ? {
     "requisiti-pensione-2027-vecchiaia-anticipata": "stima",
     "quota-64-pensione-anticipata-2027-requisiti": "stima",
@@ -175,7 +197,6 @@ export const PAGINE = {
     "successione-caf-o-notaio-quando-serve": "successioni",
     "tasse-successione-parenti-coniuge-figli-fratelli-nipoti": "successioni",
   } : {}),
-  ...Object.fromEntries(Object.keys(DOCUMENTI).filter((s) => GRUPPI[`doc:${s}`]).map((s) => [s, `doc:${s}`])),
 };
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
