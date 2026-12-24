@@ -136,6 +136,8 @@ const DOCUMENTI = {
   "successione-solo-conto-corrente-esonero-banca": { extra: true, t: "Non sei sicuro che non ci siano immobili?", link: [[`${D}/ricerca-immobili`, "Richiedi la ricerca immobili"], PER_SUCCESSIONE] },
   "imu-saldo-16-dicembre-2026-roma": { extra: true, t: T_RENDITA, link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"]] },
   "imu-acconto-16-giugno-2026": { extra: true, t: T_RENDITA, link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"]] },
+  // ISEE (Antonio, 24/12/2026: "per l'ISEE servono i dati catastali"): si collega la visura, mai l'ISEE a distanza
+  "isee-2026-dsu-30-giugno-arretrati-assegno-unico": { extra: true, t: "Hai una casa o un terreno e ti mancano i dati catastali?", link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"]] },
   "tari-roma-esenzione-bonus-sociale-riduzioni": { extra: true, t: "Ti serve solo la visura catastale della casa?", link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"]] },
   "bonus-ristrutturazione-convivente-2026-detrazione": { extra: true, t: "Ti servono i dati catastali della casa per il 730?", link: [[`${D}/visura-catastale`, "Richiedi la visura catastale"]] },
   "esenzione-bollo-auto-disabili-lazio-requisiti-domanda": { extra: true, t: "Vuoi vedere quali bolli risultano pagati?", link: [[`${D}/visura-bolli-auto`, "Richiedi la visura bolli auto"], [`${D}/visura-pra`, "Visura PRA per targa"]] },
