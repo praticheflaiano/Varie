@@ -212,6 +212,9 @@
     },
     "api/ginevra/cliente.py": {
       "maxDuration": 20
+    },
+    "api/sms/invia.py": {
+      "maxDuration": 60
     }
   },
   "crons": [
