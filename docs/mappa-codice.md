@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-24. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-300 file, 6 senza descrizione.
+303 file, 6 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -357,6 +357,10 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/api/_report/report.py` — Documenti Openapi richiesti dall'ufficio dalla pagina riservata /riservata/report-persona.
 - `sito/api/_report/test_report.py` — Prove del Report Persona con Openapi e GHL finti (un piccolo server locale) e archivio su cartella.
 
+## sito/api/_sms/
+- `sito/api/_sms/sms.py` — SMS veri con Openapi (sms.openapi.com) per le campagne delle scadenze, chiamati dai workflow di GHL.
+- `sito/api/_sms/test_sms.py` — Prove degli SMS con Openapi e GHL finti.
+
 ## sito/api/documenti/
 - `sito/api/documenti/ordine.py` — Documenti online - funzione pubblica della pagina /visure-catastali (vedi _documenti/ordini.py).
 - `sito/api/documenti/pagamento.py` — Documenti online - avviso di pagamento da GHL (azione "Webhook" del workflow che parte dall'ordine dei prodotti "Documenti online").
@@ -367,6 +371,9 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/api/report/
 - `sito/api/report/avviso.py` — Report Persona - avvisi e manutenzione, senza accesso dell'utente.
 - `sito/api/report/persona.py` — Documenti Openapi - funzione della pagina riservata /riservata/report-persona (uso interno dell'ufficio).
+
+## sito/api/sms/
+- `sito/api/sms/invia.py` — POST /api/sms/invia con intestazione x-sms-chiave: lo chiama il workflow GHL di una campagna, un contatto per volta (i gruppi di 20 li fa l'azione Drip di GHL).
 
 ## sito/api/stima/
 - `sito/api/stima/elabora.py` — Stima e Calcolo della pensione - elaborazione DOPO il pagamento.
