@@ -107,6 +107,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["bollette", "bolletta", "bolletta luce", "bolletta gas", "luce e gas", "luce gas", "bolletta alta", "cambiare fornitore", "luce", "gas"], ["Controllo bollette luce e gas, gratis", "/luce-gas", "servizio", true]),
 
   // 730 e tasse
+  ...gruppo(["730 2027", "dichiarazione dei redditi 2027", "dichiarazione redditi 2027", "modello 730 2027", "scadenza 730 2027", "modello redditi 2027", "novita 730 2027", "precompilata 2027", "quando esce il 730 2027", "cu 2027", "certificazione unica 2027", "irpef 33", "quadro z", "730 colf", "730 badante", "dichiarazione redditi colf"], ["Dichiarazione dei redditi 2027: novità e scadenze", "/blog/dichiarazione-redditi-2027-730-novita-scadenze", "guida"], ["Modello 730: la dichiarazione dei redditi", "/730", "servizio", true]),
   ...gruppo(
     ["730", "modello 730", "dichiarazione dei redditi", "dichiarazione redditi", "precompilata", "730 precompilato", "dichiarazione precompilata", "rimborso irpef", "modello redditi", "redditi pf", "unico", "740", "dichiarazzione dei redditi", "dichiarazione dei reddito"],
     ["Modello 730: la dichiarazione dei redditi", "/730", "servizio", true],
