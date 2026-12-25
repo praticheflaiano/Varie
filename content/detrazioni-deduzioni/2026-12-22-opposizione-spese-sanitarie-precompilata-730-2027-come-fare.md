@@ -3,7 +3,7 @@ title: "Opposizione spese sanitarie nel 730/2027: entro il 2 febbraio all'Agenzi
 seo_title: "Opposizione spese sanitarie 730/2027: date e come fare"
 slug: "opposizione-spese-sanitarie-precompilata-730-2027-come-fare"
 date: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-25
 deadline: 2027-03-08
 category: "detrazioni-deduzioni"
 tags: ["730 precompilato", "spese sanitarie", "sistema ts", "privacy", "agenzia entrate", "730/2027"]
@@ -24,7 +24,7 @@ image_alt: "Opposizione alle spese sanitarie nel 730 precompilato 2027"
 
 # Opposizione spese sanitarie nel 730/2027: entro il 2 febbraio all'Agenzia o dal 9 febbraio al Sistema TS
 
-**Ultimo aggiornamento: 22 dicembre 2026**
+**Ultimo aggiornamento: 25 dicembre 2026**
 
 Medici, farmacie e strutture sanitarie inviano le tue spese al **Sistema Tessera Sanitaria**, e da lì finiscono nel **730 precompilato**. Se non vuoi che una visita, un esame o un acquisto in farmacia del 2026 compaia nella dichiarazione (e la veda, per esempio, il familiare che ti ha a carico), puoi fare **opposizione**. Ti spieghiamo le due strade, le date ufficiali per il 730/2027 e cosa cambia per la detrazione. A Roma ti aiutiamo noi con il 730.
 
@@ -96,7 +96,7 @@ Conserva quindi fatture, ricevute e scontrini: se rimetti la spesa a mano, in ca
 
 ## Quando arriva il 730 precompilato 2027?
 
-**Al 22 dicembre 2026 i modelli definitivi del 730/2027 non sono ancora approvati: lo sono di solito all'inizio dell'anno.** Aggiorneremo l'articolo quando escono le date ufficiali della precompilata.
+**Il 730 precompilato è online dal 30 aprile 2027, secondo la bozza delle istruzioni dell'Agenzia delle Entrate.** Tutte le date sono nella [guida alla dichiarazione dei redditi 2027](/blog/dichiarazione-redditi-2027-730-novita-scadenze).
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 

@@ -124,13 +124,14 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (143, status published o ready)
+## Articoli online (144, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
+- /blog/dichiarazione-redditi-2027-730-novita-scadenze — Dichiarazione dei redditi 2027: 730, modello Redditi, novità e scadenze (agg. 2026-12-25)
 - /blog/dichiarazione-redditi-defunto-730-eredi-2026 — Dichiarazione dei redditi del defunto: 730 o Redditi, termini e rimborsi per gli eredi (agg. 2026-11-26)
 - /blog/falso-sito-agenzia-entrate-app-io-truffa-novembre-2026 — Falso sito dell'Agenzia delle Entrate e falso aggiornamento dell'app IO: la truffa di novembre 2026 e come difendersi (agg. 2026-11-28)
-- /blog/guida-730-2026-documenti-scadenze — Dichiarazione dei Redditi 730/2026: Guida Completa con Documenti e Scadenze (agg. 2026-11-28)
+- /blog/guida-730-2026-documenti-scadenze — Dichiarazione dei Redditi 730/2026: Guida Completa con Documenti e Scadenze (agg. 2026-12-25)
 - /blog/precompilata-2026-30-aprile-14-maggio — 730 Precompilato 2026: 30 aprile e 14 maggio (agg. 2026-04-28)
 - /blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari — Scadenze 30 novembre 2026: acconto IRPEF, TARI Roma, rottamazione e APE sociale (agg. 2026-12-15)
 - /blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai — Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità (agg. 2026-12-23)
@@ -168,7 +169,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/bonus-ristrutturazione-convivente-2026-detrazione — Bonus ristrutturazione 2026 per il convivente: quanto spetta e a quali condizioni (agg. 2026-12-21)
 - /blog/detrazioni-spese-mediche-730-2026-guida-completa — Detrazioni spese mediche 730/2026: cosa scaricare e come (agg. 2026-11-28)
 - /blog/lavori-condominio-pagati-da-un-condomino-detrazione-50-principio-4-2026 — Lavori in condominio pagati da un solo condòmino: detrazione al 50% se è la tua abitazione principale (agg. 2026-11-28)
-- /blog/opposizione-spese-sanitarie-precompilata-730-2027-come-fare — Opposizione spese sanitarie nel 730/2027: entro il 2 febbraio all'Agenzia o dal 9 febbraio al Sistema TS (agg. 2026-12-22)
+- /blog/opposizione-spese-sanitarie-precompilata-730-2027-come-fare — Opposizione spese sanitarie nel 730/2027: entro il 2 febbraio all'Agenzia o dal 9 febbraio al Sistema TS (agg. 2026-12-25)
 - /blog/spese-detraibili-entro-31-dicembre-2026-730-2027 — Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027 (agg. 2026-11-24)
 
 ### imu-tributi-locali

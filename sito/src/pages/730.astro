@@ -14,7 +14,7 @@ import rawBody from "~/fragments/730.html?raw";
  * - Precompilata 2026 (cittadini): 730 consultabile dal 30 aprile
  * - Scadenza 730/2026 (precompilato e ordinario): 30 settembre 2026
  * - Modifica e invio dal 14 maggio 2026: comunicato AdE del 28/4/2026 (come riportato nell'articolo del blog)
- * Date del 730/2027 (redditi 2026): NON ancora ufficiali, escono col provvedimento dell'Agenzia delle Entrate.
+ * Date del 730/2027 (redditi 2026): dalla BOZZA delle istruzioni AdE del 18/12/2026 (letta il 25/12/2026); da confermare con i modelli definitivi.
  * Prezzo "da 30 €" e tessera 30 €: invariati, come già scritti sul sito.
  */
 /* ---- Il frammento viene diviso sul marcatore "Come preferisci?"; se il frammento cambia, la build si ferma. ---- */
@@ -40,7 +40,7 @@ const faqs = [
   { q: "Quanto pago esattamente?", a: "In ufficio da 30 €; da casa a partire da 35 €, in base alla tua situazione. Il prezzo preciso te lo diciamo prima di iniziare e, se lo fai da casa, te lo confermiamo dopo il controllo dei documenti e prima di pagare. Se l'anno scorso l'hai fatto da noi, il prezzo resta lo stesso." },
   { q: "Chi può presentare il 730?", a: "Chi ha redditi di lavoro dipendente o assimilati, di pensione, di terreni e fabbricati, di capitale, di lavoro autonomo senza partita IVA e alcuni redditi diversi (elenco dell'Agenzia delle Entrate per il 730/2026). Se non sei sicuro, ce lo dici e controlliamo." },
   { q: "Posso fare il 730 se non ho un datore di lavoro o un sostituto d'imposta?", a: "Sì. Chi ha redditi di lavoro dipendente o di pensione può presentare il 730 anche senza sostituto d'imposta che faccia il conguaglio. Se non c'è un sostituto, il 730 ordinario va presentato a un CAF o a un professionista abilitato (fonte: Agenzia delle Entrate)." },
-  { q: "Quando scade il 730? E quello del prossimo anno?", a: "Il 730/2026 scadeva il 30 settembre 2026, sia il precompilato sia l'ordinario (fonte: Agenzia delle Entrate). Le date del 730/2027, per i redditi 2026, non sono ancora ufficiali: escono con il provvedimento dell'Agenzia delle Entrate e aggiorneremo questa pagina." },
+  { q: "Quando scade il 730? E quello del prossimo anno?", a: "Il 730/2026 scadeva il 30 settembre 2026, sia il precompilato sia l'ordinario (fonte: Agenzia delle Entrate). Il 730/2027, per i redditi 2026, scade il 30 settembre 2027 e il precompilato è online dal 30 aprile: sono le date della bozza delle istruzioni dell'Agenzia delle Entrate." },
   { q: "Possiamo fare il 730 congiunto?", a: "Sì, se siete sposati o uniti civilmente, avete tutti e due solo redditi da 730 e almeno uno può usare il 730. Rimborsi e trattenute passano dal datore di lavoro o dalla pensione di chi fa da dichiarante: conviene quando uno dei due non ha un sostituto d'imposta. Non si può fare per i minori o gli incapaci, né se un coniuge è morto prima dell'invio (fonte: istruzioni 730/2026 dell'Agenzia delle Entrate)." },
   { q: "Quando arriva il rimborso?", a: "Per chi ha un sostituto d'imposta arriva in busta paga o sulla pensione, generalmente da luglio (per i pensionati da agosto o settembre). Dipende da quando presenti il 730 (fonte: Agenzia delle Entrate)." },
   { q: "Cosa devo consegnare al CAF per il 730 precompilato?", a: "Una delega per accedere alla tua dichiarazione e, in busta chiusa, il modello 730-1 con la scelta di 8, 5 e 2 per mille: va consegnato anche se non scegli nulla (fonte: Agenzia delle Entrate). Ti spieghiamo noi come fare e ti mandiamo la lista dei documenti." },
@@ -73,7 +73,7 @@ const faqLd = JSON.stringify({
 
     <section class="c47" id="fonti">
       <h2 class="c55">Fonti ufficiali</h2>
-      <p class="c4"><b>Aggiornato il 14 novembre 2026.</b> Le categorie, le date e le regole indicate sono quelle del 730/2026 dell'Agenzia delle Entrate. Il prezzo è quello pubblicato in questa pagina.</p>
+      <p class="c4"><b>Aggiornato il 25 dicembre 2026.</b> Le categorie, le date e le regole indicate sono quelle del 730/2026 dell'Agenzia delle Entrate; le date del 730/2027 vengono dalla bozza delle istruzioni del 18 dicembre 2026. Il prezzo è quello pubblicato in questa pagina.</p>
       <ul class="c4" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
         <li><a href="https://www.agenziaentrate.gov.it/portale/730-2026" target="_blank" rel="noopener">Agenzia delle Entrate - 730/2026</a> · pagina con tutte le informazioni sul modello</li>
         <li><a href="https://www.agenziaentrate.gov.it/portale/730-2026/chi-puo-presentare-il-730-cittadini" target="_blank" rel="noopener">Agenzia delle Entrate - Chi può presentare il 730</a> · categorie di reddito, 730 senza sostituto d'imposta</li>
@@ -81,6 +81,7 @@ const faqLd = JSON.stringify({
         <li><a href="https://www.agenziaentrate.gov.it/portale/730-2026/che-cos-" target="_blank" rel="noopener">Agenzia delle Entrate - Che cos'è il 730</a> · rimborsi e trattenute in busta paga o sulla pensione</li>
         <li><a href="https://www.agenziaentrate.gov.it/portale/730-2026/modello-e-istruzioni" target="_blank" rel="noopener">Agenzia delle Entrate - Modello e istruzioni 730/2026</a> (aggiornamento del 28 maggio 2026)</li>
         <li><a href="https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-precompilata/precompilata-cittadini" target="_blank" rel="noopener">Agenzia delle Entrate - Dichiarazione precompilata 2026</a> · precompilato disponibile dal 30 aprile</li>
+        <li><a href="https://www.agenziaentrate.gov.it/portale/strumenti/modelli/modelli-in-bozza" target="_blank" rel="noopener">Agenzia delle Entrate - Modelli in bozza</a> · 730/2027 e altri modelli 2027</li>
       </ul>
       <p class="c4">Hai un dubbio sul tuo caso? <a href="/prenota" style="font-weight:700">Prenota un appuntamento</a> o <a href={CONTACT.whatsapp.link} target="_blank" rel="noopener" style="font-weight:700">scrivici su WhatsApp</a>.</p>
     </section>
@@ -88,6 +89,7 @@ const faqLd = JSON.stringify({
     <section class="c47" id="approfondimenti">
       <h2 class="c55">Approfondisci sul blog</h2>
       <ul class="c4" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
+        <li><a href="/blog/dichiarazione-redditi-2027-730-novita-scadenze">Dichiarazione dei redditi 2027: novità e scadenze</a></li>
         <li><a href="/blog/guida-730-2026-documenti-scadenze">Guida al 730: documenti e scadenze</a></li>
         <li><a href="/blog/precompilata-2026-30-aprile-14-maggio">730 precompilato: date e cosa controllare</a></li>
         <li><a href="/blog/detrazioni-spese-mediche-730-2026-guida-completa">Spese mediche nel 730: guida alle detrazioni</a></li>

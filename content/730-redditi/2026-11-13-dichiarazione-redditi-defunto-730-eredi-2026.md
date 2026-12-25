@@ -55,7 +55,7 @@ Il 730 dell'erede **non si consegna al datore di lavoro o all'ente pensionistico
 
 ### E i redditi dell'anno della morte?
 
-I redditi guadagnati dal 1° gennaio fino al giorno del decesso vanno dichiarati **l'anno dopo**. Per chi è mancato nel 2026, quindi, ci sarà anche una dichiarazione nel **2027** per i redditi 2026. Le regole del 730/2027 usciranno nei prossimi mesi: **aggiorneremo questa guida**.
+I redditi guadagnati dal 1° gennaio fino al giorno del decesso vanno dichiarati **l'anno dopo**. Per chi è mancato nel 2026, quindi, ci sarà anche una dichiarazione nel **2027** per i redditi 2026. Le prime date e novità sono nella [guida alla dichiarazione dei redditi 2027](/blog/dichiarazione-redditi-2027-730-novita-scadenze).
 
 ## Qual è la scadenza della dichiarazione dei redditi del defunto nel 2026?
 
