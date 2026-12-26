@@ -171,6 +171,7 @@ Sì. Sono pubblicate in versione non definitiva: valgono come anticipazione, poi
 
 ## Articoli correlati
 
+- [Busta paga più bassa a dicembre o gennaio: il conguaglio](/blog/busta-paga-conguaglio-dicembre-gennaio-cosa-controllare)
 - [Spese detraibili entro il 31 dicembre 2026](/blog/spese-detraibili-entro-31-dicembre-2026-730-2027)
 - [Dichiarazione dei redditi del defunto: cosa fanno gli eredi](/blog/dichiarazione-redditi-defunto-730-eredi-2026)
 - [Addizionale comunale IRPEF Roma 2027](/blog/addizionale-comunale-irpef-roma-2027-aliquote-esenzione)
