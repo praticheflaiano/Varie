@@ -31,10 +31,10 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
     href: "/blog/legge-caregiver-familiare-ddl-senato-contributo",
   },
   {
-    domanda: "Quando arriva l'Assegno Unico di dicembre 2026?",
+    domanda: "Da quando non è più valida la carta d'identità cartacea?",
     risposta:
-      "L'INPS lo paga il **16 e 17 dicembre 2026** a chi lo prende già senza cambiamenti; prima domanda e conguagli di norma nell'ultima settimana del mese.",
-    href: "/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento",
+      "Per l'estero dal **3 agosto 2026**. In Italia, se non è scaduta, si può ancora usare per pensione, INPS, sanità, uffici pubblici, posta e banca fino al **31 gennaio 2027**.",
+    href: "/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma",
   },
   {
     domanda: "Pensione di gennaio 2027: quando si paga?",
