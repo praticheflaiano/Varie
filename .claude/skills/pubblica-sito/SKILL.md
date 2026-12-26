@@ -56,7 +56,7 @@ Un ciclo **in background** che cerca un testo nuovo della pagina ogni 20 s (più
 
 ## 6. Avvisare i motori
 1. **IndexNow** (Bing e altri) con le pagine toccate, indirizzi canonici senza barra finale: comando in `dettagli.md`; risposta attesa 200 o 202.
-2. **Search Console**: richiesta di indicizzazione dal browser integrato (Antonio è già collegato: mai inserire password). Quota circa 10 richieste in 24 ore a finestra mobile, condivisa tra sessioni: prima le pagine nuove e le più cercate; le altre vanno nell'attività programmata del giorno dopo. Passi in `dettagli.md`.
+2. **Search Console**: prima controlla con l'ispezione di Zernio (skill `domande-persone`): se la pagina è già su Google e letta dopo la pubblicazione, la richiesta non serve (26/12/2026: 4 pagine nuove su 4 indicizzate da sole entro un giorno). Altrimenti richiesta di indicizzazione dal browser integrato (Antonio è già collegato: mai inserire password). Quota circa 10 richieste in 24 ore a finestra mobile, condivisa tra sessioni: prima le pagine nuove e le più cercate; le altre vanno nell'attività programmata del giorno dopo. Passi in `dettagli.md`.
 
 ## 7. Fine
 - Resoconto ad Antonio in italiano semplice: cosa è online, link, cosa resta da fare.

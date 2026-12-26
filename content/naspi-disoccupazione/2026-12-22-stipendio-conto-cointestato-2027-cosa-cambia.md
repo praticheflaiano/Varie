@@ -1,12 +1,12 @@
 ---
 title: "Stipendio sul conto cointestato: cosa cambia dal 2027, chi deve cambiare IBAN e chi è escluso"
-seo_title: "Stipendio su conto cointestato: cosa cambia dal 2027"
+seo_title: "Stipendio su conto cointestato 2027: vale per la pensione?"
 slug: "stipendio-conto-cointestato-2027-cosa-cambia"
 date: 2026-12-22
-last_updated: 2026-12-24
+last_updated: 2026-12-26
 category: "naspi-disoccupazione"
 tags: ["stipendio", "conto-cointestato", "lavoro", "iban", "legge-di-bilancio-2027"]
-meta_description: "Stipendio su conto cointestato: con la manovra 2027 serve un conto solo tuo dopo 6 mesi. Vale per la pensione? Chi è escluso e cosa fare, dal CAF di Roma."
+meta_description: "No, la pensione può restare sul conto cointestato. Lo stipendio dal 2027 va su un conto solo tuo: da quando, chi è escluso e cosa fare. CAF a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Camera dei deputati, scheda del disegno di legge di bilancio 2027 A.C. 3174-bis: approvato il 22 dicembre 2026, trasmesso al Senato (S. 2132) - https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis"
@@ -26,11 +26,13 @@ image_alt: "Stipendio sul conto cointestato: cosa cambia dal 2027"
 
 # Stipendio sul conto cointestato: cosa cambia dal 2027, chi deve cambiare IBAN e chi è escluso
 
-**Ultimo aggiornamento: 24 dicembre 2026**
+**Ultimo aggiornamento: 26 dicembre 2026**
 
 Ti accreditano lo stipendio sul conto che hai insieme a tua moglie, a tuo marito o a un genitore? Con la **legge di bilancio 2027** potrebbe non essere più possibile: il bonifico dovrà arrivare su un **conto intestato solo a te**. Qui trovi cosa dice il testo, da quando, chi è escluso e cosa fare, senza allarmi.
 
-**Devo cambiare conto subito?** No: la Camera ha approvato la norma il 22 dicembre 2026, ma manca il voto del Senato. Si applica **sei mesi dopo** l'entrata in vigore, quindi **da luglio 2027** se la legge parte il 1° gennaio. **La pensione** non c'entra: può continuare ad arrivare sul conto cointestato.
+**Devo cambiare conto subito?** No: la Camera ha approvato la norma il 22 dicembre 2026, ma manca il voto del Senato. Si applica **sei mesi dopo** l'entrata in vigore, quindi **da luglio 2027** se la legge parte il 1° gennaio. 
+
+**La nuova regola sul conto cointestato vale anche per la pensione?** No: riguarda solo lo **stipendio**. La pensione può continuare ad arrivare sul conto cointestato, se tra gli intestatari ci sei anche tu.
 
 ## In breve
 
@@ -46,7 +48,7 @@ Ti accreditano lo stipendio sul conto che hai insieme a tua moglie, a tuo marito
 
 > [Prenota un appuntamento](/prenota): se hai dubbi su stipendio, ISEE o conti di famiglia, ne parliamo a Roma Vigne Nuove.
 
-## Cosa prevede la legge di bilancio 2027 sullo stipendio?
+## Cosa prevede la nuova legge sul conto cointestato e lo stipendio?
 
 **Il bonifico dello stipendio dovrà arrivare su un conto intestato esclusivamente al lavoratore, non cointestato.** Lo dice il comma 271 del testo approvato dalla Camera il 22 dicembre 2026, che cambia la legge 205/2017, cioè la regola che dal 2018 vieta di pagare gli stipendi in contanti.
 
@@ -133,8 +135,8 @@ Sì. Il testo esclude proprio i conti cointestati in cui ogni titolare può oper
 ### La badante può ricevere lo stipendio su un conto cointestato?
 Sì: il lavoro domestico è escluso dalla legge 205/2017, quindi anche da questa novità.
 
-### La pensione può arrivare su un conto cointestato?
-Sì. Questa norma riguarda le retribuzioni pagate da datori di lavoro e committenti, non le pensioni. L'INPS paga la pensione su un conto intestato o cointestato al pensionato.
+### Lo stop al conto cointestato dal 2027 vale anche per la pensione?
+No. Questa norma riguarda le retribuzioni pagate da datori di lavoro e committenti, non le pensioni. L'INPS paga la pensione su un conto intestato o cointestato al pensionato.
 
 ### Vale anche per i dipendenti pubblici?
 No. La legge 205/2017, che il comma 271 modifica, non si applica ai rapporti di lavoro con le pubbliche amministrazioni.

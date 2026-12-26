@@ -103,7 +103,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /servizi/caf — CAF a Roma Vigne Nuove: 730, ISEE, IMU e successioni
 - /servizi/patronato — Patronato a Roma Vigne Nuove: pensioni, NASpI, invalidità
 - /servizi/servizi-vari — Servizi vari a Roma: PEC, utenze, certificati, assicurazioni
-- /siisl — SIISL NASpI a Roma: Patto di attivazione digitale
+- /siisl — SIISL NASpI: attivazione e Patto digitale, come si fa
 - /siisl/pagato — SIISL: cosa fare dopo il pagamento
 - /situazioni — Cosa ti è successo? Le pratiche giuste a Roma
 - /situazioni/[slug]
@@ -146,7 +146,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/bonus-figli-2027-aiuti-nascita-cosa-spetta — Bonus figli 2027: gli aiuti per chi ha un bambino, cosa c'è già e cosa arriva (agg. 2026-12-07)
 - /blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni — Bonus nuovi nati: 1.000 euro per ogni figlio, domanda entro 120 giorni (agg. 2026-12-15)
 - /blog/congedo-parentale-guida-mesi-80-per-cento-domanda — Congedo parentale: quanti mesi spettano, quanto è pagato e come si chiede (agg. 2026-11-24)
-- /blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps — Fondo Valore nuovi nati 2027: il \"salvadanaio\" INPS da 100 euro l'anno per i bambini, cosa sappiamo (agg. 2026-12-20)
+- /blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps — Fondo Valore nuovi nati 2027: il \"salvadanaio\" INPS da 100 euro l'anno per i bambini, cosa sappiamo (agg. 2026-12-26)
 - /blog/maternita-obbligatoria-5-mesi-gravidanza-a-rischio-lavori-pericolosi — Maternità obbligatoria: i 5 mesi, la gravidanza a rischio e i lavori pericolosi (agg. 2026-11-24)
 - /blog/nuovo-bonus-mamme-2026-domanda-inps-31-dicembre — Nuovo bonus mamme 2026: fino a 720 euro, domanda INPS entro il 31 dicembre (agg. 2026-12-21)
 
@@ -161,7 +161,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/case-popolari-roma-nuovo-bando-2027-cosa-cambia — Case popolari Roma: nuovo bando a gennaio 2027, cosa cambia e come prepararsi alla domanda (agg. 2026-12-21)
 - /blog/ebit-lazio-welfare-2026-rimborsi-libri-tasse-universitarie-trasporti — EBIT Lazio 2026: rimborsi per libri, tasse universitarie, trasporti e sport (agg. 2026-11-26)
 - /blog/fermo-amministrativo-auto-come-verificare-targa — Fermo amministrativo auto: verifica con la targa, come toglierlo e vendita (agg. 2026-12-22)
-- /blog/legge-di-bilancio-2027-novita-famiglie-pensionati — Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati (agg. 2026-12-22)
+- /blog/legge-di-bilancio-2027-novita-famiglie-pensionati — Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati (agg. 2026-12-26)
 - /blog/rome-for-senior-card-150-euro-anziani-farmacap — Rome for Senior: card da 150 euro in farmacia per anziani a Roma, requisiti e sportelli Farmacap (agg. 2026-12-24)
 - /blog/treni-bus-gratis-giovani-lazio-natale-2026-carta-bella-x-noi — Treni e bus gratis per i giovani nel Lazio a Natale 2026: dall'8 dicembre al 6 gennaio con la Carta Bella X Noi (agg. 2026-12-03)
 - /blog/voucher-sport-lazio-2026-scorrimento-graduatoria-come-controllare — Voucher Sport Lazio 2026: scorrimento della graduatoria a oltre 77mila posizioni. Come controllare i 500 € (agg. 2026-12-03)
@@ -181,7 +181,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/imu-acconto-16-giugno-2026 — IMU Acconto 16 giugno 2026: chi paga, calcolo e F24 (agg. 2026-11-08)
 - /blog/imu-saldo-16-dicembre-2026-roma — Scadenza IMU dicembre 2026 a Roma: saldo entro il 16, chi paga e F24 (agg. 2026-12-23)
 - /blog/rateizzazione-cartelle-2027-96-rate — Rateizzazione cartelle 2027: fino a 96 rate senza documenti dal 1° gennaio, cosa cambia (agg. 2026-12-19)
-- /blog/rottamazione-quater-rate-2027-scadenze — Rottamazione quater 2027: le ultime 4 rate, scadenze con i 5 giorni di tolleranza e cosa succede se ne salti una (agg. 2026-12-10)
+- /blog/rottamazione-quater-rate-2027-scadenze — Rottamazione quater 2027: le ultime 4 rate, scadenze con i 5 giorni di tolleranza e cosa succede se ne salti una (agg. 2026-12-26)
 - /blog/rottamazione-quinquies-2026 — Rottamazione quinquies 2026: come funziona, rate, scadenze e decadenza (agg. 2026-11-26)
 - /blog/rottamazione-quinquies-rate-2027-scadenze — Rottamazione quinquies: le rate del 2027, scadenze, tolleranza e cosa succede se ne salti una (agg. 2026-12-19)
 - /blog/rottamazione-quinquies-terza-rata-30-novembre-2026 — Rottamazione quinquies: terza rata entro il 30 novembre 2026, cosa succede se non paghi (agg. 2026-12-19)
@@ -256,7 +256,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/naspi-2026-patronato-vs-caf-cosa-fa-cosa — NASpI 2026: cosa fa il Patronato gratis e cosa fa il CAF (agg. 2026-11-28)
 - /blog/naspi-malattia-fine-rapporto-lavoro — In malattia l'ultimo giorno di lavoro: continuare la malattia o chiedere la NASpI? Il certificato di capacità lavorativa (agg. 2026-11-28)
 - /blog/somma-non-imponibile-naspi-cassa-integrazione-2026 — Somma aggiuntiva NASpI 2026 (somma non imponibile): quando arriva, quanto è e arretrati (agg. 2026-12-22)
-- /blog/stipendio-conto-cointestato-2027-cosa-cambia — Stipendio sul conto cointestato: cosa cambia dal 2027, chi deve cambiare IBAN e chi è escluso (agg. 2026-12-24)
+- /blog/stipendio-conto-cointestato-2027-cosa-cambia — Stipendio sul conto cointestato: cosa cambia dal 2027, chi deve cambiare IBAN e chi è escluso (agg. 2026-12-26)
 
 ### pensioni
 - /blog/ape-sociale-2026-ultima-scadenza-30-novembre — APE sociale 2026: domande chiuse il 30 novembre. E nel 2027? (agg. 2026-12-15)

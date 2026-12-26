@@ -3,13 +3,13 @@ title: "Fondo Valore nuovi nati 2027: il \"salvadanaio\" INPS da 100 euro l'anno
 seo_title: "Salvadanaio nuovi nati 2027: 100 euro l'anno, cosa sappiamo"
 slug: "fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps"
 date: 2026-12-03
-last_updated: 2026-12-20
+last_updated: 2026-12-26
 category: "assegno-unico"
 tags: ["legge-di-bilancio-2027", "famiglie", "nuovi-nati", "inps", "bonus"]
 meta_description: "Salvadanaio nuovi nati 2027: 100 euro l'anno dallo Stato per i nati dal 2027, fino ai 18 anni, e detrazione del 19%. È ancora una proposta. CAF a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
-  - "Emendamento 4.67 al disegno di legge di bilancio 2027 (A.C. 3174-bis), lettera c): nuovo comma 4 dell'art. 58, versamenti volontari fino a 1.000 euro nel nuovo TUIR (D.Lgs. 117/2026, art. 14, comma 1, lettera i-bis), Bollettino delle Commissioni del 16 dicembre 2026 - https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&tipoSeduta=1&sedeEsame=referente&urnTestoRiferimento=urn:leg:19:3174:bis:null:com:05:referente&dataSeduta=20261216&idPropostaEmendativa=4.67.&position=20261216"
+  - "Camera e Senato, Servizi studi, dossier Legge di bilancio 2027, A.C. 3174-bis-A/R, sintesi del contenuto, 21 dicembre 2026, commi 251-259, pag. 54 - https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf"
   - "Disegno di legge di bilancio 2027, A.C. 3174-bis, art. 58 (Fondo \"Valore nuovi nati\") - https://www.camera.it/leg19/126?idDocumento=3174-bis"
   - "INPS, memoria alla Commissione Bilancio della Camera sull'A.C. 3174-bis, 10 novembre 2026 (proposta di aprire il fondo ai nati prima del 2027) - https://documenti.camera.it/leg19/documentiAcquisiti/COM05/Audizioni/leg19.com05.Audizioni.Memoria.PUBBLICO.ideGes.106072.10-11-2026-09-54-11.639.pdf"
   - "Camera dei deputati, Servizio Studi, dossier \"Legge di bilancio 2027 - Profili di interesse della XI Commissione Lavoro\", scheda dell'art. 58 - https://documenti.camera.it/leg19/dossier/Pdf/LA0244.pdf"
@@ -22,44 +22,39 @@ image_alt: "Fondo Valore nuovi nati 2027: il salvadanaio INPS da 100 euro l'anno
 
 # Fondo Valore nuovi nati 2027: il "salvadanaio" INPS da 100 euro l'anno per i bambini, cosa sappiamo
 
-**Ultimo aggiornamento: 20 dicembre 2026**
+**Ultimo aggiornamento: 26 dicembre 2026**
 
-Sui social gira la notizia del "**salvadanaio INPS per i neonati**": 100 euro l'anno per ogni bambino, fino ai 18 anni. La misura esiste, si chiama **Fondo "Valore nuovi nati"** ed è nell'**articolo 58** del disegno di legge di bilancio 2027. Ma **non è ancora legge**: il Parlamento la sta ancora esaminando e può cambiare. Qui trovi cosa dice il testo, cosa manca e cosa puoi fare oggi a Roma.
+Sui social gira la notizia del "**salvadanaio INPS per i neonati**": 100 euro l'anno per ogni bambino, fino ai 18 anni. La misura esiste, si chiama **Fondo "Valore nuovi nati"** ed è nella legge di bilancio 2027 (commi 251-259). La Camera l'ha approvata il **22 dicembre 2026**, ma **non è ancora legge**: manca il voto del Senato. Qui trovi cosa dice il testo, cosa manca e cosa puoi fare oggi a Roma.
 
-**Salvadanaio nuovi nati: i 100 euro l'anno ci sono già?** No. Al 20 dicembre 2026 è ancora una **proposta** (art. 58 della legge di bilancio 2027): diventa legge solo con il voto finale di Camera e Senato entro fine anno. Riguarderebbe i nati **dal 1° gennaio 2027**. Oggi non c'è nessuna domanda da fare.
+**Salvadanaio nuovi nati: i 100 euro l'anno ci sono già?** No. Al 26 dicembre 2026 è ancora una **proposta**: la Camera ha detto sì il 22 dicembre, manca il **Senato**. Riguarderebbe i nati **dal 1° gennaio 2027** e i bambini adottati o in affidamento da quella data. Oggi non c'è nessuna domanda da fare.
 
 ## In breve
 
 | | |
 |---|---|
 | **Cos'è** | un conto di risparmio intestato al bambino, aperto dall'INPS |
-| **Per chi** | i bambini **nati dal 1° gennaio 2027** |
+| **Per chi** | i bambini **nati dal 1° gennaio 2027** e i minori adottati o in affidamento con un provvedimento da quella data |
 | **Quanto mette lo Stato** | **100 euro l'anno** fino ai 18 anni (circa 1.800 euro in tutto, senza rendimenti) |
 | **Chi può aggiungere soldi** | genitori, parenti fino al terzo grado (nonni, zii) e affini fino al secondo grado |
 | **Vantaggio fiscale** | detrazione del **19%** sui versamenti, fino a **1.000 euro l'anno** |
 | **A 18 anni** | su richiesta del ragazzo, i soldi passano a una **pensione integrativa** |
-| **A che punto è** | proposta nella legge di bilancio 2027: **non è ancora legge** |
+| **A che punto è** | approvata dalla Camera il 22 dicembre 2026, manca il Senato: **non è ancora legge** |
 
 > [Prenota: aiuti per i figli e ISEE](/prenota): nel nostro ufficio a Roma Vigne Nuove.
 
 ## Cos'è il Fondo "Valore nuovi nati"?
 
-È un **conto di risparmio a lungo termine** per ogni bambino nato dal 2027. Lo prevede l'**articolo 58** del disegno di legge di bilancio 2027 (A.C. 3174-bis), presentato alla Camera a fine ottobre 2026.
+È un **conto di risparmio a lungo termine** per ogni bambino nato dal 2027. Lo prevede la legge di bilancio 2027: era l'articolo 58 del testo presentato a ottobre 2026, ora sono i **commi 251-259**.
 
-Il fondo starebbe presso l'**INPS**, con una contabilità separata. Per ogni bambino l'INPS aprirebbe una **posizione individuale** intestata a lui. I soldi li gestirebbe **Cassa depositi e prestiti**.
+Il fondo starebbe presso l'**INPS**, con una contabilità separata. Per ogni bambino l'INPS aprirebbe una **posizione individuale** intestata a lui. Per investire i soldi l'INPS potrebbe affidarsi a **gestori esterni**, scelti con una procedura pubblica.
 
 Non è un bonus da spendere subito: è un capitale che cresce fino alla maggiore età.
 
 ## Chi ne avrebbe diritto?
 
-**I bambini nati dal 1° gennaio 2027.** Nel testo presentato, chi è nato prima non entra.
+**I bambini nati dal 1° gennaio 2027.** Con le modifiche di dicembre sono compresi anche i minori **adottati o in affidamento** con un provvedimento dal 1° gennaio 2027, nei limiti dei fondi. Chi è nato prima resta fuori.
 
-Su questo punto si discute ancora:
-
-- in audizione alla Camera l'INPS ha proposto di aprire il fondo anche ai bambini nati prima del 2027, con i versamenti della famiglia e la stessa detrazione, ma **senza** i 100 euro dello Stato. Così, ha spiegato, si eviterebbe una disparità tra fratelli nati prima e dopo il 2027;
-- anche il dossier del Servizio Studi della Camera chiede di chiarire se i figli adottati sono compresi.
-
-**Cosa è cambiato a dicembre.** Tra gli emendamenti pubblicati nel Bollettino della Commissione Bilancio del 16 dicembre 2026 c'è il 4.67, che riscriverebbe la norma sul vantaggio fiscale per inserirla nel **nuovo Testo unico delle imposte sui redditi** (D.Lgs. 117/2026, art. 14). Chi può versare e il limite di **1.000 euro** restano gli stessi; il testo precisa che i versamenti contano **fino ai 18 anni** del bambino. Non sappiamo ancora se sarà nel testo finale: aggiorneremo la pagina quando il testo sarà definitivo.
+In audizione alla Camera l'INPS aveva proposto di aprire il fondo anche ai bambini nati prima del 2027, con i versamenti della famiglia e la stessa detrazione, ma **senza** i 100 euro dello Stato. Nella sintesi ufficiale del testo votato dalla Camera questa apertura non c'è.
 
 ## Quanto mette lo Stato?
 
@@ -89,7 +84,7 @@ Chi versa avrebbe una **detrazione IRPEF del 19%**, fino a **1.000 euro di versa
 
 Il testo prevede la partenza dal **1° gennaio 2027**, ma servono due passaggi:
 
-1. **l'approvazione della legge di bilancio 2027** entro fine dicembre (al 20 dicembre 2026 è ancora alla Camera, in esame in Commissione Bilancio);
+1. **l'approvazione della legge di bilancio 2027** entro fine dicembre (la Camera l'ha approvata il 22 dicembre 2026, manca il voto del Senato);
 2. **un decreto** del Ministero del Lavoro con il Ministero dell'Economia, sentiti INPS, Banca d'Italia e COVIP, **entro 180 giorni** dall'entrata in vigore della legge. Il decreto dirà come si versa, come si riscatta e come funziona il conto.
 
 Per un bambino nato a gennaio 2027, quindi, l'apertura del conto potrebbe arrivare solo dopo il decreto.
@@ -112,10 +107,10 @@ Al **Centro Pratiche Flaiano** di **Vigne Nuove**, nel Municipio III di **Roma**
 ## Domande frequenti
 
 ### Il salvadanaio INPS per i neonati è già in vigore?
-No. Al 20 dicembre 2026 è una proposta dell'articolo 58 della legge di bilancio 2027: diventa legge con il voto finale del Parlamento e la pubblicazione in Gazzetta Ufficiale entro fine anno.
+No, al 26 dicembre 2026. La Camera ha approvato la legge di bilancio 2027 il 22 dicembre: servono il voto del Senato e la pubblicazione in Gazzetta Ufficiale.
 
 ### Mio figlio è nato nel 2026: ha diritto ai 100 euro?
-Nel testo presentato no: il fondo riguarda i nati dal 1° gennaio 2027. Ci sono state proposte per allargarlo: verificheremo nel testo definitivo se sono state accolte.
+No: il testo votato dalla Camera riguarda i nati dal 1° gennaio 2027 e i minori adottati o in affidamento con un provvedimento da quella data.
 
 ### Devo fare una domanda all'INPS?
 Secondo il testo, la posizione la apre l'INPS entro tre mesi dalla nascita, senza una domanda della famiglia; l'avviso ai genitori è previsto nella relazione tecnica. I dettagli li fisserà un decreto entro 180 giorni dalla legge.
