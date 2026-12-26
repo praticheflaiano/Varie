@@ -12,7 +12,14 @@ Metodo usato il 26/11 e il 28/11/2026 (clic di novembre 10 volte quelli di ottob
 - Quando esce una notizia stagionale (pagamenti INPS del mese, ISEE nuovo anno, scadenze IMU/TARI, legge di bilancio).
 - Prima di scrivere un articolo nuovo (skill `scrivi-articolo`, passo 2).
 
-## 1. Leggere i dati (Search Console nel browser integrato)
+## 1. Leggere i dati
+**Prima scelta (dal 26/12/2026): connettore Zernio**, anche a computer spento e in sola lettura. `list_accounts` dà l'`accountId` di Search Console; poi `call_operation` con:
+- `querySearchConsole`, body `accountId`, `fromDate`, `toDate`, `dimensions` (`["query"]`, `["page"]`, `["query","page"]`), `limit`; le ricerche di una pagina: `dimensionFilterGroups: [{filters: [{dimension: "page", operator: "equals", expression: "<url>"}]}]`;
+- `createSearchConsoleUrlInspection`, body `accountId`, `inspectionUrl`: dice se la pagina è su Google.
+Mai post, messaggi o inserzioni da Zernio. Trappola: le righe con `#titoletto` nell'indirizzo sono link di Google alle sezioni della stessa pagina, con quasi zero clic: non sono pagine da migliorare.
+Prima di cambiare una pagina controlla gli esperimenti aperti in `claude/esperienza-utenti.md` e l'elenco `PAGINE` di `sito/src/data/servizio-collegato.mjs`.
+
+**Se Zernio non risponde: Search Console nel browser integrato.**
 Antonio è già collegato: mai inserire password. Proprietà `sc-domain:praticheflaiano.it`.
 1. Query: `https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Apraticheflaiano.it&num_of_days=28&breakdown=query` (90 giorni per i lavori grandi: `num_of_days=90`).
 2. Righe per pagina: 500 (in fondo alla tabella), poi pagina successiva: l'interfaccia arriva a 1.000 query. Leggi le righe con JavaScript (`tr` → celle: query, clic, impressioni, CTR, posizione) e togli i doppioni.
