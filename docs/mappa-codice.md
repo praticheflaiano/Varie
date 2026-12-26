@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-24. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-26. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-303 file, 6 senza descrizione.
+303 file, 5 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -143,13 +143,13 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/volture-decesso.ts` — Voci della pagina /volture-dopo-decesso (23/12/2026).
 
 ## sito/src/fragments/
-- `sito/src/fragments/730.html` — Frammento HTML grezzo incollato in `sito/src/pages/730.astro`.
+- `sito/src/fragments/730.html` — Frammento HTML grezzo incollato in `sito/src/consts.ts`, `sito/src/pages/730.astro`.
 - `sito/src/fragments/assegno-unico.html` — Frammento HTML grezzo incollato in `sito/src/pages/assegno-unico.astro`.
 - `sito/src/fragments/grazie.html` — Frammento HTML grezzo incollato in `sito/src/pages/grazie.astro`.
 - `sito/src/fragments/invalidita-104.html` — Frammento HTML grezzo incollato in `sito/src/consts.ts`, `sito/src/pages/invalidita-104.astro`.
 - `sito/src/fragments/isee.html` — Frammento HTML grezzo incollato in `sito/src/pages/isee.astro`.
 - `sito/src/fragments/naspi.html` — Frammento HTML grezzo incollato in `sito/src/pages/naspi.astro`.
-- `sito/src/fragments/successioni.html` — (senza descrizione) Frammento HTML non importato da nessun file.
+- `sito/src/fragments/successioni.html` — Frammento HTML grezzo incollato in `sito/src/consts.ts`.
 
 ## sito/src/layouts/
 - `sito/src/layouts/ArticleLayout.astro` — Layout degli articoli del blog (/blog/<slug>): indice, FAQPage dal markdown, colonna PageAside.
@@ -236,7 +236,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/pagamenti-inps.astro` — Pagina fissa "Pagamenti INPS": l'URL resta /pagamenti-inps, cambia solo il mese.
 - `sito/src/pages/pensioni.astro` — Pagina servizio patronato pensioni (ServiceLanding).
 - `sito/src/pages/prenota-isee.astro` — Prenotazione ISEE 2027 con il calendario dentro la pagina (21/12/2026, piano "prenotazioni ISEE" di Antonio, solo organico).
-- `sito/src/pages/prenota.astro` — Pagina /prenota: scelta tra ufficio, videochiamata e richiesta online, poi link ai servizi.
+- `sito/src/pages/prenota.astro` — Pagina /prenota (rifatta il 26/12/2026, ok di Antonio dopo la prova da telefono): prima si sceglie la pratica, poi il calendario giusto si apre dentro la pagina.
 - `sito/src/pages/prezzi.astro` — /prezzi - Prezzi delle pratiche (27/11/2026, aggiornato il 28/11/2026).
 - `sito/src/pages/privacy.astro` — Privacy policy (testo legale).
 - `sito/src/pages/quale-isee.astro` — Strumento interattivo "Quale ISEE ti serve": domande a scelta, risultato con tipo di ISEE, spiegazione, documenti e contatti.
