@@ -300,8 +300,9 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Calcolo bollo auto Lazio ed esenzioni", "/calcolo-bollo-auto", "calcolatore"],
     ["Esenzione bollo auto per disabili nel Lazio", "/blog/esenzione-bollo-auto-disabili-lazio-requisiti-domanda", "guida"],
   ),
+  ...gruppo(["carta identita over 70", "carta d identita 70 anni", "carta identita settantenni", "carta identita anziani", "carta identita illimitata", "carta identita validita illimitata", "cie illimitata", "cie over 70", "rinnovo carta identita dopo 70 anni"], ["Carta d'identità dopo i 70 anni: chi non rinnova più", "/blog/carta-identita-over-70-validita-illimitata-cie", "guida"]),
   ...gruppo(
-    ["carta d identita", "carta di identita", "carta identita", "cie", "carta d identita elettronica", "documento di identita", "carta identita cartacea"],
+    ["carta d identita", "carta di identita", "carta identita", "cie", "carta d identita elettronica", "documento di identita", "carta identita cartacea", "carta identita vecchia", "carta identita di carta", "carta identita scaduta", "rinnovo carta identita", "open day cie", "agenda cie", "prenotare cie", "costo cie", "documento provvisorio"],
     ["Carta d'identità cartacea: cosa cambia", "/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma", "guida"],
   ),
   ...gruppo(
