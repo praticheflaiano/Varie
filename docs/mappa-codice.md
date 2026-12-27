@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-26. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-27. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-303 file, 5 senza descrizione.
+305 file, 5 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -166,6 +166,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/lib/invalidita-guida.ts` — Percorso guidato di /calcolo-percentuale-invalidita: aree, condizioni, nomi semplici, ricerca e "cosa portare".
 - `sito/src/lib/invalidita-percorso.ts` — Logica del percorso a passi di /calcolo-percentuale-invalidita (Malattie, Domande, Risultato), senza interfaccia.
 - `sito/src/lib/invalidita.ts` — Stima della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (pagina /calcolo-percentuale-invalidita).
+- `sito/src/lib/pensione-casalinghe.ts` — Pensione del Fondo casalinghe e casalinghi dell'INPS (27/12/2026, richiesta di Antonio).
 - `sito/src/lib/ravvedimento.ts` — Ravvedimento operoso per omesso o tardivo versamento di IMU, TARI e altri tributi senza dichiarazione periodica (pagina /calcolo-ravvedimento-operoso, 21/12/2026; richiesta di Antonio: "tutti i calcolatori che servono").
 - `sito/src/lib/rehype-a11y.mjs` — Accessibilita degli articoli (regola del 24/11/2026): vale per tutto il markdown.
 - `sito/src/lib/rehype-faq.mjs` — Domande frequenti degli articoli come riquadri apribili (richiesta di Antonio del 26/11/2026).
@@ -204,6 +205,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/calcolo-imposte-successione.astro` — Calcolatore imposte di successione (SuccessioniCalc), impaginazione da calcolatori-larghi.css.
 - `sito/src/pages/calcolo-maternita-congedi.astro` — Calcolo maternità e congedi: calendario completo (maternità all'80%, paternità al 100%, congedo parentale all'80% e al 30%).
 - `sito/src/pages/calcolo-naspi.astro` — Calcolo NASpI (strumento arrivato dal portale domandedisoccupazione.it il 25/11/2026; dal 26/11/2026 impaginato come gli articoli con ToolGuideLayout e logica ricontrollata).
+- `sito/src/pages/calcolo-pensione-casalinghe.astro` — Calcolo della pensione del Fondo casalinghe INPS (27/12/2026, richiesta di Antonio: "capire i requisiti e quanto spetta").
 - `sito/src/pages/calcolo-percentuale-invalidita.astro` — Calcolo (stima) della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (29/11/2026, richiesta di Antonio).
 - `sito/src/pages/calcolo-ravvedimento-operoso.astro` — Calcolo del ravvedimento operoso per IMU, TARI e altri tributi senza dichiarazione periodica (21/12/2026, strategia dei calcolatori approvata da Antonio).
 - `sito/src/pages/calcolo-somma-aggiuntiva-naspi.astro` — Calcolo della somma aggiuntiva (somma non imponibile) su NASpI, disoccupazione agricola e cassa integrazione (21/12/2026, strategia dei calcolatori approvata da Antonio: oltre 3.000 impressioni in 90 …

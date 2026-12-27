@@ -1,0 +1,184 @@
+---
+/**
+ * Calcolo della pensione del Fondo casalinghe INPS (27/12/2026, richiesta di Antonio: "capire i requisiti e quanto spetta").
+ * Formula, coefficienti e fonti in src/lib/pensione-casalinghe.ts; tabella ed esempi calcolati con la stessa funzione.
+ * Il costo dell'iscrizione fatta da noi non è in /prezzi: "ti diciamo il costo prima".
+ */
+import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
+import { calcolaCasalinghe, COEFF, SOGLIA, ASSEGNO_SOCIALE, versatoPerSoglia, AGGIORNATO_CASALINGHE } from "~/lib/pensione-casalinghe";
+
+const mig = (s: string) => s.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+const eur = (n: number) => { const [i, d] = n.toFixed(2).split("."); return mig(i) + "," + d + " €"; };
+const tondo = (n: number) => mig(String(Math.round(n / 1000) * 1000)) + " €";
+const ETA = [30, 40, 50, 60];
+const MESE = [25.82, 50, 100, 200];
+const riga = (alMese: number) => ETA.map((eta) => calcolaCasalinghe({ eta, alMese }).alMese);
+
+const faqs = [
+  { q: "Quanto si prende con la pensione casalinghe?", a: "Dipende da quanto versi. Con il minimo per 5 anni (1.549,20 € in tutto) a 65 anni sono circa 6 € lordi al mese. Con 100 € al mese dai 40 ai 65 anni circa 116 € lordi al mese, senza contare le rivalutazioni." },
+  { q: "Si può andare in pensione a 57 anni con il Fondo casalinghe?", a: `Sì, con almeno 5 anni di contributi e solo se la pensione maturata arriva a 1,2 volte l'assegno sociale: ${eur(SOGLIA)} al mese nel 2027, dato provvisorio. Per arrivarci a 57 anni servono circa ${tondo(versatoPerSoglia(57))} di versamenti.` },
+  { q: "Quanti contributi servono?", a: "Almeno 5 anni, cioè 60 mesi. Ogni 25,82 € versati nell'anno coprono un mese: per un anno intero servono 309,84 €." },
+  { q: "Chi ha la reversibilità può iscriversi?", a: "Sì. La pensione ai superstiti non impedisce l'iscrizione. Non può iscriversi invece chi ha una pensione diretta, per esempio di vecchiaia o l'assegno ordinario di invalidità INPS." },
+  { q: "Se muoio, la pensione passa alla famiglia?", a: "No. Il Fondo casalinghe non prevede la pensione ai superstiti." },
+  { q: "Il risultato del calcolatore è preciso?", a: "È una stima lorda in euro di oggi. Non contiamo la rivalutazione che l'INPS applica ogni anno ai versamenti, quindi l'importo vero può essere più alto. La cifra ufficiale la dà solo l'INPS." },
+];
+const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Calcolo pensione casalinghe", url: "https://praticheflaiano.it/calcolo-pensione-casalinghe", applicationCategory: "FinanceApplication", operatingSystem: "Web", isAccessibleForFree: true, inLanguage: "it-IT", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } });
+---
+
+<ToolGuideLayout
+  title="Calcolo pensione casalinghe 2027: requisiti e importo"
+  description="Calcola la pensione del Fondo casalinghe INPS: se puoi iscriverti, a che età la prendi e quanto al mese con i tuoi versamenti. Calcolatore gratuito, da Roma."
+  path="/calcolo-pensione-casalinghe"
+  h1="Calcolo della pensione casalinghe: requisiti, età e quanto spetta"
+  kicker="Calcolatore gratuito · pensioni"
+  crumbs={[{ name: "Pensioni", href: "/pensioni" }, { name: "Calcolo pensione casalinghe", href: "/calcolo-pensione-casalinghe" }]}
+  category="pensioni"
+  prenota={{ t: "Prenota: controlliamo insieme se ti conviene", s: "Patronato ENASC a Roma Vigne Nuove: per l'iscrizione ti diciamo il costo prima" }}
+  calcolo="il calcolo della pensione casalinghe"
+  updated="2026-12-27"
+  published="2026-12-27"
+  image="/og/calcolo-pensione-casalinghe.jpg"
+  imageAlt="Calcolo della pensione casalinghe: requisiti, età e importo"
+  related={["pensione-casalinghe-2027-requisiti-eta-quanto-spetta"]}
+  sources={[
+    { t: "INPS, Iscrizione Fondo Casalinghe e Casalinghi (chi può iscriversi; letta il 27/12/2026)", url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50171.iscrizione-fondo-casalinghe-e-casalinghi.html" },
+    { t: "INPS, Versamenti Casalinghe e Casalinghi (25,82 € al mese, accredito dei mesi, deducibilità)", url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50124.versamenti-casalinghe-e-casalinghi-.html" },
+    { t: "INPS, Pensioni per iscritte/i al Fondo casalinghe (età, 5 anni, 1,2 volte l'assegno sociale)", url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50307.pensioni-per-iscritte-i-al-fondo-casalinghe.html" },
+    { t: "INPS, Assegno sociale (546,24 € nel 2026)", url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-sociale-50184.assegno-sociale.html" },
+    { t: "Decreto 13 novembre 2026, Gazzetta Ufficiale n. 274 del 24 novembre 2026 (aumento provvisorio del 3,2% dal 2027)", url: "https://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06133/sg" },
+    { t: "Circolare INPS n. 137 del 3 novembre 2010 (coefficienti usati per il Fondo, niente superstiti)", url: "https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=%2FCircolari%2FCircolare+numero+137+del+03-11-2010.htm" },
+    "Decreto direttoriale Ministero del Lavoro-MEF del 16 ottobre 2026 (coefficienti di trasformazione 2027-2028)",
+    { t: "Circolare INPS n. 223 del 20 dicembre 2001 (requisiti, calcolo, spese di gestione del 2%)", url: "https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=/Circolari/Circolare+numero+223+del+20-12-2001.htm" },
+    { t: "Decreto 14 marzo 2001, Gazzetta Ufficiale n. 118 del 23 maggio 2001 (spese di gestione del 2%)", url: "https://www.gazzettaufficiale.it/eli/gu/2001/05/23/118/sg/pdf" },
+  ]}
+  faq={faqs}
+>
+  <script slot="head" type="application/ld+json" set:html={appLd} />
+
+  <blockquote slot="intro">
+    <p><strong>Quanto si prende con la pensione casalinghe?</strong> Dipende solo da quanto versi: con il minimo per 5 anni, a 65 anni sono circa <strong>6 € al mese</strong>.</p>
+    <p><strong>In breve</strong></p>
+    <ul>
+      <li>Ci si iscrive <strong>dai 16 ai 65 anni</strong>, donne e uomini.</li>
+      <li>Servono almeno <strong>5 anni di contributi</strong> (60 mesi, 25,82 € al mese).</li>
+      <li>A <strong>65 anni</strong> la prendi con qualsiasi importo.</li>
+      <li>Dai <strong>57 anni</strong> solo se arriva a <strong>{eur(SOGLIA)}</strong> al mese (2027, dato provvisorio).</li>
+    </ul>
+  </blockquote>
+
+  <div slot="tool">
+    <form id="ca" onsubmit="return false" novalidate style="background:#F1EEFF;border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:18px;box-shadow:0 6px 0 #14142B">
+      <h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:28px;line-height:1.1;color:#14142B">Calcola la tua pensione casalinghe</h2>
+      <fieldset class="cc-f"><legend>1. Lavori?</legend>
+        <label class="cc-o"><input type="radio" name="ca-lav" value="no" checked> No, mi occupo della casa e della famiglia</label>
+        <label class="cc-o"><input type="radio" name="ca-lav" value="poco"> Sì, ma il lavoro non mi copre tutto l'anno di contributi</label>
+        <label class="cc-o"><input type="radio" name="ca-lav" value="si"> Sì, con i contributi pagati per tutto l'anno</label>
+      </fieldset>
+      <fieldset class="cc-f"><legend>2. Hai già una pensione?</legend>
+        <label class="cc-o"><input type="radio" name="ca-pen" value="no" checked> No</label>
+        <label class="cc-o"><input type="radio" name="ca-pen" value="sup"> Sì, solo la reversibilità</label>
+        <label class="cc-o"><input type="radio" name="ca-pen" value="dir"> Sì, una pensione mia da contributi (vecchiaia, anticipata, assegno ordinario di invalidità)</label>
+      </fieldset>
+      <div style="display:flex;flex-wrap:wrap;gap:16px">
+        <label class="cc-l" for="ca-eta" style="flex:1 1 180px">3. Quanti anni hai?
+          <input id="ca-eta" class="cc-in" type="text" inputmode="numeric" autocomplete="off" placeholder="es. 40">
+        </label>
+        <label class="cc-l" for="ca-mese" style="flex:1 1 220px">4. Quanto puoi versare al mese?
+          <input id="ca-mese" class="cc-in" type="text" inputmode="decimal" autocomplete="off" placeholder="es. 50" aria-describedby="ca-mese-h">
+          <small id="ca-mese-h" class="cc-h">Con 25,82 € al mese copri tutto l'anno.</small>
+        </label>
+      </div>
+      <details>
+        <summary style="font-weight:800;cursor:pointer;padding:4px 0">Sei già iscritta o iscritto? Aggiungi quanto hai versato</summary>
+        <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:12px">
+          <label class="cc-l" for="ca-gia" style="flex:1 1 200px">Totale già versato
+            <input id="ca-gia" class="cc-in" type="text" inputmode="decimal" autocomplete="off" placeholder="es. 3000">
+          </label>
+          <label class="cc-l" for="ca-mesi" style="flex:1 1 200px">Mesi già accreditati
+            <input id="ca-mesi" class="cc-in" type="text" inputmode="numeric" autocomplete="off" placeholder="es. 48">
+          </label>
+        </div>
+      </details>
+      <button id="ca-b" type="button" style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:14px 26px;font-size:17px;cursor:pointer">Calcola</button>
+      <div id="ca-out" aria-live="polite"></div>
+      <p style="margin:0;font-size:14px;color:#3F3F5A">Stima lorda in euro di oggi, senza le rivalutazioni INPS. Regole controllate il {AGGIORNATO_CASALINGHE}. I dati che scrivi restano sul tuo telefono o computer.</p>
+    </form>
+  </div>
+
+  <p><strong>Ultimo aggiornamento: 27 dicembre 2026.</strong> La soglia del 2027 è provvisoria: la confermiamo quando l'INPS pubblica la circolare sul rinnovo delle pensioni.</p>
+
+  <h2>Quanto si prende con la pensione casalinghe? La tabella</h2>
+  <p><strong>Pensione lorda al mese a 65 anni, se cominci oggi e versi sempre la stessa cifra.</strong> È in euro di oggi, per 13 mesi l'anno.</p>
+  <table tabindex="0" aria-label="Pensione casalinghe al mese a 65 anni per età di inizio e versamento">
+    <thead><tr><th>Versi al mese</th>{ETA.map((e) => <th>Inizi a {e} anni</th>)}</tr></thead>
+    <tbody>{MESE.map((m) => <tr><td>{eur(m)}</td>{riga(m).map((v) => <td><strong>{eur(v)}</strong></td>)}</tr>)}</tbody>
+  </table>
+
+  <h2>Come si calcola?</h2>
+  <ol>
+    <li>Si sommano i versamenti e si toglie il <strong>2%</strong> per le spese del Fondo.</li>
+    <li>Ogni anno l'INPS rivaluta la somma con la crescita media del PIL. Il calcolatore non lo fa: di solito quindi l'importo vero è un po' più alto.</li>
+    <li>Si moltiplica per il <strong>coefficiente</strong> della tua età. Usiamo quelli generali del 2027-2028, come indica la circolare INPS del 2010 sul Fondo. Cambiano ogni due anni: chi andrà in pensione più avanti avrà quelli di allora.</li>
+    <li>Si divide per 13 mesi.</li>
+  </ol>
+  <table>
+    <thead><tr><th>Età</th><th>Coefficiente</th><th>Versamenti per arrivare alla soglia di {eur(SOGLIA)}</th></tr></thead>
+    <tbody>{Object.entries(COEFF).map(([e, c]) => <tr><td>{e} anni</td><td>{c.toFixed(3).replace(".", ",")}%</td><td>{Number(e) < 65 ? "circa " + tondo(versatoPerSoglia(Number(e))) : "nessuna soglia"}</td></tr>)}</tbody>
+  </table>
+
+  <h2>Quanto serve per uscire a 57 anni?</h2>
+  <p><strong>Circa {tondo(versatoPerSoglia(57))} di versamenti.</strong> La pensione deve arrivare a 1,2 volte l'assegno sociale: {eur(ASSEGNO_SOCIALE)} × 1,2 = {eur(SOGLIA)} al mese. Per questo quasi tutti la prendono a 65 anni, quando la soglia non c'è più.</p>
+
+  <h2>Come ti aiuta il Centro Pratiche Flaiano a Roma</h2>
+  <p>Nel nostro Patronato a Roma Vigne Nuove, nel Municipio III, controlliamo se puoi iscriverti e se ti conviene rispetto ai contributi che hai già. Se vuoi, presentiamo la domanda: il costo te lo diciamo prima.</p>
+  <p>Requisiti, vantaggi e limiti sono spiegati nella guida <a href="/blog/pensione-casalinghe-2027-requisiti-eta-quanto-spetta">pensione casalinghe 2027</a>. Le altre strade sono nella pagina <a href="/pensioni">Pensioni</a>.</p>
+</ToolGuideLayout>
+
+<style is:global>
+  #ca-out{scroll-margin-top:90px}
+  .cc-l{display:flex;flex-direction:column;gap:6px;font-weight:800}
+  .cc-h{font-weight:400;color:#5B5B72;font-size:14px}
+  .cc-in{border:2px solid #14142B;border-radius:14px;padding:11px 12px;font-size:17px;background:#fff;width:100%;max-width:100%;font-weight:400;color:#14142B}
+  .cc-res{border-radius:20px;padding:18px 20px;line-height:1.5;margin-top:4px}
+  .cc-res p{margin:10px 0 0}
+  .cc-ok{background:#D4FF4F;color:#14142B}
+  .cc-warn{background:#FFF4D6;color:#14142B}
+  .cc-f{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+  .cc-f legend{font-weight:800;margin-bottom:8px}
+  .cc-o{display:flex;align-items:center;gap:10px;font-size:16px;cursor:pointer;font-weight:400;min-height:28px}
+  .cc-o input{width:20px;height:20px;accent-color:#5B3DF5;flex:none}
+  .cc-res b.big{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:40px;line-height:1.05;margin:4px 0}
+</style>
+
+<script>
+  import { calcolaCasalinghe, SOGLIA, MESI_MINIMI } from "~/lib/pensione-casalinghe";
+  import { leggiImporto } from "~/lib/costo-colf";
+  const $ = (i: string) => document.getElementById(i) as HTMLInputElement;
+  const eur = (n: number) => n.toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: true }) + " €";
+  const intero = (n: number) => Math.round(n).toLocaleString("it-IT");
+  const scelta = (n: string) => (document.querySelector('input[name="' + n + '"]:checked') as HTMLInputElement).value;
+  const num = (i: string) => { const t = $(i).value.trim(); if (!t) return 0; const v = leggiImporto(t); return v === undefined ? NaN : v; };
+  function show(c: string, h: string) { const o = $("ca-out"); o.innerHTML = '<div class="cc-res ' + c + '">' + h + "</div>"; o.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+  $("ca-b").addEventListener("click", () => {
+    const eta = $("ca-eta").value.trim() ? num("ca-eta") : NaN, alMese = num("ca-mese"), giaVersato = num("ca-gia"), giaMesi = num("ca-mesi");
+    const iscritta = giaVersato > 0;
+    if (scelta("ca-pen") === "dir") { show("cc-warn", "<strong>Non puoi iscriverti.</strong> Il Fondo casalinghe è chiuso a chi ha già una pensione propria. Se eri già nel Fondo, non puoi fare altri versamenti: scrivici e vediamo cosa hai maturato."); return; }
+    if (scelta("ca-lav") === "si") { show("cc-warn", "<strong>Non puoi iscriverti finché lavori così.</strong> Il lavoro ti copre già tutto l'anno di contributi. Se smetti, puoi rifare il calcolo."); return; }
+    if (eta > 65 && !iscritta) { show("cc-warn", "<strong>Non puoi più iscriverti.</strong> L'iscrizione è possibile fino a 65 anni. Se non hai una pensione, controlliamo se ti spetta l'assegno sociale."); return; }
+    const r = calcolaCasalinghe({ eta, alMese, giaVersato, giaMesi });
+    if (!r.ok) { show("cc-warn", r.errore ?? "Controlla i dati."); return; }
+    const poco = scelta("ca-lav") === "poco" ? "<p>Lavori: puoi iscriverti solo se il lavoro non ti copre tutto l'anno di contributi. Per i dipendenti conta la paga, non le ore. Prima di versare controlla il tuo estratto conto INPS.</p>" : "";
+    if (r.etaPensione === null) {
+      show("cc-warn", "<strong>" + (eta >= 65 ? "Hai " : "A 65 anni avresti ") + r.mesi + " mesi di contributi: ne servono " + MESI_MINIMI + ".</strong>" +
+        "<p>" + (eta >= 65 ? "Chiedi all'INPS se puoi completarli." : alMese * 12 < 309.84 ? "Versi meno di 25,82 € al mese, quindi non copri tutto l'anno. Prova ad aumentare la cifra." : "Prima di versare, chiedi all'INPS se e come puoi completare i 5 anni dopo i 65 anni.") + "</p>" + poco);
+      return;
+    }
+    const prima = r.etaPensione < 65;
+    const esce = eta >= 65 ? "Puoi chiederla già adesso." : "La prendi a <strong>" + r.etaPensione + " anni</strong>" + (prima ? ", perché superi la soglia di " + eur(SOGLIA) + "." : ".");
+    show("cc-ok", "Pensione stimata, lorda al mese:<b class=\"big\">" + eur(r.alMese) + "</b>" + esce +
+      "<p>In tutto versi <strong>" + eur(r.versato) + "</strong> e maturi " + r.mesi + " mesi di contributi. Riprendi quello che hai versato dopo circa <strong>" + Math.round(r.anniRientro) + " anni</strong> di pensione, cioè a circa " + Math.round(r.etaPensione + r.anniRientro) + " anni di età.</p>" +
+      (r.alLimite ? "<p><strong>Attenzione:</strong> sei al limite dei 5 anni. Se il compleanno è passato da qualche mese, a quell'età potresti non avere 60 mesi: controlla prima di versare.</p>" : "") +
+      (!prima && r.mensilePer57 !== null ? "<p>Per uscire a 57 anni dovresti versare circa " + intero(r.mensilePer57) + " € al mese da oggi.</p>" : "") + poco +
+      '<p style="font-size:14px">La pensione non passa ai familiari e non viene portata al minimo. Senza le rivalutazioni INPS: l\'importo vero può essere più alto.</p>');
+  });
+</script>

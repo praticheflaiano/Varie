@@ -64,6 +64,7 @@ const TUTTI: Calcolatore[] = [
 
   // Pensioni
   { tema: "pensioni", nome: "Assegno di vedovanza", url: "/assegno-vedovanza", cta: "Verifica l'assegno di vedovanza", breve: "Scopri se ti spetta", cosa: "Scopri se ti spetta l'assegno di vedovanza sulla pensione di reversibilità." },
+  { tema: "pensioni", nome: "Pensione casalinghe", url: "/calcolo-pensione-casalinghe", cta: "Calcola la pensione casalinghe", breve: "Requisiti, età e quanto spetta", cosa: "Fondo casalinghe INPS: se puoi iscriverti, a che età prendi la pensione e quanto al mese con i tuoi versamenti." },
   ...(stimaPensioneAttiva
     ? [{ tema: "pensioni" as const, nome: "Stima e calcolo della pensione", url: "/stima-pensione", cta: "Chiedi la stima della pensione", nota: "Servizio a pagamento", breve: "Date di uscita e importi stimati", cosa: "Dal tuo estratto conto INPS un prospetto in PDF con date di uscita, importi stimati e alternative." }]
     : []),
