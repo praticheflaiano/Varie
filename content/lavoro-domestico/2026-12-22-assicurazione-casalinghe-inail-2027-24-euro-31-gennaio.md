@@ -145,6 +145,7 @@ Sì, l'INAIL indica che il premio è deducibile ai fini fiscali. Conserva la ric
 
 ## Articoli correlati
 
+- [Pensione casalinghe 2027: requisiti, età e quanto spetta](/blog/pensione-casalinghe-2027-requisiti-eta-quanto-spetta)
 - [Scadenze di gennaio 2027 a Roma: ISEE, colf, canone RAI](/blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai)
 - [Malattia e infortunio di colf e badanti: chi paga e quanti giorni](/blog/malattia-infortunio-colf-badante-chi-paga-quanti-giorni)
 - [Finita la NASpI cosa spetta?](/blog/finita-naspi-cosa-spetta-adi-sfl)

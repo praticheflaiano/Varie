@@ -3,7 +3,7 @@
 Generato da `node sito/scripts/inventario.mjs` il 2026-12-27. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
-## Calcolatori (20)
+## Calcolatori (21)
 - /calcolo-naspi — Calcolo NASpI
 - /calcolo-somma-aggiuntiva-naspi — Somma aggiuntiva NASpI
 - /anticipo-naspi — Anticipo NASpI
@@ -13,6 +13,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-maternita-congedi — Maternità e congedi
 - /calcolo-congedo-parentale — Congedo parentale
 - /assegno-vedovanza — Assegno di vedovanza
+- /calcolo-pensione-casalinghe — Pensione casalinghe
 - /stima-pensione — Stima e calcolo della pensione
 - /calcolo-percentuale-invalidita — Percentuale di invalidità civile
 - /calcolo-contributo-caregiver — Contributo caregiver 2027
@@ -25,7 +26,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-costo-colf-badante — Costo di colf e badante
 - /calcolo-tfr-colf-badanti — TFR di colf e badanti
 
-## Pagine (97)
+## Pagine (98)
 - / — CAF e Patronato Roma Vigne Nuove | Centro Pratiche Flaiano
 - /404 — Pagina non trovata
 - /730 — 730 a Roma: CAF Vigne Nuove, a partire da 30 €
@@ -48,6 +49,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /calcolo-imposte-successione — Tasse di successione 2026: quanto si paga, calcolo ed esempi
 - /calcolo-maternita-congedi — Calcolo maternità e congedi: date e importi
 - /calcolo-naspi — NASpI 2026: quanto si prende e quanto dura (calcolo)
+- /calcolo-pensione-casalinghe — Calcolo pensione casalinghe 2027: requisiti e importo
 - /calcolo-percentuale-invalidita — Calcolo percentuale invalidità civile con la tabella ufficiale
 - /calcolo-ravvedimento-operoso — Calcolo ravvedimento operoso IMU e TARI 2027: sanzioni e interessi
 - /calcolo-somma-aggiuntiva-naspi — Calcolo somma aggiuntiva NASpI 2026: quanto ti spetta
@@ -124,7 +126,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /zone/caf-patronato-tufello-conca-oro — CAF Conca d
 - /zone/caf-patronato-vigne-nuove — CAF Vigne Nuove Roma e patronato: orari, telefono, indirizzo
 
-## Articoli online (146, status published o ready)
+## Articoli online (147, status published o ready)
 
 ### 730-redditi
 - /blog/aumenti-contratto-2026-tassa-5-per-cento-arretrati — Aumenti del contratto 2026 tassati al 5%: arretrati compresi, chi ne ha diritto e come controllare la busta paga (agg. 2026-12-01)
@@ -271,6 +273,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/importo-aggiuntivo-154-euro-pensione-dicembre-2026 — Bonus 154,94 euro sulla pensione di dicembre 2026: a chi spetta e limiti di reddito (agg. 2026-12-15)
 - /blog/importo-aggiuntivo-tredicesima-non-arrivati-cosa-fare — Importo aggiuntivo di 154,94 € o tredicesima non arrivati o più bassi: perché succede e cosa fare (agg. 2026-11-28)
 - /blog/indebiti-inps-send-notifica-digitale-2027-messaggio-3801 — Indebiti INPS dal 2027 con SEND: le lettere di restituzione arrivano in digitale (messaggio 3801) (agg. 2026-12-19)
+- /blog/pensione-casalinghe-2027-requisiti-eta-quanto-spetta — Pensione casalinghe 2027: requisiti, età, quanto spetta e quando conviene davvero (agg. 2026-12-27)
 - /blog/pensione-gennaio-2027-data-pagamento-cedolino — Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel cedolino (agg. 2026-12-26)
 - /blog/pensione-minima-2027-quanto-aumenta — Pensione minima 2027: importo, quanto aumenta con il 3,2% e l'aumento extra dell'1,3% (agg. 2026-12-10)
 - /blog/pensione-reversibilita-quanto-spetta-domanda — Pensione di reversibilità: quanto spetta, a chi e come fare domanda (agg. 2026-12-07)
