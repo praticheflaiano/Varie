@@ -3,7 +3,7 @@ title: "Esenzione canone RAI 2027: over 75, dichiarazione di non detenzione, sca
 seo_title: "Esenzione canone RAI 2027: over 75, senza TV e costo"
 slug: "canone-rai-2027-esenzione-over-75-non-detenzione"
 date: 2026-11-12
-last_updated: 2026-11-26
+last_updated: 2026-12-27
 category: "bonus-fiscali"
 tags: ["scadenza", "canone-rai", "canone-tv", "over-75", "non-detenzione", "bolletta-luce", "esenzioni", "roma"]
 meta_description: "Esenzione canone RAI 2027: senza TV entro il 31 gennaio 2027, over 75 entro il 30 aprile 2027. Oggi costa 90 €. Ti aiuta il CAF di Vigne Nuove, Roma."
@@ -19,6 +19,9 @@ sources:
   - "Agenzia delle Entrate, Provvedimento del 4 maggio 2016 (esenzione per convenzioni internazionali: diplomatici, consolari, funzionari di organizzazioni internazionali, militari NATO di cittadinanza non italiana)"
   - "Agenzia delle Entrate, Rimborso del canone TV addebitato in bolletta (scheda e istruzioni del modello) - https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/canone-tv/richiesta-di-rimborso-del-canone-tv-bolletta"
   - "Agenzia delle Entrate, Rimborso per i cittadini ultrasettantacinquenni - https://www.agenziaentrate.gov.it/portale/schede/rimborsi/canone-tv-richiesta-di-rimborso/richiesta-di-rimborso-per-i-cittadini-ultrasettantacinquenni"
+  - "Agenzia delle Entrate, Risposte alle domande più frequenti - Canone TV (chi invia la non detenzione entro dicembre evita l'addebito della prima rata di gennaio; Quadro B in qualunque momento dell'anno, non va ripresentato) - https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/canone-tv/faq-canone-tv"
+  - "Agenzia delle Entrate, istruzioni del modello di dichiarazione sostitutiva canone TV, Quadri A e B - https://www.agenziaentrate.gov.it/portale/documents/20143/450880/DS_Canone_TV_Privato_ISTR.pdf/e29f783f-9675-24e0-635b-d6bf5d43ff15"
+  - "Fisco Oggi (Agenzia delle Entrate), 'Canone: chi non ha la tv, lo dica! Per l'esenzione, meglio anticiparsi', 5 dicembre 2016 - https://www.fiscooggi.it/portale/-/canone-chi-non-ha-la-tv-lo-dica-per-l-esenzione-meglio-anticiparsi"
 status: published
 type: scadenza
 deadline: 2027-01-31
@@ -28,11 +31,13 @@ image_alt: "Canone RAI 2027: esenzione per gli over 75 e dichiarazione di non de
 
 # Esenzione canone RAI 2027: over 75, dichiarazione di non detenzione, scadenze e costo
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 27 dicembre 2026**
 
 Il **canone RAI** (il canone di abbonamento alla televisione) arriva in automatico nella **bolletta della luce**. Ma non tutti lo devono pagare. Chi ha **75 anni o più con un reddito basso** e chi **non ha la televisione in casa** può evitarlo, a patto di presentare una dichiarazione in tempo.
 
 Vediamo le scadenze del **canone RAI 2027**, chi può non pagarlo e come fare, anche se abiti a Roma e vuoi farti aiutare da noi.
+
+**Non hai la TV e vuoi evitare anche la rata di gennaio?** Invia la dichiarazione **online entro il 31 dicembre 2026**: dopo sei in tempo per tutto il 2027, ma la prima rata può arrivarti lo stesso (Agenzia delle Entrate).
 
 ## In breve
 
@@ -40,6 +45,8 @@ Vediamo le scadenze del **canone RAI 2027**, chi può non pagarlo e come fare, a
 |---|---|---|
 | **Dichiarazione di non detenzione** per tutto il 2027 | chi non ha la TV in nessuna casa con la luce a suo nome | **31 gennaio 2027** (si può già inviare dal 1 luglio 2026) |
 | **Dichiarazione di non detenzione** per luglio-dicembre 2027 | chi la invia dopo il 31 gennaio | dal **1 febbraio** al **30 giugno 2027** |
+| **Evitare anche la rata di gennaio** | chi non ha la TV | invio online entro il **31 dicembre 2026** |
+| **Canone già sulla bolletta di un familiare** (Quadro B) | chi è nello stesso stato di famiglia e ha un'altra bolletta della luce | **in qualunque momento** dell'anno |
 | **Esenzione over 75** per tutto il 2027 | chi ha già 75 anni o li compie entro il 31 gennaio 2027 e ha i requisiti di reddito | **30 aprile 2027** |
 | **Esenzione over 75** per luglio-dicembre 2027 | chi compie 75 anni dal 1 febbraio al 31 luglio 2027 | **31 luglio 2027** |
 | **Quanto costa** | chi deve pagarlo | oggi **90 euro l'anno** in 10 rate da 9 euro; l'importo 2027 **non è ancora deciso** |
@@ -48,11 +55,11 @@ Vediamo le scadenze del **canone RAI 2027**, chi può non pagarlo e come fare, a
 
 ## Quanto costa il canone RAI 2027?
 
-Al 26 novembre 2026 il canone RAI costa **90 euro all'anno** e per il 2027 non c'è ancora una norma che cambi l'importo.
+Al 27 dicembre 2026 il canone RAI costa **90 euro all'anno** e per il 2027 non c'è ancora una norma che cambi l'importo.
 
 Oggi il canone per uso privato è di **90 euro all'anno**. Questa cifra è stata introdotta dalla legge di bilancio 2017 (art. 1, comma 40, L. 232/2016), come spiega la **Circolare dell'Agenzia delle Entrate n. 45/E del 30 dicembre 2016**, ed è quella pagata anche nel 2026.
 
-Per il **2027** l'importo è **in corso di definizione**. Si parla di una possibile riduzione nella legge di bilancio, ma al 26 novembre 2026 non c'è nessuna norma approvata che cambi la cifra. Aggiorneremo questo articolo appena la legge di bilancio 2027 sarà definitiva. Le altre novità della manovra le trovi qui: [Legge di bilancio 2027: novità per famiglie e pensionati](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati).
+Per il **2027** l'importo è **in corso di definizione**. Si parla di una possibile riduzione nella legge di bilancio, ma al 27 dicembre 2026 non c'è nessuna norma in vigore che cambi la cifra. Aggiorneremo questo articolo appena la legge di bilancio 2027 sarà definitiva. Le altre novità della manovra le trovi qui: [Legge di bilancio 2027: novità per famiglie e pensionati](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati).
 
 ## Come si paga il canone RAI in bolletta
 
@@ -119,6 +126,14 @@ Le regole sono quelle del **Provvedimento dell'Agenzia delle Entrate n. 45059 de
 
 Il **31 gennaio 2027 cade di domenica**. Nel 2026, quando il 31 gennaio cadeva di sabato, lo [scadenzario dell'Agenzia delle Entrate](https://www1.agenziaentrate.gov.it/servizi/scadenzario/main.php?op=4&chi=3807&cosa=10872&come=511&entroil=02-02-2026) ha indicato come termine lunedì 2 febbraio. La data esatta per il 2027 nello scadenzario è **in corso di definizione**: il consiglio è di inviarla **entro venerdì 29 gennaio 2027**. Anzi, puoi farlo già adesso.
 
+### Come evitare la rata di gennaio
+
+**Con l'invio online entro il 31 dicembre 2026.** L'Agenzia delle Entrate spiega che la dichiarazione ferma l'addebito **dalla prima rata utile** dopo che l'ha ricevuta. La prima rata del canone è già a gennaio: per questo la evita solo chi invia **entro dicembre**.
+
+Se la mandi a gennaio l'esenzione vale comunque per tutto il 2027. Se ti arriva lo stesso una rata, puoi pagare solo la parte della luce togliendo la quota del canone, oppure chiedere il **rimborso**.
+
+Il nostro ufficio è chiuso fino al 10 gennaio 2027: entro il 31 dicembre la puoi inviare da solo, con **SPID o CIE**, dal sito dell'Agenzia.
+
 ### Va rifatta ogni anno
 
 A differenza di quella degli over 75, la dichiarazione di non detenzione **vale solo per un anno**. Se anche nel 2028 non avrai la TV, dovrai presentarla di nuovo.
@@ -132,6 +147,16 @@ Se invece hai appena **attivato un nuovo contratto della luce** per la casa di r
 - solo se l'invio online non è possibile, con **raccomandata senza busta** e copia del documento, all'Agenzia delle Entrate, Ufficio di Torino 1, S.A.T. - Sportello abbonamento TV, Casella Postale 22, 10121 Torino.
 
 Trovi il modello sulla [pagina ufficiale dell'Agenzia delle Entrate](https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/canone-tv/dichiarazione-sostitutiva-canone-tv).
+
+## Il canone lo paga già un familiare: cosa devi fare?
+
+**Se il canone è già sulla bolletta di un'altra persona del tuo stato di famiglia, tu non lo devi pagare, ma devi comunicarlo con il Quadro B.** È una parte dello stesso modello della non detenzione.
+
+Succede quando nella stessa famiglia anagrafica ci sono **due bollette della luce** residenziali, intestate a persone diverse. Il canone si paga **una volta sola per famiglia**.
+
+- Si può inviare **in qualunque momento dell'anno**.
+- **Non va rifatta ogni anno**, se non cambia niente.
+- Si invia come la dichiarazione di non detenzione: online, o tramite un CAF.
 
 ## Altri casi di esenzione
 
@@ -177,6 +202,12 @@ Con il modello di dichiarazione sostitutiva dell'Agenzia delle Entrate: online o
 
 ### Entro quando si presenta la dichiarazione di non detenzione per non pagare il canone RAI 2027?
 Entro il 31 gennaio 2027, che cade di domenica: meglio inviarla entro venerdì 29 gennaio. Puoi già inviarla adesso, perché la finestra è aperta dal 1 luglio 2026.
+
+### Come faccio a non pagare la rata di gennaio del canone RAI?
+Invia online la dichiarazione di non detenzione entro il 31 dicembre 2026. Se la mandi a gennaio non paghi il canone del 2027, ma la prima rata può arrivarti: in quel caso chiedi il rimborso.
+
+### Il canone RAI lo paga già mio marito: devo pagarlo anche io?
+No, si paga una volta sola per famiglia anagrafica. Se hai una bolletta della luce a tuo nome, comunicalo all'Agenzia delle Entrate con il Quadro B del modello: puoi farlo in qualunque momento.
 
 ### Ho mandato la dichiarazione di non detenzione l'anno scorso: vale anche per il 2027?
 No. Vale un anno solo e va ripresentata ogni anno.
