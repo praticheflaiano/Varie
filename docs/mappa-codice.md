@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-28. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-306 file, 5 senza descrizione.
+307 file, 5 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -102,6 +102,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/ui/BannerPagamenti.astro` — Banner che porta a /pagamenti-inps (richiesta di Antonio del 26/11/2026).
 - `sito/src/components/ui/Button.astro` — Pulsante o link con varianti e icona: usato in 404, /contatti, /zone e ZonaPage.
 - `sito/src/components/ui/Card.astro` — Contenitore a scheda generico; nessun import al 28/11/2026 (codice morto).
+- `sito/src/components/ui/ChiusuraAcquisti.astro` — Riga vicino ai pulsanti di acquisto: durante una chiusura (CLOSURES) dice quando iniziamo a lavorare.
 - `sito/src/components/ui/DaCasa.astro` — Blocco "Fallo da casa": uguale in tutte le pagine servizio, subito prima di "Come preferisci?".
 - `sito/src/components/ui/FaqList.astro` — Domande frequenti come riquadri apribili <details> (27/11/2026): sostituisce Accordion.svelte.
 - `sito/src/components/ui/GoogleReviews.astro` — Recensioni Google trascritte, con il link per verificarle sulla scheda.

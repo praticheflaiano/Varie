@@ -6,6 +6,7 @@
  * Il componente non salva dati e non chiede nomi né dati dei figli. Niente <form> (perderebbe il tracciamento GHL, regola layout-accessibilita).
  * Prezzi come /prezzi: DACASA["assegno-unico"].offerte. Il prezzo con la tessera non si sceglie: lo applica l'ufficio dopo il controllo.
  */
+import ChiusuraAcquisti from "~/components/ui/ChiusuraAcquisti.astro";
 import { BOOKING, CONTACT } from "~/consts";
 import { DACASA } from "~/data/dacasa";
 const [pieno, tessera] = DACASA["assegno-unico"].offerte.map((o) => o.price);
@@ -37,6 +38,7 @@ const base = CONTACT.whatsapp.link;
     <div role="status">
       <p class="ra-stop" data-ra-stop hidden><b>La domanda non ti serve, quindi non pagare.</b> L'assegno continua da solo: devi solo rinnovare l'ISEE. Da noi è gratis, in ufficio a Roma: <a href={BOOKING.isee2027}>prenota l'ISEE 2027</a>.</p>
     </div>
+    <ChiusuraAcquisti testo="Puoi scriverci adesso: controlliamo i documenti da lunedì 11 gennaio." />
     <div class="ra-a" data-ra-azioni>
       <a class="ra-wa" href={`${base}?text=${encodeURIComponent(INIZIO)}`} target="_blank" rel="noopener" data-wa-pronto data-compra="assegno-unico-invia">Invia la richiesta su WhatsApp</a>
     </div>
