@@ -8,6 +8,7 @@
  */
 import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
 import { massimoTrimestre, AGGIORNATO_CAREGIVER } from "~/lib/contributo-caregiver";
+import { CONTACT } from "~/consts";
 
 const eur = (n: number) => n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €";
 const TABELLA = [10000, 15000, 17500, 20000, 22500, 24800].map((i) => ({ i, m: massimoTrimestre(i) }));
@@ -107,7 +108,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
         <small id="cg-isee-h" class="cc-h">Il tuo, non quello della persona che assisti. Se non lo sai, lascia vuoto.</small>
       </label>
       <button id="cg-b" type="button" style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:14px 26px;font-size:17px;cursor:pointer">Fai la verifica</button>
-      <div id="cg-out" aria-live="polite"></div>
+      <div id="cg-out" aria-live="polite" data-canale={CONTACT.whatsapp.channel}></div>
       <p style="margin:0;font-size:14px;color:#3F3F5A">Verifica indicativa sul testo approvato, controllato il {AGGIORNATO_CAREGIVER}. Le risposte restano sul tuo dispositivo: non le salviamo. Il riconoscimento lo dà solo l'INPS.</p>
     </form>
   </div>
@@ -176,7 +177,9 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     if (r.contributo === "certificato") h += "<p><strong>Contributo: va controllato il certificato.</strong> Per il resto le tue risposte vanno bene" + (isee === undefined ? ", manca solo l'ISEE" : "") + ". Il massimo sarebbe " + eur(r.massimo) + " a trimestre" + (isee === undefined ? " con ISEE fino a 15.000 €" : "") + ".</p>";
     if (r.contributo === "no") h += "<p><strong>Contributo: non spetta</strong>, perché " + r.motivi.join("; ") + ".</p>";
     if (r.note.length) h += "<p>" + r.note.join(" ") + "</p>";
-    h += "<p><strong>Cosa ti riconosce la legge:</strong></p>" + lista(r.tutele) + '<p style="font-size:14px">La domanda non si può ancora fare: l\'INPS deve aprire la piattaforma.</p>';
+    // 28/12/2026, controllo settimanale: chi arriva al risultato vuole sapere quando potrà fare domanda (pagina con 248 visitatori
+    // in una settimana e 3,6 contatti ogni 100): qui, nel momento giusto, l'invito al canale WhatsApp (contato come /_contatto/canale-whatsapp).
+    h += "<p><strong>Cosa ti riconosce la legge:</strong></p>" + lista(r.tutele) + '<p>La domanda non si può ancora fare: l\'INPS deve aprire la piattaforma. <a href="' + ($("cg-out").dataset.canale || "") + '" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:800">Ti avvisiamo noi sul canale WhatsApp</a> quando si potrà fare.</p>';
     show(r.contributo === "si" || r.contributo === "isee" ? "cc-ok" : "cc-warn", h);
   });
 </script>

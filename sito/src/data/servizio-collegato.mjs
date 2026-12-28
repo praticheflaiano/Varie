@@ -92,6 +92,17 @@ export const GRUPPI = {
   },
 };
 
+// Leggi in arrivo (28/12/2026, controllo settimanale): articolo sullo stipendio su conto cointestato, 876 visitatori in una settimana
+// e 0,8 contatti ogni 100. Chi legge aspetta il testo definitivo: in alto l'invito al canale; il riquadro di categoria NASpI
+// ("Hai perso il lavoro?") non c'entra. Rimisura nel documento del progetto claude/esperienza-utenti.md.
+GRUPPI.novita = {
+  t: "Vuoi sapere quando cambia davvero?",
+  d: "Segui il nostro canale WhatsApp: ti scriviamo quando la legge è definitiva e quando arrivano le istruzioni. Gratis, e puoi uscire quando vuoi.",
+  link: [],
+  canale: true,
+  categoria: false,
+};
+
 // Domanda di invalidità con noi (23/12/2026, richiesta di Antonio): negli altri articoli di chi può fare domanda. I 6 articoli per malattia
 // tengono il gruppo "invalidita" fino alla rimisura della PR #175 (31/12/2026): poi si confronta e si sceglie un testo solo.
 GRUPPI.domanda = {
@@ -188,6 +199,7 @@ export const PAGINE = {
   "adhd-invalidita-civile-indennita-frequenza-104": "domanda",
   "ciechi-sordi-civili-2026-importi-requisiti": "domanda",
   "esenzione-ticket-invalidita-104-lazio-codici": "domanda",
+  "stipendio-conto-cointestato-2027-cosa-cambia": "novita",
   // prima degli acquisti: quando sono accesi, negli articoli sulle successioni vince il gruppo "successioni" (che ha anche il link ai documenti)
   ...Object.fromEntries(Object.keys(DOCUMENTI).filter((s) => GRUPPI[`doc:${s}`]).map((s) => [s, `doc:${s}`])),
   ...(ACQUISTI_ACCESI ? {
