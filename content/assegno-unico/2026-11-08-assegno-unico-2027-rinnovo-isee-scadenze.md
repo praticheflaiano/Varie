@@ -3,7 +3,7 @@ title: "Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non pren
 seo_title: "Assegno unico 2027: quando fare domanda, ISEE e cosa cambia"
 slug: "assegno-unico-2027-rinnovo-isee-scadenze"
 date: 2026-11-08
-last_updated: 2026-12-21
+last_updated: 2026-12-28
 category: "assegno-unico"
 tags: ["assegno-unico", "isee", "famiglie", "inps", "scadenza"]
 meta_description: "Assegno unico 2027: nessuna nuova domanda, ma l'ISEE va rinnovato entro febbraio. Senza ISEE da marzo spetta il minimo. Scadenze e novità a Roma."
@@ -23,13 +23,13 @@ image_alt: "Assegno unico 2027: rinnovo ISEE e scadenze"
 
 # Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non prendere il minimo
 
-**Ultimo aggiornamento: 21 dicembre 2026**
+**Ultimo aggiornamento: 28 dicembre 2026**
 
 Se prendi già l'**Assegno unico** per i tuoi figli, nel 2027 **non devi rifare la domanda**: continua da sola. Devi però **rinnovare l'ISEE**, perché quello del 2026 scade il 31 dicembre. Senza un ISEE valido, da marzo l'INPS ti paga solo l'**importo minimo**.
 
 Qui trovi le date da segnare, cosa succede se arrivi in ritardo e le novità del calcolo per le famiglie di **Roma**.
 
-## Le date da ricordare
+## In breve: le date da ricordare
 
 | Quando | Cosa succede |
 |---|---|

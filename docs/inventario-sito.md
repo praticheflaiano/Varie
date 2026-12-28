@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-27. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-28. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (21)
@@ -141,8 +141,8 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### assegno-unico
 - /blog/assegno-maternita-comune-2026-roma — Assegno di maternità dei Comuni 2026: chi può averlo, soglia ISEE, importo e come fare domanda a Roma (agg. 2026-11-27)
-- /blog/assegno-unico-2026-importi-tabella-isee — Assegno Unico 2026: tabella importi per fascia ISEE (agg. 2026-12-21)
-- /blog/assegno-unico-2027-rinnovo-isee-scadenze — Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non prendere il minimo (agg. 2026-12-21)
+- /blog/assegno-unico-2026-importi-tabella-isee — Assegno Unico 2026: tabella importi per fascia ISEE (agg. 2026-12-28)
+- /blog/assegno-unico-2027-rinnovo-isee-scadenze — Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non prendere il minimo (agg. 2026-12-28)
 - /blog/assegno-unico-dicembre-2026-quando-arriva-pagamento — Assegno Unico dicembre 2026: date di pagamento, prime domande e ISEE 2027 (agg. 2026-12-07)
 - /blog/assegno-unico-gennaio-2027-pagamento-importo-isee — Assegno unico gennaio 2027: quando arriva, quanto prendi e cosa succede con l'ISEE scaduto (agg. 2026-12-15)
 - /blog/bonus-figli-2027-aiuti-nascita-cosa-spetta — Bonus figli 2027: gli aiuti per chi ha un bambino, cosa c'è già e cosa arriva (agg. 2026-12-07)
