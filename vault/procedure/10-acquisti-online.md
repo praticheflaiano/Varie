@@ -3,7 +3,7 @@ title: "Procedura: acquisti online (SIISL pagato dal sito e pulsanti con il prez
 type: procedura
 tags: [siisl, acquisti, ghl, servizio-a-pagamento, conversione]
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 
 # Acquisti online
@@ -23,15 +23,21 @@ Per spegnere: togliere la variabile e rifare il deploy.
 | Interruttore e link di pagamento | `ACQUISTI_ONLINE_ATTIVI`, `PAGA_SIISL` in `sito/src/consts.ts` |
 | Sezione "Fallo fare a noi, da casa" | `sito/src/components/ui/SiislOnline.astro`, in `/siisl#online` |
 | Pagina dopo il pagamento (noindex) | `sito/src/pages/siisl/pagato.astro` |
-| Pulsanti negli articoli | `compra` in `sito/src/data/servizio-collegato.mjs` (NASpI, stima pensione, dimissioni, successioni) |
+| Assegno Unico online: tre domande, poi WhatsApp | `sito/src/components/tools/RichiestaAssegnoUnico.astro`, in `/assegno-unico#online` |
+| Pulsanti negli articoli | `compra` in `sito/src/data/servizio-collegato.mjs` (NASpI, stima pensione, dimissioni, successioni, Assegno Unico) |
 
 - GHL: link di pagamento "SIISL fatto da noi, online" (prodotto "SIISL", 25 €, telefono obbligatorio, condizioni accettate
   pagando, ritorno a `/siisl/pagato`). Se cambia il prezzo: /prezzi, prodotto GHL, `SiislOnline.astro`, `servizio-collegato.mjs`.
+- Assegno Unico (28/12/2026, ok di Antonio; stesso interruttore): 19 €, 15 € con la tessera. **Si paga dopo il controllo dei documenti**: nel sito
+  non c'è nessun link di pagamento. Passi dell'ufficio: 1) arriva il messaggio WhatsApp con le tre risposte; 2) documenti e codici fiscali in chat;
+  3) controllo dei documenti e della tessera; 4) richiesta di pagamento da GHL (Text2Pay, 19 o 15 €); 5) mandato (`/mandato`), invio, ricevuta.
+  Chi prende già l'assegno e ha solo l'ISEE scaduto non deve pagare: la pagina lo manda a `/prenota-isee`. ISEE mai a distanza.
+  Prima di accendere: Antonio chiede a ENASC se il contributo è ammesso per la domanda di Assegno Unico (il testo di `/mandato` dice "assisterlo gratuitamente").
 - La build si ferma se il prezzo di un pulsante non è nella riga giusta di `sito/src/pages/prezzi.astro`.
 - Tessera: il prezzo ridotto non è a scelta del cliente; scrive su WhatsApp e l'ufficio manda il link dopo il controllo.
 - Mai chiedere SPID, password o codici: con SPID o CIE li digita la persona a distanza, guidata; senza, mandato al patronato (`/mandato`).
 - Articoli ISEE e bonus: nessun pulsante di acquisto (l'ISEE si fa solo in ufficio).
 
 ## Misura (senza cookie, pagine virtuali Vercel)
-`/_ordine/<servizio><pagina>` = clic su "Fatelo voi"; `/_ordine/siisl-paga<pagina>` = clic su "Paga";
+`/_ordine/<servizio><pagina>` = clic su "Fatelo voi"; `/_ordine/assegno-unico-invia<pagina>` = richiesta di Assegno Unico inviata a WhatsApp; `/_ordine/siisl-paga<pagina>` = clic su "Paga";
 `/_ordine/siisl-pagato<prima pagina della visita>` = tornato dal pagamento. Il numero vero degli incassi è quello di GHL.

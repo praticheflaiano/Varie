@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-27. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-28. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-305 file, 5 senza descrizione.
+306 file, 5 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -93,6 +93,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/tools/AltriCalcolatori.astro` — Riquadro "Altri calcolatori gratuiti" (27/11/2026) da mettere in fondo alle pagine, dopo il testo.
 - `sito/src/components/tools/InvaliditaPercorso.svelte` — Calcolo della percentuale di invalidità a 3 passi (Malattie con la chat, Domande, Risultato) nello slot "tool" di /calcolo-percentuale-invalidita, montato con client:load.
 - `sito/src/components/tools/ProssimoPasso.astro` — "Passo successivo" sotto un calcolatore (7/12/2026, piano conversioni approvato da Antonio): dopo il risultato chi ha fatto il calcolo trova subito Prenota e un WhatsApp con il messaggio già scritto …
+- `sito/src/components/tools/RichiestaAssegnoUnico.astro` — "Chiedi la domanda online": tre risposte che preparano il messaggio WhatsApp per la domanda di Assegno Unico a distanza (28/12/2026, ok di Antonio).
 - `sito/src/components/tools/RichiestaInvalidita.astro` — "Fai domanda con noi": 4 domande che preparano il messaggio WhatsApp per una pratica di invalidità o 104 (23/12/2026, richiesta di Antonio: più persone che presentano la domanda di invalidità con noi).
 
 ## sito/src/components/ui/

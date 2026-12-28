@@ -1,0 +1,93 @@
+---
+/**
+ * "Chiedi la domanda online": tre risposte che preparano il messaggio WhatsApp per la domanda di Assegno Unico a distanza (28/12/2026, ok di
+ * Antonio). Compare solo ad acquisti accesi (ACQUISTI_ONLINE_ATTIVI, procedura 10). Si paga DOPO il controllo dei documenti: il link lo manda
+ * l'ufficio, qui non c'è nessun pagamento. Chi prende già l'assegno e ha solo l'ISEE scaduto viene fermato: la domanda non gli serve.
+ * Il componente non salva dati e non chiede nomi né dati dei figli. Niente <form> (perderebbe il tracciamento GHL, regola layout-accessibilita).
+ * Prezzi come /prezzi: DACASA["assegno-unico"].offerte. Il prezzo con la tessera non si sceglie: lo applica l'ufficio dopo il controllo.
+ */
+import { BOOKING, CONTACT } from "~/consts";
+import { DACASA } from "~/data/dacasa";
+const [pieno, tessera] = DACASA["assegno-unico"].offerte.map((o) => o.price);
+const SOLO_ISEE = "Prendo già l'assegno, è scaduto l'ISEE";
+const DOMANDE = [
+  { id: "cosa", l: "Cosa devi fare?", o: ["Prima domanda", "Aggiungere un figlio", "Cambiare IBAN, quote o altri dati", "Un figlio compie 18 anni", SOLO_ISEE, "Non lo so"] },
+  { id: "isee", l: "Hai un ISEE valido?", o: ["Sì", "No", "Non lo so"] },
+  { id: "tess", l: "Hai la nostra tessera?", o: ["Sì", "No"] },
+];
+const INIZIO = "Ciao, vorrei fare online con voi la domanda di Assegno Unico.";
+const base = CONTACT.whatsapp.link;
+---
+<section id="online" class="ra" aria-labelledby="ra-t">
+  <div class="ra-box" data-clarity-mask="true" data-ra data-base={base} data-inizio={INIZIO} data-solo-isee={SOLO_ISEE}>
+    <h2 id="ra-t" class="ra-t">Fai la domanda online: {pieno} €</h2>
+    <p class="ra-s">Da tutta Italia. Rispondi a tre domande e il messaggio WhatsApp si scrive da solo. <b>Adesso non paghi niente:</b> prima controlliamo i documenti, poi ti mandiamo il link per pagare con carta.</p>
+    <div class="ra-g">
+      {DOMANDE.map((d) => (
+        <fieldset class="ra-f" data-etichetta={d.l}>
+          <legend>{d.l}</legend>
+          <div class="ra-o">
+            {d.o.map((o, i) => (
+              <label><input type="radio" name={`ra-${d.id}`} value={o} id={`ra-${d.id}-${i}`} /><span>{o}</span></label>
+            ))}
+          </div>
+        </fieldset>
+      ))}
+    </div>
+    <div role="status">
+      <p class="ra-stop" data-ra-stop hidden><b>La domanda non ti serve, quindi non pagare.</b> L'assegno continua da solo: devi solo rinnovare l'ISEE. Da noi è gratis, in ufficio a Roma: <a href={BOOKING.isee2027}>prenota l'ISEE 2027</a>.</p>
+    </div>
+    <div class="ra-a" data-ra-azioni>
+      <a class="ra-wa" href={`${base}?text=${encodeURIComponent(INIZIO)}`} target="_blank" rel="noopener" data-wa-pronto data-compra="assegno-unico-invia">Invia la richiesta su WhatsApp</a>
+    </div>
+    <p class="ra-n"><b>Hai la tessera?</b> Paghi {tessera} €: la controlliamo noi e ti mandiamo il link giusto. <b>Vuoi farla da solo?</b> Puoi inviarla dal sito dell'INPS con SPID, CIE o CNS, senza passare da noi.</p>
+    <p class="ra-n">Non mandarci mai password, PIN o codici SPID: non te li chiediamo. Rispondiamo negli <a href="/contatti">orari d'ufficio</a>. I tuoi dati sono trattati come scritto nella <a href="/privacy">pagina privacy</a>.</p>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-ra]").forEach((box) => {
+    const wa = box.querySelector<HTMLAnchorElement>(".ra-wa");
+    const stop = box.querySelector<HTMLElement>("[data-ra-stop]");
+    const azioni = box.querySelector<HTMLElement>("[data-ra-azioni]");
+    if (!wa || !stop || !azioni) return;
+    box.addEventListener("change", () => {
+      const solo = [...box.querySelectorAll<HTMLInputElement>("input:checked")].some((i) => i.value === box.dataset.soloIsee);
+      stop.hidden = !solo;
+      azioni.hidden = solo;
+    });
+    // Le risposte si aggiungono solo al clic: il link nella pagina resta generico, così le statistiche non le vedono.
+    wa.addEventListener("click", (e) => {
+      const righe = [...box.querySelectorAll<HTMLElement>("fieldset")].flatMap((f) => {
+        const s = f.querySelector<HTMLInputElement>("input:checked");
+        return s ? [`- ${f.dataset.etichetta} ${s.value}`] : [];
+      });
+      if (!righe.length) return;
+      e.preventDefault();
+      window.open(`${box.dataset.base}?text=${encodeURIComponent([box.dataset.inizio, ...righe].join("\n"))}`, "_blank", "noopener");
+    });
+  });
+</script>
+
+<style>
+  .ra { max-width: var(--container-base, 1200px); margin: 0 auto; padding: 32px var(--gutter, 24px) 40px; scroll-margin-top: 80px; }
+  .ra-box { background: #D4FF4F; border: 2px solid #14142B; border-radius: 32px; padding: clamp(22px, 4vw, 36px); display: flex; flex-direction: column; gap: 18px; color: #14142B; }
+  .ra-t { margin: 0; font-family: "Bricolage Grotesque", sans-serif; font-size: clamp(30px, 5vw, 40px); line-height: 1.05; font-weight: 800; }
+  .ra-s { margin: 0; font-size: 18px; line-height: 1.5; max-width: 760px; }
+  .ra-g { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 18px 28px; }
+  .ra-f { border: 0; margin: 0; padding: 0; min-width: 0; }
+  .ra-f legend { padding: 0; margin-bottom: 8px; font-weight: 800; font-size: 17px; }
+  .ra-o { display: flex; flex-wrap: wrap; gap: 8px; }
+  .ra-o label { position: relative; cursor: pointer; }
+  .ra-o input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+  .ra-o span { display: flex; align-items: center; min-height: 48px; padding: 8px 18px; border-radius: 999px; border: 2px solid #14142B; background: #fff; font-size: 16px; font-weight: 700; line-height: 1.25; }
+  .ra-o input:checked + span { background: #14142B; color: #fff; }
+  .ra-o input:focus-visible + span { outline: 3px solid #5B3DF5; outline-offset: 3px; }
+  .ra-stop { margin: 0; background: #fff; border: 2px solid #14142B; border-radius: 20px; padding: 16px 20px; font-size: 17px; line-height: 1.5; }
+  .ra-stop[hidden], .ra-a[hidden] { display: none; }
+  .ra-a { display: flex; flex-wrap: wrap; gap: 12px; }
+  .ra-wa { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 10px 26px; border-radius: 999px; font-size: 17px; font-weight: 800; border: 2px solid #14142B; text-align: center; line-height: 1.2; background: #25D366; color: #14142B; }
+  .ra-n { margin: 0; font-size: 15px; line-height: 1.5; }
+  .ra a:not(.ra-wa) { color: #14142B; text-decoration: underline; font-weight: 700; }
+  @media (max-width: 600px) { .ra-wa { width: 100%; } }
+</style>

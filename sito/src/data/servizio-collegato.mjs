@@ -38,6 +38,15 @@ const GRUPPI_ACQUISTI = {
     whatsapp: true,
     categoria: false,
   },
+  // 28/12/2026, ok di Antonio: Assegno Unico online, si paga dopo il controllo dei documenti (RichiestaAssegnoUnico.astro)
+  famiglia: {
+    t: "Prima domanda, un figlio in più o l'IBAN cambiato?",
+    d: "La domanda la inviamo noi, da tutta Italia, e paghi solo dopo il controllo dei documenti. Se prendi già l'assegno e ti è solo scaduto l'ISEE, la domanda non serve.",
+    link: [{ h: "/calcolo-assegno-unico", b: "Calcola quanto ti spetta" }],
+    compra: { h: "/assegno-unico#online", b: "Fatela voi: 19 €", id: "assegno-unico", voce: "Assegno Unico", prezzo: "19 €" },
+    whatsapp: true,
+    categoria: false,
+  },
   successioni: {
     t: "La successione la facciamo noi",
     d: "Dichiarazione, volture e documenti per la banca, tutto compreso. Imposte e bolli sono a parte. In ufficio a Roma o a distanza.",
@@ -191,6 +200,10 @@ export const PAGINE = {
   // prima degli acquisti: quando sono accesi, negli articoli sulle successioni vince il gruppo "successioni" (che ha anche il link ai documenti)
   ...Object.fromEntries(Object.keys(DOCUMENTI).filter((s) => GRUPPI[`doc:${s}`]).map((s) => [s, `doc:${s}`])),
   ...(ACQUISTI_ACCESI ? {
+    // il pagamento di gennaio è uno dei 17 articoli della PR #175: cambia gruppo solo all'accensione (11/01/2027), dopo le rimisure del 31/12 e 4/1
+    "assegno-unico-gennaio-2027-pagamento-importo-isee": "famiglia",
+    "assegno-unico-2027-rinnovo-isee-scadenze": "famiglia",
+    "assegno-unico-2026-importi-tabella-isee": "famiglia",
     "requisiti-pensione-2027-vecchiaia-anticipata": "stima",
     "quota-64-pensione-anticipata-2027-requisiti": "stima",
     "dimissioni-online-senza-spid-come-fare": "dimissioni",

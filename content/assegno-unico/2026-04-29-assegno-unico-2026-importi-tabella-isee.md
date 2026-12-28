@@ -3,7 +3,7 @@ title: "Assegno Unico 2026: tabella importi per fascia ISEE"
 slug: "assegno-unico-2026-importi-tabella-isee"
 seo_title: "Tabella Assegno Unico 2026: da 58,30 a 203,80 € per figlio"
 date: 2026-04-29
-last_updated: 2026-12-21
+last_updated: 2026-12-28
 category: "assegno-unico"
 tags: ["assegno-unico", "guida", "famiglie", "inps", "isee", "disabilita"]
 meta_description: "Assegno unico 2026: da 58,30 a 203,80 € al mese per figlio minorenne in base all'ISEE, maggiorazioni e disabilità. Ti aiutiamo a Vigne Nuove, Roma."
@@ -25,11 +25,24 @@ image_alt: "Illustrazione editoriale: pattern bar-chart astratto in toni di blu 
 
 # Assegno Unico 2026: tabella importi per fascia ISEE, maggiorazioni e disabilita
 
-**Ultimo aggiornamento: 21 dicembre 2026** (importi verificati sull'Allegato 1 della circolare INPS n. 7/2026)
+**Ultimo aggiornamento: 28 dicembre 2026** (importi verificati sull'Allegato 1 della circolare INPS n. 7/2026)
 
 **Nota (13 novembre 2026):** la scadenza del 30 giugno 2026 per avere gli arretrati da marzo è passata. Per il rinnovo dell'ISEE e le date del 2027 leggi la [guida all'Assegno unico 2027](/blog/assegno-unico-2027-rinnovo-isee-scadenze).
 
 L'**Assegno Unico Universale (AUU)** e dal 2022 la principale prestazione INPS a sostegno delle famiglie con figli a carico. Nel **2026** gli importi sono stati **rivalutati del +1,4%** in base all'inflazione ISTAT 2025 (Circolare INPS n. 7 del 30 gennaio 2026). Questa guida completa del **Centro Pratiche Flaiano** (CAF UNSIC + Patronato ENASC con sede a Roma Vigne Nuove) ti spiega quanto spetta in base al tuo **ISEE 2026**, quali maggiorazioni hai diritto a chiedere e cosa cambia per figli maggiorenni e con disabilita.
+
+## In breve
+
+| | |
+|---|---|
+| **Importo massimo** | **203,80 €** al mese per figlio minorenne, con ISEE fino a 17.468,51 € |
+| **Importo minimo** | **58,30 €** al mese per figlio minorenne, con ISEE oltre 46.582,71 € o senza ISEE |
+| **Figli da 18 a 20 anni** | Da **99,10 €** a **29,10 €** al mese, se studiano, lavorano con reddito basso, cercano lavoro o fanno il servizio civile |
+| **Figli con disabilità** | Nessun limite di età |
+| **Domanda** | Si fa **una sola volta**, non ogni anno |
+| **ISEE** | Va rinnovato **ogni anno**, altrimenti da marzo si prende il minimo |
+
+> [Prenota la domanda di Assegno Unico](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza.
 
 ## Importo base per figlio minorenne 2026
 
@@ -178,10 +191,6 @@ La domanda di Assegno Unico con noi costa **15 € in ufficio** (**10 €** con 
 - Gestire **integrazioni e variazioni** del nucleo (nascita figlio, separazione, cambio residenza)
 - Verificare l'**erogazione corretta** delle mensilita e segnalare anomalie all'INPS
 - Compilare l'**ISEE corrente** in caso di cali di reddito improvvisi
-
-## Prenoti la domanda AUU
-
-> [Prenota la domanda di Assegno Unico](/prenota): nel nostro ufficio a Roma Vigne Nuove o a distanza.
 
 > **Consiglio:** l'ISEE 2026 scade il **31 dicembre 2026**. Rinnova l'ISEE **entro fine febbraio 2027** per avere da marzo l'importo giusto e non il minimo.
 
