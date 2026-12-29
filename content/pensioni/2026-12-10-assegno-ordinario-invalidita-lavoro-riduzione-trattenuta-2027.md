@@ -3,7 +3,7 @@ title: "Assegno ordinario di invalidità e lavoro dipendente: quanto si riduce e
 seo_title: "Assegno ordinario di invalidità e lavoro: riduzioni 2027"
 slug: "assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027"
 date: 2026-12-10
-last_updated: 2026-12-10
+last_updated: 2026-12-29
 category: "pensioni"
 tags: ["assegno-ordinario-invalidita", "pensioni", "lavoro", "inps", "novita"]
 meta_description: "Assegno ordinario di invalidità e lavoro dipendente: riduzione del 25% o 50% e trattenuta in busta paga. Il messaggio INPS 4111/2026 con esempi. Aiuto a Roma."
@@ -11,6 +11,8 @@ author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "INPS, Messaggio n. 4111 del 9 dicembre 2026 (assegno ordinario di invalidità: riduzione e cumulo con i redditi da lavoro dipendente) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4111-del-09-12-2026_16435.html"
   - "INPS, Messaggio n. 4111 del 9 dicembre 2026, Allegato n. 1 (esempio di calcolo, limiti di reddito 2027 e trattamento minimo 2027, valori provvisori) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16435/Allegati/18096_Messaggio-numero-4111-del-09-12-2026_Allegato-n-1.pdf"
+  - "INPS, Messaggio n. 4341 del 28 dicembre 2026 (assegno ordinario di invalidità: semplificazione della domanda telematica e precompilazione della Gestione/Fondo previdenziale dal 4 gennaio 2027) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4341-del-28-12-2026_16454.html"
+  - "INPS, notizia del 28 dicembre 2026 \"Assegno ordinario di invalidità: nuove funzionalità per la domanda\" - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-ordinario-di-invalidit-nuove-funzionalit-per-la-domanda.html"
   - "Legge 8 agosto 1995, n. 335, art. 1, comma 42, e Tabella G (riduzione dell'assegno di invalidità in caso di redditi da lavoro)"
   - "Decreto legislativo 30 dicembre 1992, n. 503, art. 10, commi 1 e 3 (incumulabilità con i redditi da lavoro dipendente, trattenuta del datore di lavoro)"
   - "Legge 23 dicembre 2000, n. 388, art. 72 (incumulabilità solo con meno di 40 anni di contributi)"
@@ -24,9 +26,9 @@ image_alt: "Assegno ordinario di invalidità e lavoro dipendente: riduzione e tr
 
 # Assegno ordinario di invalidità e lavoro dipendente: quanto si riduce e quanto trattiene l'azienda (messaggio INPS 4111)
 
-**Ultimo aggiornamento: 10 dicembre 2026**
+**Ultimo aggiornamento: 29 dicembre 2026**
 
-Prendi l'**assegno ordinario di invalidità** (AOI) dell'INPS e lavori come dipendente? Allora il tuo assegno può essere tagliato **due volte**: una riduzione decisa dall'INPS in base al reddito e una **trattenuta in busta paga** fatta dal datore di lavoro. Con il **messaggio n. 4111 del 9 dicembre 2026** l'INPS ha chiarito come si calcolano e in che ordine. Qui ti spieghiamo le regole con tre esempi, e come possiamo controllare il tuo caso a Roma.
+Prendi l'**assegno ordinario di invalidità** (AOI) dell'INPS e lavori come dipendente? Allora il tuo assegno può essere tagliato **due volte**: una riduzione decisa dall'INPS in base al reddito e una **trattenuta in busta paga** fatta dal datore di lavoro. Con il **messaggio n. 4111 del 9 dicembre 2026** l'INPS ha chiarito come si calcolano e in che ordine. Qui ti spieghiamo le regole con tre esempi, e come possiamo controllare il tuo caso a Roma. In fondo trovi anche cosa cambia nella **domanda online dal 4 gennaio 2027** (messaggio INPS n. 4341 del 28 dicembre 2026).
 
 ## In breve
 
@@ -38,6 +40,7 @@ Prendi l'**assegno ordinario di invalidità** (AOI) dell'INPS e lavori come dipe
 | **Secondo taglio (datore di lavoro)** | trattenuta del **50% della parte di assegno sopra il minimo** (631,43 € al mese nel 2027, provvisorio), solo con **meno di 40 anni** di contributi |
 | **La novità del messaggio** | per la riduzione conta il reddito **intero**, senza togliere la trattenuta fatta in busta paga |
 | **Clausola di salvaguardia** | passando di fascia non puoi stare peggio di chi ha il reddito massimo della fascia sotto |
+| **Domanda dal 4 gennaio 2027** | la procedura propone la gestione INPS (o quelle tra cui scegliere) in base all'estratto conto (messaggio 4341) |
 
 > [Prenota un controllo dell'assegno di invalidità](/prenota): nel nostro ufficio a Roma Vigne Nuove guardiamo cedolino e buste paga.
 
@@ -99,6 +102,24 @@ Gli esempi usano i valori **provvisori 2027** dell'INPS (minimo **631,43 €** a
 
 **Esempio 3 – stipendio alto.** Assegno di **1.000 €**, reddito **45.000 €**: fascia del 50%, l'assegno scende a **500 €**. La salvaguardia non cambia nulla: con il reddito massimo della fascia sotto (41.042,95 €) e l'assegno ridotto del 25% (750 € × 13 = 9.750 €) il totale sarebbe 50.792,95 €, e 45.000 + 6.500 = 51.500 € è già di più. L'assegno ridotto (500 €) **è sotto il minimo**, quindi **nessuna trattenuta** in busta paga.
 
+## Come cambia la domanda di assegno di invalidità dal 4 gennaio 2027?
+
+**Dal 4 gennaio 2027 la domanda online propone da sola la gestione o il fondo INPS a cui chiedere l'assegno, leggendo il tuo estratto conto contributivo.** Lo dice il **messaggio INPS n. 4341 del 28 dicembre 2026**.
+
+Cosa vedrai nel servizio:
+
+- all'inizio, un collegamento per **controllare il tuo estratto conto contributivo**: è la base da cui la procedura sceglie le gestioni da proporti;
+- nella sezione **"Dichiarazioni"**, le gestioni o i fondi in cui hai contributi versati o accreditati nei **5 anni prima della domanda** (per le gestioni cosiddette **dialoganti**, anche i contributi di periodi precedenti);
+- se la gestione è **una sola**, i campi sono già compilati; se sono **più di una**, scegli tu quella giusta secondo le regole in vigore;
+- se la tua gestione non compare, c'è la funzione **"Non trovo la mia Gestione/Fondo"**;
+- se chiedi il **computo nella Gestione separata** (per sommare anche contributi di altre gestioni), la procedura ti avvisa quando negli archivi non trova i periodi che servono.
+
+Attenzione: le proposte e gli avvisi **servono solo ad aiutarti a compilare**. Non dicono se hai diritto all'assegno: i requisiti **sanitari, assicurativi e contributivi** li controlla l'INPS dopo, durante l'istruttoria.
+
+La domanda si presenta online con **SPID (almeno livello 2), CIE di livello 3, CNS o eIDAS**, scegliendo "Assegno di invalidità", oppure tramite un **patronato** o il **Contact Center** INPS (803 164 gratuito da rete fissa, 06 164164 da cellulare a pagamento secondo la tariffa del gestore).
+
+**Il nostro consiglio:** apri l'estratto conto prima di inviare la domanda. Le gestioni proposte si basano su quello: se manca un periodo, la proposta può non essere giusta e conviene farlo correggere prima.
+
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
 Siamo **Patronato ENASC** e **CAF UNSIC** nel Centro Acquisti Flaiano di **Vigne Nuove**, nel Municipio III di **Roma**, vicino a Tufello e Bufalotta.
@@ -106,6 +127,7 @@ Siamo **Patronato ENASC** e **CAF UNSIC** nel Centro Acquisti Flaiano di **Vigne
 - Controlliamo il **cedolino** dell'assegno e le **buste paga**, per capire se riduzione e trattenuta sono giuste.
 - Ti aiutiamo con il modulo **TE10-V** e con la dichiarazione al datore di lavoro.
 - Se qualcosa non torna, chiediamo all'INPS la **ricostituzione** dell'assegno o i chiarimenti necessari.
+- Presentiamo per te la **domanda di assegno ordinario di invalidità**, dopo aver controllato l'estratto conto e la gestione giusta.
 - Ti seguiamo anche per la **revisione** dell'assegno e, più avanti, per la **pensione**.
 
 Il costo della pratica te lo diciamo **prima di iniziare**: scrivici su WhatsApp al 371 623 0690. Trovi gli altri servizi nella pagina [pensioni](/pensioni).
@@ -131,6 +153,10 @@ No. Se l'assegno è stato liquidato con almeno 40 anni di contributi, la tratten
 ### Devo dire al datore di lavoro che prendo l'assegno?
 
 Sì: devi dichiararlo per iscritto. L'azienda lo annota nel Libro unico del lavoro e applica la trattenuta giornaliera indicata dall'INPS nel modulo TE10-V.
+
+### Cosa cambia nella domanda di assegno ordinario di invalidità dal 2027?
+
+Dal 4 gennaio 2027 la procedura online propone in automatico la gestione o il fondo INPS, in base ai contributi dell'estratto conto (messaggio INPS n. 4341 del 28 dicembre 2026). Puoi sceglierne un'altra con "Non trovo la mia Gestione/Fondo". I requisiti li verifica comunque l'INPS dopo la domanda.
 
 ### Vale anche per la pensione di invalidità civile?
 
