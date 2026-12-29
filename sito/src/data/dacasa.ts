@@ -129,10 +129,11 @@ export const DACASA: Record<DaCasaSlug, DaCasaDati> = {
     prezzo: { value: "19 €", sotto: "15 € con la tessera", nota: "Paghi dopo il controllo dei documenti." },
     include: [
       "Controllo dei documenti prima dell'invio",
-      "Domanda o variazione inviata all'INPS",
+      "Domanda o variazione preparata con te e inviata all'INPS",
       "Ricevuta su WhatsApp",
     ],
     documenti: [
+      "Il tuo SPID o la tua CIE attivi: li usi tu, non ci mandi codici",
       "Documenti e codici fiscali di genitori e figli",
       "IBAN su cui ricevere l'assegno",
       "L'ISEE, se ne hai uno valido. Senza ISEE spettano gli importi minimi: da noi si fa gratis, solo in ufficio a Roma",
@@ -141,7 +142,9 @@ export const DACASA: Record<DaCasaSlug, DaCasaDati> = {
     ],
     passi: [
       { t: "Ci dici cosa ti serve", d: "Prima domanda, un figlio in più o un dato cambiato: ci scrivi su WhatsApp." },
-      P_DOC, P_CONTROLLO, P_PAGA, P_FIRMA(FIRMA),
+      // con lo SPID o la CIE del cittadino, mai con il mandato di patronato (Antonio, 29/12/2026, risposta ENASC; procedura 10)
+      P_DOC, P_CONTROLLO, P_PAGA,
+      { t: "La inviamo insieme", d: "Entri tu nel sito INPS con il tuo SPID o la tua CIE, mentre un operatore ti guida a distanza. I codici li scrivi solo tu. Poi scarichi la ricevuta." },
     ],
     // ad acquisti accesi il pulsante porta alle tre domande di RichiestaAssegnoUnico.astro (procedura 10)
     ...(ACQUISTI_ONLINE_ATTIVI ? { moduloUrl: "#online" } : {}),
