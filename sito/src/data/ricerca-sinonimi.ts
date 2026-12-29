@@ -168,8 +168,10 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(
     ["bonus nido", "bonus asilo nido", "asilo nido", "nido", "bonus asilo"],
     ["Bonus nido: domanda e ricevute", "/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps", "guida"],
+    ["Bonus nido 2027: importi e chi non rifà la domanda", "/blog/bonus-nido-2027-domanda-importi", "guida"],
     ["Bonus nido, nuovi nati e maternità: la domanda", "/bonus-famiglia", "servizio", true],
   ),
+  ...gruppo(["bonus nido 2027", "asilo nido 2027", "bonus asilo nido 2027"], ["Bonus nido 2027: importi e chi non rifà la domanda", "/blog/bonus-nido-2027-domanda-importi", "guida"]),
   ...gruppo(
     ["bonus nuovi nati", "bonus nascita", "bonus 1000 euro", "bonus bebe", "bonus neonato", "nuovi nati", "bonus figli"],
     ["Bonus nuovi nati: 1.000 euro per ogni figlio", "/blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni", "guida"],
