@@ -41,7 +41,7 @@ const GRUPPI_ACQUISTI = {
   // 28/12/2026, ok di Antonio: Assegno Unico online, si paga dopo il controllo dei documenti (RichiestaAssegnoUnico.astro)
   famiglia: {
     t: "Prima domanda, un figlio in più o l'IBAN cambiato?",
-    d: "La domanda la inviamo noi, da tutta Italia, e paghi solo dopo il controllo dei documenti. Se prendi già l'assegno e ti è solo scaduto l'ISEE, la domanda non serve.",
+    d: "La facciamo insieme a distanza, con il tuo SPID o la tua CIE, e paghi solo dopo il controllo dei documenti. Se prendi già l'assegno e ti è solo scaduto l'ISEE, la domanda non serve.",
     link: [{ h: "/calcolo-assegno-unico", b: "Calcola quanto ti spetta" }],
     compra: { h: "/assegno-unico#online", b: "Fatela voi: 19 €", id: "assegno-unico", voce: "Assegno Unico", prezzo: "19 €" },
     whatsapp: true,
