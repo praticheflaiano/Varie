@@ -2,6 +2,7 @@
 // (Antonio, 22/12/2026: renderlo facile). Solo testi: nomi, prezzi e tempi li prende la pagina da documenti-online.ts e
 // prezzi-documenti.ts. Ogni situazione ha il suo indirizzo: /documenti-online#per-<id> (lo usano gli articoli).
 import { DOCUMENTI_ONLINE } from "./documenti-online";
+import { PACCHETTI_ATTIVI } from "../consts";
 
 export type Situazione = {
   id: string;
@@ -85,6 +86,14 @@ export const SITUAZIONI: Situazione[] = [
     ],
   },
 ];
+
+// Pacchetti, quando sono accesi: primo passo delle situazioni a cui servono.
+const PACCHETTO_PER: Record<string, { slug: string; perche: string }> = {
+  successione: { slug: "pacchetto-eredita", perche: "Ricerca in tutta Italia e visura insieme. Se poi la successione la fai con noi, quello che hai pagato lo togliamo dal prezzo." },
+  "comprare-casa": { slug: "pacchetto-casa-sicura", perche: "I due controlli che contano, insieme: di chi è la casa e se ci sono ipoteche o pignoramenti." },
+  impresa: { slug: "pacchetto-impresa", perche: "Per controllare una srl o una spa prima di lavorarci: storia, ultimo bilancio e protesti dell'amministratore." },
+};
+if (PACCHETTI_ATTIVI) for (const s of SITUAZIONI) if (PACCHETTO_PER[s.id]) s.passi.unshift(PACCHETTO_PER[s.id]);
 
 const slug = new Set(DOCUMENTI_ONLINE.map((d) => d.slug));
 const mancanti = SITUAZIONI.flatMap((s) => s.passi.filter((p) => !slug.has(p.slug)).map((p) => `${s.id}: ${p.slug}`));

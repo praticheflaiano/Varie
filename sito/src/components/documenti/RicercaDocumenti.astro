@@ -5,9 +5,9 @@ import RicercaDocumenti from "./RicercaDocumenti.svelte";
 import { VOCI } from "~/data/ricerca-documenti.mjs";
 import { DOCUMENTI_ONLINE } from "~/data/documenti-online";
 import { VOCI_PREZZO, prezzoBreve } from "~/data/prezzi-documenti";
-import { CONTACT } from "~/consts";
+import { CONTACT, PACCHETTI_ATTIVI } from "~/consts";
 
-const voci = VOCI.map((v: { id: string; nome: string; parole: string; tipo?: string }) => {
+const voci = VOCI.filter((v: { id: string }) => PACCHETTI_ATTIVI || !v.id.startsWith("pacchetto-")).map((v: { id: string; nome: string; parole: string; tipo?: string }) => {
   const d = DOCUMENTI_ONLINE.find((x) => x.ids.includes(v.id));
   if (!d) throw new Error(`ricerca-documenti: ${v.id} non è in documenti-online.ts`);
   const parametri = d.allegati ? "" : `?doc=${encodeURIComponent(v.id)}${v.tipo ? `&tipo=${v.tipo}` : ""}`;

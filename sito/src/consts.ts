@@ -215,6 +215,8 @@ export const PAGA_SIISL = "https://link.arcanis.it/payment-link/6b2aef89a17ab049
 /** Documenti online (Antonio, 21/12/2026): la voce del menu e del piè di pagina compare da sola quando il servizio è
  *  acceso (`PUBLIC_DOCUMENTI_ATTIVO=1` nel progetto Vercel info-praticheflaiano); finché è in prova non c'è. */
 export const DOCUMENTI_ONLINE_ATTIVO = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
+/** Pacchetti di documenti (Antonio, 30/12/2026): accesi con `PUBLIC_PACCHETTI_ATTIVI=1`, solo dopo i link di pagamento GHL. */
+export const PACCHETTI_ATTIVI = DOCUMENTI_ONLINE_ATTIVO && import.meta.env.PUBLIC_PACCHETTI_ATTIVI === "1";
 const VOCE_DOCUMENTI_ONLINE = { label: "Documenti e visure online", href: "/documenti-online" };
 export const VOCI_DOCUMENTI_ONLINE = DOCUMENTI_ONLINE_ATTIVO ? [VOCE_DOCUMENTI_ONLINE] : [];
 /** Scheda in "Cosa ti è successo?" (home e /situazioni; Antonio, 23/12/2026): porta a /documenti-online, non è una pagina situazione. */

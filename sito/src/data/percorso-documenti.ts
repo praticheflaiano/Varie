@@ -80,6 +80,9 @@ const PERCORSI_SCRITTI: Record<string, Omit<Percorso, "slug" | "nome">> = {
   "bilancio-impresa": { testo: "L'ultimo bilancio depositato da una società.", domande: [], voci: { "": "IT-bilancio-ottico" } },
   "visura-protesti": { testo: "Assegni e cambiali non pagati a nome di una persona.", domande: [], voci: { "": "IT-visura-protesti-persona" } },
   "centrale-rischi": { testo: "I debiti segnalati da banche e finanziarie.", domande: [], voci: { "": "ve-526b6c8415936433f5a217d2bf7d2a72" } },
+  "pacchetto-eredita": { testo: "Le case e i terreni del defunto: ricerca in tutta Italia più visura catastale.", domande: [], voci: { "": "pacchetto-eredita" } },
+  "pacchetto-casa-sicura": { testo: "Prima di comprare: di chi è la casa e se ci sono ipoteche.", domande: [], voci: { "": "pacchetto-casa-sicura" }, senzaDati: SENZA_FOGLIO },
+  "pacchetto-impresa": { testo: "Storia, ultimo bilancio e protesti: per controllare una srl o una spa.", domande: [], voci: { "": "pacchetto-impresa" } },
 };
 
 export const PERCORSI: Percorso[] = DOCUMENTI_ONLINE.map((d) => {

@@ -6,12 +6,17 @@
 // nel modulo; se nessuna voce della pagina è disponibile, il modulo lo dice.
 // Esempi: SEMPRE dati inventati (nomi, codici, indirizzi), mai documenti veri di clienti.
 
-export type Categoria = "casa" | "auto" | "imprese" | "debiti";
+import { PACCHETTI } from "./pacchetti-documenti";
+import { PACCHETTI_ATTIVI } from "../consts";
+
+export type Categoria = "pacchetti" | "casa" | "auto" | "imprese" | "debiti";
 
 /** Grafica di ogni gruppo: icona lucide (astro-icon) e colori della palette del sito (contrasti verificati con axe). */
 export type Tema = { icona: string; sfondo: string; inchiostro: string; tessera: string; simbolo: string };
 
 export const CATEGORIE: Record<Categoria, { nome: string; frase: string; tema: Tema }> = {
+  pacchetti: { nome: "Pacchetti", frase: "Più documenti insieme, con un solo ordine e un prezzo più basso.",
+    tema: { icona: "lucide:package-check", sfondo: "#F8FFE3", inchiostro: "#14142B", tessera: "#D4FF4F", simbolo: "#14142B" } },
   casa: { nome: "Case e terreni", frase: "Catasto e Conservatoria: per successioni, compravendite, IMU e affitti.",
     tema: { icona: "lucide:house", sfondo: "#F1EEFF", inchiostro: "#14142B", tessera: "#5B3DF5", simbolo: "#FFFFFF" } },
   auto: { nome: "Auto e moto", frase: "Pubblico Registro Automobilistico e bollo: per targa o per persona.",
@@ -56,7 +61,7 @@ export type DocumentoOnline = {
   faq: { question: string; answer: string }[];
 };
 
-export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
+const DOCUMENTI_SINGOLI: DocumentoOnline[] = [
   {
     slug: "visura-catastale",
     categoria: "casa",
@@ -437,6 +442,9 @@ export const DOCUMENTI_ONLINE: DocumentoOnline[] = [
     ],
   },
 ];
+
+/** Catalogo in vendita: i pacchetti (pacchetti-documenti.ts) solo quando sono accesi. */
+export const DOCUMENTI_ONLINE: DocumentoOnline[] = [...DOCUMENTI_SINGOLI, ...(PACCHETTI_ATTIVI ? PACCHETTI : [])];
 
 export function documentoDaSlug(slug: string) {
   return DOCUMENTI_ONLINE.find((d) => d.slug === slug);

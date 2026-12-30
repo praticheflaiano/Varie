@@ -26,7 +26,7 @@ import FaqList from "~/components/ui/FaqList.astro";
 import PageAside from "~/components/layout/PageAside.astro";
 import { CONTACT, TESSERAMENTO } from "~/consts";
 import { DOCUMENTI_ONLINE } from "~/data/documenti-online";
-import { euro, prezzoBreve, testoUfficio, vociDi } from "~/data/prezzi-documenti";
+import { euro, pacchetto, prezzoBreve, testoUfficio, vociDi } from "~/data/prezzi-documenti";
 
 const AGG = "23 dicembre 2026";
 const documentiAttivi = import.meta.env.PUBLIC_DOCUMENTI_ATTIVO === "1";
@@ -118,6 +118,7 @@ const faq = [
               <h3 class="font-display text-lg font-bold text-[var(--color-ink)]"><a href={p.href} class="text-[var(--color-ink)]" style="text-decoration:underline">{p.nome}</a></h3>
               <span class="rounded-full bg-white border-2 border-[#14142B] px-3 py-1 text-base font-extrabold text-[#14142B]">{p.prezzo}</span>
             </div>
+            {pacchetto(p.voci[0].id) && <p class="mt-2 text-sm text-[var(--color-ink-soft)] leading-relaxed">Comprende: {pacchetto(p.voci[0].id)!.voci.map((v) => v.nome.toLowerCase()).join(" + ")}.{p.voci[0].id === "pacchetto-eredita" && " Se poi la successione la fai con noi, lo togliamo dal prezzo della pratica."}</p>}
             {p.voci.length > 1 && <p class="mt-2 text-sm text-[var(--color-ink-soft)] leading-relaxed">{p.voci.map((v) => `${v.nome}: ${euro(v.centesimi)}`).join(" · ")}</p>}
             <p class="mt-2 text-sm text-[var(--color-ink-soft)] leading-relaxed"><strong class="text-[var(--color-ink)]">In ufficio:</strong> {p.voci.length > 1 && p.voci.every((v) => v.ufficio) ? p.voci.map((v) => `${v.nome.toLowerCase()} ${euro(v.ufficio!.tessera)} con la tessera, ${euro(v.ufficio!.senza)} senza`).join(" · ") : p.ufficio}</p>
           </li>

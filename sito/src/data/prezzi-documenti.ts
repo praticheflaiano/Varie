@@ -4,6 +4,7 @@
 // ordini.py e poi in GHL. La build si ferma se ordini.py cambia formato o se un documento non ha prezzo e nome.
 import sorgente from "../../api/_documenti/ordini.py?raw";
 import { DOCUMENTI_ONLINE } from "./documenti-online";
+import { PACCHETTI_ATTIVI } from "../consts";
 
 function blocco(nome: string): string {
   const m = sorgente.match(new RegExp(`^${nome} = \\{\\n([\\s\\S]*?)^\\}`, "m"));
@@ -15,6 +16,14 @@ const PREZZI = new Map<string, number>();
 for (const r of blocco("PREZZI").matchAll(/^\s*"([^"]+)":\s*(\d+),/gm)) PREZZI.set(r[1], Number(r[2]));
 const NOMI = new Map<string, string>();
 for (const r of blocco("NOMI").matchAll(/^\s*"([^"]+)":\s*"([^"]+)",/gm)) NOMI.set(r[1], r[2]);
+
+// Pacchetti (30/12/2026): stesso formato, più i documenti che ognuno comprende.
+const PARTI = new Map<string, string[]>();
+for (const r of blocco("PARTI_PACCHETTI").matchAll(/^\s*"([^"]+)":\s*\(([^)]*)\),/gm)) PARTI.set(r[1], [...r[2].matchAll(/"([^"]+)"/g)].map((x) => x[1]));
+if (PACCHETTI_ATTIVI) {
+  for (const r of blocco("PREZZI_PACCHETTI").matchAll(/^\s*"([^"]+)":\s*(\d+),/gm)) PREZZI.set(r[1], Number(r[2]));
+  for (const r of blocco("NOMI_PACCHETTI").matchAll(/^\s*"([^"]+)":\s*"([^"]+)",/gm)) NOMI.set(r[1], r[2]);
+}
 
 // Prezzi in ufficio (Antonio, 21/12/2026): UFFICIO di ordini.py, (con tessera, senza tessera). Voce senza riga = in ufficio
 // "costi di segreteria, ti diciamo il costo prima".
@@ -44,6 +53,14 @@ export const euro = (c: number) => (c / 100).toLocaleString("it-IT", { minimumFr
 /** Le voci di un documento (es. visura per immobile e per persona), dalla meno cara. */
 export function vociDi(ids: readonly string[]): VocePrezzo[] {
   return ids.map((id) => VOCI_PREZZO.find((v) => v.id === id)!).sort((a, b) => a.centesimi - b.centesimi);
+}
+
+/** I documenti compresi in un pacchetto e quanto costano presi da soli; null se la voce non è un pacchetto. */
+export function pacchetto(id: string): { voci: VocePrezzo[]; daSoli: number } | null {
+  const parti = PARTI.get(id);
+  if (!parti) return null;
+  const voci = parti.map((p) => VOCI_PREZZO.find((v) => v.id === p)!);
+  return { voci, daSoli: voci.reduce((s, v) => s + v.centesimi, 0) };
 }
 
 /** Frase sul prezzo in ufficio di un documento (sotto il prezzo online): con i prezzi di UFFICIO se tutte le voci li hanno,

@@ -3,7 +3,7 @@ title: "Procedura: documenti online (visure catastali e ispezioni ipotecarie ven
 type: procedura
 tags: [openapi, documenti-online, catasto, ghl, servizio-a-pagamento]
 created: 2026-12-19
-updated: 2026-12-23
+updated: 2026-12-30
 ---
 
 # Documenti online (`/visure-catastali`)
@@ -120,6 +120,25 @@ Dopo ogni modifica: `node scripts/controlli/ricerca-documenti.mjs` da `sito/`.
 - Prova vera del 23/12/2026 (visura storica, coupon al 100%): dal pagamento al PDF circa 50 secondi.
 - Email dell'ordine diversa da quella principale del contatto GHL (trovato dal telefono): il link arrivava all'altra e la
   pagina non si apriva. Ora l'email parte verso quella dell'ordine e la pagina accetta tutte e due.
+
+## Pacchetti (30/12/2026, ok di Antonio su contenuti e prezzi)
+
+Più documenti con un ordine, una firma e un pagamento. Prezzi, nomi e documenti compresi: `PREZZI_PACCHETTI`, `NOMI_PACCHETTI` e
+`PARTI_PACCHETTI` di `sito/api/_documenti/ordini.py` (il sito li legge da lì). Testi delle pagine: `sito/src/data/pacchetti-documenti.ts`.
+- Eredità: quello che il cliente ha pagato si toglie dal prezzo della successione se la fa l'ufficio (Antonio, 30/12/2026). La nota
+  nel contatto GHL lo ricorda.
+- I campi uguali si chiedono una volta (`_voce_pacchetto`); etichette diverse dal documento singolo in `CAMPI_PACCHETTO`.
+- Dopo il pagamento parte una richiesta per documento (`_avvia_parti`). Ogni parte è segnata "avviata" prima della chiamata: se la
+  funzione si ferma, non si ripaga. L'ordine è pronto, con una sola email, quando ci sono tutti; quelli già arrivati si scaricano prima.
+- Un documento con un problema: ordine "da verificare", compito all'ufficio. L'ordine continua a essere seguito: se l'ufficio sceglie il
+  risultato dalla pagina riservata (capita con il bilancio), si chiude da solo. Rimborso: prezzo da solo del documento mancante, tutto se
+  non arriva niente (condizioni, versione 2026-12-30).
+- ACCENSIONE, in quest'ordine: (1) prezzi GHL nel prodotto "Documento online": creati il 30/12/2026; (2) tre link di pagamento
+  dall'interfaccia di GHL (telefono obbligatorio, ritorno a `/visure-catastali/ordine`, come gli altri); (3) aggiungerli a
+  `DOCUMENTI_LINK_PAGAMENTO` con chiavi `pacchetto-eredita`, `pacchetto-casa-sicura`, `pacchetto-impresa` e deploy di
+  `praticheflaiano-sito`: senza il SUO link in produzione un pacchetto non si ordina (`pacchetto_aperto`); (4) `PUBLIC_PACCHETTI_ATTIVI=1`
+  su `info-praticheflaiano` e deploy: pagine, catalogo, /prezzi, ricerca, sitemap, llms.txt e riquadro in /successioni; (5) un ordine
+  vero pagato con carta da Antonio, poi IndexNow.
 
 ## Catalogo completo `/documenti-online` (20/12/2026)
 
