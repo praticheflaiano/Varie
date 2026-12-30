@@ -203,7 +203,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["licenziamento colf", "licenziamento badante", "licenziare badante", "licenziare colf", "preavviso colf", "preavviso badante", "dimissioni colf", "dimissioni badante"], ["Licenziamento e dimissioni di colf e badanti", "/blog/licenziamento-dimissioni-colf-badante-preavviso-tfr", "guida"]),
 
   // Pensioni
-  ...gruppo(["assegno ordinario di invalidita", "assegno ordinario invalidita", "aoi", "assegno invalidita inps lavoro", "trattenuta assegno invalidita", "assegno invalidita e lavoro"], ["Assegno ordinario di invalidità e lavoro: riduzioni e trattenute", "/blog/assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027", "guida"]),
+  ...gruppo(["assegno ordinario di invalidita", "assegno ordinario invalidita", "aoi", "assegno invalidita inps lavoro", "trattenuta assegno invalidita", "assegno invalidita e lavoro", "rinnovo assegno invalidita", "conferma assegno invalidita", "requisiti assegno invalidita"], ["Assegno ordinario di invalidità: requisiti, rinnovo e riduzioni", "/blog/assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027", "guida"]),
   ...gruppo(["contributi figurativi maternita", "maternita fuori rapporto di lavoro", "accredito maternita", "contributi maternita pensione", "maternita senza lavoro contributi"], ["Contributi per la maternità avuta quando non lavoravi", "/blog/contributi-figurativi-maternita-fuori-rapporto-lavoro-domanda", "guida"]),
   ...gruppo(["pensione minima", "minimo pensione", "trattamento minimo", "integrazione al minimo", "minima"], ["Pensione minima 2027: importo e aumenti", "/blog/pensione-minima-2027-quanto-aumenta", "guida"]),
   ...gruppo(
