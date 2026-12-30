@@ -3,12 +3,13 @@ title: "Assegno Unico dicembre 2026: date di pagamento, prime domande e ISEE 202
 seo_title: "Assegno Unico dicembre 2026: pagamento il 16 e 17 dicembre"
 slug: "assegno-unico-dicembre-2026-quando-arriva-pagamento"
 date: 2026-11-20
-last_updated: 2026-12-07
+last_updated: 2026-12-30
 category: "assegno-unico"
 tags: ["assegno-unico", "inps", "famiglie", "scadenza", "isee", "pagamenti"]
 meta_description: "Assegno Unico dicembre 2026: l'INPS paga il 16 e 17 dicembre, prime domande e conguagli nell'ultima settimana. Come vederlo su MyINPS. Aiuto a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
+  - "INPS, Messaggio n. 4388 del 30 dicembre 2026 (calendario dei pagamenti dell'Assegno unico 2027: gennaio 18-20, dicembre 20-22; prima rata e conguagli di norma nell'ultima settimana del mese successivo alla domanda) - https://enasc.it/wp-content/uploads/2026/12/18152_Messaggio-numero-4388-del-30-12-2026.pdf"
   - "INPS, Messaggio n. 3931 del 24 dicembre 2025 - calendario dei pagamenti dell'Assegno unico 2026 (dicembre: 16-17; prima rata e rate con conguaglio di norma nell'ultima settimana del mese dopo la domanda; ricontrollato il 7/12/2026) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15121/Allegati/16503_Messaggio-numero-3931-del-24-12-2025.pdf"
   - "INPS, notizia 'Assegno unico e universale: calendario dei pagamenti 2026' - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.assegno-unico-e-universale-calendario-dei-pagamenti-2026.html"
   - "D.Lgs. 29 dicembre 2021, n. 230 (Assegno unico e universale), art. 4, comma 11 (adeguamento annuale al costo della vita)"
@@ -26,9 +27,11 @@ image_alt: "Assegno Unico dicembre 2026: pagamento il 16 e 17 dicembre"
 
 # Assegno Unico dicembre 2026: date di pagamento, prime domande e ISEE 2027
 
-**Ultimo aggiornamento: 7 dicembre 2026**
+**Ultimo aggiornamento: 30 dicembre 2026**
 
-**Quando arriva l'Assegno Unico di dicembre 2026?** L'INPS lo paga **mercoledì 16 e giovedì 17 dicembre 2026** a chi lo prende già senza variazioni; prime domande e conguagli di norma nell'ultima settimana di dicembre ([messaggio INPS n. 3931 del 24 dicembre 2025](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15121/Allegati/16503_Messaggio-numero-3931-del-24-12-2025.pdf)).
+**Cerchi il prossimo pagamento?** L'Assegno Unico di gennaio 2027 arriva **dal 18 al 20 gennaio**: tutte le date sono nella [guida di gennaio 2027](/blog/assegno-unico-gennaio-2027-pagamento-importo-isee).
+
+**Quando è arrivato l'Assegno Unico di dicembre 2026?** L'INPS l'ha pagato **mercoledì 16 e giovedì 17 dicembre 2026** a chi lo prende già senza variazioni; prime domande e conguagli di norma nell'ultima settimana di dicembre ([messaggio INPS n. 3931 del 24 dicembre 2025](https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15121/Allegati/16503_Messaggio-numero-3931-del-24-12-2025.pdf)).
 
 Qui trovi le date ufficiali, come controllare il pagamento su MyINPS e cosa fare se non arriva. Il giorno preciso dell'accredito sul conto dipende dalla tua banca o da Poste. Se sei a Roma e vuoi una mano, ti aspettiamo a Vigne Nuove.
 
@@ -40,7 +43,7 @@ Qui trovi le date ufficiali, come controllare il pagamento su MyINPS e cosa fare
 | **Prima domanda fatta a novembre** | di norma **nell'ultima settimana di dicembre** |
 | **Variazioni con conguaglio** (figlio nato, nuovo ISEE) | di norma **nell'ultima settimana del mese**, con le prime rate |
 | **Dove vedi il pagamento** | su **MyINPS**, servizio Assegno Unico, scheda **"Pagamenti"** |
-| **Gennaio 2027** | calendario 2027 **non ancora pubblicato** dall'INPS (verificato il 7 dicembre 2026) |
+| **Gennaio 2027** | **dal 18 al 20 gennaio 2027** (messaggio INPS n. 4388/2026) |
 | **Cosa fare ora** | l'ISEE 2026 scade il **31 dicembre 2026**: dal 1° gennaio 2027 serve la nuova DSU |
 
 > [Prenota l'ISEE 2027 gratis](/prenota): serve per l'importo giusto dell'Assegno Unico da marzo 2027.
@@ -92,11 +95,9 @@ Non hai SPID o CIE? Controlliamo noi la tua domanda in ufficio.
 
 ## Assegno Unico gennaio 2027: quando arriva il pagamento?
 
-**Le date di gennaio 2027 non sono ancora ufficiali**: al 7 dicembre 2026 l'INPS non ha pubblicato il calendario dei pagamenti 2027. Non scriviamo date inventate: aggiorneremo questa pagina appena esce il messaggio INPS.
+**Da lunedì 18 a mercoledì 20 gennaio 2027**, per chi prende già l'Assegno senza variazioni: lo dice il calendario INPS del 2027 (messaggio n. 4388 del 30 dicembre 2026). Tutte le date dell'anno sono nella guida all'[Assegno unico di gennaio 2027](/blog/assegno-unico-gennaio-2027-pagamento-importo-isee).
 
-Per fare un confronto, il calendario 2026 è stato pubblicato dall'INPS il 24 dicembre 2025 e a gennaio 2026 l'Assegno è stato pagato il 21 e 22 gennaio. Non è detto che le date del 2027 siano le stesse.
-
-Quello che sappiamo: ogni anno gli importi dell'Assegno Unico e le soglie ISEE vengono **adeguati all'inflazione** (articolo 4, comma 11, del decreto legislativo n. 230 del 2021). Per il 2026 l'aumento è stato dell'1,4% (circolare INPS n. 7 del 2026). Le nuove tabelle 2027 le pubblica l'INPS: finché non escono, non scriviamo cifre.
+Per gli importi: ogni anno gli importi dell'Assegno Unico e le soglie ISEE vengono **adeguati all'inflazione** (articolo 4, comma 11, del decreto legislativo n. 230 del 2021). Per il 2026 l'aumento è stato dell'1,4% (circolare INPS n. 7 del 2026). Le nuove tabelle 2027 le pubblica l'INPS: finché non escono, non scriviamo cifre.
 
 Una cosa invece è certa: **l'ISEE del 2026 scade il 31 dicembre 2026**. Per avere l'importo giusto dell'Assegno Unico da marzo 2027 serve una **nuova DSU**, che si può fare dal 1° gennaio 2027. Se non la presenti, da marzo l'importo scende al **minimo**. Nel 2026 chi ha presentato la DSU entro il 30 giugno ha avuto gli arretrati da marzo; le regole per il 2027 l'INPS le comunicherà a inizio anno. Tutte le date sono nella guida all'[Assegno Unico 2027 e al rinnovo dell'ISEE](/blog/assegno-unico-2027-rinnovo-isee-scadenze).
 
@@ -138,7 +139,7 @@ La rata con il conguaglio arriva di norma nell'ultima settimana del mese, insiem
 
 ### Esiste già il calendario dell'Assegno Unico 2027?
 
-No. Al 7 dicembre 2026 l'INPS non ha ancora pubblicato il calendario dei pagamenti 2027. Quello del 2026 era uscito il 24 dicembre 2025: aggiorneremo questa pagina appena esce.
+Sì. L'INPS l'ha pubblicato il 30 dicembre 2026 con il messaggio n. 4388: gennaio si paga dal 18 al 20. Le date di tutti i mesi sono nella [guida di gennaio 2027](/blog/assegno-unico-gennaio-2027-pagamento-importo-isee).
 
 ### Devo rifare l'ISEE per l'Assegno Unico?
 

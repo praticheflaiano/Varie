@@ -43,6 +43,12 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
     href: "/blog/pensione-gennaio-2027-data-pagamento-cedolino",
   },
   {
+    domanda: "Assegno unico di gennaio 2027: quando arriva?",
+    risposta:
+      "**Dal 18 al 20 gennaio 2027**, per chi lo prende già senza variazioni (messaggio INPS n. 4388 del 30 dicembre 2026). Prime domande e conguagli: di norma nell'ultima settimana del mese.",
+    href: "/blog/assegno-unico-gennaio-2027-pagamento-importo-isee",
+  },
+  {
     domanda: "ISEE 2027: a che anno si riferisce e quando farlo?",
     risposta:
       "Si riferisce ai **redditi 2025** e al patrimonio al 31 dicembre 2025. Si fa **dal 1° gennaio 2027**: l'ISEE 2026 scade il 31 dicembre.",
@@ -65,11 +71,5 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
     risposta:
       "Sul **Portale Lazio Lavoro** con SPID, CIE o CNS: Richieste documenti > Nuova richiesta > C2 Storico. Poi lo scarichi lì.",
     href: "/blog/c2-storico-lazio-come-richiederlo-online",
-  },
-  {
-    domanda: "Bando INPS assegni di frequenza e contributi formativi: chi può chiederlo?",
-    risposta:
-      "Orfani e figli con disabilità di insegnanti e personale ATA. Domanda online dal **30 novembre al 30 dicembre 2026**.",
-    href: "/blog/bando-inps-assegni-frequenza-contributi-formativi-2026-scuola",
   },
 ];
