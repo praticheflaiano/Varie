@@ -3,7 +3,8 @@
  * richiesta di Antonio: "è stata approvata la legge sui caregiver, produci tutto il necessario").
  *
  * Fonte: Atto Senato n. 2063 (Atto Camera n. 2789), approvato dalla Camera il 14/10/2026 e in via definitiva, senza
- * modifiche, dal Senato il 23/12/2026. Entra in vigore il giorno dopo la pubblicazione in Gazzetta Ufficiale (art. 18).
+ * modifiche, dal Senato il 23/12/2026: legge 29/12/2026 n. 239, GU n. 301 del 29/12/2026, in vigore dal 30/12/2026 (art. 18);
+ * testo della Gazzetta controllato il 30/12/2026, articoli 2, 4 e 14 uguali al testo approvato.
  * - art. 2 c. 1: caregiver = maggiorenne che assiste figlio, coniuge, unito civilmente, convivente di fatto, parente o affine entro
  *   il 2° grado (3° grado solo nei casi dell'art. 33 c. 3 L. 104/1992); persona assistita con 104 art. 3 c. 3, accompagnamento o
  *   non autosufficienza certificata;
@@ -28,7 +29,7 @@ export const CAREGIVER = {
   minimoTrimestre: 30,
   orePrevalente: 91,
 } as const;
-export const AGGIORNATO_CAREGIVER = "23/12/2026";
+export const AGGIORNATO_CAREGIVER = "30/12/2026";
 
 /** Massimo del contributo in un trimestre, per una persona assistita, con quell'ISEE. */
 export function massimoTrimestre(isee: number): number {

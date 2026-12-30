@@ -25,9 +25,9 @@ export interface DomandaMomento {
 
 export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
-    domanda: "La legge sui caregiver è stata approvata?",
+    domanda: "La legge sui caregiver è in vigore?",
     risposta:
-      "**Sì**, in via definitiva il 23 dicembre 2026. Prevede un contributo fino a **1.200 € a trimestre** dal 2027 per chi assiste a tempo pieno. Non è ancora in vigore e la domanda all'INPS non si può ancora fare.",
+      "**Sì, dal 30 dicembre 2026**: è la legge n. 239 del 29 dicembre 2026. Prevede un contributo fino a **1.200 € a trimestre** dal 2027 per chi assiste a tempo pieno. La domanda all'INPS non si può ancora fare: la piattaforma deve aprire entro il 2 gennaio 2027.",
     href: "/blog/legge-caregiver-familiare-ddl-senato-contributo",
   },
   {

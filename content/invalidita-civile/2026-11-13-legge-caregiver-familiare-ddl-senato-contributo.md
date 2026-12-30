@@ -3,12 +3,13 @@ title: "Legge caregiver approvata: cosa prevede, a chi spetta il contributo e co
 seo_title: "Legge caregiver 2027 approvata: contributo e requisiti"
 slug: "legge-caregiver-familiare-ddl-senato-contributo"
 date: 2026-11-13
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 category: "invalidita-civile"
 tags: ["caregiver", "legge-104", "inps", "novita", "invalidita"]
-meta_description: "Legge caregiver approvata il 23/12/2026: contributo fino a 1.200 € a trimestre, requisiti, domanda INPS, tutele sul lavoro e cosa preparare a Roma."
+meta_description: "Legge caregiver 239/2026 in vigore dal 30/12/2026: contributo fino a 1.200 € a trimestre, requisiti, domanda INPS e cosa preparare a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
+  - "Legge 29 dicembre 2026, n. 239 \"Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari\", Gazzetta Ufficiale Serie generale n. 301 del 29 dicembre 2026, pag. 2-8 (art. 18: in vigore dal giorno dopo la pubblicazione) - https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-29&atto.codiceRedazionale=26G00255"
   - "Senato della Repubblica, comunicato della seduta n. 488 del 23 dicembre 2026: approvazione definitiva del ddl n. 2063 - https://www.senato.it/lavori/assemblea/comunicato-di-seduta?num=488"
   - "Atto Senato n. 2063 (Atto Camera n. 2789) \"Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari\", testo approvato, articoli 1-18 - https://www.senato.it/service/PDF/PDFServer/BGT/01524438.pdf"
   - "Senato della Repubblica, scheda del disegno di legge S. 2063 - https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=60529"
@@ -24,25 +25,25 @@ image_alt: "Legge caregiver 2027 approvata: contributo e requisiti"
 
 # Legge caregiver approvata: cosa prevede, a chi spetta il contributo e cosa fare adesso
 
-**Ultimo aggiornamento: 23 dicembre 2026**
+**Ultimo aggiornamento: 30 dicembre 2026**
 
-Il **Senato ha approvato in via definitiva la legge sui caregiver familiari il 23 dicembre 2026**, senza cambiare il testo della Camera. Per la prima volta c'è un riconoscimento con un certificato dell'INPS, valido in tutta Italia. Chi assiste a tempo pieno può avere anche un contributo.
+La legge sui caregiver familiari è la **legge 29 dicembre 2026, n. 239**, pubblicata nella Gazzetta Ufficiale n. 301 del 29 dicembre 2026: è **in vigore dal 30 dicembre 2026**. Per la prima volta c'è un riconoscimento con un certificato dell'INPS, valido in tutta Italia. Chi assiste a tempo pieno può avere anche un contributo.
 
-Attenzione: **non è ancora in vigore**. Deve essere pubblicata in Gazzetta Ufficiale e l'INPS deve aprire la piattaforma online. Oggi non c'è nessuna domanda da fare, ma a Roma e nel resto d'Italia puoi già preparare i documenti.
+Attenzione: la domanda non si può ancora fare. L'INPS deve aprire la piattaforma online (la legge dice entro il 2 gennaio 2027) e al 30 dicembre 2026 non ha ancora dato istruzioni. Intanto, a Roma e nel resto d'Italia, puoi preparare i documenti.
 
 ## In breve
 
 | | |
 |---|---|
-| **È stata approvata?** | **sì**, in via definitiva il 23 dicembre 2026 |
-| **È in vigore?** | **non ancora**: lo sarà il giorno dopo la pubblicazione in Gazzetta Ufficiale |
+| **È legge?** | **sì**: legge 29 dicembre 2026, n. 239 (Gazzetta Ufficiale n. 301 del 29/12/2026) |
+| **È in vigore?** | **sì, dal 30 dicembre 2026** |
 | **Chi riconosce il caregiver** | l'INPS, con una domanda online |
-| **Quando si fa domanda** | quando l'INPS apre la piattaforma: la legge dice **entro il 2 gennaio 2027** |
+| **Quando si fa domanda** | quando l'INPS apre la piattaforma: la legge dice **entro il 2 gennaio 2027**; istruzioni INPS non ancora uscite al 30/12 |
 | **Contributo** | fino a **1.200 € a trimestre** dal 2027, solo al caregiver "prevalente" |
 | **ISEE** | fino a 25.000 €; sopra i 15.000 € l'importo scende |
 | **A Roma, oggi** | permessi 104, congedo, Card Giver del Lazio e contributo di cura del Comune |
 
-*(Fonte: Atto Senato n. 2063, approvato il 23 dicembre 2026)*
+*(Fonte: legge 29 dicembre 2026, n. 239, Gazzetta Ufficiale n. 301 del 29/12/2026)*
 
 > [Prenota: controlliamo verbale e ISEE](/prenota): nel nostro ufficio a Roma Vigne Nuove, dall'11 gennaio 2027.
 
@@ -64,7 +65,7 @@ Chi è pagato per assistere la stessa persona può essere riconosciuto caregiver
 
 ## Quanto si prende?
 
-**Al massimo 1.200 € a trimestre, circa 400 € al mese.** Non è una cifra garantita: ogni trimestre un decreto fissa l'importo in base ai fondi e a quante persone lo hanno chiesto. Il contributo vale per ogni persona assistita, fino a due: se in quel caso il tetto raddoppia, la legge non lo dice chiaramente.
+**Al massimo 1.200 € a trimestre, circa 400 € al mese.** Non è una cifra garantita: ogni trimestre un decreto fissa l'importo in base ai fondi e a quante persone ne hanno diritto in quel trimestre. Il contributo vale per ogni persona assistita, fino a due: se in quel caso il tetto raddoppia, la legge non lo dice chiaramente.
 
 | ISEE del caregiver | Massimo a trimestre |
 |---|---|
@@ -79,7 +80,11 @@ Il contributo **non è tassato** e **non conta nel reddito dell'ISEE**. Se i car
 
 **Il contributo parte dalla data della domanda** e l'INPS lo paga dopo la fine del trimestre, dal terzo mese successivo. Per una domanda fatta tra gennaio e marzo, quindi, il pagamento arriva da giugno.
 
-Prima servono però tre passaggi: la Gazzetta Ufficiale, l'apertura della piattaforma INPS e il decreto sulle modalità di pagamento, previsto entro 30 giorni dall'entrata in vigore. I tempi possono allungarsi.
+La Gazzetta Ufficiale c'è: la legge è in vigore dal 30 dicembre 2026. Mancano ancora tre passaggi, con i tempi che fissa la legge (possono allungarsi):
+
+- l'**apertura della piattaforma INPS**, entro il 2 gennaio 2027 (articolo 4);
+- il **decreto sulle modalità di pagamento**, entro 30 giorni dall'entrata in vigore, quindi entro il 29 gennaio 2027 (articolo 14);
+- il **decreto sulle modalità operative** del riconoscimento, entro 90 giorni (articolo 4), e quello sul **calcolo delle ore** di assistenza, entro 120 giorni (articolo 2).
 
 ## Chi è il caregiver familiare secondo la legge?
 
@@ -96,7 +101,7 @@ La persona assistita deve avere almeno uno di questi riconoscimenti:
 - **indennità di accompagnamento**;
 - **non autosufficienza** accertata.
 
-Ogni persona può indicare **fino a tre caregiver**, ma più di uno solo se vivono con lei. Può cambiarli o toglierli. Per un figlio minorenne di regola lo sono tutti e due i genitori, anche se non vivono insieme.
+Ogni persona può indicare **fino a tre caregiver**, ma più di uno solo se vivono con lei. Può cambiarli o toglierli. Tutti e due i genitori sono caregiver del figlio, anche se non vivono insieme.
 
 ## Quali sono i quattro profili?
 
@@ -115,14 +120,14 @@ Per i primi due profili le ore devono risultare dal **progetto di vita** o dal *
 
 ## Come si farà la domanda all'INPS?
 
-**Online, sulla piattaforma INPS, e la presenta la persona assistita**, non il caregiver. Al 23 dicembre 2026 l'INPS non ha ancora comunicato quando apre.
+**Online, sulla piattaforma INPS, e la presenta la persona assistita**, non il caregiver. Al 30 dicembre 2026 l'INPS non ha ancora comunicato quando apre né come si compila.
 
 1. La domanda la fa la persona assistita. Per i minori la fanno i genitori. Se c'è un tutore, o un amministratore di sostegno che la rappresenta, la fa lui.
 2. Ogni caregiver indicato firma una dichiarazione di **accettazione**.
 3. L'INPS risponde entro **30 giorni** con un **certificato** che dice il tuo profilo.
 4. Se la risposta è no, si può chiedere il **riesame** entro 30 giorni. Se l'INPS non risponde entro 90 giorni, vale come un no.
 
-Diffida di chi ti chiede soldi per "prenotare" il contributo: oggi non esiste nessuna domanda.
+Diffida di chi ti chiede soldi per "prenotare" il contributo: finché l'INPS non apre la piattaforma non esiste nessuna domanda.
 
 ## Quali tutele ci sono per chi lavora o studia?
 
@@ -132,7 +137,7 @@ Diffida di chi ti chiede soldi per "prenotare" il contributo: oggi non esiste ne
 
 **Chi studia** e assiste per almeno 30 ore a settimana rientra tra gli studenti che le università possono esonerare, in tutto o in parte, dalle tasse.
 
-**Per la salute** di chi vive con la persona assistita, e la segue per almeno 30 ore a settimana, sono previsti sostegno psicologico, formazione e una sostituzione entro 24 ore in caso di emergenza, nei limiti delle risorse disponibili.
+**Per la salute** di chi vive con la persona assistita, e la segue per almeno 30 ore a settimana, il progetto di vita o il PAI possono prevedere sostegno psicologico, formazione e una sostituzione entro 24 ore in caso di emergenza, nei limiti delle risorse disponibili: non sono automatici.
 
 La legge non prevede contributi per la pensione di chi lascia il lavoro per assistere.
 
@@ -152,10 +157,10 @@ Gli aiuti che esistono già oggi, come permessi 104, congedo straordinario e con
 ## Domande frequenti
 
 ### La legge sul caregiver familiare è già in vigore?
-Non ancora. Il Senato l'ha approvata in via definitiva il 23 dicembre 2026. Entra in vigore il giorno dopo la pubblicazione in Gazzetta Ufficiale.
+Sì. È la legge 29 dicembre 2026, n. 239, pubblicata nella Gazzetta Ufficiale n. 301 del 29 dicembre 2026, ed è in vigore dal 30 dicembre 2026.
 
 ### Posso già fare domanda all'INPS?
-No. L'INPS deve prima aprire la piattaforma online: la legge dice entro il 2 gennaio 2027.
+Non ancora. L'INPS deve prima aprire la piattaforma online: la legge dice entro il 2 gennaio 2027. Al 30 dicembre 2026 l'INPS non ha pubblicato istruzioni: aggiorneremo questa pagina appena escono.
 
 ### Il contributo caregiver è di 400 euro al mese?
 Circa 400 € al mese è il massimo, pagato ogni tre mesi. L'importo vero si decide ogni trimestre e può essere più basso.
