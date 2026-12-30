@@ -3,12 +3,13 @@ title: "Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non pren
 seo_title: "Assegno unico 2027: quando fare domanda, ISEE e cosa cambia"
 slug: "assegno-unico-2027-rinnovo-isee-scadenze"
 date: 2026-11-08
-last_updated: 2026-12-28
+last_updated: 2026-12-30
 category: "assegno-unico"
 tags: ["assegno-unico", "isee", "famiglie", "inps", "scadenza"]
 meta_description: "Assegno unico 2027: nessuna nuova domanda, ma l'ISEE va rinnovato entro febbraio. Senza ISEE da marzo spetta il minimo. Scadenze e novità a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
+  - "INPS, Messaggio n. 4388 del 30 dicembre 2026 (calendario dei pagamenti dell'Assegno unico 2027: gennaio 18-20, dicembre 20-22; prima rata e conguagli di norma nell'ultima settimana del mese successivo alla domanda) - https://enasc.it/wp-content/uploads/2026/12/18152_Messaggio-numero-4388-del-30-12-2026.pdf"
   - "INPS, notizia del 2 febbraio 2026 Assegno Unico 2026: presentazione domanda e aggiornamento importi (rivalutazione dell'1,4%, importo minimo da marzo senza ISEE) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.assegno-unico-2026-presentazione-domanda-e-aggiornamento-importi.html"
   - "D.Lgs. 29 dicembre 2021, n. 230 (Assegno unico e universale per i figli a carico), art. 4, comma 11 (adeguamento annuale al costo della vita)"
   - "INPS, Circolare n. 7 del 30 gennaio 2026 (domanda valida negli anni successivi, nuovo figlio nella domanda esistente, importi minimi senza ISEE da marzo, arretrati con DSU entro il 30 giugno 2026, rivalutazione 2026 dell'1,4%) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15152/Allegati/16548_Circolare-numero-7-del-30-01-2026.pdf"
@@ -23,7 +24,7 @@ image_alt: "Assegno unico 2027: rinnovo ISEE e scadenze"
 
 # Assegno unico 2027: rinnovo dell'ISEE, scadenze e cosa fare per non prendere il minimo
 
-**Ultimo aggiornamento: 28 dicembre 2026**
+**Ultimo aggiornamento: 30 dicembre 2026**
 
 Se prendi già l'**Assegno unico** per i tuoi figli, nel 2027 **non devi rifare la domanda**: continua da sola. Devi però **rinnovare l'ISEE**, perché quello del 2026 scade il 31 dicembre. Senza un ISEE valido, da marzo l'INPS ti paga solo l'**importo minimo**.
 
@@ -40,7 +41,7 @@ Qui trovi le date da segnare, cosa succede se arrivi in ritardo e le novità del
 | **Da marzo 2027** | Senza ISEE valido, l'assegno scende al minimo |
 | **Entro il 30 giugno 2027** | Ultimo giorno per avere gli arretrati da marzo (regola degli anni scorsi, da confermare dall'INPS per il 2027) |
 
-Le regole sono quelle che l'INPS ha applicato negli anni scorsi (messaggio n. 15/2024 e, per il 2026, circolare n. 7/2026). Per il 2027 l'INPS pubblica le istruzioni e il calendario dei pagamenti a inizio anno: se cambia qualcosa, aggiorniamo questa guida.
+Le regole sono quelle che l'INPS ha applicato negli anni scorsi (messaggio n. 15/2024 e, per il 2026, circolare n. 7/2026). Il calendario dei pagamenti 2027 è già uscito (messaggio n. 4388 del 30 dicembre 2026); le istruzioni su importi e ISEE l'INPS le pubblica a inizio anno: se cambia qualcosa, aggiorniamo questa guida.
 
 > [Prenota l'ISEE 2027 gratis](/prenota-isee): presentalo entro febbraio per non scendere all'importo minimo da marzo.
 
@@ -143,7 +144,7 @@ Gli importi 2027 vengono aggiornati con l'inflazione e pubblicati dall'INPS a in
 Solo per gennaio e febbraio 2027, che l'INPS paga con i dati precedenti. Da marzo serve l'ISEE 2027, con i redditi del 2025.
 
 ### Quando arriva l'Assegno unico a gennaio 2027?
-L'INPS non ha ancora pubblicato il calendario 2027. Le date di dicembre 2026 e gli aggiornamenti sono in [Assegno Unico dicembre 2026: date di pagamento](/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento).
+Dal 18 al 20 gennaio 2027 (messaggio INPS n. 4388 del 30 dicembre 2026), per chi lo prende già senza variazioni. Le date di tutti i mesi sono nella guida all'[Assegno unico di gennaio 2027](/blog/assegno-unico-gennaio-2027-pagamento-importo-isee).
 
 ### Ho una casa di proprietà a Roma: il mio ISEE cambia?
 Per l'Assegno unico il valore della casa escluso dal calcolo arriva fino a 120.000 euro, più 2.500 euro per ogni figlio convivente dopo il primo. In molti casi l'ISEE si abbassa.
