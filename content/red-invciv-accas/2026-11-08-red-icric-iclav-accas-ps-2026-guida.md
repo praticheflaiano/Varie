@@ -3,7 +3,7 @@ title: "Modello RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli e cosa rischi se l
 seo_title: "RED, ICRIC, ICLAV e ACC.AS/PS 2026: scadenze e chi li fa"
 slug: "red-icric-iclav-accas-ps-2026-guida"
 date: 2026-11-08
-last_updated: 2026-11-26
+last_updated: 2026-12-24
 category: "red-invciv-accas"
 tags: ["inps", "pensionati", "disabilita", "patronato", "guida"]
 meta_description: "RED 2026 e ACC.AS/PS 2026: scadenza 1° marzo 2027. ICRIC e ICLAV per invalidi civili: chi le fa, come (non su carta) e rischi. Ti aiutiamo a Roma."
@@ -16,6 +16,7 @@ sources:
   - "Legge 23 dicembre 1996, n. 662, art. 1, commi 248-249 e 254 (dichiarazioni annuali degli invalidi civili; certificato per disabilità intellettive e psichiche)"
   - "CGIL Roma e Lazio, Pensioni RED: sospensione e scadenza 15 settembre 2026 - https://lazio.cgil.it/2026/08/sospensione-pensioni-red-scadenza-15-settembre-2026/"
   - "INPS, Messaggio 12 novembre 2026, n. 3697 (scadenza 1 marzo 2027) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3697-del-12-11-2026_16418.html"
+  - "INPS, Messaggio 23 dicembre 2026, n. 4328 (Campagna Solleciti RED 2025, anno reddito 2024: video guida personalizzata, termine 1° marzo 2027) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4328-del-23-12-2026_16453.html"
   - "INPS, Messaggio 3 novembre 2026, n. 3568 e convenzione allegata (campagne RED e DICH. RESP. 2026-2027)"
   - "HandyLex, Le dichiarazioni periodiche per gli invalidi civili - https://handylex.org/le-dichiarazioni-periodiche-per-gli-invalidi-civili/"
 status: published
@@ -26,7 +27,7 @@ image_alt: "Modello RED, ICRIC, ICLAV e ACC.AS/PS"
 
 # Modello RED, ICRIC, ICLAV e ACC.AS/PS: chi deve farli e cosa rischi se li salti
 
-**Ultimo aggiornamento: 26 novembre 2026**
+**Ultimo aggiornamento: 24 dicembre 2026** (solleciti RED sui redditi 2024, messaggio INPS n. 4328 del 23 dicembre 2026)
 
 Se prendi una **pensione legata al reddito** (integrazione al minimo, maggiorazioni, quattordicesima, assegno sociale, pensione ai superstiti) o una **prestazione di invalidità civile**, ogni anno l'INPS può chiederti di confermare i tuoi redditi e la tua situazione. Lo fai con il **modello RED** e, per gli invalidi civili, con le dichiarazioni **ICRIC, ICLAV e ACC.AS/PS**.
 
@@ -56,6 +57,17 @@ L'INPS ha avviato la **Campagna RED 2026**, che riguarda i **redditi del 2025** 
 - vanno dichiarati soprattutto i redditi che **non passano dal 730**: interessi di conti, titoli di Stato e buoni postali, redditi da lavoro all'estero, alcuni redditi esenti.
 
 La campagna va dal **1° settembre 2026 al 1° marzo 2027** (messaggi INPS 3568 del 3 novembre e 3697 del 12 novembre 2026, [qui tutti i dettagli](/blog/red-2026-scadenza-28-febbraio-2027-messaggio-inps-3568)). Ti conviene muoverti presto: se l'INPS ti ha già scritto, la richiesta la trovi anche nella tua area **MyINPS**.
+
+### Ti è arrivato un sollecito sui redditi 2024?
+
+Va inviato **entro il 1° marzo 2027**. A dicembre 2026 l'INPS ha avviato la **Campagna Solleciti RED 2025**, che riguarda i **redditi del 2024** di chi non li ha ancora comunicati (messaggio INPS n. **4328 del 23 dicembre 2026**).
+
+- La **lettera di sollecito** ha un **QR code** che apre una **video guida** con il tuo nome e i redditi che devi dichiarare.
+- La stessa guida la trovi nelle notifiche di **MyINPS** e delle app **IO** e **INPS Mobile**, e nei servizi "Cedolino della pensione" e "Consulente digitale delle pensioni".
+- Se non rispondi, l'INPS può **sospendere** ed eventualmente **revocare** le prestazioni pagate in via provvisoria.
+- Il RED lo puoi inviare da solo con il **RED Precompilato**, anche con la delega dell'identità digitale a un familiare, oppure tramite un **CAF**.
+
+Portaci la lettera: controlliamo i redditi del 2024 e inviamo il RED per te.
 
 ### Cosa succede se non rispondi: l'esempio dei redditi 2022
 

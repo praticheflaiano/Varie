@@ -3,7 +3,7 @@ title: "Congedo parentale: quanti mesi spettano, quanto è pagato e come si chie
 seo_title: "Congedo parentale 2026: mesi, 80%, 30% e domanda INPS"
 slug: "congedo-parentale-guida-mesi-80-per-cento-domanda"
 date: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-24
 category: "assegno-unico"
 tags: ["congedo-parentale", "famiglie", "inps", "guida", "maternita", "paternita"]
 meta_description: "Congedo parentale spiegato semplice: quanti mesi a mamma e papà, tre mesi all'80% e gli altri al 30%, fino ai 14 anni del figlio. Con calcolatore gratuito."
@@ -15,6 +15,7 @@ sources:
   - "INPS, schema 2026 'Ripartizione dei periodi di congedo parentale indennizzabili' - https://www.inps.it/content/dam/inps-site/pdf/allegati/2026/Schema_ripartizione_periodi_congedo%20indennizzabili.pdf"
   - "INPS, schema 2026 'Mesi di congedo parentale indennizzabili all'80%' - https://www.inps.it/content/dam/inps-site/pdf/allegati/2026/Schema_ripartizione_mesi_congedo_parentale_indennizzabili_80.pdf"
   - "INPS, FAQ congedo parentale 2024 (calcolo dei mesi, genitore non dipendente, esempi) - https://www.inps.it/content/dam/inps-site/pdf/allegatinews/FAQ_congedo_parentale_2024.pdf"
+  - "INPS, circolare n. 130 del 23 dicembre 2026 (computo e indennizzo dei periodi di congedo parentale: mesi e giorni, sabati, domeniche e festivi, ordine dei mesi non trasferibili, genitore solo, turni, part-time, agricoli) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-130-del-23-12-2026_16448.html"
   - "INPS, circolare n. 47 del 21 aprile 2026 (limite di reddito 2026 per il congedo parentale: 19.885,13 euro)"
   - "INPS, scheda 'Indennità per congedo parentale per iscritti alla Gestione separata' (aggiornata il 13 ottobre 2026) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50290.indennit-per-congedo-parentale-per-lavoratrici-e-lavoratori-iscritti-alla-gestione-separata.html"
   - "INPS, scheda 'Indennità per congedo parentale per lavoratori e lavoratrici autonome' (aggiornata il 13 luglio 2026) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.indennit-per-congedo-parentale-per-lavoratori-e-lavoratrici-autonome-50291.indennit-per-congedo-parentale-per-lavoratori-e-lavoratrici-autonome.html"
@@ -28,7 +29,7 @@ image_alt: "Congedo parentale: quanti mesi spettano e quanto è pagato"
 
 # Congedo parentale: quanti mesi spettano, quanto è pagato e come si chiede
 
-**Ultimo aggiornamento: 24 novembre 2026**
+**Ultimo aggiornamento: 24 dicembre 2026** (regole per contare i giorni, sabati e domeniche, ordine dei mesi e part-time dalla circolare INPS n. 130 del 23 dicembre 2026)
 
 Il **congedo parentale** sono i mesi in cui mamma e papà possono **stare a casa dal lavoro per stare con il figlio**. Non è obbligatorio: lo usi se vuoi, quando vuoi, anche un giorno alla volta.
 
@@ -100,9 +101,13 @@ I 9 mesi pagati sono divisi così:
 
 - **3 mesi sono solo della mamma**;
 - **3 mesi sono solo del papà**;
-- **3 mesi sono a scelta**: li usa chi vuole.
+- **3 mesi sono a scelta**: li usa chi vuole, dopo aver usato i propri 3.
 
 Attenzione: i 3 mesi "solo della mamma" e i 3 "solo del papà" **non si possono regalare** all'altro. Se il papà non usa i suoi, **si perdono**.
+
+**L'ordine conta** (circolare INPS 130/2026). Ognuno deve usare **prima i suoi 3 mesi** e solo dopo può passare ai 3 mesi "a scelta". E i mesi all'**80%** possono essere solo tra quelli riservati a te o all'altro genitore, non tra i 3 "a scelta". Puoi anche decidere di prendere i tuoi mesi al 30% per lasciare l'80% all'altro genitore.
+
+**Genitore solo.** Non ci sono mesi riservati all'altro: i mesi all'80% (massimo 3) li puoi chiedere mentre usi i 9 mesi pagati. Se smetti di essere genitore solo, tornano le regole della coppia.
 
 ### I mesi non pagati
 
@@ -134,7 +139,32 @@ Il papà può iniziare **dal giorno dopo la nascita**, anche mentre la mamma è 
 
 Se lo prendi a giorni, **ogni 30 giorni contano come un mese**.
 
-## 5. Come lo chiedo?
+## 5. Come si contano i giorni? Sabati e domeniche contano?
+
+**Sì, se cadono dentro un unico periodo di congedo**: contano come congedo e sono pagati come gli altri giorni (se quel periodo è pagato). Non contano se tra un pezzo e l'altro **torni davvero al lavoro**. Lo ha chiarito l'INPS con la **circolare n. 130 del 23 dicembre 2026**.
+
+Le regole, in parole semplici:
+
+- **Mese intero**: dal 1° al 31 gennaio è 1 mese; dal 18 febbraio al 17 marzo è 1 mese. Dal 1° al 30 maggio vale 1 mese, come dal 1° al 31.
+- **Pezzi più corti di un mese**: si sommano i giorni e **ogni 30 giorni fanno un mese**; i giorni in più restano da parte.
+- **Ferie o malattia in mezzo non interrompono il congedo**: solo il ritorno vero al lavoro lo chiude. Però sabati, domeniche e festivi che cadono **dentro le ferie o la malattia** non contano come congedo.
+- **Conta quello che fai davvero**, non le date scritte nella domanda.
+- **Chi lavora a turni**: ogni giorno in cui dovresti lavorare è 1 giorno di congedo, comunque siano lunghe le ore. Il giorno di riposo settimanale in mezzo conta; il giorno di recupero del riposo giornaliero no.
+- **Part-time**: i mesi sono gli **stessi** del tempo pieno; è più basso solo l'importo (nel part-time verticale e misto si calcola sullo stipendio dei 12 mesi prima). I giorni di pausa del contratto non contano.
+
+### Tre esempi calcolati con il metodo INPS
+
+Sono gli esempi della circolare 130, con settimana lavorativa dal lunedì al venerdì.
+
+**1. Congedo da lunedì a venerdì, poi una settimana di ferie, poi torni al lavoro il lunedì.** Contano **5 giorni**: i due fine settimana no, perché dopo le ferie rientri al lavoro e il congedo si chiude il venerdì della prima settimana.
+
+**2. Congedo da lunedì a venerdì, una settimana di ferie, poi congedo da lunedì a giovedì e rientro il venerdì.** Contano **13 giorni**: 5 + 4 di congedo più i due fine settimana (quello prima e quello dopo la settimana di ferie), perché tra un pezzo e l'altro non c'è stato un rientro al lavoro. I giorni di ferie non contano. Se le ferie fossero state due settimane, il fine settimana in mezzo alle ferie non conterebbe.
+
+**3. Tre periodi nell'anno**: dal 12 al 28 marzo (17 giorni), dal 10 maggio al 31 agosto (3 mesi e 22 giorni), dal 9 settembre all'8 ottobre (1 mese). Totale: 4 mesi e 39 giorni, cioè **5 mesi e 9 giorni** di congedo usato.
+
+> [calcolatore del congedo parentale](/calcolo-congedo-parentale): fai il conto dei mesi che ti restano.
+
+## 6. Come lo chiedo?
 
 Sono due passaggi:
 
@@ -193,6 +223,10 @@ La legge di bilancio 2027 propone di aumentare i mesi all'80%. **Non è ancora l
 ### Il congedo parentale è obbligatorio?
 
 No. Puoi usarlo tutto, in parte o per niente.
+
+### Il sabato e la domenica si contano nel congedo parentale?
+
+Sì, se stanno dentro un unico periodo di congedo, anche con ferie in mezzo (ma non quelli che cadono dentro le ferie). No, se tra un periodo di congedo e l'altro torni al lavoro: per esempio finisci il congedo il venerdì e rientri il lunedì (circolare INPS 130/2026).
 
 ### I mesi all'80% sono tre per la mamma e tre per il papà?
 
