@@ -1,12 +1,12 @@
 ---
 title: "Assegno ordinario di invalidità e lavoro dipendente: quanto si riduce e quanto trattiene l'azienda (messaggio INPS 4111)"
-seo_title: "Assegno ordinario di invalidità e lavoro: riduzioni 2027"
+seo_title: "Assegno ordinario di invalidità 2027: requisiti e importi"
 slug: "assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027"
 date: 2026-12-10
-last_updated: 2026-12-29
+last_updated: 2026-12-30
 category: "pensioni"
 tags: ["assegno-ordinario-invalidita", "pensioni", "lavoro", "inps", "novita"]
-meta_description: "Assegno ordinario di invalidità e lavoro dipendente: riduzione del 25% o 50% e trattenuta in busta paga. Il messaggio INPS 4111/2026 con esempi. Aiuto a Roma."
+meta_description: "Assegno ordinario di invalidità 2027: requisiti, durata, rinnovo, minimo e riduzioni se lavori, con esempi di calcolo INPS. Domanda e aiuto a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "INPS, Messaggio n. 4111 del 9 dicembre 2026 (assegno ordinario di invalidità: riduzione e cumulo con i redditi da lavoro dipendente) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4111-del-09-12-2026_16435.html"
@@ -16,7 +16,15 @@ sources:
   - "Legge 8 agosto 1995, n. 335, art. 1, comma 42, e Tabella G (riduzione dell'assegno di invalidità in caso di redditi da lavoro)"
   - "Decreto legislativo 30 dicembre 1992, n. 503, art. 10, commi 1 e 3 (incumulabilità con i redditi da lavoro dipendente, trattenuta del datore di lavoro)"
   - "Legge 23 dicembre 2000, n. 388, art. 72 (incumulabilità solo con meno di 40 anni di contributi)"
-  - "Legge 12 giugno 1984, n. 222 (assegno ordinario di invalidità)"
+  - "INPS, scheda 'Assegno ordinario di invalidità per persone con capacità lavorativa ridotta' (requisiti, decorrenza, durata, certificato SS3) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-ordinario-di-invalidit-per-persone-con-capacit-lavorativa-ridotta-50294.assegno-ordinario-di-invalidit-per-persone-con-capacit-lavorativa-ridotta.html"
+  - "INPS, scheda 'Assegno ordinario di invalidità: richiesta di conferma' (sei mesi prima della scadenza o entro 120 giorni) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-ordinario-di-invalidit-richiesta-di-conferma.html"
+  - "Legge 12 giugno 1984, n. 222, art. 1 e 4 (assegno ordinario di invalidità: durata, integrazione al minimo e limiti di reddito, trasformazione in pensione di vecchiaia) - https://www.inps.it/docallegati/Configurazione/Redazionale/Lists/Normative/12-06-1984-L222.pdf"
+  - "INPS, Circolare n. 20 del 25 febbraio 2026 (integrazione al minimo anche per gli assegni contributivi, sentenza della Corte costituzionale n. 94/2025; trasformazione in pensione di vecchiaia) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.02.circolare-numero-20-del-25-02-2026_15180.html"
+  - "INPS, Circolare n. 262 del 3 dicembre 1984, par. 1.5 e 1.7 (redditi per l'integrazione, conferma entro 120 giorni e decorrenza) - https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=%2FCircolari%2FCircolare+numero+262+del+3-12-1984.htm"
+  - "INPS, Circolare n. 35 del 14 marzo 2012 (pensione di vecchiaia: requisiti, importo soglia, cessazione del lavoro dipendente) - https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=%2FCircolari%2FCircolare+numero+35+del+14-03-2012.htm"
+  - "INPS, scheda 'Pensione di vecchiaia' (nel 2027 anche 71 anni e 1 mese con 5 anni di contributi effettivi) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.pensione-di-vecchiaia.html"
+  - "INPS, Messaggi n. 2124 del 26 giugno 2026 e n. 3527 del 2 novembre 2026 (madri lavoratrici: istanza per la trasformazione dell'assegno contributivo) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.trasformazione-aoi-in-pensione-di-vecchiaia-per-madri-lavoratrici-principali-novit.html"
+  - "INPS, notizia del marzo 2026 sulla circolare n. 28 del 16 marzo 2026 (pensione di vecchiaia a 67 anni e 1 mese nel 2027) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.pensioni-requisiti-aggiornati-per-il-2027-e-il-2028.html"
   - "INPS, Circolari n. 91 del 31 marzo 1995, n. 234 del 25 agosto 1995, n. 264 del 4 ottobre 1994 e n. 195 del 30 novembre 2015 (richiamate dal messaggio 4111)"
 status: published
 type: novita
@@ -26,19 +34,20 @@ image_alt: "Assegno ordinario di invalidità e lavoro dipendente: riduzione e tr
 
 # Assegno ordinario di invalidità e lavoro dipendente: quanto si riduce e quanto trattiene l'azienda (messaggio INPS 4111)
 
-**Ultimo aggiornamento: 29 dicembre 2026**
+**Ultimo aggiornamento: 30 dicembre 2026**
 
-Prendi l'**assegno ordinario di invalidità** (AOI) dell'INPS e lavori come dipendente? Allora il tuo assegno può essere tagliato **due volte**: una riduzione decisa dall'INPS in base al reddito e una **trattenuta in busta paga** fatta dal datore di lavoro. Con il **messaggio n. 4111 del 9 dicembre 2026** l'INPS ha chiarito come si calcolano e in che ordine. Qui ti spieghiamo le regole con tre esempi, e come possiamo controllare il tuo caso a Roma. In fondo trovi anche cosa cambia nella **domanda online dal 4 gennaio 2027** (messaggio INPS n. 4341 del 28 dicembre 2026).
+Prendi l'**assegno ordinario di invalidità** (AOI) dell'INPS e lavori come dipendente? Allora il tuo assegno può essere tagliato **due volte**: una riduzione decisa dall'INPS in base al reddito e una **trattenuta in busta paga** fatta dal datore di lavoro. Con il **messaggio n. 4111 del 9 dicembre 2026** l'INPS ha chiarito come si calcolano e in che ordine. Qui ti spieghiamo le regole con tre esempi, e come possiamo controllare il tuo caso a Roma. Trovi anche **requisiti, durata e rinnovo**, e cosa cambia nella **domanda online dal 4 gennaio 2027** (messaggio INPS n. 4341 del 28 dicembre 2026).
 
 ## In breve
 
 | | |
 |---|---|
 | **Di cosa parla** | assegno ordinario di invalidità (legge 222/1984) di chi lavora come dipendente |
+| **Requisiti** | capacità di lavoro ridotta a meno di un terzo; **5 anni di contributi**, di cui **3 negli ultimi 5** |
+| **Durata** | **3 anni**; il rinnovo si chiede nei **6 mesi prima** della scadenza o entro **120 giorni dopo** (ma perdi i mesi in mezzo) |
 | **Primo taglio (INPS)** | riduzione del **25%** o del **50%** se il reddito da lavoro supera **4 o 5 volte** il trattamento minimo |
 | **Limiti 2027 (provvisori)** | fino a **32.834,36 €** nessuna riduzione; fino a **41.042,95 €** il 25%; oltre il 50% |
 | **Secondo taglio (datore di lavoro)** | trattenuta del **50% della parte di assegno sopra il minimo** (631,43 € al mese nel 2027, provvisorio), solo con **meno di 40 anni** di contributi |
-| **La novità del messaggio** | per la riduzione conta il reddito **intero**, senza togliere la trattenuta fatta in busta paga |
 | **Clausola di salvaguardia** | passando di fascia non puoi stare peggio di chi ha il reddito massimo della fascia sotto |
 | **Domanda dal 4 gennaio 2027** | la procedura propone la gestione INPS (o quelle tra cui scegliere) in base all'estratto conto (messaggio 4341) |
 
@@ -49,6 +58,51 @@ Prendi l'**assegno ordinario di invalidità** (AOI) dell'INPS e lavori come dipe
 **È una prestazione INPS per i lavoratori con contributi la cui capacità di lavoro è ridotta a meno di un terzo; si può prendere anche continuando a lavorare.** Non va confuso con l'**invalidità civile** (pensione di invalidità, assegno mensile, accompagnamento): quella è assistenziale e ha regole diverse. Il messaggio 4111 riguarda solo l'assegno ordinario della legge 222/1984.
 
 Proprio perché si può lavorare, la legge prevede che l'assegno **si riduca** quando lo stipendio è alto. Le regole sono due e, dice l'INPS, **si applicano una dopo l'altra, non in alternativa**.
+
+## Quali sono i requisiti dell'assegno ordinario di invalidità?
+
+**Servono una capacità di lavoro ridotta a meno di un terzo e almeno 5 anni di contributi, di cui 3 negli ultimi 5.** Non devi smettere di lavorare.
+
+- **Salute:** la riduzione dipende da una malattia o da un difetto fisico o mentale. La valuta il medico dell'INPS.
+- **Contributi:** **260 settimane** in tutto, di cui **156 nei 5 anni prima della domanda**.
+- **Chi può chiederlo:** dipendenti iscritti all'Assicurazione generale obbligatoria, artigiani, commercianti, coltivatori diretti, coloni e mezzadri, iscritti alla Gestione separata.
+- **Contributi all'estero:** quelli dei Paesi UE o convenzionati con l'Italia possono contare per raggiungere il diritto.
+
+Alla domanda si allega il **certificato medico SS3**. Se i requisiti ci sono, l'assegno parte dal **primo giorno del mese dopo la domanda**.
+
+## Quanto dura l'assegno e come si rinnova?
+
+**Dura 3 anni e si rinnova su domanda: nei 6 mesi prima della scadenza oppure entro 120 giorni dopo.**
+
+- Se chiedi la conferma **nei 6 mesi prima**, il pagamento **non si interrompe**.
+- Se la chiedi dopo, hai **120 giorni** dalla scadenza, ma **perdi i mesi in mezzo**: il pagamento riparte dal mese dopo la domanda. Per esempio: scadenza 31 marzo, conferma chiesta il 10 giugno, pagamento dal 1° luglio.
+- Oltre i 120 giorni serve una **domanda nuova**.
+- Dopo **3 riconoscimenti di fila** l'assegno è confermato **in automatico**. L'INPS può sempre richiamarti a visita di revisione.
+
+**Il nostro consiglio:** segna la data di scadenza che trovi nella lettera dell'INPS e muoviti sei mesi prima.
+
+## Quanto spetta? L'integrazione al minimo
+
+**L'importo dipende dai tuoi contributi. Se è più basso del trattamento minimo, l'INPS può aggiungere una quota per avvicinarlo o portarlo al minimo, ma solo se hai redditi bassi.** Il minimo è **611,85 €** al mese nel 2026 e **631,43 €** nel 2027 (provvisorio).
+
+I limiti di reddito li fissa la legge 222/1984:
+
+- da solo: redditi soggetti a IRPEF fino a **2 volte l'assegno sociale** annuo;
+- se sei sposato e non separato: redditi della coppia fino a **3 volte l'assegno sociale** annuo.
+
+Nel conto entra anche l'assegno; la **casa in cui abiti non conta**. La quota aggiunta non può superare l'importo dell'assegno sociale: con un assegno molto basso puoi quindi restare sotto il minimo. Se superi il limite, perdi **tutta** l'integrazione: non esiste una quota parziale. I limiti 2027 in euro li aggiungiamo quando l'INPS pubblica la circolare.
+
+**Hai solo contributi dal 1996?** Dal **1° agosto 2025** l'integrazione può spettare anche a te, dopo la sentenza della Corte costituzionale n. 94/2025 (circolare INPS n. 20/2026). Se l'INPS non conosce i tuoi redditi, serve una domanda di **ricostituzione reddituale**. Se in passato ti avevano detto di no, puoi chiedere il **riesame**, salvo che ci sia già una sentenza definitiva.
+
+## Quando diventa pensione di vecchiaia?
+
+**L'INPS lo trasforma da solo in pensione di vecchiaia quando raggiungi età e contributi: nel 2027 servono 67 anni e 1 mese e almeno 20 anni di contributi.** Se lavori come dipendente, devi anche aver **chiuso il rapporto di lavoro**. Finché mancano i contributi, continui a prendere l'assegno.
+
+Se il tuo assegno è calcolato **tutto con il sistema contributivo**, perché hai contributi solo dal 1996, la pensione deve anche essere almeno pari all'**assegno sociale**. Se è più bassa, si aspettano i **71 anni e 1 mese** (nel 2027), con almeno 5 anni di contributi effettivi.
+
+La pensione non può essere più bassa dell'assegno che prendevi. Se l'assegno era tutto contributivo, il confronto si fa senza l'integrazione al minimo. Attenzione: la pensione di vecchiaia **contributiva** non si integra al minimo.
+
+**Sei madre e il tuo assegno è tutto contributivo?** Puoi avere un anticipo dell'età, ma non arriva da solo: va chiesto all'INPS con una domanda apposita. Muoviti con qualche mese di anticipo.
 
 ## Quando l'INPS riduce l'assegno del 25% o del 50%?
 
@@ -153,6 +207,14 @@ No. Se l'assegno è stato liquidato con almeno 40 anni di contributi, la tratten
 ### Devo dire al datore di lavoro che prendo l'assegno?
 
 Sì: devi dichiararlo per iscritto. L'azienda lo annota nel Libro unico del lavoro e applica la trattenuta giornaliera indicata dall'INPS nel modulo TE10-V.
+
+### Quanti contributi servono per l'assegno ordinario di invalidità?
+
+Almeno 260 settimane, cioè 5 anni, di cui 156 (3 anni) nei 5 anni prima della domanda. Possono contare anche i contributi versati nei Paesi UE o convenzionati.
+
+### Cosa succede se non chiedo il rinnovo in tempo?
+
+L'assegno scade dopo 3 anni. Hai ancora 120 giorni dopo la scadenza per chiedere la conferma, ma perdi i mesi in mezzo: il pagamento riparte dal mese dopo la domanda. Oltre i 120 giorni serve una domanda nuova. Se la chiedi nei 6 mesi prima, invece, il pagamento non si ferma.
 
 ### Cosa cambia nella domanda di assegno ordinario di invalidità dal 2027?
 
