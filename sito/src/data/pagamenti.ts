@@ -12,8 +12,10 @@ export const PAG_DATE: { cosa: string; quando: string; da: string; fino: string 
   { cosa: "Assegno Unico, nuove domande", quando: "ultima settimana di dicembre", da: "2026-12-24", fino: "2026-12-31" },
   { cosa: "Pensioni (Poste)", quando: "4 gennaio", da: "2027-01-04", fino: "2027-01-04" },
   { cosa: "Pensioni (banche)", quando: "5 gennaio", da: "2027-01-05", fino: "2027-01-05" },
+  { cosa: "Assegno Unico", quando: "dal 18 al 20 gennaio", da: "2027-01-18", fino: "2027-01-20" },
   { cosa: "Assegno Unico, nuove domande", quando: "ultima settimana di gennaio", da: "2027-01-25", fino: "2027-01-31" },
   { cosa: "Pensioni", quando: "1° febbraio", da: "2027-02-01", fino: "2027-02-01" },
+  { cosa: "Assegno Unico", quando: "dal 18 al 22 febbraio", da: "2027-02-18", fino: "2027-02-22" },
 ];
 
 /** Categorie degli articoli in cui compare il banner compatto. */
