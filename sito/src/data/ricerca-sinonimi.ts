@@ -355,7 +355,7 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
 
   // 7/12/2026: domande di Search Console (piano numeri del 7/12)
-  ...gruppo(["assegno unico gennaio", "assegno unico gennaio 2027", "pagamento assegno unico gennaio", "isee scaduto assegno unico"], ["Assegno unico gennaio 2027: quando arriva e quanto prendi", "/blog/assegno-unico-gennaio-2027-pagamento-importo-isee", "guida"]),
+  ...gruppo(["assegno unico gennaio", "assegno unico gennaio 2027", "pagamento assegno unico gennaio", "isee scaduto assegno unico", "calendario assegno unico", "calendario assegno unico 2027", "date assegno unico 2027", "assegno unico febbraio 2027"], ["Assegno unico 2027: date di pagamento e quanto prendi", "/blog/assegno-unico-gennaio-2027-pagamento-importo-isee", "guida"]),
   ...gruppo(["pensione gennaio", "pensione gennaio 2027", "pagamento pensione gennaio", "cedolino gennaio", "cedolino pensione gennaio 2027"], ["Pensione gennaio 2027: data di pagamento, aumento e cedolino", "/blog/pensione-gennaio-2027-data-pagamento-cedolino", "guida"]),
   ...gruppo(["somma aggiuntiva", "somma aggiuntiva naspi", "somma non imponibile", "bonus naspi", "somma aggiuntiva cassa integrazione"], ["Somma aggiuntiva NASpI 2026: quando arriva e quanto è", "/blog/somma-non-imponibile-naspi-cassa-integrazione-2026", "guida"]),
   ...gruppo(["c2 storico", "c2 storico online", "portale lazio lavoro", "sil regione lazio", "certificato stato di disoccupazione"], ["C2 storico online nel Lazio: come richiederlo", "/blog/c2-storico-lazio-come-richiederlo-online", "guida"]),
