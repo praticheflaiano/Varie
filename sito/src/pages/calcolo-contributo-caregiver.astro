@@ -2,7 +2,7 @@
 /**
  * Contributo caregiver 2027: verifica del profilo e del massimo del contributo (23/12/2026, richiesta di Antonio dopo il voto
  * definitivo del Senato). Regole e fonti in src/lib/contributo-caregiver.ts; tabella calcolata con la stessa funzione.
- * La legge entra in vigore il giorno dopo la Gazzetta e la piattaforma INPS non è ancora aperta: quando cambia qualcosa aggiornare
+ * Legge 29/12/2026 n. 239 (GU n. 301 del 29/12/2026), in vigore dal 30/12/2026; la piattaforma INPS non è ancora aperta: quando cambia qualcosa aggiornare
  * questa pagina, l'articolo /blog/legge-caregiver-familiare-ddl-senato-contributo e /caregiver (righe in docs/aggiornamenti-programmati.md).
  * La legge non parla di patronati: non scrivere che presentiamo noi la domanda finché l'INPS non dà istruzioni.
  */
@@ -16,7 +16,7 @@ const faqs = [
   { q: "Quanto prende il caregiver familiare dal 2027?", a: `Al massimo ${eur(1200)} a trimestre, circa 400 € al mese. Non è una cifra garantita: ogni trimestre un decreto fissa l'importo in base ai fondi e a quante persone lo hanno chiesto.` },
   { q: "Qual è il limite di ISEE per il contributo caregiver?", a: "25.000 €. Fino a 15.000 € l'importo è uguale per tutti, poi si riduce: con un ISEE di 20.000 € è la metà." },
   { q: "Se lavoro posso avere il contributo?", a: "Solo se i tuoi redditi da lavoro non superano 3.000 € lordi l'anno. Il riconoscimento e le tutele sul lavoro valgono invece anche per chi lavora." },
-  { q: "Quando si può fare la domanda?", a: "Non ancora. La legge deve essere pubblicata in Gazzetta Ufficiale e l'INPS deve aprire la piattaforma online: la legge dice entro il 2 gennaio 2027, ma al 23 dicembre 2026 l'INPS non ha dato una data." },
+  { q: "Quando si può fare la domanda?", a: "Non ancora. La legge è in vigore dal 30 dicembre 2026, ma l'INPS deve aprire la piattaforma online: la legge dice entro il 2 gennaio 2027 e al 30 dicembre 2026 l'INPS non ha ancora dato istruzioni." },
   { q: "Il verbale della legge 104 basta per il contributo?", a: "Da solo no. Per il profilo prevalente, l'unico con il contributo, deve essere certificata anche la non autosufficienza della persona assistita." },
   { q: "Il contributo conta nell'ISEE o si paga l'IRPEF?", a: "No. Non è tassato e non entra nel reddito dell'ISEE." },
 ];
@@ -33,12 +33,13 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   category="invalidita-civile"
   prenota={{ t: "Prenota: controlliamo verbale e ISEE", s: "In ufficio a Roma Vigne Nuove, dall'11 gennaio 2027" }}
   calcolo="la verifica del contributo caregiver"
-  updated="2026-12-23"
+  updated="2026-12-30"
   published="2026-12-23"
   image="/og/calcolo-contributo-caregiver.jpg"
   imageAlt="Contributo caregiver 2027: ti spetta?"
   related={["legge-caregiver-familiare-ddl-senato-contributo", "indennita-accompagnamento-2026-requisiti-importo-domanda", "legge-104-comma-1-comma-3-differenza-benefici"]}
   sources={[
+    { t: "Legge 29 dicembre 2026, n. 239, Gazzetta Ufficiale n. 301 del 29 dicembre 2026: articoli 2, 4, 14 e 18", url: "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-29&atto.codiceRedazionale=26G00255" },
     { t: "Senato della Repubblica, comunicato della seduta n. 488 del 23 dicembre 2026 (approvazione definitiva del ddl n. 2063)", url: "https://www.senato.it/lavori/assemblea/comunicato-di-seduta?num=488" },
     { t: "Atto Senato n. 2063, testo approvato: articoli 2, 4, 14 e 18", url: "https://www.senato.it/service/PDF/PDFServer/BGT/01524438.pdf" },
   ]}
@@ -52,7 +53,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     <ul>
       <li>Al massimo <strong>1.200 € a trimestre</strong>, dal 2027. L'importo vero si decide ogni tre mesi.</li>
       <li>Fino a <strong>15.000 €</strong> di ISEE è pieno, poi scende fino a zero a <strong>25.000 €</strong>.</li>
-      <li>La legge è stata <strong>approvata il 23 dicembre 2026</strong>, ma non è ancora in Gazzetta Ufficiale.</li>
+      <li>È la <strong>legge 29 dicembre 2026, n. 239</strong>, in vigore dal <strong>30 dicembre 2026</strong>.</li>
       <li><strong>Oggi la domanda non si può ancora fare</strong>: l'INPS deve aprire la piattaforma.</li>
     </ul>
   </blockquote>
@@ -108,11 +109,11 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
       </label>
       <button id="cg-b" type="button" style="align-self:flex-start;background:#5B3DF5;color:#fff;font-weight:800;border:0;border-radius:999px;padding:14px 26px;font-size:17px;cursor:pointer">Fai la verifica</button>
       <div id="cg-out" aria-live="polite"></div>
-      <p style="margin:0;font-size:14px;color:#3F3F5A">Verifica indicativa sul testo approvato, controllato il {AGGIORNATO_CAREGIVER}. Le risposte restano sul tuo dispositivo: non le salviamo. Il riconoscimento lo dà solo l'INPS.</p>
+      <p style="margin:0;font-size:14px;color:#3F3F5A">Verifica indicativa sul testo della legge 239/2026, controllato il {AGGIORNATO_CAREGIVER}. Le risposte restano sul tuo dispositivo: non le salviamo. Il riconoscimento lo dà solo l'INPS.</p>
     </form>
   </div>
 
-  <p><strong>Ultimo aggiornamento: 23 dicembre 2026.</strong> Regole del testo approvato in via definitiva dal Senato il 23 dicembre 2026 (Atto Senato n. 2063), non ancora pubblicato in Gazzetta Ufficiale.</p>
+  <p><strong>Ultimo aggiornamento: 30 dicembre 2026.</strong> Regole della legge 29 dicembre 2026, n. 239, pubblicata nella Gazzetta Ufficiale n. 301 del 29 dicembre 2026 e in vigore dal 30 dicembre 2026.</p>
 
   <h2>Quanto si prende con il contributo caregiver?</h2>
   <p><strong>Al massimo 1.200 € a trimestre</strong>, cioè circa 400 € al mese. Sopra i 15.000 € di ISEE la cifra scende in proporzione. Ecco il massimo possibile per una persona assistita:</p>
@@ -128,7 +129,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   <p>Sono <strong>circa 13 ore al giorno, tutti i giorni</strong>. Le ore devono risultare dal progetto di vita o dal PAI, il piano di assistenza fatto con i servizi sociali o sanitari. Se il piano c'è già ma non indica il caregiver, va integrato entro un anno: intanto valgono le ore dichiarate nella domanda. I criteri precisi per il conteggio li fisserà un decreto.</p>
 
   <h2>Quando arrivano i soldi?</h2>
-  <p>Il contributo parte <strong>dalla data della domanda</strong> e l'INPS lo paga dopo la fine del trimestre, dal terzo mese successivo. Esempio: per una domanda fatta tra gennaio e marzo, il pagamento arriva da giugno. Prima, però, servono la Gazzetta Ufficiale, la piattaforma INPS e un decreto sulle modalità di pagamento.</p>
+  <p>Il contributo parte <strong>dalla data della domanda</strong> e l'INPS lo paga dopo la fine del trimestre, dal terzo mese successivo. Esempio: per una domanda fatta tra gennaio e marzo, il pagamento arriva da giugno. Prima, però, servono la piattaforma INPS e un decreto sulle modalità di pagamento, previsto entro 30 giorni dal 30 dicembre 2026.</p>
 
   <h2>Cosa preparare adesso?</h2>
   <ol>

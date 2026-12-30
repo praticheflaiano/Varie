@@ -4,7 +4,8 @@
  * Fonti: scheda INPS n. 58828 (aggiornata al 18/6/2026): platea (all. 3 DPCM 159/2013), domanda online o tramite
  * ANMIC, UICI, ENS, ANFFAS, foto tessera, 60 giorni, durata max 10 anni, smarrimento, QR code; Ministero della Cultura
  * (ingresso gratuito nei musei statali per persona con disabilità e accompagnatore); convenzioni sul sito del Ministro
- * per le disabilità; direttiva (UE) 2024/2841.
+ * per le disabilità; direttiva (UE) 2024/2841; comunicato del Consiglio dei ministri n. 203 del 22/12/2026 (decreto approvato
+ * in via definitiva) e notizie del Ministro per le disabilità del 4/8/2026 e del 22/12/2026.
  * Prezzo del servizio confermato da Antonio il 10/11/2026: 10 € tesserati, 15 € non tesserati.
  */
 import BaseLayout from "~/layouts/BaseLayout.astro";
@@ -57,6 +58,7 @@ const props = {
   faqs: [
     { q: "La Disability Card si paga?", a: "No, la Carta è gratuita: la rilascia l'INPS. Si paga solo il nostro servizio se vuoi che la domanda la prepariamo e la inviamo noi: 10 € con la tessera, 15 € senza." },
     { q: "Quanto dura?", a: "Vale finché dura la condizione di disabilità e comunque non più di dieci anni dal rilascio." },
+    { q: "Cosa cambia con il nuovo decreto sulla Disability Card?", a: "Il Consiglio dei ministri lo ha approvato in via definitiva il 22 dicembre 2026, ma non è ancora in vigore. Il Ministro per le disabilità ha annunciato il riconoscimento in tutti i Paesi dell'Unione europea, la richiesta anche dall'app IO e la lettera A, che dà diritto all'accompagnatore, per tutti quelli che hanno la 104 grave (articolo 3, comma 3). Oggi la Carta si chiede come prima. Per il parcheggio leggi le <a href='/blog/contrassegno-disabili-cude-novita-10-anni-riforma'>novità del contrassegno</a>." },
     { q: "In quanto tempo arriva?", a: "L'INPS chiude la pratica entro 60 giorni dalla domanda completa. Poi la Carta viene stampata dal Poligrafico dello Stato e spedita da Poste Italiane." },
     { q: "Sostituisce il verbale di invalidità?", a: "Per dimostrare la tua condizione sì: l'INPS scrive che la Carta esonera dal possesso di altre certificazioni sulla disabilità. Chi deve verificarla legge il QR code e controlla i dati aggiornati sul servizio dell'INPS. Il verbale resta però il documento su cui si basano pensioni, permessi e altre prestazioni: conservalo." },
     { q: "Dà diritto a soldi o a permessi dal lavoro?", a: "No. La Carta non è una prestazione economica: serve a farti riconoscere e ad avere le agevolazioni previste dalle convenzioni. Per pensioni, accompagnamento e permessi della 104 ci sono domande diverse, che seguiamo come patronato." },
@@ -76,7 +78,7 @@ const usi = [
   { k: "Al posto dei verbali", t: "Mostri la Carta e basta", d: "Non devi più portare con te verbali e certificati. Chi deve controllare legge il QR code e vede, sul servizio dell'INPS, se la tua condizione è ancora valida.", tone: "c39" },
   { k: "Musei e cultura", t: "Ingressi gratuiti o ridotti", d: "Nei musei e nei luoghi della cultura dello Stato l'ingresso è gratuito per la persona con disabilità e per un accompagnatore: la Carta è il modo più semplice per dimostrarlo. Molti Comuni e fondazioni hanno firmato convenzioni per i propri musei e parchi archeologici.", tone: "c41" },
   { k: "Treni e trasporti", t: "Agevolazioni sui viaggi", d: "Tra le convenzioni c'è quella con Trenitalia: se sulla Carta c'è la lettera A, che indica il diritto all'accompagnatore, chi ti accompagna viaggia gratis. Condizioni e altre aziende sono nell'elenco ufficiale.", tone: "c40" },
-  { k: "In Europa", t: "Vale anche fuori dall'Italia", d: "La Carta nasce da un progetto europeo ed è riconosciuta negli altri Paesi dell'Unione che vi aderiscono. Una direttiva europea del 2024 la estenderà a tutti i Paesi UE per i soggiorni brevi.", tone: "c39" },
+  { k: "In Europa", t: "Vale anche fuori dall'Italia", d: "La Carta nasce da un progetto europeo ed è riconosciuta negli altri Paesi dell'Unione che vi aderiscono. Una direttiva europea del 2024 la estenderà a tutti i Paesi UE per i soggiorni brevi: le nuove regole si applicano dal 5 giugno 2028.", tone: "c39" },
 ];
 ---
 <BaseLayout title="Disability Card Roma: Carta europea disabilità, a chi spetta" description="Disability Card a Roma: a chi spetta, dove si usa e come richiederla. A Vigne Nuove la domanda la facciamo noi: 10 € con tessera, 15 € senza.">
@@ -104,7 +106,7 @@ const usi = [
         <p style="margin:0;font-size:16px;line-height:1.55;color:#E4DEFF">Le convenzioni attive sono pubblicate sul sito del Ministro per le disabilità. Lì trovi cosa spetta, dove e a quali condizioni.</p>
         <a href={CONVENZIONI} target="_blank" rel="noopener" style="align-self:flex-start;display:inline-flex;padding:13px 22px;border-radius:999px;background:#D4FF4F;color:#14142B;font-weight:800;text-decoration:none">Apri il sito del Ministro per le disabilità ↗</a>
       </div>
-      <p style="margin:0;font-size:14px;line-height:1.5;color:#4A4A63">Fonti: INPS, scheda "Carta europea della disabilità - Disability Card" (aggiornata al 18 giugno 2026); Ministero della Cultura, ingresso gratuito nei musei statali per le persone con disabilità e i loro accompagnatori; direttiva (UE) 2024/2841.</p>
+      <p style="margin:0;font-size:14px;line-height:1.5;color:#4A4A63">Fonti: INPS, scheda "Carta europea della disabilità - Disability Card" (aggiornata al 18 giugno 2026); Ministero della Cultura, ingresso gratuito nei musei statali per le persone con disabilità e i loro accompagnatori; direttiva (UE) 2024/2841; comunicato del Consiglio dei ministri n. 203 del 22 dicembre 2026; Ministro per le disabilità, notizie del 4 agosto e del 22 dicembre 2026.</p>
     </section>
   </ServiceLanding>
 </BaseLayout>

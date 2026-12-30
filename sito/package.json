@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "prebuild": "(node scripts/inventario.mjs || echo AVVISO inventario non aggiornato) && (node scripts/mappa-codice.mjs || echo AVVISO mappa del codice non aggiornata) && (node scripts/controllo-conoscenza.mjs --avvisi || echo AVVISO controllo della conoscenza non riuscito)",
+    "prebuild": "(node scripts/date-pagine.mjs || echo AVVISO date delle pagine non aggiornate) && (node scripts/inventario.mjs || echo AVVISO inventario non aggiornato) && (node scripts/mappa-codice.mjs || echo AVVISO mappa del codice non aggiornata) && (node scripts/controllo-conoscenza.mjs --avvisi || echo AVVISO controllo della conoscenza non riuscito)",
     "build": "node scripts/sync-content.mjs && astro build && pagefind --site dist",
     "preview": "astro preview",
     "astro": "astro",

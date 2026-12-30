@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-23. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-29. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-298 file, 5 senza descrizione.
+307 file, 5 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -93,6 +93,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/tools/AltriCalcolatori.astro` — Riquadro "Altri calcolatori gratuiti" (27/11/2026) da mettere in fondo alle pagine, dopo il testo.
 - `sito/src/components/tools/InvaliditaPercorso.svelte` — Calcolo della percentuale di invalidità a 3 passi (Malattie con la chat, Domande, Risultato) nello slot "tool" di /calcolo-percentuale-invalidita, montato con client:load.
 - `sito/src/components/tools/ProssimoPasso.astro` — "Passo successivo" sotto un calcolatore (7/12/2026, piano conversioni approvato da Antonio): dopo il risultato chi ha fatto il calcolo trova subito Prenota e un WhatsApp con il messaggio già scritto …
+- `sito/src/components/tools/RichiestaAssegnoUnico.astro` — "Chiedi la domanda online": quattro risposte che preparano il messaggio WhatsApp per la domanda di Assegno Unico a distanza (28/12/2026, ok di Antonio).
 - `sito/src/components/tools/RichiestaInvalidita.astro` — "Fai domanda con noi": 4 domande che preparano il messaggio WhatsApp per una pratica di invalidità o 104 (23/12/2026, richiesta di Antonio: più persone che presentano la domanda di invalidità con noi).
 
 ## sito/src/components/ui/
@@ -101,6 +102,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/ui/BannerPagamenti.astro` — Banner che porta a /pagamenti-inps (richiesta di Antonio del 26/11/2026).
 - `sito/src/components/ui/Button.astro` — Pulsante o link con varianti e icona: usato in 404, /contatti, /zone e ZonaPage.
 - `sito/src/components/ui/Card.astro` — Contenitore a scheda generico; nessun import al 28/11/2026 (codice morto).
+- `sito/src/components/ui/ChiusuraAcquisti.astro` — Riga vicino ai pulsanti di acquisto: durante una chiusura (CLOSURES) dice quando iniziamo a lavorare.
 - `sito/src/components/ui/DaCasa.astro` — Blocco "Fallo da casa": uguale in tutte le pagine servizio, subito prima di "Come preferisci?".
 - `sito/src/components/ui/FaqList.astro` — Domande frequenti come riquadri apribili <details> (27/11/2026): sostituisce Accordion.svelte.
 - `sito/src/components/ui/GoogleReviews.astro` — Recensioni Google trascritte, con il link per verificarle sulla scheda.
@@ -122,6 +124,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/bonus.json` — Scopri cosa ti spetta - catalogo misure (Roma e Lazio)
 - `sito/src/data/calcolatori.ts` — Calcolatori e test gratuiti del sito (27/11/2026).
 - `sito/src/data/dacasa.ts` — Dati del blocco "Fallo da casa" (componente ui/DaCasa.astro), 14/11/2026.
+- `sito/src/data/date-pagine.json` — (senza descrizione)
 - `sito/src/data/documenti-online.ts` — Catalogo dei documenti online venduti dal sito (pagine /documenti-online e /documenti-online/<slug>).
 - `sito/src/data/domande-momento.ts` — "Le domande del momento" (28/11/2026): riquadro in home e in fondo a /pagamenti-inps (componente src/components/home/DomandeMomento.astro).
 - `sito/src/data/guida-documenti.ts` — "Quale documento ti serve?" su /documenti-online: dalla situazione della persona ai documenti giusti, in ordine (Antonio, 22/12/2026: renderlo facile).
@@ -142,13 +145,13 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/data/volture-decesso.ts` — Voci della pagina /volture-dopo-decesso (23/12/2026).
 
 ## sito/src/fragments/
-- `sito/src/fragments/730.html` — Frammento HTML grezzo incollato in `sito/src/pages/730.astro`.
+- `sito/src/fragments/730.html` — Frammento HTML grezzo incollato in `sito/src/consts.ts`, `sito/src/pages/730.astro`.
 - `sito/src/fragments/assegno-unico.html` — Frammento HTML grezzo incollato in `sito/src/pages/assegno-unico.astro`.
 - `sito/src/fragments/grazie.html` — Frammento HTML grezzo incollato in `sito/src/pages/grazie.astro`.
 - `sito/src/fragments/invalidita-104.html` — Frammento HTML grezzo incollato in `sito/src/consts.ts`, `sito/src/pages/invalidita-104.astro`.
 - `sito/src/fragments/isee.html` — Frammento HTML grezzo incollato in `sito/src/pages/isee.astro`.
 - `sito/src/fragments/naspi.html` — Frammento HTML grezzo incollato in `sito/src/pages/naspi.astro`.
-- `sito/src/fragments/successioni.html` — (senza descrizione) Frammento HTML non importato da nessun file.
+- `sito/src/fragments/successioni.html` — Frammento HTML grezzo incollato in `sito/src/consts.ts`.
 
 ## sito/src/layouts/
 - `sito/src/layouts/ArticleLayout.astro` — Layout degli articoli del blog (/blog/<slug>): indice, FAQPage dal markdown, colonna PageAside.
@@ -165,6 +168,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/lib/invalidita-guida.ts` — Percorso guidato di /calcolo-percentuale-invalidita: aree, condizioni, nomi semplici, ricerca e "cosa portare".
 - `sito/src/lib/invalidita-percorso.ts` — Logica del percorso a passi di /calcolo-percentuale-invalidita (Malattie, Domande, Risultato), senza interfaccia.
 - `sito/src/lib/invalidita.ts` — Stima della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (pagina /calcolo-percentuale-invalidita).
+- `sito/src/lib/pensione-casalinghe.ts` — Pensione del Fondo casalinghe e casalinghi dell'INPS (27/12/2026, richiesta di Antonio).
 - `sito/src/lib/ravvedimento.ts` — Ravvedimento operoso per omesso o tardivo versamento di IMU, TARI e altri tributi senza dichiarazione periodica (pagina /calcolo-ravvedimento-operoso, 21/12/2026; richiesta di Antonio: "tutti i calcolatori che servono").
 - `sito/src/lib/rehype-a11y.mjs` — Accessibilita degli articoli (regola del 24/11/2026): vale per tutto il markdown.
 - `sito/src/lib/rehype-faq.mjs` — Domande frequenti degli articoli come riquadri apribili (richiesta di Antonio del 26/11/2026).
@@ -203,6 +207,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/calcolo-imposte-successione.astro` — Calcolatore imposte di successione (SuccessioniCalc), impaginazione da calcolatori-larghi.css.
 - `sito/src/pages/calcolo-maternita-congedi.astro` — Calcolo maternità e congedi: calendario completo (maternità all'80%, paternità al 100%, congedo parentale all'80% e al 30%).
 - `sito/src/pages/calcolo-naspi.astro` — Calcolo NASpI (strumento arrivato dal portale domandedisoccupazione.it il 25/11/2026; dal 26/11/2026 impaginato come gli articoli con ToolGuideLayout e logica ricontrollata).
+- `sito/src/pages/calcolo-pensione-casalinghe.astro` — Calcolo della pensione del Fondo casalinghe INPS (27/12/2026, richiesta di Antonio: "capire i requisiti e quanto spetta").
 - `sito/src/pages/calcolo-percentuale-invalidita.astro` — Calcolo (stima) della percentuale di invalidità civile con la tabella del DM Sanità 5 febbraio 1992 (29/11/2026, richiesta di Antonio).
 - `sito/src/pages/calcolo-ravvedimento-operoso.astro` — Calcolo del ravvedimento operoso per IMU, TARI e altri tributi senza dichiarazione periodica (21/12/2026, strategia dei calcolatori approvata da Antonio).
 - `sito/src/pages/calcolo-somma-aggiuntiva-naspi.astro` — Calcolo della somma aggiuntiva (somma non imponibile) su NASpI, disoccupazione agricola e cassa integrazione (21/12/2026, strategia dei calcolatori approvata da Antonio: oltre 3.000 impressioni in 90 …
@@ -235,7 +240,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/pages/pagamenti-inps.astro` — Pagina fissa "Pagamenti INPS": l'URL resta /pagamenti-inps, cambia solo il mese.
 - `sito/src/pages/pensioni.astro` — Pagina servizio patronato pensioni (ServiceLanding).
 - `sito/src/pages/prenota-isee.astro` — Prenotazione ISEE 2027 con il calendario dentro la pagina (21/12/2026, piano "prenotazioni ISEE" di Antonio, solo organico).
-- `sito/src/pages/prenota.astro` — Pagina /prenota: scelta tra ufficio, videochiamata e richiesta online, poi link ai servizi.
+- `sito/src/pages/prenota.astro` — Pagina /prenota (rifatta il 26/12/2026, ok di Antonio dopo la prova da telefono): prima si sceglie la pratica, poi il calendario giusto si apre dentro la pagina.
 - `sito/src/pages/prezzi.astro` — /prezzi - Prezzi delle pratiche (27/11/2026, aggiornato il 28/11/2026).
 - `sito/src/pages/privacy.astro` — Privacy policy (testo legale).
 - `sito/src/pages/quale-isee.astro` — Strumento interattivo "Quale ISEE ti serve": domande a scelta, risultato con tipo di ISEE, spiegazione, documenti e contatti.
@@ -356,6 +361,10 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/api/_report/report.py` — Documenti Openapi richiesti dall'ufficio dalla pagina riservata /riservata/report-persona.
 - `sito/api/_report/test_report.py` — Prove del Report Persona con Openapi e GHL finti (un piccolo server locale) e archivio su cartella.
 
+## sito/api/_sms/
+- `sito/api/_sms/sms.py` — SMS veri con Openapi (sms.openapi.com) per le campagne delle scadenze, chiamati dai workflow di GHL.
+- `sito/api/_sms/test_sms.py` — Prove degli SMS con Openapi e GHL finti.
+
 ## sito/api/documenti/
 - `sito/api/documenti/ordine.py` — Documenti online - funzione pubblica della pagina /visure-catastali (vedi _documenti/ordini.py).
 - `sito/api/documenti/pagamento.py` — Documenti online - avviso di pagamento da GHL (azione "Webhook" del workflow che parte dall'ordine dei prodotti "Documenti online").
@@ -366,6 +375,9 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/api/report/
 - `sito/api/report/avviso.py` — Report Persona - avvisi e manutenzione, senza accesso dell'utente.
 - `sito/api/report/persona.py` — Documenti Openapi - funzione della pagina riservata /riservata/report-persona (uso interno dell'ufficio).
+
+## sito/api/sms/
+- `sito/api/sms/invia.py` — POST /api/sms/invia con intestazione x-sms-chiave: lo chiama il workflow GHL di una campagna, un contatto per volta (i gruppi di 20 li fa l'azione Drip di GHL).
 
 ## sito/api/stima/
 - `sito/api/stima/elabora.py` — Stima e Calcolo della pensione - elaborazione DOPO il pagamento.
@@ -378,6 +390,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/scripts/
 - `sito/scripts/controllo-conoscenza.mjs` — Controllo della conoscenza scritta (regola di Antonio del 28/11/2026): segnala riferimenti a file che non esistono più, CLAUDE.md troppo lungo e regole per cartella i cui `paths` non trovano nessun file.
 - `sito/scripts/controllo-invalidita-inps.py` — Controlla che ogni voce di sito/src/data/invalidita-inps.ts corrisponda alla riga delle Linee guida INPS (vault/riferimenti/linee-guida-inps-invalidita/testo.txt): pagina, codice ICD-9, minimo e …
+- `sito/scripts/date-pagine.mjs` — Date vere di ultima modifica delle pagine, per il lastmod della sitemap (astro.config.mjs).
 - `sito/scripts/esperienza.py` — Tabella "esperienza degli utenti" per pagina (skill esperienza-utenti).
 - `sito/scripts/genera-og-card.py` — Genera le immagini OG 1200x630 degli articoli con lo stesso stile delle schede già pubblicate (fondo viola o blu notte, etichetta categoria verde lime, badge rosa del tipo, titolo bianco).
 - `sito/scripts/generate-og-via-openrouter.py` — Genera immagini OG (Open Graph) per gli articoli del blog via OpenRouter + Google Gemini 2.5 Flash Image (Nano Banana).

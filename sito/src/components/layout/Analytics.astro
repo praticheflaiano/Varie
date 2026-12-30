@@ -2,6 +2,9 @@
 // Statistiche: Google Analytics 4 con Consent Mode v2 e Microsoft Clarity (partono solo dopo "Accetta")
 // + Vercel Web Analytics (senza cookie). Banner di consenso con Accetta/Rifiuta.
 const GA_ID = "G-R9QW21KB4Y";
+// Avviso corto nelle pagine di prenotazione (26/12/2026): quello lungo copriva i pulsanti sul telefono. Stessi strumenti e
+// stesse finalità, testo più breve. Sul resto del sito dopo la rimisura della PR #175 (4/1/2027), per non falsarla.
+const corto = Astro.url.pathname.startsWith("/prenota");
 ---
 <script is:inline define:vars={{ GA_ID }}>
   window.dataLayer = window.dataLayer || [];
@@ -36,12 +39,16 @@ const GA_ID = "G-R9QW21KB4Y";
 </script>
 <script is:inline defer src="/_vercel/insights/script.js"></script>
 
-<div id="pf-cookie" class="pf-cookie" role="dialog" aria-live="polite" aria-label="Consenso ai cookie statistici" hidden>
+<div id="pf-cookie" class:list={["pf-cookie", { "pf-cookie--corto": corto }]} role="dialog" aria-live="polite" aria-label="Consenso ai cookie statistici" hidden>
+  {corto ? (
+    <p>Con il tuo ok usiamo cookie statistici (Google Analytics, Microsoft Clarity) e, se ci contatti, colleghiamo le pagine viste alla tua richiesta (GoHighLevel). Niente pubblicità. <a href="/cookie">Cookie policy</a></p>
+  ) : (
   <p>
     <strong>Ci aiuti a migliorare il sito?</strong> Con il tuo ok usiamo cookie statistici (Google Analytics e Microsoft Clarity)
     per capire quali pagine sono poco chiare e, se poi ci contatti, colleghiamo le pagine che hai visto alla tua richiesta
     nel nostro gestionale clienti (GoHighLevel). Niente pubblicità, e puoi cambiare idea quando vuoi. <a href="/cookie">Cookie policy</a>
   </p>
+  )}
   <div class="pf-cookie-btn">
     <button type="button" data-consenso="no">Rifiuta</button>
     <button type="button" data-consenso="si">Accetta</button>
@@ -54,6 +61,9 @@ const GA_ID = "G-R9QW21KB4Y";
   .pf-cookie-btn{display:flex;gap:10px;margin-top:12px}
   .pf-cookie-btn button{flex:1;padding:11px 14px;border-radius:999px;font-weight:700;font-size:15px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
   .pf-cookie-btn button[data-consenso="si"]{background:#fff;color:#14142B}
+  .pf-cookie--corto{left:0;right:0;bottom:0;border-radius:16px 16px 0 0;padding:10px 14px calc(12px + env(safe-area-inset-bottom));font-size:13px;line-height:1.4}
+  .pf-cookie--corto .pf-cookie-btn{margin-top:8px}
+  .pf-cookie--corto .pf-cookie-btn button{padding:7px 14px;font-size:14px}
   .pf-cookie[hidden]{display:none}
 </style>
 

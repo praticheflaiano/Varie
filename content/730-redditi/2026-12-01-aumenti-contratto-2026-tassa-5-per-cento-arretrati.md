@@ -143,6 +143,7 @@ La parte al 5% non entra nel reddito complessivo. Per il trattamento integrativo
 
 ## Articoli correlati
 
+- [Busta paga più bassa a dicembre o gennaio: cos'è il conguaglio](/blog/busta-paga-conguaglio-dicembre-gennaio-cosa-controllare)
 - [Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027](/blog/spese-detraibili-entro-31-dicembre-2026-730-2027)
 - [Dichiarazione dei redditi 730/2026: guida con documenti e scadenze](/blog/guida-730-2026-documenti-scadenze)
 - [Somma non imponibile su NASpI e cassa integrazione 2026](/blog/somma-non-imponibile-naspi-cassa-integrazione-2026)

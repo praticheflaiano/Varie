@@ -62,6 +62,9 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["calcolo naspi", "calcolare naspi", "naspi calcolo", "calcolatore naspi", "simulatore naspi", "simulazione naspi", "quanto prendo naspi", "quanto spetta naspi", "importo naspi", "stima naspi", "quanto dura la naspi", "durata naspi", "naspi netto", "quanto si prende naspi", "naspi quanto si prende", "naspi al mese", "quanto e la naspi"], ["Calcolo NASpI: quanto ti spetta e per quanto", "/calcolo-naspi", "calcolatore"]),
   ...gruppo(["dis coll", "discoll", "dis-coll", "disoccupazione collaboratori", "disoccupazione co co co", "disoccupazione cococo", "disoccupazione assegnisti", "disoccupazione dottorandi"], ["DIS-COLL 2026: disoccupazione dei collaboratori", "/naspi/dis-coll", "guida"]),
   ...gruppo(["disoccupazione agricola", "disoccupazione braccianti", "disoccupazione operai agricoli", "ds agricola", "102 giornate"], ["Disoccupazione agricola 2026: domanda entro il 31 marzo 2027", "/blog/disoccupazione-agricola-2026-domanda-31-marzo-2027", "guida"]),
+  // pensione casalinghe (27/12/2026): il calcolatore, poi la guida
+  ...gruppo(["calcolo pensione casalinghe", "calcolatore pensione casalinghe", "quanto prende una casalinga di pensione", "simulazione pensione casalinghe"], ["Calcolo pensione casalinghe", "/calcolo-pensione-casalinghe", "calcolatore"]),
+  ...gruppo(["pensione casalinghe", "pensione casalinga", "fondo casalinghe", "contributi casalinghe", "casalinga pensione requisiti", "pensione casalinghe 2027", "pensione senza aver lavorato"], ["Pensione casalinghe 2027: requisiti, età e quanto spetta", "/blog/pensione-casalinghe-2027-requisiti-eta-quanto-spetta", "guida"]),
   // ravvedimento operoso (21/12/2026)
   ...gruppo(["ravvedimento operoso", "ravvedimento", "calcolo ravvedimento", "ravvedimento imu", "ravvedimento tari", "rata saltata", "pagato in ritardo", "sanzione ritardo f24", "interessi legali 2027", "ravvedimento operoso 2027"], ["Calcolo ravvedimento operoso IMU e TARI", "/calcolo-ravvedimento-operoso", "calcolatore"]),
   // "somma aggiuntiva naspi" e simili: il calcolatore (21/12/2026), poi l'articolo
@@ -107,6 +110,8 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(["bollette", "bolletta", "bolletta luce", "bolletta gas", "luce e gas", "luce gas", "bolletta alta", "cambiare fornitore", "luce", "gas"], ["Controllo bollette luce e gas, gratis", "/luce-gas", "servizio", true]),
 
   // 730 e tasse
+  ...gruppo(["conguaglio", "conguaglio busta paga", "conguaglio irpef", "conguaglio fine anno", "busta paga piu bassa", "busta paga dicembre", "busta paga gennaio", "stipendio piu basso", "stipendio dicembre", "stipendio gennaio", "due cu", "due datori di lavoro", "due lavori", "trattamento integrativo", "bonus renzi", "taglio cuneo", "fringe benefit", "restituire bonus", "controllo busta paga", "leggere busta paga"], ["Busta paga più bassa: il conguaglio e cosa controllare", "/blog/busta-paga-conguaglio-dicembre-gennaio-cosa-controllare", "guida"], ["Modello 730: la dichiarazione dei redditi", "/730", "servizio", true]),
+  ...gruppo(["730 2027", "dichiarazione dei redditi 2027", "dichiarazione redditi 2027", "modello 730 2027", "scadenza 730 2027", "modello redditi 2027", "novita 730 2027", "precompilata 2027", "quando esce il 730 2027", "cu 2027", "certificazione unica 2027", "irpef 33", "quadro z", "730 colf", "730 badante", "dichiarazione redditi colf"], ["Dichiarazione dei redditi 2027: novità e scadenze", "/blog/dichiarazione-redditi-2027-730-novita-scadenze", "guida"], ["Modello 730: la dichiarazione dei redditi", "/730", "servizio", true]),
   ...gruppo(
     ["730", "modello 730", "dichiarazione dei redditi", "dichiarazione redditi", "precompilata", "730 precompilato", "dichiarazione precompilata", "rimborso irpef", "modello redditi", "redditi pf", "unico", "740", "dichiarazzione dei redditi", "dichiarazione dei reddito"],
     ["Modello 730: la dichiarazione dei redditi", "/730", "servizio", true],
@@ -163,8 +168,10 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ...gruppo(
     ["bonus nido", "bonus asilo nido", "asilo nido", "nido", "bonus asilo"],
     ["Bonus nido: domanda e ricevute", "/blog/bonus-asilo-nido-2026-3600-euro-domanda-inps", "guida"],
+    ["Bonus nido 2027: importi e chi non rifà la domanda", "/blog/bonus-nido-2027-domanda-importi", "guida"],
     ["Bonus nido, nuovi nati e maternità: la domanda", "/bonus-famiglia", "servizio", true],
   ),
+  ...gruppo(["bonus nido 2027", "asilo nido 2027", "bonus asilo nido 2027"], ["Bonus nido 2027: importi e chi non rifà la domanda", "/blog/bonus-nido-2027-domanda-importi", "guida"]),
   ...gruppo(
     ["bonus nuovi nati", "bonus nascita", "bonus 1000 euro", "bonus bebe", "bonus neonato", "nuovi nati", "bonus figli"],
     ["Bonus nuovi nati: 1.000 euro per ogni figlio", "/blog/bonus-nuovi-nati-1000-euro-domanda-120-giorni", "guida"],
@@ -172,7 +179,9 @@ export const VOCI_RICERCA: VoceRicerca[] = [
   ),
   // 22/12/2026: novità della legge di bilancio 2027
   ...gruppo(["bonus 300 euro", "300 euro", "over 75", "salute 75", "carta over 75", "bonus anziani", "carta 300 euro"], ["Bonus 300 euro over 75", "/blog/bonus-300-euro-over-75-salute-domanda-inps", "guida"]),
-  ...gruppo(["conto cointestato", "stipendio cointestato", "iban stipendio", "stipendio conto"], ["Stipendio sul conto cointestato", "/blog/stipendio-conto-cointestato-2027-cosa-cambia", "guida"]),
+  // 24/12/2026: card del Comune per gli anziani (Farmacap)
+  ...gruppo(["rome for senior", "roma for senior", "card 150 euro", "150 euro", "card anziani", "farmacap", "card farmacia", "carta anziani roma"], ["Rome for Senior: card da 150 euro", "/blog/rome-for-senior-card-150-euro-anziani-farmacap", "guida"]),
+  ...gruppo(["conto cointestato", "stipendio cointestato", "iban stipendio", "stipendio conto", "pensione cointestato", "pensione conto cointestato"], ["Stipendio sul conto cointestato", "/blog/stipendio-conto-cointestato-2027-cosa-cambia", "guida"]),
   // 3/12/2026: Fondo "Valore nuovi nati" (legge di bilancio 2027, art. 58)
   ...gruppo(
     ["valore nuovi nati", "fondo nuovi nati", "salvadanaio inps", "salvadanaio neonati", "salvadanaio", "100 euro neonati", "100 euro all'anno bambini", "conto neonati inps", "salvadanaio nuovi nati", "100 euro nuovi nati"],
@@ -297,8 +306,9 @@ export const VOCI_RICERCA: VoceRicerca[] = [
     ["Calcolo bollo auto Lazio ed esenzioni", "/calcolo-bollo-auto", "calcolatore"],
     ["Esenzione bollo auto per disabili nel Lazio", "/blog/esenzione-bollo-auto-disabili-lazio-requisiti-domanda", "guida"],
   ),
+  ...gruppo(["carta identita over 70", "carta d identita 70 anni", "carta identita settantenni", "carta identita anziani", "carta identita illimitata", "carta identita validita illimitata", "cie illimitata", "cie over 70", "rinnovo carta identita dopo 70 anni"], ["Carta d'identità dopo i 70 anni: chi non rinnova più", "/blog/carta-identita-over-70-validita-illimitata-cie", "guida"]),
   ...gruppo(
-    ["carta d identita", "carta di identita", "carta identita", "cie", "carta d identita elettronica", "documento di identita", "carta identita cartacea"],
+    ["carta d identita", "carta di identita", "carta identita", "cie", "carta d identita elettronica", "documento di identita", "carta identita cartacea", "carta identita vecchia", "carta identita di carta", "carta identita scaduta", "rinnovo carta identita", "open day cie", "agenda cie", "prenotare cie", "costo cie", "documento provvisorio"],
     ["Carta d'identità cartacea: cosa cambia", "/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma", "guida"],
   ),
   ...gruppo(

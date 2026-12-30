@@ -3,7 +3,7 @@ title: "Addizionale comunale IRPEF Roma 2027: aliquote 0,6% e 0,8%, esenzione fi
 seo_title: "Addizionale comunale IRPEF Roma 2027: 0,6% e 0,8%"
 slug: "addizionale-comunale-irpef-roma-2027-aliquote-esenzione"
 date: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-24
 category: "imu-tributi-locali"
 tags: ["addizionale comunale", "irpef", "roma", "tasse", "pensionati", "busta paga"]
 meta_description: "Addizionale comunale IRPEF Roma 2027: 0,6% da 14.000 a 28.000 €, 0,8% oltre, esenti fino a 14.000 €. Esempi di risparmio e quando lo vedi. CAF a Roma."
@@ -16,6 +16,7 @@ sources:
   - "D.L. 13 agosto 2011, n. 138, art. 1, comma 11 (aliquote differenziate solo per scaglioni IRPEF; soglia di esenzione) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2011-08-13;138"
   - "Camera dei deputati, dossier FI0042 sulle addizionali IRPEF (oltre la soglia di esenzione l'addizionale si applica a tutto il reddito; aliquote per scaglioni IRPEF) - https://documenti.camera.it/leg19/dossier/testi/FI0042.htm"
   - "Agenzia delle Entrate, Circolare n. 23/E del 20 aprile 2007 (soglia di esenzione, domicilio fiscale al 1° gennaio, base imponibile al netto degli oneri deducibili, acconto trattenuto dal sostituto d'imposta) - https://www.agenziaentrate.gov.it/portale/documents/20143/301381/Circolare+n+23+del+20+04+2007_circ_23_2007.pdf/6558470d-aea1-ddb1-e124-950cb2c1bf60"
+  - "Consiglio regionale del Lazio, notizia del 23/12/2026, «Manovra economica 2027, il Consiglio regionale del Lazio approva stabilità e bilancio» (aliquota agevolata dell'1,73% estesa da 28.000 a 35.000 euro di reddito imponibile per il 2027) - https://consiglio.regione.lazio.it/?id=3729&vw=newsDettaglio"
   - "INPS, Circolare n. 153 del 19 dicembre 2025 (rinnovo pensioni 2026, par. 7.2: addizionali a saldo in 11 rate da gennaio a novembre, acconto dell'addizionale comunale da marzo a novembre) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16484_Circolare-numero-153-del-19-12-2025.pdf"
 status: published
 type: novita
@@ -25,7 +26,7 @@ image_alt: "Addizionale comunale IRPEF Roma 2027: nuove aliquote 0,6% e 0,8%"
 
 # Addizionale comunale IRPEF Roma 2027: aliquote 0,6% e 0,8%, esenzione fino a 14.000 € e quanto risparmi
 
-**Ultimo aggiornamento: 22 dicembre 2026**
+**Ultimo aggiornamento: 24 dicembre 2026**
 
 Se vivi a **Roma** e lavori o sei in pensione, dal **2027** pagherai meno **addizionale comunale IRPEF**. Il 21 dicembre 2026 Roma Capitale ha annunciato il via libera al bilancio 2027-2029, con la riduzione dell'addizionale. Qui trovi quanto paghi, quanto risparmi con esempi e quando lo vedrai in busta paga o nella pensione.
 
@@ -90,7 +91,13 @@ Se nel 2026 hai cambiato casa o lavoro, nel 730 controlliamo che l'addizionale s
 
 ## E l'addizionale regionale del Lazio?
 
-**È un'altra tassa: quella regionale la decide la Regione Lazio, non Roma Capitale.** Se per il 2027 cambia, lo scriveremo appena c'è la legge regionale pubblicata.
+**Scende anche quella per molti: nel 2027 l'aliquota dell'1,73% vale fino a 35.000 euro di reddito imponibile, invece di 28.000.** Lo ha comunicato il Consiglio regionale del Lazio il **23 dicembre 2026**, con l'approvazione della legge di stabilità regionale 2027.
+
+- **Fino a 28.000 euro**: non cambia nulla, paghi già l'1,73%.
+- **Oltre 28.000 e fino a 35.000 euro**: passi all'aliquota agevolata dell'1,73%.
+- **Oltre 35.000 euro**: la notizia del Consiglio regionale non parla di riduzioni.
+
+L'addizionale regionale quindi **non sparisce**: si paga, ma con l'aliquota più bassa. Vale per i redditi del **2027**: il 730 del 2027, che riguarda i redditi 2026, segue ancora le regole vecchie. Al 24 dicembre 2026 aspettiamo il testo pubblicato della legge regionale.
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 

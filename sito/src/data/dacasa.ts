@@ -7,7 +7,7 @@
  * Se "moduloUrl" manca, il pulsante "Inizia ora" apre WhatsApp con il testo "Vorrei fare da casa: <servizio>".
  * Non promettere videochiamata prenotabile online ne firma a distanza.
  */
-import { CONTACT } from "~/consts";
+import { ACQUISTI_ONLINE_ATTIVI, CONTACT } from "~/consts";
 
 export type DaCasaSlug = "isee" | "assegno-unico" | "730" | "dimissioni" | "successioni";
 
@@ -124,22 +124,30 @@ export const DACASA: Record<DaCasaSlug, DaCasaDati> = {
     cosaPortareId: "assegno-unico",
     titolo: "Assegno Unico da casa",
     waNome: "Assegno Unico",
-    lead: "Domanda, rinnovo o variazione dal telefono. L'ISEE che serve è gratis e lo facciamo nello stesso pacchetto.",
-    prezzo: { value: "19 €", sotto: "15 € con la tessera", nota: "Il pacchetto con l'ISEE costa solo la domanda: l'ISEE è gratis. Paghi dopo il controllo dei documenti." },
+    // ISEE solo in ufficio (Antonio, 7/12 e 17/12/2026): qui non si propone il "pacchetto" a distanza (corretto il 28/12/2026)
+    lead: "Domanda o variazione dal telefono, da tutta Italia. Se prendi già l'assegno e ti è solo scaduto l'ISEE, la domanda non va rifatta.",
+    prezzo: { value: "19 €", sotto: "15 € con la tessera", nota: "Paghi dopo il controllo dei documenti." },
     include: [
-      "Pacchetto ISEE + Assegno Unico: l'ISEE è gratis",
       "Controllo dei documenti prima dell'invio",
-      "Domanda, rinnovo o variazione inviata all'INPS",
+      "Domanda o variazione preparata con te e inviata all'INPS",
       "Ricevuta su WhatsApp",
     ],
     documenti: [
+      "Il tuo SPID o la tua CIE attivi: li usi tu, non ci mandi codici",
       "Documenti e codici fiscali di genitori e figli",
       "IBAN su cui ricevere l'assegno",
-      "I documenti per l'ISEE (lista nella pagina ISEE)",
+      "L'ISEE, se ne hai uno valido. Senza ISEE spettano gli importi minimi: da noi si fa gratis, solo in ufficio a Roma",
       "Eventuale certificato di disabilità del figlio",
       "Permesso di soggiorno, se non sei cittadino italiano o dell'Unione europea",
     ],
-    passi: [P_MODULO, P_DOC, P_CONTROLLO, P_PAGA, P_FIRMA(FIRMA)],
+    passi: [
+      { t: "Ci dici cosa ti serve", d: "Prima domanda, un figlio in più o un dato cambiato: ci scrivi su WhatsApp." },
+      // con lo SPID o la CIE del cittadino, mai con il mandato di patronato (Antonio, 29/12/2026, risposta ENASC; procedura 10)
+      P_DOC, P_CONTROLLO, P_PAGA,
+      { t: "La inviamo insieme", d: "Entri tu nel sito INPS con il tuo SPID o la tua CIE, mentre un operatore ti guida a distanza. I codici li scrivi solo tu. Poi scarichi la ricevuta." },
+    ],
+    // ad acquisti accesi il pulsante porta alle tre domande di RichiestaAssegnoUnico.astro (procedura 10)
+    ...(ACQUISTI_ONLINE_ATTIVI ? { moduloUrl: "#online" } : {}),
     limiti: ["Quanto ti spetta lo decide l'INPS in base all'ISEE, ai figli e alla loro età: noi non promettiamo importi."],
     fonti: [
       { label: "INPS - Assegno Unico e Universale", href: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-unico-e-universale-per-i-figli-a-carico-55984.assegno-unico-e-universale-per-i-figli-a-carico.html" },

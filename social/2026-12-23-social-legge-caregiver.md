@@ -1,6 +1,6 @@
 # Legge caregiver approvata (23/12/2026)
 
-Facebook e Instagram: DA APPROVARE da Antonio, non programmati. Proposta: giovedì 24/12/2026, Facebook 12:30 e Instagram 13:00 (alle 10:00 e alle 18:30 c'è già il post degli auguri).
+Facebook e Instagram: approvati da Antonio il 23/12/2026 (22:19) e programmati in GHL per giovedì 24/12/2026, Facebook 12:30 e Instagram 13:00 (alle 10:00 e alle 18:30 ci sono gli auguri). L'immagine in GHL punta al commit c6ad9df di questo ramo. Se la pagina del calcolo non è online, si spostano.
 Scheda Google: si pubblica quando l'articolo aggiornato è online.
 L'ufficio è chiuso dal 24/12 al 10/01: il post rimanda al sito, non allo sportello.
 

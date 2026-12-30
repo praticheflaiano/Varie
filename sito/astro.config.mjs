@@ -42,6 +42,34 @@ function thinTaxonomy() {
 }
 const THIN = thinTaxonomy();
 
+// Date vere per il lastmod della sitemap: articoli = last_updated (o date) del frontmatter; pagine =
+// src/data/date-pagine.json (scritto da scripts/date-pagine.mjs); home, /blog e categorie = la più recente
+// tra la pagina e i suoi articoli. Se una data manca, niente lastmod: mai la data della build.
+function dateSitemap() {
+  const pagine = JSON.parse(fs.readFileSync(path.resolve("src/data/date-pagine.json"), "utf8"));
+  const articoli = new Map(), categorie = new Map();
+  let ultimo = "";
+  for (const f of fs.readdirSync(path.resolve("../content"), { recursive: true }).map(String)) {
+    if (!f.endsWith(".md") || f.startsWith("_")) continue;
+    const fm = (fs.readFileSync(path.resolve("../content", f), "utf8").match(/^---\n([\s\S]*?)\n---/) || [])[1] || "";
+    if (!/^status:\s*"?(published|ready)"?/m.test(fm)) continue;
+    const campo = (/** @type {string} */ k) => (fm.match(new RegExp(`^${k}:\\s*["']?([^"'\\n]+?)["']?\\s*$`, "m")) || [])[1] || "";
+    const d = (campo("last_updated") || campo("date")).slice(0, 10), cat = campo("category");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
+    articoli.set(`/blog/${campo("slug")}`, d);
+    if (d > (categorie.get(cat) || "")) categorie.set(cat, d);
+    if (d > ultimo) ultimo = d;
+  }
+  const max = (/** @type {(string|undefined)[]} */ ...d) => d.filter(Boolean).sort().pop();
+  return (/** @type {string} */ p) => {
+    if (articoli.has(p)) return articoli.get(p);
+    if (p === "/" || p === "/blog") return max(pagine[p], ultimo);
+    if (p.startsWith("/blog/categoria/")) return categorie.get(p.slice(16));
+    return pagine[p] || pagine[p.replace(/\/[^/]+$/, "/[slug]")];
+  };
+}
+const dataPagina = dateSitemap();
+
 const SITE_URL =
   process.env.PUBLIC_SITE_URL?.replace(/\/$/, "") ||
   "https://praticheflaiano.it";
@@ -94,10 +122,12 @@ export default defineConfig({
         return true;
       },
       // stessi URL dei canonical (senza "/" finale, come serve Vercel con trailingSlash false)
-      serialize: (item) => ({ ...item, url: item.url.replace(/(\.it\/.+?)\/$/, "$1") }),
+      serialize: (item) => {
+        const url = item.url.replace(/(\.it\/.+?)\/$/, "$1");
+        return { ...item, url, lastmod: dataPagina(new URL(url).pathname) };
+      },
       changefreq: "weekly",
       priority: 0.7,
-      lastmod: new Date(),
       i18n: {
         defaultLocale: "it",
         locales: { it: "it-IT" },

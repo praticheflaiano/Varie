@@ -13,7 +13,7 @@ Sistema voluto da Antonio il 7/12/2026 ("imposta tutto per migliorare il sito ca
 | Vercel Web Analytics, progetto `info-praticheflaiano` | Vercel MCP `aggregate_pageviews` (team `team_3d3wtSuFBvCDAPeG2qcEO8sx`), `by: ["requestPath"]`, limit 100 | tutti, senza cookie |
 | Clarity, storico giornaliero | repository privato `praticheflaiano/statistiche-sito` (collegalo con `add_repo`), file `riassunto-7-giorni.md` e `python3 scripts/riassunto.py --giorni 7 --json` | chi accetta i cookie |
 | Clarity, sito (registrazioni, mappe, Copilot, imbuti, citazioni AI) | browser integrato, https://clarity.microsoft.com/projects/view/zpdr6tzywk/ (account Google di Antonio già collegato; mai password) | chi accetta i cookie |
-| Search Console | browser integrato (skill `domande-persone`) o registro in `claude/seo-search-console.md` | tutti |
+| Search Console | connettore Zernio, oppure browser integrato (skill `domande-persone`) o registro in `claude/seo-search-console.md` | tutti |
 | Google Analytics 4 (ricerche interne senza risultati, modulo) | browser integrato, proprietà p394712765 | chi accetta i cookie |
 
 ## Controllo settimanale (lunedì)

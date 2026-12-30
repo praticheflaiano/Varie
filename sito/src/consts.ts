@@ -119,6 +119,12 @@ export const BOOKING = {
   centroPratiche: "https://link.arcanis.it/widget/booking/K5geXmjt2N7PefI1LOqM",
   /** Calendario GHL "Patronato" (invalidità e 104, solo mattina): lo stesso dei pulsanti di fragments/invalidita-104.html. */
   patronato: "https://link.arcanis.it/widget/booking/jQuQoR920Pc9umdvJnlI",
+  /** Calendario GHL "CAF" (in sede): tributi, affitti e altre pratiche fiscali (/prenota, 26/12/2026). */
+  caf: "https://link.arcanis.it/widget/booking/zHBu5s4PxMYtIC18QbIz",
+  /** Calendario GHL "730 - Dichiarazione dei redditi": lo stesso dei pulsanti di fragments/730.html. */
+  redditi: "https://link.arcanis.it/widget/booking/W6KySowd6spufdBQ71te",
+  /** Calendario GHL "Successioni, primo colloquio": lo stesso di fragments/successioni.html. */
+  successioni: "https://link.arcanis.it/widget/booking/x0NLn4wxxP5tXclgapAk",
   /** Calendario GHL "Consulenza da remoto" (30 min): riattivato, verificato il 15/12/2026 (si apre con il modulo dei dati). */
   arcanisRemote: "https://link.arcanis.it/widget/booking/B5HBTQ8m4c7Ab5Ok0zIH",
 } as const;

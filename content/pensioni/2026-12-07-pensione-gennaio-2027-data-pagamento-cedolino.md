@@ -3,7 +3,7 @@ title: "Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel
 seo_title: "Quando viene pagata la pensione di gennaio 2027? Data e +3,2%"
 slug: "pensione-gennaio-2027-data-pagamento-cedolino"
 date: 2026-12-07
-last_updated: 2026-12-19
+last_updated: 2026-12-26
 category: "pensioni"
 tags: ["pensione", "pensionati", "inps", "cedolino", "rivalutazione", "pagamenti"]
 meta_description: "Pensione gennaio 2027: l'INPS paga il 4 gennaio alle Poste e il 5 in banca, con l'aumento del 3,2% e i conguagli IRPEF. Calendario 2027. Aiuto a Roma."
@@ -26,7 +26,7 @@ image_alt: "Pensione gennaio 2027: data di pagamento, aumento e cedolino"
 
 # Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel cedolino
 
-**Ultimo aggiornamento: 19 dicembre 2026** (con la notizia INPS del 18 dicembre 2026 sul cedolino di gennaio 2027)
+**Ultimo aggiornamento: 26 dicembre 2026** (con la notizia INPS del 18 dicembre 2026 sul cedolino di gennaio 2027)
 
 **Quando viene pagata la pensione di gennaio 2027?** **Lunedì 4 gennaio** alle Poste e **martedì 5 gennaio** in banca: lo ha comunicato l'INPS il **18 dicembre 2026**, salvo modifiche della legge di bilancio 2027.
 
@@ -81,6 +81,8 @@ Tutte le date INPS del mese (pensioni, Assegno unico, NASpI, ADI) sono nella pag
 ### Posso ritirare la pensione in contanti?
 
 **Sì, ma solo se l'importo totale è fino a 1.000 euro netti.** Sopra questa cifra devi comunicare all'INPS un conto (banca o Poste) con il servizio "Cambiare le coordinate di accredito della pensione". Se prendi più pensioni, l'INPS te le paga insieme, con un unico pagamento.
+
+Se ritiri allo sportello, controlla il documento: la [carta d'identità cartacea](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma) non scaduta si può usare solo fino al **31 gennaio 2027**.
 
 ## Di quanto aumenta la pensione a gennaio 2027?
 

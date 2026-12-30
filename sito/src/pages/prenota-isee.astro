@@ -9,7 +9,7 @@
  */
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import Breadcrumb from "~/components/layout/Breadcrumb.astro";
-import { BOOKING, CONTACT } from "~/consts";
+import { BOOKING, CONTACT, DOCUMENTI_ONLINE_ATTIVO } from "~/consts";
 import { orariFrase, giorniChiusi } from "~/utils/orari";
 
 const wa = `${CONTACT.whatsapp.link}?text=${encodeURIComponent("Ciao, vorrei prenotare l'ISEE 2027 in ufficio a Vigne Nuove. Il mio nome è ")}`;
@@ -42,7 +42,7 @@ const wa = `${CONTACT.whatsapp.link}?text=${encodeURIComponent("Ciao, vorrei pre
           <li>Il tuo documento d'identità e i codici fiscali di tutta la famiglia</li>
           <li>Saldo al 31/12/2025 e giacenza media 2025 di ogni conto, libretto e carta, anche Postepay senza IBAN</li>
           <li>Contratto d'affitto registrato, se sei in affitto</li>
-          <li>Dati di case e terreni e mutuo residuo al 31/12/2025, se ne hai</li>
+          <li>Dati di case e terreni e mutuo residuo al 31/12/2025, se ne hai{DOCUMENTI_ONLINE_ATTIVO && <>. Ti mancano? <a href="/documenti-online/visura-catastale" style="font-weight:700">Chiedi la visura catastale</a></>}</li>
           <li>Targhe delle auto e delle moto da 500 cc in su</li>
         </ul>
         <p class="cta-tool-wrap" style="margin:16px 0 0"><a class="cta-tool" href="/guide/isee-2027-documenti-centro-pratiche-flaiano.pdf" target="_blank" rel="noopener"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Scarica la lista completa</span><span class="cta-tool-s">Tutti i documenti da preparare, in PDF</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>

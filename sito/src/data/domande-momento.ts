@@ -25,16 +25,16 @@ export interface DomandaMomento {
 
 export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
-    domanda: "La legge sui caregiver è stata approvata?",
+    domanda: "La legge sui caregiver è in vigore?",
     risposta:
-      "**Sì**, in via definitiva il 23 dicembre 2026. Prevede un contributo fino a **1.200 € a trimestre** dal 2027 per chi assiste a tempo pieno. Non è ancora in vigore e la domanda all'INPS non si può ancora fare.",
+      "**Sì, dal 30 dicembre 2026**: è la legge n. 239 del 29 dicembre 2026. Prevede un contributo fino a **1.200 € a trimestre** dal 2027 per chi assiste a tempo pieno. La domanda all'INPS non si può ancora fare: la piattaforma deve aprire entro il 2 gennaio 2027.",
     href: "/blog/legge-caregiver-familiare-ddl-senato-contributo",
   },
   {
-    domanda: "Quando arriva l'Assegno Unico di dicembre 2026?",
+    domanda: "Da quando non è più valida la carta d'identità cartacea?",
     risposta:
-      "L'INPS lo paga il **16 e 17 dicembre 2026** a chi lo prende già senza cambiamenti; prima domanda e conguagli di norma nell'ultima settimana del mese.",
-    href: "/blog/assegno-unico-dicembre-2026-quando-arriva-pagamento",
+      "Per l'estero dal **3 agosto 2026**. In Italia, se non è scaduta, si può ancora usare per pensione, INPS, sanità, uffici pubblici, posta e banca fino al **31 gennaio 2027**.",
+    href: "/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma",
   },
   {
     domanda: "Pensione di gennaio 2027: quando si paga?",

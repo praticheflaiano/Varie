@@ -1,0 +1,21 @@
+---
+/** Riga vicino ai pulsanti di acquisto: durante una chiusura (CLOSURES) dice quando iniziamo a lavorare. Fuori dalla chiusura non si vede. */
+import { CLOSURES } from "~/consts";
+interface Props { testo: string }
+const { testo } = Astro.props;
+---
+<p class="chi-acq" data-chi-acq={JSON.stringify(CLOSURES.map(({ from, to }) => ({ from, to })))} hidden><b>Ora siamo chiusi per ferie.</b> {testo}</p>
+<script is:inline>
+  (function () {
+    try {
+      var oggi = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(new Date());
+      document.querySelectorAll("[data-chi-acq]").forEach(function (p) {
+        if (JSON.parse(p.dataset.chiAcq).some(function (c) { return oggi >= c.from && oggi <= c.to; })) p.hidden = false;
+      });
+    } catch (e) {}
+  })();
+</script>
+<style>
+  .chi-acq { margin: 0; background: #fff; color: #14142B; border: 2px solid #14142B; border-radius: 18px; padding: 14px 18px; font-size: 16px; line-height: 1.5; }
+  .chi-acq[hidden] { display: none; }
+</style>

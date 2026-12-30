@@ -1,6 +1,7 @@
 ---
 // Acquisto online del SIISL nella pagina /siisl (22/12/2026, ok di Antonio): passi, pagamento GHL, tessera, condizioni.
 // Prezzi come /prezzi. Mai chiedere SPID, password o codici: con SPID o CIE li digita la persona, in videochiamata guidata.
+import ChiusuraAcquisti from "~/components/ui/ChiusuraAcquisti.astro";
 import { CONTACT, PAGA_SIISL } from "~/consts";
 const wa = (t: string) => `${CONTACT.whatsapp.link}?text=${encodeURIComponent(t)}`;
 const WA_TESSERA = wa("Buongiorno, ho la tessera e vorrei il SIISL fatto da voi a 20 €. Mi mandate il link per pagare?");
@@ -17,6 +18,7 @@ const passi = [
   <ol class="so-passi">
     {passi.map((p, i) => <li><span aria-hidden="true">{i + 1}</span><div><h3>{p.t}</h3><p>{p.d}</p></div></li>)}
   </ol>
+  <ChiusuraAcquisti testo="Iniziamo a lavorare la tua pratica da lunedì 11 gennaio. Se i tuoi 15 giorni finiscono prima, non pagare: completa il SIISL da solo, è gratis." />
   <div class="so-azioni">
     <a class="so-paga" href={PAGA_SIISL} data-compra="siisl-paga" data-siisl-paga>Paga 25 € e iniziamo</a>
     <a class="so-altro" href={WA_DOMANDA} target="_blank" rel="noopener">Ho una domanda</a>

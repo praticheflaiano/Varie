@@ -17,7 +17,7 @@ export const SUBITO: Scelta[] = [
   { id: "successione", nome: "Successione", testo: "Rispondi a poche domande e vedi subito se serve, entro quando e con quali documenti.", href: "/successioni#verifica" },
   ...(DOCUMENTI_ONLINE_ATTIVO ? [{ id: "documenti", nome: "Visure e certificati", testo: "Catasto, ipoteche, PRA, Camera di Commercio: ordini e ricevi il PDF.", href: "/documenti-online" }] : []),
   { id: "stima-pensione", nome: "Calcolo della pensione", testo: "Carichi l'estratto conto INPS e ti diciamo quando e con quanto puoi uscire.", href: "/stima-pensione" },
-  { id: "assegno-unico", nome: "Assegno Unico", testo: "Domanda, rinnovo o variazione. Si parte da WhatsApp: ci mandi i documenti dal telefono.", href: "/assegno-unico#da-casa" },
+  { id: "assegno-unico", nome: "Assegno Unico", testo: "Domanda o variazione. Si parte da WhatsApp: ci mandi i documenti dal telefono.", href: ACQUISTI_ONLINE_ATTIVI ? "/assegno-unico#online" : "/assegno-unico#da-casa" },
   { id: "730", nome: "Modello 730", testo: "Si parte da WhatsApp: ci mandi le spese dal telefono e controlliamo ogni detrazione.", href: "/730#da-casa" },
   { id: "siisl", nome: "SIISL dopo la NASpI", testo: "Curriculum e Patto di attivazione digitale: lo compiliamo noi.", href: ACQUISTI_ONLINE_ATTIVI ? "/siisl#online" : "/siisl" },
 ];

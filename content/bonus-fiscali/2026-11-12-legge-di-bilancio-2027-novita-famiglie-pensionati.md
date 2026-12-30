@@ -3,14 +3,14 @@ title: "Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavorato
 seo_title: "Legge di bilancio 2027: bonus in arrivo per famiglie e pensionati"
 slug: "legge-di-bilancio-2027-novita-famiglie-pensionati"
 date: 2026-11-12
-last_updated: 2026-12-22
+last_updated: 2026-12-26
 category: "bonus-fiscali"
 tags: ["legge-di-bilancio-2027", "bonus-2027", "irpef", "bonus-mamme", "pensione", "quota-64", "congedo-parentale", "cedolare-secca"]
 meta_description: "Bonus 2027 in arrivo: 300 euro over 75, bonus mamme 100 euro, nuovi nati, congedo. Serve la domanda? Da quando? Il CAF di Vigne Nuove, Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
-  - "Disegno di legge di bilancio 2027, testo dopo l'esame in Commissione (A.C. 3174-bis-A/R), art. 1, commi 5-31, 35-54, 147, 155-156, 158-159, 164-166, 174, 210-221, 226-234, 247-268, 271-272, 772-785 - https://www.camera.it/leg19/995?sezione=documenti&tipoDoc=lavori_testo_pdl&idLegislatura=19&codice=leg.19.pdl.camera.3174-bis_AR.19PDL0229110&back_to="
-  - "Camera e Senato, Servizi studi, dossier Legge di bilancio 2027, A.C. 3174-bis-A, sintesi del contenuto, 20 dicembre 2026 - https://documenti.camera.it/leg19/dossier/Pdf/ID0016d.pdf"
+  - "Disegno di legge di bilancio 2027, testo dopo l'esame in Commissione (A.C. 3174-bis-A/R), art. 1, commi 5-31, 35-54, 147, 155-156, 158-159, 164-165, 174, 210-221, 226-234, 247-268, 271-272, 772-785 - https://www.camera.it/leg19/995?sezione=documenti&tipoDoc=lavori_testo_pdl&idLegislatura=19&codice=leg.19.pdl.camera.3174-bis_AR.19PDL0229110&back_to="
+  - "Camera e Senato, Servizi studi, dossier Legge di bilancio 2027, A.C. 3174-bis-A/R, sintesi del contenuto, 21 dicembre 2026 - https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf"
   - "Disegno di legge di bilancio 2027, A.C. 3174, presentato alla Camera il 30 ottobre 2026 (ora A.C. 3174-bis dopo lo stralcio): artt. 5, 9, 51, 53, 54, 55, 57, 58, 59, 60 - https://www.camera.it/leg19/126?idDocumento=3174"
   - "Emendamento del Governo 34.03 al disegno di legge di bilancio 2027 (A.C. 3174-bis): art. 51-bis (pensione anticipata a 64 anni), lettere f) (rivalutazione al 90% e 60%) e g) (bonus lavoratrici madri), Bollettino della Commissione Bilancio del 16 dicembre 2026 - https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&tipoSeduta=1&sedeEsame=referente&urnTestoRiferimento=urn:leg:19:3174:bis:null:com:05:referente&dataSeduta=20261216&idPropostaEmendativa=34.03.&position=20261216"
   - "Emendamento dei relatori 119.050 al disegno di legge di bilancio 2027 (A.C. 3174-bis), art. 119-bis (istanze di sanatoria edilizia ancora pendenti), Bollettino delle Commissioni del 17 dicembre 2026 - https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&tipoSeduta=1&sedeEsame=referente&urnTestoRiferimento=urn:leg:19:3174:bis:null:com:05:referente&dataSeduta=20261217&idPropostaEmendativa=119.050.&position=20261217"
@@ -27,9 +27,9 @@ image_alt: "Legge di bilancio 2027: novità per famiglie, lavoratori e pensionat
 
 # Legge di bilancio 2027: bonus in arrivo e novità per famiglie, lavoratori e pensionati
 
-**Ultimo aggiornamento: 22 dicembre 2026**
+**Ultimo aggiornamento: 26 dicembre 2026**
 
-Il disegno di **legge di bilancio 2027** è stato presentato alla Camera il **30 ottobre 2026**. La Commissione Bilancio ha finito l'esame il **20 dicembre** e il testo è passato al voto dell'Aula; poi va al Senato. Deve essere approvato entro il 31 dicembre per entrare in vigore il **1° gennaio 2027**. Questa pagina è aggiornata al testo uscito dalla Commissione; tra parentesi trovi gli articoli del testo di ottobre o i commi di quello nuovo.
+Il disegno di **legge di bilancio 2027** è stato presentato alla Camera il **30 ottobre 2026**. La Camera lo ha approvato il **22 dicembre**; ora serve il voto del **Senato**, entro il 31 dicembre, perché entri in vigore il **1° gennaio 2027**. Questa pagina è aggiornata al testo arrivato in Aula alla Camera; tra parentesi trovi gli articoli del testo di ottobre o i commi di quello nuovo.
 
 In questa pagina raccogliamo i **bonus in arrivo** e le misure che interessano di più le famiglie, i lavoratori e i pensionati. **Sono ancora proposte**: diventano legge solo con il voto finale. Per ognuna ti diciamo se servirà una domanda e da quando, e quali novità sono arrivate in Commissione a dicembre. Aggiorneremo l'articolo dopo l'approvazione.
 
@@ -117,7 +117,7 @@ Per le partite IVA nel **regime forfettario** la soglia dei ricavi sale a **100.
 - **Veterinario (comma 22)**: per chi adotta un animale in una struttura autorizzata il limite di spesa detraibile sale da 550 a **2.000 euro**, per le spese dei primi tre mesi e con reddito fino a 40.000 euro.
 - **Superbollo (comma 147)**: nel 2027 si pagherebbe solo sopra i **200 kW**, 20 euro per ogni kW in più.
 - **Cause con il Fisco (commi 35-54)**: chi ha un ricorso aperto con l'Agenzia delle Entrate potrebbe chiuderlo pagando una parte del valore (90% in primo grado, meno se l'Agenzia ha già perso). Domanda entro il **16 settembre 2027**.
-- **Rottamazione delle cartelle di Comuni e Regioni (commi 164-166)**: gli enti che non hanno aderito entro il 31 luglio 2026 potrebbero farlo entro il **31 marzo 2027**; i cittadini farebbero domanda dal 1° al 31 luglio 2027.
+- **Rottamazione delle cartelle di Comuni e Regioni (commi 164-165)**: gli enti che non hanno aderito entro il 31 luglio 2026 potrebbero farlo entro il **31 marzo 2027**; i cittadini farebbero domanda dal 1° al 31 luglio 2027.
 
 ## Casa e affitti
 
@@ -145,7 +145,7 @@ Intanto conviene:
 ## Domande frequenti
 
 ### La legge di bilancio 2027 è già approvata?
-No, al 22 dicembre 2026. La Commissione della Camera ha finito l'esame; servono il voto dell'Aula e quello del Senato, entro il 31 dicembre 2026.
+Non ancora, al 26 dicembre 2026. La Camera l'ha approvata il 22 dicembre; manca il voto del Senato, entro il 31 dicembre 2026.
 
 ### Cos'è Quota 64?
 Una pensione anticipata sperimentale per chi ha 64 anni e 39 anni di contributi (38 le donne) entro il 31 dicembre 2026, con domanda entro il 30 aprile 2027. È nel testo uscito dalla Commissione Bilancio della Camera (commi 212-221).

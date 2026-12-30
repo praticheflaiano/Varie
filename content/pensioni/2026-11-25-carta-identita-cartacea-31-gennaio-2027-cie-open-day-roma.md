@@ -1,12 +1,12 @@
 ---
-title: "Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma dal 9 gennaio"
-seo_title: "Carta d'identità cartacea fino al 31/1/2027: CIE a Roma"
+title: "Carta d'identità cartacea: fino a quando è valida, chi deve cambiarla e come avere la CIE a Roma"
+seo_title: "Carta d'identità cartacea: fino a quando vale e cosa fare"
 slug: "carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma"
 date: 2026-11-25
-last_updated: 2026-12-23
+last_updated: 2026-12-26
 category: "pensioni"
 tags: ["carta-identita", "cie", "roma-capitale", "municipio-iii", "pensionati", "scadenze", "roma"]
-meta_description: "Carta d'identità cartacea a Roma: per pensione, INPS, banca e Poste vale fino al 31 gennaio 2027. Come avere la CIE: Agenda CIE o email al Municipio III."
+meta_description: "Carta d'identità cartacea: all'estero non vale più dal 3 agosto 2026, in Italia solo fino al 31 gennaio 2027. Cosa fare, costi e prenotazione a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Roma Capitale, notizia \"CIE, open day 12 e 13 dicembre\" (ex Punti di Informazione Turistica chiusi dal 26 dicembre al 3 gennaio, aperture straordinarie di nuovo dal 9 e 10 gennaio 2027) - https://www.comune.roma.it/web/it/notizia/cie-open-day-12-13-dicembre-2026.page"
@@ -18,6 +18,8 @@ sources:
   - "Roma Capitale, notizia del 7 luglio 2026 \"Sostituzione carta d'identità cartacea: il rinnovo si chiede ai Municipi\" - https://www.comune.roma.it/web/it/notizia/sostituzione-carta-identita-cartacea-rinnovo-si-chiede-ai-municipi.page"
   - "Presidenza del Consiglio dei Ministri, Ufficio legislativo del Ministro per la pubblica amministrazione, nota prot. ULM_FP-0000736-P-26/06/2026 (identità digitali e nuovi contratti dopo il 3/8/2026)"
   - "Ministero dell'Interno, circolare n. 58/2026 sull'applicazione dell'art. 11 del D.L. 108/2026, come riportata dalle Prefetture e dai Comuni"
+  - "Roma Capitale, scheda Carta d'identità elettronica (costo 22,21 €) - https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF141252"
+  - "Decreto-legge 19 febbraio 2026, n. 19, art. 6, comma 2, convertito dalla legge 20 aprile 2026, n. 50 (CIE illimitata dai 70 anni) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-02-19;19~art6"
   - "Agenda CIE del Ministero dell'Interno - https://www.prenotazionicie.interno.gov.it/"
 status: published
 type: scadenza
@@ -26,13 +28,13 @@ image: "/og/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma.jpg"
 image_alt: "Carta d'identità cartacea valida fino al 31/1/2027: CIE a Roma"
 ---
 
-# Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più. Open day CIE a Roma dal 9 gennaio
+# Carta d'identità cartacea: fino a quando è valida, chi deve cambiarla e come avere la CIE a Roma
 
-**Ultimo aggiornamento: 23 dicembre 2026**
+**Ultimo aggiornamento: 26 dicembre 2026**
 
-Hai ancora la **vecchia carta d'identità di carta**, anche se non è scaduta? Allora segnati due date. Per andare all'estero non vale più già dal **3 agosto 2026**, per effetto delle regole europee sui documenti d'identità. Per ritirare la pensione alle Poste, andare in banca, fare pratiche all'INPS o alla ASL puoi usarla ancora, ma **solo fino al 31 gennaio 2027** (art. 11 del decreto-legge n. 108 del 2026). Dopo quella data ti servirà la **Carta d'Identità Elettronica (CIE)** oppure un altro documento di riconoscimento valido, come il passaporto o la patente.
+Hai ancora la **vecchia carta d'identità di carta**? Qui trovi fino a quando puoi usarla, per cosa non basta più e come avere la **Carta d'Identità Elettronica (CIE)** a Roma.
 
-A Roma i tempi per avere la CIE possono essere lunghi. Roma Capitale organizza **open day** nei fine settimana. Dopo la pausa delle feste riprendono **sabato 9 e domenica 10 gennaio 2027**: sedi e orari Roma Capitale non li ha ancora indicati. Se abiti nel Municipio III (Vigne Nuove, Tufello, Conca d'Oro) puoi chiedere anche un appuntamento prioritario via email (vedi sotto).
+**Da quando non è più valida la carta d'identità cartacea?** Per l'estero dal **3 agosto 2026**. In Italia, se non è scaduta, si può ancora usare per pensione, INPS, sanità, uffici pubblici, posta e banca fino al **31 gennaio 2027** (art. 11 del decreto-legge 108/2026).
 
 ## In breve
 
@@ -42,15 +44,14 @@ A Roma i tempi per avere la CIE possono essere lunghi. Roma Capitale organizza *
 | **Fino al 31 gennaio 2027** | la carta cartacea non scaduta vale ancora per pensione, INPS, sanità, assicurazioni, uffici pubblici, posta e atti giudiziari, banca e Poste |
 | **Contratti firmati entro il 3/8/2026** | per quel contratto la carta resta valida fino alla sua scadenza |
 | **Prossimo open day CIE a Roma** | le aperture straordinarie riprendono **sabato 9 e domenica 10 gennaio 2027**; sedi e orari non ancora indicati |
-| **Prenotazione** | obbligatoria, sull'Agenda CIE del Ministero dell'Interno, dal giorno indicato da Roma Capitale e fino a esaurimento posti |
-| **Cosa portare** | prenotazione, fototessera, carta di pagamento elettronico, vecchio documento |
-| **Fonte** | art. 11 D.L. 108/2026 (convertito dalla legge 142/2026) per le eccezioni fino al 31/1/2027; notizia di Roma Capitale sull'open day del 12 e 13 dicembre per la ripresa di gennaio |
+| **Costo della CIE a Roma** | **22,21 €** |
+| **Hai 70 anni o più** | la CIE chiesta ora **non scade più** |
 
 > [Prenota un appuntamento al Centro Pratiche Flaiano](/prenota): se non riesci a prenotare la CIE online, ti aiutiamo noi.
 
-## Fino a quando vale la carta d'identità cartacea?
+## Da quando non sarà più valida la carta d'identità cartacea?
 
-Dal **3 agosto 2026** le carte d'identità cartacee hanno smesso di essere pienamente valide per effetto delle regole europee sui documenti d'identità. L'**articolo 11 del decreto-legge 26 giugno 2026, n. 108**, convertito con modificazioni dalla **legge 4 agosto 2026, n. 142**, ha però previsto due eccezioni valide in Italia. Ci sono quindi tre situazioni diverse.
+**Per l'estero non vale già dal 3 agosto 2026; in Italia vale ancora per alcuni servizi fino al 31 gennaio 2027.** Dal 3 agosto le carte d'identità cartacee hanno smesso di essere pienamente valide per effetto delle regole europee sui documenti d'identità. L'**articolo 11 del decreto-legge 26 giugno 2026, n. 108**, convertito con modificazioni dalla **legge 4 agosto 2026, n. 142**, ha però previsto due eccezioni valide in Italia. Ci sono quindi tre situazioni diverse.
 
 1. **Viaggi all'estero.** La carta cartacea **non vale più per l'espatrio dal 3 agosto 2026**, qualunque sia la data di scadenza scritta sul documento. Per viaggiare servono la CIE o il passaporto.
 2. **Servizi essenziali in Italia, fino al 31 gennaio 2027.** Se la carta cartacea **non è scaduta**, nell'attesa della CIE puoi ancora usarla come documento di riconoscimento (art. 35 del DPR 445/2000) per:
@@ -65,11 +66,39 @@ Dal **3 agosto 2026** le carte d'identità cartacee hanno smesso di essere piena
 
 Secondo la nota della Presidenza del Consiglio (Ufficio legislativo del Ministro per la pubblica amministrazione) del 26 giugno 2026, dal 3 agosto 2026 la carta cartacea **non si può più usare per attivare un nuovo SPID** o altre identità digitali, né per **firmare nuovi contratti**. Le identità digitali già attivate prima di quella data restano valide **fino alla scadenza della carta** con cui sono state attivate.
 
-## Cosa succede dopo il 31 gennaio 2027?
+## Cosa succede se ho ancora la carta d'identità cartacea?
 
-Dal **1° febbraio 2027** la carta cartacea non rientra più nella regola transitoria del decreto. In pratica, allo sportello delle Poste, in banca, all'INPS o in un ufficio pubblico **potrebbero non accettarla più** come documento di riconoscimento. Per questo conviene chiedere la CIE **prima**, senza aspettare gli ultimi giorni.
+**Non puoi più usarla per viaggiare e per firmare nuovi contratti; dal 1° febbraio 2027 finisce anche la proroga per gli altri usi.**
 
-Per i **casi di urgenza**, e fino al 31 dicembre 2027, la legge prevede anche che il sindaco **possa** rilasciare, in attesa della CIE, un **documento d'identità provvisorio** (art. 11, commi 3 e 4): vale al massimo sei mesi, non è rinnovabile e si restituisce al Comune quando si ritira la CIE. Il modello è stabilito con decreto del Ministro dell'Interno, insieme ai Ministri dell'Economia e della pubblica amministrazione. Il documento provvisorio **vale anche per l'espatrio**, ma alcuni Stati esteri potrebbero non accettarlo per l'ingresso. Chiedi al tuo Municipio se e come viene rilasciato.
+| Cosa devi fare | Fino al 31 gennaio 2027 | Dal 1° febbraio 2027 |
+|---|---|---|
+| Ritirare la pensione, andare in banca o alle Poste | sì, se non è scaduta | serve un altro documento |
+| Pratiche INPS, ASL, uffici pubblici | sì, se non è scaduta | serve un altro documento |
+| Viaggiare all'estero, anche in Europa | no | no |
+| Attivare un nuovo SPID | no | no |
+| Firmare un nuovo contratto | no | no |
+| Continuare un contratto firmato entro il 3/8/2026 | sì | sì, fino alla scadenza della carta |
+
+Al posto della carta cartacea puoi usare la CIE, il **passaporto** o la **patente**. Per l'estero servono la CIE o il passaporto.
+
+## Chi ha ancora la carta d'identità cartacea cosa deve fare?
+
+**Deve chiedere la Carta d'Identità Elettronica, senza aspettare la data scritta sulla vecchia carta.** In pratica:
+
+1. **Prenota** sull'Agenda CIE, oppure scrivi al tuo Municipio per un appuntamento prioritario (i dettagli sono più sotto).
+2. **Prepara** fototessera, vecchio documento e carta per pagare: a Roma la CIE costa **22,21 €**.
+3. **Tieni a portata di mano un altro documento valido**, come patente o passaporto, se ti serve prima della consegna.
+4. **Hai 70 anni o più?** Devi cambiarla anche tu, ma la nuova non scade: lo spieghiamo qui sotto.
+
+## Chi ha più di 70 anni deve rinnovare la carta d'identità?
+
+**Se è cartacea sì, va cambiata; ma la CIE rilasciata dal 30 luglio 2026 a chi ha già 70 anni quando la chiede non scade più.** Chi ha una CIE fatta prima la usa fino alla data stampata. I casi, uno per uno, sono nella guida alla [carta d'identità dopo i 70 anni](/blog/carta-identita-over-70-validita-illimitata-cie).
+
+## Mi serve subito un documento: come faccio?
+
+**Nei casi di urgenza il Comune può rilasciare un documento d'identità provvisorio, valido al massimo sei mesi.**
+
+Lo prevede la legge fino al 31 dicembre 2027 (art. 11, commi 3 e 4). Non è rinnovabile e si restituisce al Comune quando ritiri la CIE. **Vale anche per l'espatrio**, ma alcuni Stati esteri potrebbero non accettarlo per l'ingresso. Chiedi al tuo Municipio se e come viene rilasciato.
 
 ## Quando c'è il prossimo open day CIE a Roma?
 
@@ -77,11 +106,7 @@ Per i **casi di urgenza**, e fino al 31 dicembre 2027, la legge prevede anche ch
 
 Gli sportelli negli ex Punti di Informazione Turistica restano **chiusi dal 26 dicembre al 3 gennaio**.
 
-Gli open day di dicembre:
-
-- **19 e 20 dicembre 2026**: Municipi V, XI e XV, ex Punti di Informazione Turistica e via Petroselli 52. Il Municipio III non c'era.
-- **5 e 6 dicembre 2026**: aperture straordinarie anche al **Municipio III, via Fracchia 45** (la sede più vicina per chi abita a Vigne Nuove, Tufello, Conca d'Oro, Bufalotta e Porta di Roma), oltre al Municipio V, agli sportelli ex Punti di Informazione Turistica e al punto di rilascio di via Petroselli (notizia di Roma Capitale del 1° dicembre 2026).
-- **12 e 13 dicembre 2026**: previsto negli ex Punti di Informazione Turistica, in via Petroselli e nei Municipi V, VI, VII, VIII, IX, XI, XIII e XV (non il III). È stato **annullato**: sabato 12 dicembre c'era un fermo programmato del sistema nazionale dell'anagrafe (ANPR) che bloccava l'emissione della CIE (circolare 73/2026 del Ministero dell'Interno), e Roma Capitale ha sospeso per precauzione anche domenica 13 (notizia del 9 dicembre 2026).
+L'ultima apertura straordinaria al **Municipio III** (via Fracchia 45, la sede più vicina a Vigne Nuove, Tufello, Conca d'Oro, Bufalotta e Porta di Roma) è stata il **5 e 6 dicembre 2026**.
 
 Se ti serve la CIE in tempi brevi e abiti nel Municipio III, oltre all'open day puoi chiedere un **appuntamento prioritario** scrivendo al Municipio (vedi sotto). Aggiorneremo questa pagina con le prossime date.
 
@@ -104,7 +129,7 @@ In alternativa all'Agenda CIE, anche senza aspettare un open day, Roma Capitale 
 
 **Luca, 45 anni, Bufalotta.** Nel 2025 ha aperto il conto in banca mostrando la carta cartacea, che scade nel 2027. Per **quel conto** non deve cambiarla subito (il contratto è stato firmato prima del 3 agosto 2026). Ma per attivare un nuovo SPID o firmare un nuovo contratto la carta cartacea non basta più.
 
-## Perché rivolgersi al Centro Pratiche Flaiano
+## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
 Siamo un **CAF UNSIC e Patronato ENASC** a **Vigne Nuove**, nel Centro Acquisti Flaiano (Municipio III, Roma). La CIE la rilascia il Comune, non il nostro ufficio, ma possiamo aiutarti a non perdere tempo:
 
@@ -138,12 +163,17 @@ La prenotazione, una fototessera, una carta di pagamento elettronico e il vecchi
 
 Oltre all'Agenda CIE, Roma Capitale invita chi ha ancora la carta cartacea a scrivere all'indirizzo email dedicato del proprio Municipio di residenza: per il Municipio III è sostituzionecic_urgenze.mun03@comune.roma.it. Il Municipio fissa un appuntamento prioritario, nei limiti della disponibilità.
 
+### Quanto costa la carta d'identità elettronica a Roma?
+
+22,21 €, sia per la prima emissione sia per il rinnovo. In caso di smarrimento, furto o deterioramento si aggiungono 5,16 €.
+
 ### Con la carta d'identità cartacea posso attivare lo SPID?
 
 No, dal 3 agosto 2026 la carta cartacea non si può più usare per attivare nuove identità digitali (nota della Presidenza del Consiglio del 26/6/2026). Gli SPID attivati prima di quella data restano validi fino alla scadenza della carta usata per attivarli.
 
 ## Articoli correlati
 
+- [Carta d'identità dopo i 70 anni: chi non deve più rinnovarla](/blog/carta-identita-over-70-validita-illimitata-cie)
 - [Indebiti INPS con SEND: cosa cambia dal 2027](/blog/indebiti-inps-send-notifica-digitale-2027-messaggio-3801)
 - [Cedolino pensione novembre e dicembre 2026: come leggerlo](/blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo)
 - [Falso sito dell'Agenzia delle Entrate e finto aggiornamento dell'app IO](/blog/falso-sito-agenzia-entrate-app-io-truffa-novembre-2026)

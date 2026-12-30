@@ -11,7 +11,7 @@ import re
 
 CODICE = re.compile(r"^[A-Za-z0-9_-]{16,40}$")
 NOME = re.compile(r"[a-z]+\.(pdf|json|bin)")
-GRUPPO = re.compile(r"(email|tel)/[a-f0-9]{16,64}|attesa/pratiche|pagamenti/aperti|crm/attesa")
+GRUPPO = re.compile(r"(email|tel)/[a-f0-9]{16,64}|attesa/pratiche|pagamenti/aperti|crm/attesa|sms/[a-z0-9-]{2,40}")
 
 
 def configurato():
@@ -120,6 +120,11 @@ def segna(gruppo, codice, dati=b"{}"):
     """Registra una voce in un gruppo: una pratica sotto l'impronta di email o telefono, una pratica
     in attesa di pagamento (`attesa/pratiche`), un pagamento non ancora abbinato (`pagamenti/aperti`)."""
     _scrivi(_voce(gruppo, codice), dati, "application/json", True)
+
+
+def segna_nuovo(gruppo, codice, dati=b"{}"):
+    """Come `segna`, ma solo se la voce non c'è (blocco contro i doppi invii): True se l'ha creata questa chiamata."""
+    return _scrivi(_voce(gruppo, codice), dati, "application/json", False)
 
 
 def voce(gruppo, codice):
