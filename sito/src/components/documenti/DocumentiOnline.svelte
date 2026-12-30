@@ -23,7 +23,7 @@
   type Voce = { id: string; nome: string; descrizione: string; tempi: string; prezzo: number; campi: Campo[] };
   type Territorio = { codice: string; nome: string; sezioni?: { codice: string; nome: string }[] };
   type Ordine = { codice: string; stato: string; titolo: string; tempi?: string; campi: { nome: string; valore: string }[]; prezzo: number; creato: string;
-    pagamento: string; simula: boolean; prova: boolean; avviso?: string; file: { n: number; nome: string; scaricabile: boolean }[]; scade: string };
+    pagamento: string; simula: boolean; prova: boolean; avviso?: string; file: { n: number; nome: string; scaricabile: boolean; titolo?: string }[]; parti?: { titolo: string; stato: string }[]; scade: string };
 
   async function chiama(corpo: Record<string, unknown>) {
     const r = await fetch(URL_FUNZIONE, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(corpo) });
@@ -76,8 +76,10 @@
     "tipo_registro:generale": { titolo: "Registro generale" }, "tipo_registro:particolare": { titolo: "Registro particolare" },
     AUTOVEICOLO: { titolo: "Auto, furgone o camion" }, MOTOVEICOLO: { titolo: "Moto o scooter" }, RIMORCHIO: { titolo: "Rimorchio" },
   };
-  const nomeCampo = (c: Campo) => ETICHETTE[c.chiave]?.nome ?? c.nome;
-  const aiutoCampo = (c: Campo) => ETICHETTE[c.chiave]?.aiuto ?? c.aiuto;
+  // Nei pacchetti le etichette giuste arrivano dal server (CAMPI_PACCHETTO in ordini.py): qui non si sostituiscono.
+  const insieme = $derived(!!scelta?.id.startsWith("pacchetto-"));
+  const nomeCampo = (c: Campo) => insieme ? c.nome : ETICHETTE[c.chiave]?.nome ?? c.nome;
+  const aiutoCampo = (c: Campo) => insieme && c.aiuto ? c.aiuto : ETICHETTE[c.chiave]?.aiuto ?? c.aiuto;
   const domandaCampo = (c: Campo) => (c.chiave === "tipo_catasto" && c.scelte.length === 3 ? "Cosa vuoi vedere?" : DOMANDE[c.chiave] ?? DOMANDE[c.nome.toLowerCase()] ?? c.nome);
   const opzioniCampo = (c: Campo) => [
     ...c.scelte.map((s) => { const o = OPZIONI[`${c.chiave}:${s.codice}`] ?? OPZIONI[s.codice]; return { valore: s.codice, titolo: o?.titolo ?? s.nome, testo: o?.testo }; }),
@@ -301,6 +303,15 @@
     da_verificare: { titolo: "Lo stiamo verificando", testo: "L'ente non ci ha ancora consegnato il documento. Lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. Se il documento non si può avere, ti rimborsiamo." },
   };
 
+  // Pacchetti: l'ordine ha più documenti, ognuno con il suo stato.
+  const PARTE: Record<string, string> = { pronto: "pronto", in_lavorazione: "in arrivo", problema: "lo stiamo verificando" };
+  const STATI_PACCHETTO: Record<string, { titolo: string; testo: string }> = {
+    pagato: { titolo: "Pagamento ricevuto", testo: "Stiamo inviando le richieste agli enti." },
+    in_lavorazione: { titolo: "Richieste in corso", testo: "Gli enti stanno preparando i documenti. Puoi chiudere questa pagina: quando sono tutti pronti ti mandiamo un'email con il link." },
+    pronto: { titolo: "I tuoi documenti sono pronti", testo: "Scaricali qui sotto. Li ritrovi da questo link per 12 mesi." },
+    da_verificare: { titolo: "Ne stiamo verificando uno", testo: "Un documento non è ancora arrivato. Lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. Se non si può avere, te lo rimborsiamo." },
+  };
+
   const input = "w-full rounded-2xl border-2 border-[#C9C9D9] bg-white px-4 py-3 text-base text-[#14142B] focus:border-[#5B3DF5] focus:outline-none";
   const etichetta = "mb-1.5 block text-sm font-bold text-[#14142B]";
   const bottone = "rounded-full bg-[#5B3DF5] px-7 py-3.5 font-bold text-white shadow-[0_6px_0_#14142B] disabled:opacity-50";
@@ -439,13 +450,14 @@
         <button type="submit" class="mt-4 {bottone}">Apri l'ordine</button>
       </form>
     {:else if ordine}
-      {@const s = STATI[ordine.stato] ?? STATI.in_lavorazione}
+      {@const s = (ordine.parti && STATI_PACCHETTO[ordine.stato]) || STATI[ordine.stato] || STATI.in_lavorazione}
       {#if ordine.prova}<p class="mb-4 rounded-2xl bg-[#FFF4D6] p-3 text-sm text-[#14142B]"><b>Versione di prova:</b> documento finto, pagamento simulato.</p>{/if}
       <h2 class="text-2xl font-extrabold text-[#14142B]">{s.titolo}</h2>
       <p class="mt-2 text-lg text-[#3F3F5A]">{s.testo}</p>
-      {#if ordine.tempi && ["attesa_pagamento", "pagato", "in_lavorazione"].includes(ordine.stato)}<p class="mt-2 font-bold text-[#14142B]">Tempi di consegna di questo documento: {ordine.tempi}.</p>{/if}
+      {#if ordine.tempi && ["attesa_pagamento", "pagato", "in_lavorazione"].includes(ordine.stato)}<p class="mt-2 font-bold text-[#14142B]">Tempi di consegna: {ordine.tempi}.</p>{/if}
       <div class="mt-4 rounded-2xl bg-white p-4 text-[#14142B]">
         <p class="font-extrabold">{ordine.titolo} · {euro(ordine.prezzo)}</p>
+        {#if ordine.parti}<ul class="mt-2 grid gap-1">{#each ordine.parti as p}<li>{p.titolo}{#if ordine.stato !== "attesa_pagamento"}: <b>{PARTE[p.stato] ?? "in arrivo"}</b>{/if}</li>{/each}</ul>{/if}
         <ul class="mt-2 text-sm text-[#3F3F5A]">{#each ordine.campi as c}<li>{c.nome}: <b>{c.valore}</b></li>{/each}</ul>
       </div>
       {#if ordine.stato === "attesa_pagamento"}
@@ -458,11 +470,12 @@
           <input id="doc-pagante" class={input} bind:value={pagante} autocomplete="off" />
           <button type="submit" class="mt-3 {secondario}">Collega il pagamento</button>
         </form>
-      {:else if ordine.stato === "pronto"}
+      {:else if ordine.stato === "pronto" || ordine.file.length}
+        {#if ordine.stato !== "pronto"}<p class="mt-5 font-bold text-[#14142B]">Questi sono già pronti:</p>{/if}
         {#if ordine.avviso}<p class="mt-4 rounded-2xl bg-white p-3 text-[#14142B]">{ordine.avviso}</p>{/if}
         <div class="mt-5 flex flex-wrap gap-3">
           {#each ordine.file as f}
-            {#if f.scaricabile}<button type="button" class={bottone} onclick={() => scarica(f.n)} aria-label={`Scarica ${f.nome}`}>Scarica il PDF</button>
+            {#if f.scaricabile}<button type="button" class={bottone} onclick={() => scarica(f.n)} aria-label={f.titolo ? undefined : `Scarica il PDF ${f.nome}`}>{f.titolo ? `Scarica: ${f.titolo}` : "Scarica il PDF"}</button>
             {:else}<p class="text-[#14142B]">Il file è troppo grande per il download da qui: te lo mandiamo per email.</p>{/if}
           {/each}
         </div>

@@ -32,6 +32,10 @@ export const VOCI = [
   V("IT-bilancio-ottico", "Bilancio di un'impresa", `${DITTA} societa srl spa bilanci depositato utile fatturato`),
   V("IT-visura-protesti-persona", "Visura protesti", "protesto protestato assegno assegni cambiale cambiali debiti banca"),
   V("ve-526b6c8415936433f5a217d2bf7d2a72", "Centrale Rischi Banca d'Italia", "centrale dei rischi segnalazione segnalato debiti prestiti finanziaria crif cattivo pagatore"),
+  // Pacchetti: RicercaDocumenti.astro li toglie finché sono spenti.
+  V("pacchetto-eredita", "Pacchetto Eredità", "pacchetto eredita successione defunto morto erede eredi"),
+  V("pacchetto-casa-sicura", "Pacchetto Casa sicura", "pacchetto sicura comprare compro acquisto controllo compromesso proposta"),
+  V("pacchetto-impresa", "Pacchetto Impresa", "pacchetto impresa controllo controllare fornitore cliente affidabile societa"),
 ];
 
 const VUOTE = new Set("a al alla allo ai alle da dal dalla dei del della delle di e ed il la le lo i gli in per con su un una uno mi ti mia mio serve servono vorrei voglio devo come avere richiedere richiesta chiedere online documento documenti d l".split(" "));

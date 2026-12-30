@@ -54,7 +54,7 @@ def ordini(monkeypatch):
     monkeypatch.delenv("VERCEL_ENV", raising=False)
     sys.path.insert(0, QUI)
     import ordini as modulo
-    tr.stato["prezzi_ghl"] = [{"name": modulo.NOMI[i], "amount": c / 100, "deleted": False} for i, c in modulo.PREZZI.items()] + [
+    tr.stato["prezzi_ghl"] = [{"name": modulo.NOMI_LISTINO[i], "amount": c / 100, "deleted": False} for i, c in modulo.LISTINO.items()] + [
         {"name": modulo.nome_ufficio(i, t), "amount": c / 100, "deleted": False}
         for i, coppia in modulo.UFFICIO.items() for t, c in zip((True, False), coppia)]
     modulo._prezzi_ghl.clear()
@@ -463,3 +463,130 @@ def test_email_di_attesa_ripetuta_se_ghl_non_risponde(ordini, monkeypatch):
     monkeypatch.setattr(ordini, "_esegui", vero)
     ordini.aggiorna_tutti()
     assert [e["subject"].split(":")[0] for e in tr.stato["email"]] == ["Richiesta partita"]
+
+
+# ---------- pacchetti (30/12/2026) ----------
+
+EREDITA = {"documento": "pacchetto-eredita"}
+CASA = {"tipo_catasto": "F", "provincia": "RM", "comune": "ROMA", "foglio": "12", "particella": "34", "subalterno": "5", "tipo_visura": "ordinaria", "conservatoria": "ROMA 1"}
+
+
+def test_pacchetti_prezzo_e_listino(ordini):
+    """Ogni pacchetto costa meno dei documenti presi da soli e i tre blocchi hanno le stesse voci (il sito li legge così)."""
+    assert list(ordini.PREZZI_PACCHETTI) == list(ordini.NOMI_PACCHETTI) == list(ordini.PARTI_PACCHETTI)
+    for i, parti in ordini.PARTI_PACCHETTI.items():
+        assert set(parti) <= set(ordini.PREZZI) and ordini.PREZZI_PACCHETTI[i] < sum(ordini.PREZZI[p] for p in parti), i
+    assert not set(ordini.PREZZI) & set(ordini.PREZZI_PACCHETTI)
+
+
+def test_pacchetto_un_pagamento_due_documenti(ordini):
+    v = ordini.voce("pacchetto-eredita")
+    assert [c["chiave"] for c in v["campi"]] == ["cf_piva", "tipo_catasto", "provincia", "tipo_visura"]   # i campi uguali una volta sola
+    assert v["campi"][0]["nome"] == "Codice fiscale del defunto"
+    o, motivo = nuovo(ordini, **EREDITA)
+    assert motivo is None and o["prezzo"] == 1800 and len(o["parti"]) == 2 and "ricerca" not in o and not tr.stato["richieste"]
+    assert o["costo_openapi"] == 30 + 190 and "tipo_visura" not in o["parti"][0]["ricerca"]
+    assert ordini.vista(o)["file"] == [] and [p["stato"] for p in ordini.vista(o)["parti"]] == ["in_attesa"] * 2
+    assert any("18 €" in n for n in tr.stato["note"])
+    assert ordini.paga_da_contatto(CLIENTE["email"], "", "p-1", "18") == o["codice"]
+    assert ordini.carica(o["codice"])["stato"] == "in_lavorazione"                           # la ricerca nazionale arriva dopo
+    o = ordini.aggiorna(ordini.carica(o["codice"]))
+    f = ordini.vista(o)["file"]
+    assert o["stato"] == "pronto" and len(tr.stato["richieste"]) == 2 and len(f) == 2 and len({x["n"] for x in f}) == 2
+    assert [x["titolo"] for x in f] == ["Ricerca nazionale immobili", "Visura catastale per persona"]
+    assert all(ordini.file(o, x["n"])[1].startswith(b"%PDF") for x in f) and ordini.file(o, 999) == (None, None)
+    assert [e["subject"] for e in tr.stato["email"]] == ["I tuoi documenti sono pronti: Pacchetto Eredità"] and "successioni" in tr.stato["email"][0]["html"]
+    ordini.aggiorna_tutti(); ordini.paga(o["codice"], "ghl")
+    assert len(tr.stato["richieste"]) == 2 and len(tr.stato["email"]) == 1                   # niente doppioni
+
+
+def test_pacchetto_pronto_solo_con_tutti(ordini):
+    tr.stato["catasto_stato"] = "in_erogazione"
+    o, _ = nuovo(ordini, documento="pacchetto-casa-sicura", valori=CASA)
+    o = ordini.paga(o["codice"], "simulato")
+    assert o["stato"] == "in_lavorazione" and not tr.stato["email"]
+    prima = ordini.report.carica(o["parti"][0]["richiesta"])
+    tr.stato["catasto_stato"] = "evasa"
+    ordini.report.controlla(prima)                                                          # arriva solo il primo
+    vista = ordini.vista(ordini.carica(o["codice"]))
+    assert vista["stato"] == "in_lavorazione" and len(vista["file"]) == 1 and [p["stato"] for p in vista["parti"]] == ["pronto", "in_lavorazione"]
+    o = ordini.aggiorna(ordini.carica(o["codice"]))
+    assert o["stato"] == "pronto" and len(ordini.vista(o)["file"]) == 2 and len(tr.stato["email"]) == 1
+
+
+def test_pacchetto_con_un_documento_rifiutato(ordini, monkeypatch):
+    vera = ordini.report.richiedi
+
+    def una_no(v, *a):
+        r = vera(v, *a)
+        if v["id"] == "catasto-visura-soggetto":
+            r.update(stato="errore", errore="Openapi ha rifiutato", file=[])
+            ordini.report.salva(r)
+        return r
+    monkeypatch.setattr(ordini.report, "richiedi", una_no)
+    o, _ = nuovo(ordini, **EREDITA)
+    o = ordini.paga(o["codice"], "simulato")
+    assert o["stato"] == "da_verificare" and "Visura catastale per persona" in o["motivo"]
+    o = ordini.aggiorna(ordini.carica(o["codice"]))
+    assert len(ordini.vista(o)["file"]) == 1                                                # quello arrivato si scarica
+    assert len(tr.stato["compiti"]) == 1 and "da solo" in tr.stato["compiti"][0]["body"] and "Uno dei documenti" in tr.stato["email"][-1]["html"]
+    ordini.aggiorna_tutti()
+    assert len(tr.stato["compiti"]) == 1 and len(tr.stato["email"]) == 1 and ordini.carica(o["codice"])["stato"] == "da_verificare"
+    r = ordini.report.carica(o["parti"][1]["richiesta"])                                    # l'ufficio risolve dalla pagina riservata
+    r["stato"] = "pronto"; ordini.report._salva_file(r, 0, "visura.pdf", "application/pdf", b"%PDF-1"); ordini.report.salva(r)
+    ordini.aggiorna_tutti()
+    assert ordini.carica(o["codice"])["stato"] == "pronto" and "pronti" in tr.stato["email"][-1]["subject"]
+
+
+def test_pacchetto_interrotto_non_ripaga(ordini, monkeypatch):
+    """La funzione si ferma durante la seconda richiesta: al giro dopo la prima non si ripete e la seconda va controllata a mano."""
+    vera, n = ordini.report.richiedi, []
+
+    def cade(*a):
+        n.append(1)
+        if len(n) == 2:
+            raise SystemExit
+        return vera(*a)
+    monkeypatch.setattr(ordini.report, "richiedi", cade)
+    o, _ = nuovo(ordini, **EREDITA)
+    with pytest.raises(SystemExit):
+        ordini.paga(o["codice"], "simulato")
+    assert ordini.aggiorna(ordini.carica(o["codice"]))["stato"] == "pagato" and len(n) == 2   # blocco ancora valido
+    monkeypatch.setattr(ordini, "BLOCCO_SECONDI", -1)
+    o = ordini.aggiorna(ordini.carica(o["codice"]))
+    assert o["stato"] == "da_verificare" and "esito incerto" in o["motivo"] and len(n) == 2
+
+
+def test_pacchetto_senza_token_dopo_il_pagamento(ordini, monkeypatch):
+    o, _ = nuovo(ordini, **EREDITA)
+    monkeypatch.setenv("OPENAPI_TOKEN", "")
+    assert ordini.paga(o["codice"], "simulato")["stato"] == "da_verificare"
+    assert ordini.aggiorna(ordini.carica(o["codice"]))["stato"] == "da_verificare"
+
+
+def test_pacchetto_in_produzione_solo_con_il_suo_link(ordini, monkeypatch):
+    ids = lambda: [v["id"] for v in ordini.catalogo()]
+    assert "pacchetto-eredita" in ids()
+    monkeypatch.setenv("VERCEL_ENV", "production")
+    monkeypatch.setenv("DOCUMENTI_LINK_PAGAMENTO", json.dumps({"1800": "https://link.test/riserva"}))
+    assert not [i for i in ids() if i.startswith("pacchetto-")] and nuovo(ordini, **EREDITA)[0] is None
+    monkeypatch.setenv("DOCUMENTI_LINK_PAGAMENTO", json.dumps({"pacchetto-eredita": "https://link.test/eredita"}))
+    assert [i for i in ids() if i.startswith("pacchetto-")] == ["pacchetto-eredita"]
+    o, _ = nuovo(ordini, **EREDITA)
+    assert ordini.vista(o)["pagamento"] == "https://link.test/eredita"
+
+
+def test_pacchetto_impresa_campi_separati(ordini, monkeypatch):
+    """I campi DocuEngine sono numerati (field0...): in un pacchetto non si devono mescolare tra un documento e l'altro."""
+    campi = {"IT-visura-storica-societa-capitale": [("numero rea", "rea"), ("cciaa", "cciaa")], "IT-bilancio-ottico": [("codice fiscale", "taxCode")],
+             "IT-visura-protesti-persona": [("nome", "string"), ("cognome", "string"), ("codice fiscale", "taxCode")]}
+    per_id = {ordini.DOCUENGINE_ID[i]: {"id": ordini.DOCUENGINE_ID[i], "servizio": "docuengine", "nome": i, "descrizione": "", "tempi": "", "immediato": False, "ricerca": False, "prezzo": 500,
+              "opzioni": [], "allegati": False, "campi": [{"chiave": f"field{n}", "nome": a, "tipo": t, "obbligatorio": True, "aiuto": "", "scelte": []} for n, (a, t) in enumerate(c)]} for i, c in campi.items()}
+    monkeypatch.setattr(ordini.report, "voce", lambda i: per_id.get(i))
+    v = ordini.voce("pacchetto-impresa")
+    assert [c["chiave"] for c in v["campi"]] == ["d0_field0", "d0_field1", "d1_field0", "d2_field0", "d2_field1", "d2_field2"]
+    assert len({c["nome"] for c in v["campi"]}) == 6
+    valori = {"d0_field0": "RM 1234567", "d0_field1": "rm", "d1_field0": "00743110157", "d2_field0": "Mario", "d2_field1": "Rossi", "d2_field2": CF}
+    o, motivo = nuovo(ordini, documento="pacchetto-impresa", valori=valori)
+    assert motivo is None and [p["ricerca"] for p in o["parti"]] == [{"field0": "1234567", "field1": "RM"}, {"field0": "00743110157"}, {"field0": "Mario", "field1": "Rossi", "field2": CF}]
+    assert "persona da controllare" in nuovo(ordini, documento="pacchetto-impresa", valori={**valori, "d2_field2": "X"})[1]

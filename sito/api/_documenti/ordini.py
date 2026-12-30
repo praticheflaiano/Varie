@@ -41,7 +41,7 @@ import archivio  # noqa: E402
 import crm  # noqa: E402
 import report  # noqa: E402
 
-VERSIONE_CONDIZIONI = "2026-12-21"   # testo in sito/src/components/documenti/CondizioniDocumenti.astro
+VERSIONE_CONDIZIONI = "2026-12-30"   # testo in sito/src/components/documenti/CondizioniDocumenti.astro
 # Conferma su mezzo durevole del consenso all'esecuzione immediata (Codice del consumo, artt. 51 c.7 e 59 c.1 lett. a e o).
 RECESSO = ("Come hai chiesto firmando l'ordine, la richiesta è partita subito dopo il pagamento: per questo il diritto di recesso non si applica "
            f"(Codice del consumo, art. 59, comma 1, lettere a e o). Condizioni del servizio, versione {VERSIONE_CONDIZIONI}: https://praticheflaiano.it/documenti-online.")
@@ -150,8 +150,42 @@ def nome_ufficio(ident, tessera):
     return f"{NOMI[ident]} - in ufficio, {'con' if tessera else 'senza'} tessera"
 
 
+# Pacchetti (Antonio, 30/12/2026): più documenti con un solo ordine e un solo pagamento. Stesso formato di PREZZI (il sito
+# legge i tre blocchi alla build). In GHL ogni pacchetto è un prezzo dello stesso prodotto, con il nome di NOMI_PACCHETTI.
+# Interruttore: in produzione un pacchetto si vende solo se ha il SUO link in DOCUMENTI_LINK_PAGAMENTO (pacchetto_aperto);
+# le pagine compaiono con PUBLIC_PACCHETTI_ATTIVI=1 sul progetto info-praticheflaiano.
+PREZZI_PACCHETTI = {
+    "pacchetto-eredita": 1800,
+    "pacchetto-casa-sicura": 3500,
+    "pacchetto-impresa": 3900,
+}
+NOMI_PACCHETTI = {
+    "pacchetto-eredita": "Pacchetto Eredità",
+    "pacchetto-casa-sicura": "Pacchetto Casa sicura",
+    "pacchetto-impresa": "Pacchetto Impresa",
+}
+PARTI_PACCHETTI = {
+    "pacchetto-eredita": ("catasto-ricerca-nazionale", "catasto-visura-soggetto"),
+    "pacchetto-casa-sicura": ("catasto-visura-immobile", "catasto-ipoteche-immobile"),
+    "pacchetto-impresa": ("IT-visura-storica-societa-capitale", "IT-bilancio-ottico", "IT-visura-protesti-persona"),
+}
+LISTINO = {**PREZZI, **PREZZI_PACCHETTI}      # tutto quello che si ordina online
+NOMI_LISTINO = {**NOMI, **NOMI_PACCHETTI}
+# Etichette dei campi dentro un pacchetto, dove il nome del documento singolo non basta: (voce, campo) -> (etichetta, aiuto).
+CAMPI_PACCHETTO = {
+    ("pacchetto-eredita", "cf_piva"): ("Codice fiscale del defunto", "Vale per tutti e due i documenti."),
+    ("pacchetto-eredita", "provincia"): ("Provincia", "Dove sai che aveva almeno una casa o un terreno. La ricerca in tutta Italia parte comunque."),
+    ("pacchetto-casa-sicura", "conservatoria"): ("Conservatoria", "L'ufficio dei registri immobiliari, per esempio ROMA 1. È scritto nella nota di trascrizione allegata al rogito. Se non lo sai, scrivici su WhatsApp prima di ordinare."),
+    ("IT-bilancio-ottico", "codice fiscale"): ("Codice fiscale o partita IVA dell'impresa", ""),
+    ("IT-visura-protesti-persona", "nome"): ("Nome della persona da controllare", "Per esempio l'amministratore: controlliamo se ha protesti."),
+    ("IT-visura-protesti-persona", "cognome"): ("Cognome della persona da controllare", ""),
+    ("IT-visura-protesti-persona", "codice fiscale"): ("Codice fiscale della persona da controllare", ""),
+}
+SCONTO_SUCCESSIONE = "pacchetto-eredita"   # il prezzo del pacchetto si scala se poi la successione la fa l'ufficio (Antonio, 30/12/2026)
+
+
 PRODOTTO_GHL = "Documento online"   # prodotto GHL (nascosto dallo store) con un prezzo per voce, nome = NOMI[voce]
-ORDINE_VOCI = list(PREZZI)
+ORDINE_VOCI = list(LISTINO)
 # Tempi di consegna mostrati nel modulo per le voci DocuEngine (il catalogo Openapi dice solo "subito" o "in differita").
 # Dalle pagine prodotto di openapi.it lette il 20/12/2026 (le voci aggiunte il 21/12/2026); gli stessi testi sono in sito/src/data/documenti-online.ts (tempi).
 TEMPI = {
@@ -164,6 +198,9 @@ TEMPI = {
     "IT-visura-protesti-persona": "in pochi secondi",
     "ve-89031e957e9cebc4f6e64948f2353727": "entro 5 giorni lavorativi",
     "ve-526b6c8415936433f5a217d2bf7d2a72": "da 15 a 30 giorni lavorativi",
+    "pacchetto-eredita": "in pochi minuti",
+    "pacchetto-casa-sicura": "in pochi minuti",
+    "pacchetto-impresa": "in circa 15 minuti",   # il documento più lento, il bilancio
 }
 MARGINE_MINIMO = 1.3   # sotto questo ricarico sul costo Openapi con IVA (listino cambiato) la voce non si vende: prezzo da aggiornare
 
@@ -307,6 +344,8 @@ CODICE_IMPRESA = ("Codice fiscale o partita IVA dell'impresa", "")
 
 def voce(ident):
     """Voce del catalogo Openapi per un nostro identificativo, con nome e campi scritti per il cliente."""
+    if ident in PARTI_PACCHETTI:
+        return _voce_pacchetto(ident)
     v = report.voce(DOCUENGINE_ID.get(ident, ident))
     if not v:
         return v
@@ -324,6 +363,35 @@ def voce(ident):
             testo = (c["nome"], c["aiuto"])
         campi.append({**c, "nome": testo[0], "aiuto": testo[1], "origine": chiave})
     return {**v, "nome": NOMI[ident], "campi": campi}
+
+
+def _voce_pacchetto(ident):
+    """Un pacchetto come una voce sola: i campi uguali si chiedono una volta. In "parti" le voci vere, ognuna con "mappa"
+    (suo campo -> campo del modulo). None se una parte non è nel catalogo."""
+    parti, campi, visti = [], [], set()
+    for n, parte in enumerate(PARTI_PACCHETTI[ident]):
+        v = voce(parte)
+        if not v:
+            return None
+        suoi, mappa = [], {}
+        for c in v["campi"]:
+            testo = CAMPI_PACCHETTO.get((ident, c["chiave"])) or CAMPI_PACCHETTO.get((parte, c.get("origine"))) or (c["nome"], c["aiuto"])
+            c = {**c, "nome": testo[0], "aiuto": testo[1]}
+            # I campi del Catasto hanno nomi comuni (comune, foglio...); quelli DocuEngine sono numerati e cambiano senso da un documento all'altro.
+            chiave = c["chiave"] if parte.startswith("catasto-") else f"d{n}_{c['chiave']}"
+            mappa[c["chiave"]] = chiave
+            suoi.append(c)
+            if chiave not in visti:
+                visti.add(chiave)
+                campi.append({**c, "chiave": chiave})
+        parti.append({**v, "voce": parte, "campi": suoi, "mappa": mappa})
+    return {"id": ident, "nome": NOMI_PACCHETTI[ident], "descrizione": " + ".join(NOMI[p] for p in PARTI_PACCHETTI[ident]), "tempi": TEMPI[ident],
+            "prezzo": sum(int(p.get("prezzo") or 0) for p in parti), "campi": campi, "parti": parti, "allegati": any(p.get("allegati") for p in parti)}
+
+
+def pacchetto_aperto(ident):
+    """In produzione un pacchetto si vende solo quando ha il suo link di pagamento (mai quello di riserva in centesimi)."""
+    return not in_produzione() or bool(link_pagamento(None, ident))
 
 
 def controlla_formati(v, valori):
@@ -349,10 +417,12 @@ def controlla_formati(v, valori):
 
 def vendibile(ident, v):
     """Una voce si vende se c'è nel catalogo, non chiede allegati e il prezzo copre ancora il costo Openapi."""
-    if ident not in PREZZI or not v or v.get("allegati") or any(c.get("tipo") == "file" for c in v.get("campi", [])):
+    if ident not in LISTINO or not v or v.get("allegati") or any(c.get("tipo") == "file" for c in v.get("campi", [])):
         return False
     costo = int(v.get("prezzo") or 0) * 1.22
-    return not costo or PREZZI[ident] >= costo * MARGINE_MINIMO
+    if ident in PARTI_PACCHETTI and not pacchetto_aperto(ident):
+        return False
+    return not costo or LISTINO[ident] >= costo * MARGINE_MINIMO
 
 
 def catalogo():
@@ -362,7 +432,7 @@ def catalogo():
         v = voce(ident)
         if not vendibile(ident, v):
             continue
-        voci.append({"id": ident, "nome": v["nome"], "descrizione": v["descrizione"], "tempi": TEMPI.get(ident, v["tempi"]), "prezzo": PREZZI[ident],
+        voci.append({"id": ident, "nome": v["nome"], "descrizione": v["descrizione"], "tempi": TEMPI.get(ident, v["tempi"]), "prezzo": LISTINO[ident],
                      "campi": [{k: c[k] for k in ("chiave", "nome", "tipo", "obbligatorio", "aiuto", "scelte")} for c in v["campi"]]})
     return voci
 
@@ -479,12 +549,12 @@ def _pulito(testo, n=80):
 def crea(dati, sito, ip=""):
     """Registra l'ordine prima del pagamento. Restituisce (ordine, None) oppure (None, motivo)."""
     ident = str(dati.get("documento") or "")
-    v = voce(ident) if ident in PREZZI else None
+    v = voce(ident) if ident in LISTINO else None
     if not vendibile(ident, v):
         return None, "Documento non disponibile."
     if not prezzo_coerente(ident):
         return None, "Stiamo aggiornando il prezzo di questo documento: riprova tra poco o scrivici su WhatsApp."
-    if accesso_openapi(servizio_di(ident)) in ("rifiutato", "manca"):
+    if any(accesso_openapi(servizio_di(p)) in ("rifiutato", "manca") for p in PARTI_PACCHETTI.get(ident, (ident,))):
         return None, "Questo documento per ora non si può ordinare online: scrivici su WhatsApp."   # mai far pagare un documento che non può partire
     c = dati.get("cliente") if isinstance(dati.get("cliente"), dict) else {}
     cliente = {"nome": _pulito(c.get("nome"), 60), "cognome": _pulito(c.get("cognome"), 60), "email": _pulito(c.get("email"), 120).lower(),
@@ -504,22 +574,30 @@ def crea(dati, sito, ip=""):
     if report.normale(firma) != report.normale(f"{cliente['nome']} {cliente['cognome']}") and report.normale(firma) != report.normale(f"{cliente['cognome']} {cliente['nome']}"):
         return None, "Per firmare scrivi il tuo nome e cognome, uguali a quelli dei tuoi dati."
     valori = dati.get("valori") if isinstance(dati.get("valori"), dict) else {}
-    valori, motivo = controlla_formati(v, valori)
-    if valori is None:
-        return None, motivo
-    ricerca, leggibili, _, costo = report.prepara(v, valori, [])
-    if ricerca is None:
-        return None, leggibili
+    parti, leggibili, costo = [], [], 0
+    for p in v.get("parti") or [v]:
+        suoi = {c: valori.get(m) for c, m in p["mappa"].items()} if "mappa" in p else valori
+        suoi, motivo = controlla_formati(p, suoi)
+        if suoi is None:
+            return None, motivo
+        ricerca, campi, _, prezzo_parte = report.prepara(p, suoi, [])
+        if ricerca is None:
+            return None, campi
+        costo += prezzo_parte
+        leggibili += [c for c in campi if c not in leggibili]
+        parti.append({"documento": p.get("voce") or ident, "titolo": p["nome"], "campi": campi, "ricerca": ricerca, "costo": prezzo_parte})
     codice = secrets.token_urlsafe(15)
-    o = {"codice": codice, "creato": iso(), "stato": "attesa_pagamento", "documento": ident, "titolo": v["nome"], "campi": leggibili, "ricerca": ricerca,
-         "prezzo": PREZZI[ident], "costo_openapi": costo, "cliente": cliente, "sito": sito or "https://praticheflaiano.it", "prova": not in_produzione(),
+    o = {"codice": codice, "creato": iso(), "stato": "attesa_pagamento", "documento": ident, "titolo": v["nome"], "campi": leggibili, **({"parti": parti} if "parti" in v else {"ricerca": parti[0]["ricerca"]}),
+         "prezzo": LISTINO[ident], "costo_openapi": costo, "cliente": cliente, "sito": sito or "https://praticheflaiano.it", "prova": not in_produzione(),
          "consensi": {"versione": VERSIONE_CONDIZIONI, **{k: True for k in ("condizioni", "privacy", "titolo", "esecuzione")}},
          "firma": {"testo": firma, "quando": iso(), "ip": hashlib.sha256(("ip:" + ip).encode()).hexdigest()[:24] if ip else ""},
          "storia": [{"quando": iso(), "evento": "ordine registrato"}], "crm": {}}
     salva(o)
     _scrivi(f"documenti/attesa/{codice}.json", {"creato": o["creato"], "email": impronta_email(cliente["email"]), "tel": impronta_telefono(cliente["telefono"]), "prova": o["prova"]})
     _nota(o, f"DOCUMENTI ONLINE - ordine registrato, in attesa di pagamento\n{o['titolo']} - {o['prezzo'] / 100:.2f} € IVA compresa\n{_riepilogo(o)}"
-             f"\nFirma: {firma} ({o['firma']['quando']}), condizioni versione {VERSIONE_CONDIZIONI}\nPagina dell'ordine: {link_ordine(o)}")
+             + (f"\nComprende: {v['descrizione']}" if "parti" in v else "")
+             + (f"\nSe la successione la facciamo noi, {o['prezzo'] / 100:.0f} € si scalano dal prezzo della pratica." if ident == SCONTO_SUCCESSIONE else "")
+             + f"\nFirma: {firma} ({o['firma']['quando']}), condizioni versione {VERSIONE_CONDIZIONI}\nPagina dell'ordine: {link_ordine(o)}")
     salva(o)
     return o, None
 
@@ -606,25 +684,100 @@ def avvia(o):
         if _secondi_da(b.get("quando")) < BLOCCO_SECONDI:
             return o
         _scrivi(blocco, {"quando": iso()})
+    if o.get("parti"):
+        return _avvia_parti(o)
     v = voce(o["documento"])
     if not v or not report._token():
         return _da_verificare(o, "Openapi non è configurato (manca il token) oppure il documento non è più disponibile.")
+    r = _richiedi(o, v, o["ricerca"], o["campi"], o["costo_openapi"])
+    o["richiesta"] = r["codice"]
+    o["storia"].append({"quando": iso(), "evento": "richiesta inviata a Openapi"})
+    salva(o)
+    return _cortesia(_da_richiesta(o, report.allega(r)))
+
+
+def _richiedi(o, v, ricerca, campi, costo):
+    """Una richiesta a Openapi per l'ordine, collegata al contatto del cliente."""
     c = o["cliente"]
-    r = report.richiedi(v, o["ricerca"], o["campi"], [], o["costo_openapi"], {"nome": c["nome"], "cognome": c["cognome"], "cf": ""}, "cliente-sito",
+    r = report.richiedi(v, ricerca, campi, [], costo, {"nome": c["nome"], "cognome": c["cognome"], "cf": ""}, "cliente-sito",
                         f"Ordine dal sito {o['codice'][:8]} - {c['email']}")
     r["ordine"] = o["codice"]
     contatto = _contatto(o)
     r["ghl"] = {"stato": "trovato", "contatto": contatto, "nome": f"{c['nome']} {c['cognome']}", "come": "cliente del sito"} if contatto else {"stato": "senza_persona"}
     report.salva(r)
-    o["richiesta"] = r["codice"]
-    o["storia"].append({"quando": iso(), "evento": "richiesta inviata a Openapi"})
-    salva(o)
-    o = _da_richiesta(o, report.allega(r))
+    return r
+
+
+def _cortesia(o):
     try:
         messaggi_attesa(o)
     except Exception as e:   # un'email di cortesia non deve mai fermare l'ordine: ci riprova il giro
         print("documenti: email di attesa non riuscita", type(e).__name__)
     return o
+
+
+# ---------- pacchetti: più richieste per un ordine ----------
+# Lo stato di ogni parte si legge sempre dalla sua richiesta (mai copiato nell'ordine): due avvisi di Openapi arrivati
+# insieme non si possono sovrascrivere.
+
+def _avvia_parti(o):
+    """Manda le richieste del pacchetto, una per documento. Ogni parte si segna "avviata" PRIMA della chiamata: se la
+    funzione si interrompe, quelle già partite non si ripagano e le altre partono al giro dopo."""
+    v = voce(o["documento"])
+    if not v or not report._token():
+        return _da_verificare(o, "Openapi non è configurato (manca il token) oppure uno dei documenti non è più disponibile.")
+    for parte, vp in zip(o["parti"], v["parti"]):
+        if parte.get("avviata"):
+            continue
+        parte["avviata"] = iso()
+        salva(o)
+        r = _richiedi(o, vp, parte["ricerca"], parte["campi"], parte["costo"])
+        parte["richiesta"] = r["codice"]
+        o["storia"].append({"quando": iso(), "evento": f"richiesta inviata a Openapi: {parte['titolo']}"})
+        salva(o)
+        report.allega(r)
+    return _cortesia(_da_parti(o))
+
+
+def _stato_parti(o, controlla=False):
+    """[(parte, richiesta o None, stato)] con stato pronto / in_lavorazione / problema."""
+    esito = []
+    for parte in o["parti"]:
+        r = report.carica(parte["richiesta"]) if parte.get("richiesta") else None
+        if r and controlla and r["stato"] in ("in_lavorazione", "pronto_da_scaricare"):
+            r = report.controlla(r)
+        stato = "problema" if (r and r["stato"] in ("errore", "annullata", "da_scegliere")) or (parte.get("avviata") and not r) else "pronto" if r and r["stato"] == "pronto" else "in_lavorazione"
+        esito.append((parte, r, stato))
+    return esito
+
+
+def _da_parti(o, controlla=False):
+    """Porta nell'ordine lo stato di tutte le richieste: pronto solo quando ci sono tutte; basta un problema per avvisare l'ufficio."""
+    esito = _stato_parti(o, controlla)
+    stati = {s for _, _, s in esito}
+    if stati == {"pronto"}:
+        if o["stato"] != "pronto":
+            o["stato"], o["pronto"] = "pronto", iso()
+            avvisi = [r["avviso"] for _, r, _ in esito if r.get("avviso")]
+            if avvisi:
+                o["avviso"] = " ".join(avvisi)
+            o["storia"].append({"quando": iso(), "evento": "tutti i documenti pronti"})
+            salva(o)
+        return consegna(o)
+    if "problema" in stati:
+        motivi = [f"{p['titolo']}: " + ("trovati più risultati, va scelto quello giusto dalla pagina riservata" if r and r["stato"] == "da_scegliere"
+                                       else (r or {}).get("errore") or "esito incerto, controllare su console.openapi.com prima di ripetere") for p, r, s in esito if s == "problema"]
+        return _da_verificare(o, "; ".join(motivi))
+    if o["stato"] == "pagato":   # un ordine da verificare resta tale finché non è arrivato tutto
+        o["stato"] = "in_lavorazione"
+        salva(o)
+    return o
+
+
+def _file_parti(o):
+    """I PDF pronti di un pacchetto, anche se gli altri mancano ancora. n = numero della parte x 100 + numero del file."""
+    return [{"n": i * 100 + f["n"], "n_file": f["n"], "nome": f["nome"], "titolo": p["titolo"], "tipo": f["tipo"], "dimensione": f["dimensione"], "richiesta": p["richiesta"]}
+            for i, (p, r, s) in enumerate(_stato_parti(o)) if s == "pronto" for f in r.get("file") or [] if f["tipo"] == "application/pdf"]
 
 
 def _da_richiesta(o, r):
@@ -650,6 +803,11 @@ def _da_richiesta(o, r):
     return o
 
 
+def _richieste(o):
+    """Codici delle richieste nella pagina riservata (più di una per un pacchetto)."""
+    return ", ".join(p["richiesta"] for p in o["parti"] if p.get("richiesta")) if o.get("parti") else o.get("richiesta")
+
+
 def _da_verificare(o, motivo):
     if o["stato"] == "da_verificare":
         return o
@@ -658,12 +816,16 @@ def _da_verificare(o, motivo):
     salva(o)
     _compito(o, f"Documenti online: ordine pagato da verificare ({o['titolo']})",
              f"Motivo: {o['motivo']}\nCliente: {o['cliente']['nome']} {o['cliente']['cognome']} - {o['cliente']['email']} {o['cliente']['telefono']}"
-             f"\n{_riepilogo(o)}\nRichiesta nella pagina riservata: {o.get('richiesta') or 'non partita'}\nSe non si può fare: rimborso dal pagamento GHL."
+             f"\n{_riepilogo(o)}\nRichiesta nella pagina riservata: {_richieste(o) or 'non partita'}\nSe non si può fare: rimborso dal pagamento GHL."
+             + ("\nÈ un pacchetto: si rimborsa il prezzo da solo del documento che manca, tutto se non arriva niente." if o.get("parti") else "") +
              f"\nPagina dell'ordine: {link_ordine(o)}")
     _email(o, f"Il tuo ordine: {o['titolo']}", [
         f"Ciao {o['cliente']['nome']},", f"abbiamo ricevuto il pagamento per: {o['titolo']}.",
-        "L'ente non ci ha ancora consegnato il documento: lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. "
-        "Se l'ente non rilascia il documento per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo per intero.", RECESSO, f"Il tuo ordine: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a>", "Centro Pratiche Flaiano"])
+        ("Uno dei documenti del pacchetto non è ancora arrivato: lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. Gli altri li scarichi "
+         "dalla pagina del tuo ordine, appena sono pronti. Se l'ente non rilascia un documento per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo il prezzo di quel documento."
+         if o.get("parti") else
+         "L'ente non ci ha ancora consegnato il documento: lo segue un nostro operatore, che ti scrive entro il primo giorno lavorativo. "
+         "Se l'ente non rilascia il documento per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo per intero."), RECESSO, f"Il tuo ordine: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a>", "Centro Pratiche Flaiano"])
     return o
 
 
@@ -671,10 +833,18 @@ def consegna(o):
     """Email al cliente con il link dell'ordine. Una volta sola: se GHL non risponde resta in attesa (riprova_crm)."""
     if o.get("email_inviata") or o.get("email_preparata"):
         return o
+    if o.get("parti"):   # più avvisi di Openapi possono arrivare insieme: scrive solo il primo
+        blocco = f"documenti/avvisi/{o['codice']}-consegna.json"
+        if not _scrivi(blocco, {"quando": iso()}, False):
+            if _secondi_da((_leggi(blocco) or {}).get("quando")) < BLOCCO_SECONDI:
+                return o
+            _scrivi(blocco, {"quando": iso()})
     o["email_preparata"] = iso()
-    _email(o, f"Il tuo documento è pronto: {o['titolo']}", [
-        f"Ciao {o['cliente']['nome']},", f"il tuo documento è pronto: {o['titolo']}.",
-        f"Scaricalo da qui: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a> (ti chiediamo l'email con cui hai fatto l'ordine: {email_velata(o)}).",
+    pronti = "i tuoi documenti sono pronti" if o.get("parti") else "il tuo documento è pronto"
+    _email(o, f"{pronti[0].upper()}{pronti[1:]}: {o['titolo']}", [
+        f"Ciao {o['cliente']['nome']},", f"{pronti}: {o['titolo']}" + (f" ({', '.join(p['titolo'] for p in o['parti'])})." if o.get("parti") else "."),
+        f"{'Scaricali' if o.get('parti') else 'Scaricalo'} da qui: <a href=\"{link_ordine(o)}\">{link_ordine(o)}</a> (ti chiediamo l'email con cui hai fatto l'ordine: {email_velata(o)}).",
+        *([f"Devi fare la successione? Se la facciamo noi, i {o['prezzo'] / 100:.0f} € che hai pagato li togliamo dal prezzo: <a href=\"https://praticheflaiano.it/successioni\">https://praticheflaiano.it/successioni</a>"] if o.get("documento") == SCONTO_SUCCESSIONE else []),
         "Il PDF resta scaricabile per 12 mesi. Se hai bisogno di aiuto per leggerlo, rispondi a questa email.", RECESSO, "Centro Pratiche Flaiano"], consegna=True)
     salva(o)
     return o
@@ -687,6 +857,10 @@ def aggiorna(o):
         return o
     if o["stato"] == "pagato":
         o = avvia(o)
+        if o["stato"] == "pagato" and o.get("parti"):   # le richieste stanno partendo in un'altra chiamata: non si tocca l'ordine
+            return o
+    elif o.get("parti") and o["stato"] in ("in_lavorazione", "da_verificare"):
+        o = _da_parti(o, True)
     elif o["stato"] == "in_lavorazione" and o.get("richiesta"):
         r = report.carica(o["richiesta"])
         if r:
@@ -707,7 +881,8 @@ def di_questo_ambiente(o):
 
 
 def _da_seguire(o):
-    return di_questo_ambiente(o) and (o["stato"] in ("pagato", "in_lavorazione") or (o["stato"] == "pronto" and not o.get("email_preparata"))
+    # Un pacchetto da verificare si segue ancora: gli altri documenti arrivano, o l'ufficio risolve dalla pagina riservata.
+    return di_questo_ambiente(o) and (o["stato"] in ("pagato", "in_lavorazione") or (o["stato"] == "da_verificare" and o.get("parti")) or (o["stato"] == "pronto" and not o.get("email_preparata"))
                   or (o.get("crm") or {}).get("pendenti"))
 
 
@@ -848,7 +1023,7 @@ def messaggi_attesa(o):
     if oggi > fine:
         _una_volta(o, "ritardo-ufficio", {"tipo": "compito", "titolo": f"Documenti online: documento in ritardo ({titolo})",
                    "testo": f"Previsto entro {_giorno(fine)} e non ancora arrivato da Openapi.\nCliente: {o['cliente']['nome']} {o['cliente']['cognome']} - {o['cliente']['email']} {o['cliente']['telefono']}"
-                            f"\nRichiesta nella pagina riservata: {o.get('richiesta') or 'n.d.'}\nPagina dell'ordine: {link_ordine(o)}\nIl cliente è stato avvisato per email del ritardo: va aggiornato appena ci sono notizie."})
+                            f"\nRichiesta nella pagina riservata: {_richieste(o) or 'n.d.'}\nPagina dell'ordine: {link_ordine(o)}\nIl cliente è stato avvisato per email del ritardo: va aggiornato appena ci sono notizie."})
         _email_attesa(o, "ritardo", f"Il tuo documento è in ritardo: {titolo}",
                       f"il tuo documento, <strong>{titolo}</strong>, doveva arrivare entro {_giorno(fine)} e non è ancora arrivato. Ci dispiace.",
                       "Lo stiamo seguendo noi e ti aggiorniamo appena abbiamo notizie. Se l'ente non lo rilascia per un motivo che non dipende dai dati che hai scritto, ti rimborsiamo per intero.",
@@ -915,7 +1090,7 @@ def controllo_prezzi_ghl(forza=False):
         prodotto = next((p for p in prodotti if str(p.get("name") or "").strip() == PRODOTTO_GHL), None)
         prezzi = (crm._api("GET", f"/products/{prodotto['_id']}/price?locationId={loc}&limit=100") or {}).get("prices") or [] if prodotto else []
         importi = {str(p.get("name") or "").strip(): int(round(float(p.get("amount") or 0) * 100)) for p in prezzi if not p.get("deleted")}
-        diversi = [{"id": i, "nome": NOMI[i], "sito": c, "ghl": importi.get(NOMI[i])} for i, c in PREZZI.items() if importi.get(NOMI[i]) != c]
+        diversi = [{"id": i, "nome": NOMI_LISTINO[i], "sito": c, "ghl": importi.get(NOMI_LISTINO[i])} for i, c in LISTINO.items() if importi.get(NOMI_LISTINO[i]) != c]
         uff = [{"id": i, "nome": nome_ufficio(i, t), "sito": c, "ghl": importi.get(nome_ufficio(i, t))}
                for i, coppia in UFFICIO.items() for t, c in zip((True, False), coppia) if importi.get(nome_ufficio(i, t)) != c]
         esito = {"stato": "diversi" if diversi else "ok", "diversi": diversi,
@@ -979,7 +1154,7 @@ def salute():
     return {"quando": iso(), "attivo": attivo(), "ghl": _ghl_stato(),
             "openapi": "manca" if not report._token() else ("prova" if report.in_prova() else "vero"),
             "accesso_openapi": {s: accesso_openapi(s) for s in LETTURE_OPENAPI},
-            "non_in_vendita": [NOMI[i] for i in ORDINE_VOCI if not vendibile(i, voce(i))],
+            "non_in_vendita": [NOMI_LISTINO[i] for i in ORDINE_VOCI if not vendibile(i, voce(i))],
             "link_pagamento": all(link_pagamento(p, i) for i, p in PREZZI.items()), "prezzi_ghl": controllo_prezzi_ghl(), **conti}
 
 
@@ -999,6 +1174,9 @@ def email_velata(o):
 
 
 def file(o, n):
+    if o.get("parti"):
+        voce_file = next((f for f in _file_parti(o) if str(f["n"]) == str(n)), None)
+        return (voce_file, report.file(voce_file["richiesta"], voce_file["n_file"])) if voce_file else (None, None)
     voce = next((f for f in o.get("file") or [] if str(f["n"]) == str(n)), None)
     return (voce, report.file(o["richiesta"], voce["n"])) if voce and o.get("richiesta") else (None, None)
 
@@ -1010,17 +1188,20 @@ def tempi_di(ident):
 
 def vista(o):
     stato = o["stato"]
+    pagato = o.get("parti") and stato != "attesa_pagamento"
+    pronti = _file_parti(o) if pagato else o.get("file") or [] if stato == "pronto" else []
     return {"codice": o["codice"], "stato": stato, "titolo": o["titolo"], "tempi": tempi_di(o.get("documento")), "campi": o["campi"], "prezzo": o["prezzo"], "creato": o["creato"],
             "pagamento": link_pagamento(o["prezzo"], o.get("documento")) if stato == "attesa_pagamento" else "",
             "simula": stato == "attesa_pagamento" and not in_produzione() and not link_pagamento(o["prezzo"], o.get("documento")),
             "prova": bool(o.get("prova")) or report.in_prova(), "avviso": o.get("avviso"),
-            "file": [{"n": f["n"], "nome": f["nome"], "scaricabile": f["dimensione"] <= report.MAX_PDF_RISPOSTA} for f in o.get("file") or []] if stato == "pronto" else [],
+            "file": [{"n": f["n"], "nome": f["nome"], "scaricabile": f["dimensione"] <= report.MAX_PDF_RISPOSTA, **({"titolo": f["titolo"]} if "titolo" in f else {})} for f in pronti],
+            **({"parti": [{"titolo": p["titolo"], "stato": s if pagato else "in_attesa"} for p, _, s in _stato_parti(o)]} if o.get("parti") else {}),
             "scade": iso(datetime.strptime(o["creato"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(days=report.CONSERVAZIONE_GIORNI))[:10]}
 
 
 def configurazione():
     return {"attivo": attivo(), "openapi": bool(report._token()), "prova_openapi": report.in_prova(), "ghl": crm.configurato(),
-            "archivio": archivio.configurato(), "link_pagamento": {i: bool(link_pagamento(p, i)) for i, p in PREZZI.items()},
+            "archivio": archivio.configurato(), "link_pagamento": {i: bool(link_pagamento(p, i)) for i, p in PREZZI.items()}, "pacchetti": {i: pacchetto_aperto(i) for i in PREZZI_PACCHETTI},
             "avviso_pagamento": bool(os.environ.get("DOCUMENTI_TOKEN") or os.environ.get("STIMA_PENSIONE_TOKEN"))}
 
 
