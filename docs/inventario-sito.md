@@ -263,7 +263,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### pensioni
 - /blog/ape-sociale-2026-ultima-scadenza-30-novembre — APE sociale 2026: domande chiuse il 30 novembre. E nel 2027? (agg. 2026-12-15)
-- /blog/assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027 — Assegno ordinario di invalidità e lavoro dipendente: quanto si riduce e quanto trattiene l'azienda (messaggio INPS 4111) (agg. 2026-12-29)
+- /blog/assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027 — Assegno ordinario di invalidità e lavoro dipendente: quanto si riduce e quanto trattiene l'azienda (messaggio INPS 4111) (agg. 2026-12-30)
 - /blog/assegno-sociale-2026-importo-requisiti-domanda — Assegno sociale 2026: importo, requisiti, limiti di reddito anche per i coniugi e come fare domanda (agg. 2026-12-19)
 - /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: fino a quando è valida, chi deve cambiarla e come avere la CIE a Roma (agg. 2026-12-26)
 - /blog/carta-identita-over-70-validita-illimitata-cie — Carta d'identità dopo i 70 anni: validità illimitata, chi non deve più rinnovarla e chi sì (agg. 2026-12-26)
