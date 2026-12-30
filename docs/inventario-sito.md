@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-29. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2026-12-30. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (21)
@@ -209,13 +209,13 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/invalidita-2026-cosa-spetta-34-46-67-74-100 — Invalidità civile 2026: cosa spetta con il 34, 46, 67, 74 e 100% (agg. 2026-11-30)
 - /blog/invalidita-civile-respinta-percentuale-bassa-ricorso-cosa-fare — Invalidità civile respinta o percentuale troppo bassa: ricorso, tempi e cosa fare (agg. 2026-12-23)
 - /blog/legge-104-comma-1-comma-3-differenza-benefici — Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà (agg. 2026-11-29)
-- /blog/legge-caregiver-familiare-ddl-senato-contributo — Legge caregiver approvata: cosa prevede, a chi spetta il contributo e cosa fare adesso (agg. 2026-12-23)
+- /blog/legge-caregiver-familiare-ddl-senato-contributo — Legge caregiver approvata: cosa prevede, a chi spetta il contributo e cosa fare adesso (agg. 2026-12-30)
 - /blog/percentuale-invalidita-cuore-infarto-tabella-punti — Percentuale di invalidità per infarto e malattie del cuore: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta — Percentuale di invalidità per depressione e ansia: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-diabete-tabella-punti — Percentuale di invalidità per il diabete: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/percentuale-invalidita-tumore-tabella-punti-cosa-spetta — Percentuale di invalidità per il tumore: tabella, punti e cosa spetta (agg. 2026-11-30)
 - /blog/protesi-anca-ginocchio-percentuale-invalidita — Percentuale di invalidità con protesi all'anca o al ginocchio: tabella, punti e cosa spetta (agg. 2026-11-30)
-- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-12-23)
+- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-12-30)
 - /blog/trasporto-disabili-roma-lista-attesa-2027-domanda — Trasporto disabili Roma: domanda per la lista d'attesa 2027 entro il 15 gennaio (agg. 2026-11-23)
 - /blog/voto-fuori-sede-2027-domanda-31-dicembre-studenti-lavoratori-caregiver — Voto fuori sede 2027: domanda entro il 31 dicembre per studenti, lavoratori e caregiver fuori regione (agg. 2026-12-23)
 
