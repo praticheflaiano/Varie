@@ -1,8 +1,9 @@
 ---
 /**
- * "Chiedi la domanda online": tre risposte che preparano il messaggio WhatsApp per la domanda di Assegno Unico a distanza (28/12/2026, ok di
+ * "Chiedi la domanda online": quattro risposte che preparano il messaggio WhatsApp per la domanda di Assegno Unico a distanza (28/12/2026, ok di
  * Antonio). Compare solo ad acquisti accesi (ACQUISTI_ONLINE_ATTIVI, procedura 10). Si paga DOPO il controllo dei documenti: il link lo manda
  * l'ufficio, qui non c'è nessun pagamento. Chi prende già l'assegno e ha solo l'ISEE scaduto viene fermato: la domanda non gli serve.
+ * Si fa con lo SPID o la CIE del cittadino, che scrive i codici da solo (Antonio, 29/12/2026): mai con il mandato di patronato.
  * Il componente non salva dati e non chiede nomi né dati dei figli. Niente <form> (perderebbe il tracciamento GHL, regola layout-accessibilita).
  * Prezzi come /prezzi: DACASA["assegno-unico"].offerte. Il prezzo con la tessera non si sceglie: lo applica l'ufficio dopo il controllo.
  */
@@ -14,6 +15,7 @@ const SOLO_ISEE = "Prendo già l'assegno, è scaduto l'ISEE";
 const DOMANDE = [
   { id: "cosa", l: "Cosa devi fare?", o: ["Prima domanda", "Aggiungere un figlio", "Cambiare IBAN, quote o altri dati", "Un figlio compie 18 anni", SOLO_ISEE, "Non lo so"] },
   { id: "isee", l: "Hai un ISEE valido?", o: ["Sì", "No", "Non lo so"] },
+  { id: "spid", l: "Hai SPID o CIE?", o: ["Sì", "No"] },
   { id: "tess", l: "Hai la nostra tessera?", o: ["Sì", "No"] },
 ];
 const INIZIO = "Ciao, vorrei fare online con voi la domanda di Assegno Unico.";
@@ -22,7 +24,7 @@ const base = CONTACT.whatsapp.link;
 <section id="online" class="ra" aria-labelledby="ra-t">
   <div class="ra-box" data-clarity-mask="true" data-ra data-base={base} data-inizio={INIZIO} data-solo-isee={SOLO_ISEE}>
     <h2 id="ra-t" class="ra-t">Fai la domanda online: {pieno} €</h2>
-    <p class="ra-s">Da tutta Italia. Rispondi a tre domande e il messaggio WhatsApp si scrive da solo. <b>Adesso non paghi niente:</b> prima controlliamo i documenti, poi ti mandiamo il link per pagare con carta.</p>
+    <p class="ra-s">Da tutta Italia. Rispondi a quattro domande e il messaggio WhatsApp si scrive da solo. <b>Adesso non paghi niente:</b> prima controlliamo i documenti, poi ti mandiamo il link per pagare con carta. La domanda la inviamo insieme: entri tu nel sito INPS con SPID o CIE, noi ti guidiamo.</p>
     <div class="ra-g">
       {DOMANDE.map((d) => (
         <fieldset class="ra-f" data-etichetta={d.l}>
@@ -36,6 +38,7 @@ const base = CONTACT.whatsapp.link;
       ))}
     </div>
     <div role="status">
+      <p class="ra-stop" data-ra-nospid hidden><b>Per il servizio online servono il tuo SPID o la tua CIE.</b> Se non li hai, scrivici lo stesso senza pagare: vediamo insieme come fare la domanda.</p>
       <p class="ra-stop" data-ra-stop hidden><b>La domanda non ti serve, quindi non pagare.</b> L'assegno continua da solo: devi solo rinnovare l'ISEE. Da noi è gratis, in ufficio a Roma: <a href={BOOKING.isee2027}>prenota l'ISEE 2027</a>.</p>
     </div>
     <ChiusuraAcquisti testo="Puoi scriverci adesso: controlliamo i documenti da lunedì 11 gennaio." />
@@ -52,11 +55,13 @@ const base = CONTACT.whatsapp.link;
     const wa = box.querySelector<HTMLAnchorElement>(".ra-wa");
     const stop = box.querySelector<HTMLElement>("[data-ra-stop]");
     const azioni = box.querySelector<HTMLElement>("[data-ra-azioni]");
-    if (!wa || !stop || !azioni) return;
+    const noSpid = box.querySelector<HTMLElement>("[data-ra-nospid]");
+    if (!wa || !stop || !azioni || !noSpid) return;
     box.addEventListener("change", () => {
       const solo = [...box.querySelectorAll<HTMLInputElement>("input:checked")].some((i) => i.value === box.dataset.soloIsee);
       stop.hidden = !solo;
       azioni.hidden = solo;
+      noSpid.hidden = solo || !box.querySelector<HTMLInputElement>('input[name="ra-spid"][value="No"]:checked');
     });
     // Le risposte si aggiungono solo al clic: il link nella pagina resta generico, così le statistiche non le vedono.
     wa.addEventListener("click", (e) => {

@@ -24,16 +24,16 @@ Per spegnere: togliere la variabile e rifare il deploy.
 | Interruttore e link di pagamento | `ACQUISTI_ONLINE_ATTIVI`, `PAGA_SIISL` in `sito/src/consts.ts` |
 | Sezione "Fallo fare a noi, da casa" | `sito/src/components/ui/SiislOnline.astro`, in `/siisl#online` |
 | Pagina dopo il pagamento (noindex) | `sito/src/pages/siisl/pagato.astro` |
-| Assegno Unico online: tre domande, poi WhatsApp | `sito/src/components/tools/RichiestaAssegnoUnico.astro`, in `/assegno-unico#online` |
+| Assegno Unico online: quattro domande, poi WhatsApp | `sito/src/components/tools/RichiestaAssegnoUnico.astro`, in `/assegno-unico#online` |
 | Pulsanti negli articoli | `compra` in `sito/src/data/servizio-collegato.mjs` (NASpI, stima pensione, dimissioni, successioni, Assegno Unico) |
 
 - GHL: link di pagamento "SIISL fatto da noi, online" (prodotto "SIISL", 25 €, telefono obbligatorio, condizioni accettate
   pagando, ritorno a `/siisl/pagato`). Se cambia il prezzo: /prezzi, prodotto GHL, `SiislOnline.astro`, `servizio-collegato.mjs`.
 - Assegno Unico (28/12/2026, ok di Antonio; stesso interruttore): 19 €, 15 € con la tessera. **Si paga dopo il controllo dei documenti**: nel sito
-  non c'è nessun link di pagamento. Passi dell'ufficio: 1) arriva il messaggio WhatsApp con le tre risposte; 2) documenti e codici fiscali in chat;
-  3) controllo dei documenti e della tessera; 4) richiesta di pagamento da GHL (Text2Pay, 19 o 15 €); 5) mandato (`/mandato`), invio, ricevuta.
+  non c'è nessun link di pagamento. Passi dell'ufficio: 1) arriva il messaggio WhatsApp con le quattro risposte; 2) documenti e codici fiscali in chat;
+  3) controllo dei documenti e della tessera; 4) richiesta di pagamento da GHL (Text2Pay, 19 o 15 €); 5) invio insieme, con lo SPID o la CIE del cittadino: i codici li scrive lui, l'operatore guida a distanza; ricevuta.
   Chi prende già l'assegno e ha solo l'ISEE scaduto non deve pagare: la pagina lo manda a `/prenota-isee`. ISEE mai a distanza.
-  Ancora aperto: Antonio chiede a ENASC se il contributo è ammesso per la domanda di Assegno Unico (il testo di `/mandato` dice "assisterlo gratuitamente").
+  Contributo: Antonio ha confermato il 29/12/2026 che si può chiedere se la domanda si fa **con lo SPID del cittadino**. Quindi mai mandato di patronato per la domanda a pagamento; chi non ha SPID né CIE scrive e l'ufficio decide come fare, senza link di pagamento.
 - La build si ferma se il prezzo di un pulsante non è nella riga giusta di `sito/src/pages/prezzi.astro`.
 - Tessera: il prezzo ridotto non è a scelta del cliente; scrive su WhatsApp e l'ufficio manda il link dopo il controllo.
 - Mai chiedere SPID, password o codici: con SPID o CIE li digita la persona a distanza, guidata; senza, mandato al patronato (`/mandato`).

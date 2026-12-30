@@ -3,7 +3,7 @@ title: "Invalidità civile a Roma: con la riforma basta il certificato del medic
 seo_title: "Invalidità civile a Roma: certificato medico e riforma 2026"
 slug: "riforma-disabilita-roma-certificato-introduttivo-cosa-cambia"
 date: 2026-11-11
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 category: "invalidita-civile"
 tags: ["invalidita", "legge-104", "inps", "guida", "novita"]
 meta_description: "Invalidità civile a Roma: dal 1° marzo 2026 basta il certificato medico introduttivo inviato all'INPS. Chi lo fa, quanto costa con noi, cosa fare dopo."
@@ -19,6 +19,8 @@ sources:
   - "INPS, dossier Riforma della disabilità, fase sperimentale - https://www.inps.it/it/it/inps-comunica/dossier/riforma-della-disabilita/fase-sperimentale.html"
   - "INPS, Messaggio n. 4115 del 9 dicembre 2026 (avvio in tutta Italia dal 1° gennaio 2027; nelle province non in sperimentazione domanda entro il 31 dicembre 2026) e Allegato n. 1 (province che entrano dal 2027, nel Lazio Latina, Rieti e Viterbo) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html"
   - "INPS, notizia del 18 dicembre 2026 'Certificato medico introduttivo: precisazione sull'invio dei dati socioeconomici' (il certificato avvia il procedimento; per le prestazioni economiche vanno comunicati all'INPS i dati socioeconomici, online o tramite patronato) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.certificato-medico-introduttivo-precisazione-sull-invio-dei-dati-socioeconomici.html"
+  - "INPS, Messaggio n. 4374 del 29 dicembre 2026 (dal 1° gennaio 2027 certificato medico introduttivo in tutta Italia; restano le istruzioni del msg 1750/2026 per chi ha 70 anni o più; lettera di convocazione e certificato di disabilità inviati con SEND; ricevuta del certificato da consegnare all'assistito) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4374-del-29-12-2026_16458.html"
+  - "INPS, Messaggio n. 4371 del 29 dicembre 2026 (dal 1° gennaio 2027 in tutta Italia il servizio SISDA per chiedere il progetto di vita; resta la domanda libera all'Ambito territoriale sociale) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4371-del-29-12-2026_16457.html"
   - "Legge 5 febbraio 1992, n. 104, art. 3, comma 3, nel testo modificato dal D.Lgs. 62/2024 - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;104~art3"
 status: published
 type: guida
@@ -28,7 +30,7 @@ image_alt: "Riforma della disabilità a Roma: basta il certificato del medico"
 
 # Invalidità civile a Roma: con la riforma basta il certificato del medico
 
-**Ultimo aggiornamento: 23 dicembre 2026**
+**Ultimo aggiornamento: 30 dicembre 2026**
 
 Dal **1° marzo 2026** chi vive a **Roma** chiede l'invalidità civile e gli altri riconoscimenti legati alla disabilità con una procedura nuova: **basta il certificato medico introduttivo**. Non c'è più la domanda da presentare a parte.
 
@@ -42,6 +44,7 @@ Dal **1° marzo 2026** chi vive a **Roma** chiede l'invalidità civile e gli alt
 | **Come si avvia** | solo con il **certificato medico introduttivo**, inviato all'INPS dal medico certificatore |
 | **Chi valuta** | l'**INPS**, con l'Unità di valutazione di base |
 | **Cosa ricevi** | un **unico certificato finale** al posto del vecchio verbale |
+| **Come arrivano lettere e certificato** | con **SEND**, il servizio delle notifiche digitali: avviso nella tua PEC o domicilio digitale, altrimenti per posta (messaggio INPS n. 4374/2026) |
 | **In tutta Italia** | dal **1° gennaio 2027** (messaggio INPS n. 4115/2026) |
 | **Latina, Rieti, Viterbo e altre province non ancora coinvolte** | certificato fatto con il vecchio sistema: **domanda all'INPS entro il 31 dicembre 2026**, anche se i 90 giorni scadono dopo |
 | **Quanto costa con noi** | primo incontro **gratis**; certificato del nostro medico **130 €**; costo della pratica detto prima di iniziare |
@@ -70,7 +73,7 @@ Conta dove sei **residente o domiciliato**. Nelle altre province resta la proced
 - L'INPS chiede ai medici di fare i certificati **con anticipo**, non a ridosso della scadenza.
 - La domanda la può presentare anche un **patronato**: se un tuo familiare vive in una di queste province, possiamo inviarla noi da Roma.
 
-Dal **1° gennaio 2027**, in tutta Italia, per avviare la pratica basta il **nuovo certificato medico introduttivo**, senza domanda. Per chi ha **70 anni o più** restano le regole del messaggio n. 1750 del 27 maggio 2026 (vedi sopra).
+Dal **1° gennaio 2027**, in tutta Italia, per avviare la pratica basta il **nuovo certificato medico introduttivo**, senza domanda. Per chi ha **70 anni o più** restano le regole del messaggio n. 1750 del 27 maggio 2026 (vedi sopra): lo conferma il messaggio INPS n. 4374 del 29 dicembre 2026, in attesa dei decreti sulla valutazione degli anziani.
 
 ## Cosa cambia per chi chiede l'invalidità a Roma?
 
@@ -100,13 +103,24 @@ Agli adulti con **diabete di tipo 2**, **disturbi dello spettro autistico** o **
 
 Alla fine ricevi un **unico certificato finale**, al posto del vecchio verbale.
 
+## Come arrivano la convocazione a visita e il certificato?
+
+**L'INPS manda la lettera di convocazione a visita e il certificato di disabilità con SEND**, il Servizio Notifiche Digitali usato dagli enti pubblici. Lo ha ricordato il **messaggio n. 4374 del 29 dicembre 2026**, che vale in tutta Italia dal 1° gennaio 2027.
+
+- Se hai un **domicilio digitale** (per esempio una PEC registrata), ricevi lì un **avviso**.
+- Se non ce l'hai, ricevi una **comunicazione di carta** all'indirizzo di casa.
+- L'avviso dice **di cosa si tratta, ma non il contenuto**. Spiega come leggerlo: online sulla piattaforma SEND oppure ritirando una copia di carta in un **punto di ritiro SEND** autorizzato.
+- Quando il medico invia il certificato introduttivo, deve darti la **ricevuta**: contiene una pagina che spiega come arrivano le comunicazioni dell'INPS. Conservala.
+
+Non ignorare un avviso SEND: può essere la data della tua visita. Se non sai come aprirlo, portalo in ufficio a Vigne Nuove e lo leggiamo con te.
+
 ## Cosa fare dopo il riconoscimento dell'invalidità?
 
 Per avere i pagamenti vanno inviati all'INPS i **dati socio-economici**: puoi farlo da solo o tramite patronato.
 
 **Attenzione: il certificato avvia solo la valutazione, non i soldi.** L'INPS lo ha ricordato il **18 dicembre 2026**: il certificato medico introduttivo è l'unico passo per avviare la valutazione di base, ma per avere le **prestazioni economiche** (pensione, assegno, indennità di accompagnamento) devi comunicare all'INPS anche i **dati socioeconomici**, con i servizi online dell'INPS oppure tramite un **patronato**.
 
-- **Progetto di vita.** Puoi chiedere il progetto di vita individuale direttamente dal servizio INPS dedicato. Lo costruiscono con te i servizi sociali del territorio.
+- **Progetto di vita.** A Roma puoi già chiederlo con il servizio INPS "SISDA – trasmissione istanze per il progetto di vita" (sezione "Sostegni, Sussidi e Indennità" > "Per disabili/invalidi/inabili"), entrando con SPID almeno di livello 2, CIE, CNS o eIDAS; dal **1° gennaio 2027** il servizio vale in tutta Italia. Lo può chiedere chi ha il nuovo certificato di disabilità o la certificazione della legge 104 fatta con le regole di prima: l'INPS manda il certificato all'**Ambito territoriale sociale** del tuo Comune di residenza (o all'ente indicato dalla Regione), che costruisce il progetto con te (messaggio INPS n. 4371 del 29 dicembre 2026). In alternativa la domanda si può fare in forma libera, in qualsiasi momento, direttamente all'Ambito territoriale sociale o a quell'ente.
 - **Carta della disabilità.** Se rientri nei requisiti puoi chiedere la [Disability Card](/disability-card).
 
 ## Se avevi iniziato con la vecchia procedura
@@ -145,6 +159,9 @@ Dipende dalla provincia. Oggi la riforma si applica in 60 province; dal 1° genn
 
 ### Chi fa la visita?
 L'Unità di valutazione di base dell'INPS.
+
+### Come mi arriva la lettera per la visita?
+Con SEND, il servizio delle notifiche digitali: un avviso nella PEC o nel domicilio digitale, oppure una comunicazione di carta a casa se non hai un domicilio digitale. Dall'avviso puoi leggere la lettera online o ritirarne una copia in un punto SEND.
 
 ### Cosa si intende per disabilità grave?
 È l'handicap grave della legge 104 (art. 3, comma 3): la condizione ha ridotto l'autonomia personale, rispetto all'età, al punto da richiedere un intervento assistenziale permanente, continuativo e globale. Con la riforma la legge parla di "sostegno intensivo".
