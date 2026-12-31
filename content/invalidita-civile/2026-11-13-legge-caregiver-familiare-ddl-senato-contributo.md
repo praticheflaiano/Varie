@@ -1,14 +1,16 @@
 ---
-title: "Legge caregiver approvata: cosa prevede, a chi spetta il contributo e cosa fare adesso"
-seo_title: "Legge caregiver 2027 approvata: contributo e requisiti"
+title: "Caregiver familiare: domanda INPS dal 4 gennaio 2027, requisiti e contributo"
+seo_title: "Caregiver familiare 2027: domanda INPS dal 4 gennaio"
 slug: "legge-caregiver-familiare-ddl-senato-contributo"
 date: 2026-11-13
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 category: "invalidita-civile"
 tags: ["caregiver", "legge-104", "inps", "novita", "invalidita"]
-meta_description: "Legge caregiver 239/2026 in vigore dal 30/12/2026: contributo fino a 1.200 € a trimestre, requisiti, domanda INPS e cosa preparare a Roma."
+meta_description: "Caregiver familiare: domanda online all'INPS dal 4 gennaio 2027, non è un click day. Chi la fa, requisiti e contributo fino a 1.200 €. Patronato a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
+  - "INPS, notizia del 31 dicembre 2026 \"Caregiver familiari: da lunedì 4 gennaio al via le domande\" - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html"
+  - "INPS, Circolare n. 135 del 31 dicembre 2026 (riconoscimento del caregiver familiare) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-135-del-31-12-2026_16465.html"
   - "Legge 29 dicembre 2026, n. 239 \"Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari\", Gazzetta Ufficiale Serie generale n. 301 del 29 dicembre 2026, pag. 2-8 (art. 18: in vigore dal giorno dopo la pubblicazione) - https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-29&atto.codiceRedazionale=26G00255"
   - "Senato della Repubblica, comunicato della seduta n. 488 del 23 dicembre 2026: approvazione definitiva del ddl n. 2063 - https://www.senato.it/lavori/assemblea/comunicato-di-seduta?num=488"
   - "Atto Senato n. 2063 (Atto Camera n. 2789) \"Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari\", testo approvato, articoli 1-18 - https://www.senato.it/service/PDF/PDFServer/BGT/01524438.pdf"
@@ -20,16 +22,16 @@ sources:
 status: published
 type: novita
 image: "/og/legge-caregiver-familiare-ddl-senato-contributo.jpg"
-image_alt: "Legge caregiver 2027 approvata: contributo e requisiti"
+image_alt: "Caregiver familiare 2027: domanda INPS, requisiti e contributo"
 ---
 
-# Legge caregiver approvata: cosa prevede, a chi spetta il contributo e cosa fare adesso
+# Caregiver familiare: domanda INPS dal 4 gennaio 2027, requisiti e contributo
 
-**Ultimo aggiornamento: 30 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026** (apertura delle domande, notizia INPS e circolare n. 135 del 31 dicembre 2026)
 
 La legge sui caregiver familiari è la **legge 29 dicembre 2026, n. 239**, pubblicata nella Gazzetta Ufficiale n. 301 del 29 dicembre 2026: è **in vigore dal 30 dicembre 2026**. Per la prima volta c'è un riconoscimento con un certificato dell'INPS, valido in tutta Italia. Chi assiste a tempo pieno può avere anche un contributo.
 
-Attenzione: la domanda non si può ancora fare. L'INPS deve aprire la piattaforma online (la legge dice entro il 2 gennaio 2027) e al 30 dicembre 2026 non ha ancora dato istruzioni. Intanto, a Roma e nel resto d'Italia, puoi preparare i documenti.
+**Quando si può fare la domanda di caregiver?** Da **lunedì 4 gennaio 2027**, online sul sito dell'INPS. La fa la **persona assistita**, o chi la rappresenta, con la propria identità digitale. **Non è un click day**: non conta chi arriva primo.
 
 ## In breve
 
@@ -38,12 +40,14 @@ Attenzione: la domanda non si può ancora fare. L'INPS deve aprire la piattaform
 | **È legge?** | **sì**: legge 29 dicembre 2026, n. 239 (Gazzetta Ufficiale n. 301 del 29/12/2026) |
 | **È in vigore?** | **sì, dal 30 dicembre 2026** |
 | **Chi riconosce il caregiver** | l'INPS, con una domanda online |
-| **Quando si fa domanda** | quando l'INPS apre la piattaforma: la legge dice **entro il 2 gennaio 2027**; istruzioni INPS non ancora uscite al 30/12 |
+| **Quando si fa domanda** | **dal 4 gennaio 2027**, online sul sito INPS (circolare n. 135 del 31/12/2026) |
+| **Chi la fa** | la persona assistita, o chi la rappresenta: indica **fino a 3 caregiver** (più di uno solo se vivono con lei; regole a parte per i genitori) |
+| **Cosa fa il caregiver** | **accetta entro 10 giorni**, sempre online |
 | **Contributo** | fino a **1.200 € a trimestre** dal 2027, solo al caregiver "prevalente" |
 | **ISEE** | fino a 25.000 €; sopra i 15.000 € l'importo scende |
 | **A Roma, oggi** | permessi 104, congedo, Card Giver del Lazio e contributo di cura del Comune |
 
-*(Fonte: legge 29 dicembre 2026, n. 239, Gazzetta Ufficiale n. 301 del 29/12/2026)*
+*(Fonti: legge 29 dicembre 2026, n. 239, Gazzetta Ufficiale n. 301 del 29/12/2026; INPS, notizia del 31/12/2026)*
 
 > [Prenota: controlliamo verbale e ISEE](/prenota): nel nostro ufficio a Roma Vigne Nuove, dall'11 gennaio 2027.
 
@@ -78,11 +82,10 @@ Il contributo **non è tassato** e **non conta nel reddito dell'ISEE**. Se i car
 
 ## Quando arrivano i soldi?
 
-**Il contributo parte dalla data della domanda** e l'INPS lo paga dopo la fine del trimestre, dal terzo mese successivo. Per una domanda fatta tra gennaio e marzo, quindi, il pagamento arriva da giugno.
+**Il contributo parte dalla data della domanda** e l'INPS lo paga dopo la fine del trimestre, dal terzo mese successivo. Per una domanda fatta tra gennaio e marzo, quindi, il pagamento non arriva prima di giugno, e solo dopo i decreti.
 
-La Gazzetta Ufficiale c'è: la legge è in vigore dal 30 dicembre 2026. Mancano ancora tre passaggi, con i tempi che fissa la legge (possono allungarsi):
+Il riconoscimento non dà da solo il diritto al contributo, e per pagarlo servono ancora dei decreti. I tempi che fissa la legge possono allungarsi:
 
-- l'**apertura della piattaforma INPS**, entro il 2 gennaio 2027 (articolo 4);
 - il **decreto sulle modalità di pagamento**, entro 30 giorni dall'entrata in vigore, quindi entro il 29 gennaio 2027 (articolo 14);
 - il **decreto sulle modalità operative** del riconoscimento, entro 90 giorni (articolo 4), e quello sul **calcolo delle ore** di assistenza, entro 120 giorni (articolo 2).
 
@@ -116,18 +119,21 @@ Ogni persona può indicare **fino a tre caregiver**, ma più di uno solo se vivo
 
 Se non vivete insieme, devi avere la residenza nello stesso comune, in uno confinante o in uno entro **40 km**.
 
-Per i primi due profili le ore devono risultare dal **progetto di vita** o dal **PAI**, il piano di assistenza fatto con i servizi. Se il piano c'è già ma non indica il caregiver, va integrato entro un anno: intanto valgono le ore dichiarate nella domanda.
+Per i primi due profili le ore devono risultare dal **progetto di vita** o dal **PAI**, il piano di assistenza fatto con i servizi. Se il piano c'è già ma non indica il caregiver, va integrato entro un anno, o alla prima revisione del piano se arriva prima: intanto valgono le ore dichiarate nella domanda.
 
-## Come si farà la domanda all'INPS?
+## Come si fa la domanda di caregiver all'INPS?
 
-**Online, sulla piattaforma INPS, e la presenta la persona assistita**, non il caregiver. Al 30 dicembre 2026 l'INPS non ha ancora comunicato quando apre né come si compila.
+**Online, dal 4 gennaio 2027, sulla piattaforma INPS, e la presenta la persona assistita, o chi la rappresenta**, non il caregiver.
 
-1. La domanda la fa la persona assistita. Per i minori la fanno i genitori. Se c'è un tutore, o un amministratore di sostegno che la rappresenta, la fa lui.
-2. Ogni caregiver indicato firma una dichiarazione di **accettazione**.
-3. L'INPS risponde entro **30 giorni** con un **certificato** che dice il tuo profilo.
-4. Se la risposta è no, si può chiedere il **riesame** entro 30 giorni. Se l'INPS non risponde entro 90 giorni, vale come un no.
+1. La **persona assistita** entra sulla piattaforma dal sito inps.it con la sua **identità digitale** (per esempio SPID o CIE). Per i minori la fanno i genitori o il tutore. Se c'è un tutore, o un amministratore di sostegno che la rappresenta, la fa lui.
+2. Nella domanda indica **fino a tre caregiver**. Più di uno solo se vivono con lei; per i genitori ci sono regole a parte.
+3. Ogni caregiver riceve la comunicazione e ha **10 giorni** per **accettare**, sempre sulla piattaforma. La notizia dell'INPS non precisa con quale accesso.
+4. L'INPS controlla i requisiti e risponde entro **30 giorni** dalla domanda. Se va bene, il **certificato** con il tuo profilo si scarica online.
+5. Se la risposta è no, si può chiedere il **riesame** entro 30 giorni. Se l'INPS non risponde entro 90 giorni, vale come un no.
 
-Diffida di chi ti chiede soldi per "prenotare" il contributo: finché l'INPS non apre la piattaforma non esiste nessuna domanda.
+**Non serve correre il 4 gennaio**: non è un click day. Ricorda però che il contributo parte dalla data della domanda, quindi se hai i requisiti conviene non rimandare di mesi. Diffida di chi ti chiede soldi per "prenotare" il contributo.
+
+Nella notizia dell'INPS **i patronati non sono nominati**: se la domanda potrà passare anche da noi, lo scriveremo qui.
 
 ## Quali tutele ci sono per chi lavora o studia?
 
@@ -143,14 +149,14 @@ La legge non prevede contributi per la pensione di chi lascia il lavoro per assi
 
 ## Cosa conviene preparare adesso?
 
-1. **Il verbale della persona assistita.** Controlla se c'è la non autosufficienza o l'accompagnamento. La legge non dice chiaramente se l'accompagnamento basta per il contributo: servono le istruzioni dell'INPS. Se non c'è nessuno dei due, o le condizioni sono peggiorate, conviene partire da qui: a Roma si comincia con il certificato del medico.
+1. **Il verbale della persona assistita.** Controlla se c'è la non autosufficienza o l'accompagnamento. L'accompagnamento basta per il riconoscimento; la legge non dice chiaramente se basta anche per il contributo, e lo verifica l'INPS. Se non c'è nessuno dei due, o le condizioni sono peggiorate, conviene partire da qui: a Roma si comincia con il certificato del medico.
 2. **L'ISEE 2027.** Per il contributo serve quello del caregiver. Si può fare dal 1° gennaio 2027.
 3. **Il progetto di vita o il PAI.** Si chiede ai servizi sociali del Municipio o del Comune. È la prova delle ore di assistenza.
-4. **Lo SPID o la CIE** della persona assistita, se li ha: i servizi online dell'INPS si usano così.
+4. **Lo SPID o la CIE** della persona assistita, o di chi la rappresenta: la domanda si fa online. Anche il caregiver accetta online: se hai già lo SPID o la CIE, controlla che funzionino.
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
-Siamo **Patronato ENASC** e **CAF UNSIC** a **Roma Vigne Nuove**, nel Municipio III. Leggiamo con te il verbale, seguiamo la domanda di [invalidità e legge 104](/invalidita-104) con il medico in sede, anche a distanza, e facciamo l'[ISEE](/isee) in ufficio. Quando l'INPS darà le istruzioni sulla domanda di caregiver, le trovi in questa pagina.
+Siamo **Patronato ENASC** e **CAF UNSIC** a **Roma Vigne Nuove**, nel Municipio III. Leggiamo con te il verbale, seguiamo la domanda di [invalidità e legge 104](/invalidita-104) con il medico in sede, anche a distanza, e facciamo l'[ISEE](/isee) in ufficio. Ti spieghiamo anche se rientri tra i caregiver e cosa preparare prima della domanda.
 
 Gli aiuti che esistono già oggi, come permessi 104, congedo straordinario e contributo di cura del Comune, sono nella pagina [caregiver familiare a Roma](/caregiver).
 
@@ -160,7 +166,10 @@ Gli aiuti che esistono già oggi, come permessi 104, congedo straordinario e con
 Sì. È la legge 29 dicembre 2026, n. 239, pubblicata nella Gazzetta Ufficiale n. 301 del 29 dicembre 2026, ed è in vigore dal 30 dicembre 2026.
 
 ### Posso già fare domanda all'INPS?
-Non ancora. L'INPS deve prima aprire la piattaforma online: la legge dice entro il 2 gennaio 2027. Al 30 dicembre 2026 l'INPS non ha pubblicato istruzioni: aggiorneremo questa pagina appena escono.
+Dal 4 gennaio 2027, online sul sito dell'INPS. La presenta la persona assistita, o chi la rappresenta, con la propria identità digitale. Non è un click day.
+
+### Cosa succede dopo che la persona assistita mi ha indicato?
+Ricevi una comunicazione e hai 10 giorni per accettare sulla piattaforma INPS. Poi l'INPS controlla i requisiti e, se va bene, rilascia il certificato online.
 
 ### Il contributo caregiver è di 400 euro al mese?
 Circa 400 € al mese è il massimo, pagato ogni tre mesi. L'importo vero si decide ogni trimestre e può essere più basso.

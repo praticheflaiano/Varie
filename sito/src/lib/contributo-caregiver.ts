@@ -10,7 +10,7 @@
  *   non autosufficienza certificata;
  * - art. 2 c. 3: chi è pagato per assistere la stessa persona può essere caregiver ma non ha il contributo;
  * - art. 2 c. 5: profili: a) prevalente, convivente, almeno 91 ore a settimana, persona con NON AUTOSUFFICIENZA attestata (il solo
- *   verbale 104 non basta; l'accompagnamento non è nominato: esito prudente finché l'INPS non chiarisce); b) convivente, da 30 a meno di 91; c) non convivente, almeno 30; d) da 10 a meno di 30;
+ *   verbale 104 non basta; l'accompagnamento non è nominato: esito prudente: la notizia INPS del 31/12/2026 non lo chiarisce, circ. 135/2026 da leggere); b) convivente, da 30 a meno di 91; c) non convivente, almeno 30; d) da 10 a meno di 30;
  * - art. 4 c. 3 lett. e): il non convivente ha la residenza nello stesso comune, in uno limitrofo o entro 40 km (nessuna eccezione per i
  *   genitori); art. 2 c. 4 e art. 3 c. 2: fino a tre caregiver, più di uno solo se convivono con l'assistito; i genitori sono caregiver del
  *   figlio anche se non conviventi;
@@ -29,7 +29,7 @@ export const CAREGIVER = {
   minimoTrimestre: 30,
   orePrevalente: 91,
 } as const;
-export const AGGIORNATO_CAREGIVER = "30/12/2026";
+export const AGGIORNATO_CAREGIVER = "31/12/2026";
 
 /** Massimo del contributo in un trimestre, per una persona assistita, con quell'ISEE. */
 export function massimoTrimestre(isee: number): number {
@@ -76,9 +76,9 @@ export function verificaCaregiver(r: Risposte): Esito {
   else if (r.ore === "30-90") profilo = "convivente";
   else profilo = "prevalente";
   if (profilo === "prevalente" && r.certificato === "104") note.push("Per il profilo prevalente il verbale della legge 104 da solo non basta: la non autosufficienza deve risultare da un certificato.");
-  if (profilo === "prevalente" && r.certificato === "accompagnamento") note.push("Per il profilo prevalente serve la non autosufficienza certificata. La legge non dice chiaramente se l'accompagnamento basta: aspettiamo le istruzioni dell'INPS.");
+  if (profilo === "prevalente" && r.certificato === "accompagnamento") note.push("Per il profilo prevalente serve la non autosufficienza certificata. La legge non dice chiaramente se l'accompagnamento basta: lo verifica l'INPS.");
   if (profilo === "prevalente" || profilo === "convivente") note.push("Le ore devono risultare dal progetto di vita o dal PAI.");
-  if (r.casa === "lontano") note.push("I genitori sono caregiver anche se non vivono con il figlio. Se abiti oltre i 40 km, aspettiamo le istruzioni dell'INPS.");
+  if (r.casa === "lontano") note.push("I genitori sono caregiver anche se non vivono con il figlio. Se abiti oltre i 40 km, lo verifica l'INPS.");
   else if (!insieme && r.legame !== "figlio") note.push("Se non vivi con la persona assistita puoi essere l'unico caregiver indicato: più di uno è ammesso solo se vivono con lei.");
 
   const motivi: string[] = [];

@@ -209,7 +209,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/invalidita-2026-cosa-spetta-34-46-67-74-100 — Invalidità civile 2027: cosa spetta con il 34, 46, 67, 74 e 100% (agg. 2026-12-31)
 - /blog/invalidita-civile-respinta-percentuale-bassa-ricorso-cosa-fare — Invalidità civile respinta o percentuale troppo bassa: ricorso, tempi e cosa fare (agg. 2026-12-23)
 - /blog/legge-104-comma-1-comma-3-differenza-benefici — Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà (agg. 2026-11-29)
-- /blog/legge-caregiver-familiare-ddl-senato-contributo — Legge caregiver approvata: cosa prevede, a chi spetta il contributo e cosa fare adesso (agg. 2026-12-30)
+- /blog/legge-caregiver-familiare-ddl-senato-contributo — Caregiver familiare: domanda INPS dal 4 gennaio 2027, requisiti e contributo (agg. 2026-12-31)
 - /blog/percentuale-invalidita-cuore-infarto-tabella-punti — Percentuale di invalidità per infarto e malattie del cuore: tabella, punti e cosa spetta (agg. 2026-12-31)
 - /blog/percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta — Percentuale di invalidità per depressione e ansia: tabella, punti e cosa spetta (agg. 2026-12-31)
 - /blog/percentuale-invalidita-diabete-tabella-punti — Percentuale di invalidità per il diabete: tabella, punti e cosa spetta (agg. 2026-12-31)
