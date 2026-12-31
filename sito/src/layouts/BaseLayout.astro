@@ -11,6 +11,7 @@ import WhatsAppFab from "~/components/layout/WhatsAppFab.astro";
 import MobileActionBar from "~/components/layout/MobileActionBar.astro";
 import GinevraVoce from "~/components/layout/GinevraVoce.astro";
 import ShareBar from "~/components/ui/ShareBar.astro";
+import DomandeWhatsApp from "~/components/layout/DomandeWhatsApp.astro";
 import Analytics from "~/components/layout/Analytics.astro";
 import fs from "node:fs";
 
@@ -115,6 +116,7 @@ const ogAuto = ogSlug && fs.existsSync(`public/og/p-${ogSlug}.jpg`) ? `/og/p-${o
     {!hideWhatsAppFab && <WhatsAppFab />}
     {!hideWhatsAppFab && <MobileActionBar {...(mobileBar ?? {})} />}
     {showGinevra && <GinevraVoce />}
+    <DomandeWhatsApp />
     <Analytics />
     <!-- WhatsApp con il messaggio già scritto (7/12/2026, piano conversioni approvato da Antonio): i link WhatsApp senza
          testo o con quello generico ("…vorrei informazioni su...") ricevono il titolo della pagina, così si sa da dove scrive.

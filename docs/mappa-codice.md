@@ -4,7 +4,7 @@ Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-31. Non modificare a
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-311 file, 5 senza descrizione.
+312 file, 5 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -62,6 +62,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/layout/Analytics.astro` — Statistiche: Google Analytics 4 con Consent Mode v2 e Microsoft Clarity (partono solo dopo "Accetta") + Vercel Web Analytics (senza cookie).
 - `sito/src/components/layout/Breadcrumb.astro` — Briciole di pane visibili (Home > ...) con i dati BreadcrumbList (JsonLdBreadcrumb).
 - `sito/src/components/layout/ClosureNotice.astro` — Avviso di chiusura: compare da solo nei giorni prima e durante la chiusura, poi sparisce (data di Roma, nel browser).
+- `sito/src/components/layout/DomandeWhatsApp.astro` — Tre domande prima di aprire WhatsApp (31/12/2026, richiesta di Antonio: "arrivano messaggi troppo vaghi").
 - `sito/src/components/layout/Footer.astro` — Piè di pagina di tutte le pagine: contatti, orari, colonne da LANDING (campo area) e categorie.
 - `sito/src/components/layout/GinevraVoce.astro` — Ginevra, l'assistente AI di GHL (richiesta di Antonio del 14/12/2026).
 - `sito/src/components/layout/MobileActionBar.astro` — Barra fissa in basso solo su smartphone: le tre azioni che portano un contatto.
