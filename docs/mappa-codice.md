@@ -413,4 +413,4 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
 ## scripts/
 - `scripts/factcheck-via-openrouter.py` — Fact-check fallback via OpenRouter / DeepSeek V4 Pro.
-- `scripts/social-img.js` — Immagine social 1080x1350 da un JSON con Playwright (font in scripts/fonts): node scripts/social-img.js f.json
+- `scripts/social-img.js` — Immagine social 1080x1350 da un JSON (pill, title, items, out) con Playwright (font in scripts/fonts): node scripts/social-img.js f.json Solo viola #5B3DF5 e bianco, senza foto né loghi di enti (Antonio, 31/12/2026).

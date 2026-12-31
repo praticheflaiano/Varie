@@ -1,6 +1,6 @@
 # Strategia social: cosa dicono le fonti e cosa fanno i concorrenti
 
-Aggiornato: 2026-11-10. Da rivedere ogni 2-3 mesi.
+Aggiornato: 2026-12-31. Da rivedere ogni 2-3 mesi.
 
 ## Linee guida ufficiali
 - **Google, post del profilo**: niente numeri di telefono nel testo (il post può essere rifiutato), testo professionale senza riempitivi, link solo a siti affidabili; i post oltre i 6 mesi vengono archiviati. Fonte: support.google.com/business/answer/7342169
@@ -22,14 +22,17 @@ Aggiornato: 2026-11-10. Da rivedere ogni 2-3 mesi.
 
 Post migliori di Bonusepagamenti: proposta "Reddito di cittadinanza 2.0", ultimo giorno utile per le liste della Carta Dedicata a te, riepilogo "tutti i bonus di novembre". Orari: quasi tutti tra le 9 e le 15.
 
-## Regole operative che ne ricaviamo
-1. Uscire nel giorno in cui la notizia è calda: scadenze, date dei pagamenti, novità INPS.
-2. Un riepilogo a inizio mese: bonus e scadenze del mese.
-3. Su Facebook il contenuto sta nel post; il link va nel primo commento.
-4. Grafiche pensate per essere condivise; su Instagram caroselli, reel quando ci sono i video.
-5. Ritmo costante: 3-4 post a settimana.
-6. Facebook la mattina (9-11), Instagram la sera (18-21).
-7. Rispondere sempre ai commenti.
+## I nostri dati (GHL, 24-30/12/2026)
+| Giorno | Visualizzazioni Facebook | Cosa è uscito |
+|---|---|---|
+| gio 24 - dom 27/12 | 28-65 al giorno | auguri, notizie, liste di scadenze |
+| lun 28/12 | 5.807 | Rome for Senior (card da 150 €, "Hai un genitore o un nonno a Roma…?"), 12:30 |
+| mar 29 e mer 30/12 | 1.429 e 733 | probabilmente la coda del post del 28 |
+
+È un solo post riuscito: conferma l'indicazione di Antonio, ma va riprovata con altri benefici locali. Instagram: 28 visualizzazioni in tutta la settimana.
+
+## Regole operative
+Quelle di Antonio del 31/12/2026, nella skill `post-social` (sostituiscono "notizia calda del giorno" e "riepilogo a inizio mese"). Rispondere sempre ai commenti.
 
 ## Da chiarire
 Esistono due pagine Facebook: "Centro Pratiche Flaiano" (@Flaiano.Servizi, 3.516 follower) e "Caf&patronato-Centro Pratiche Flaiano" (@PRATICHEFLAIANO, 1.402 follower). GHL pubblica sulla seconda.
