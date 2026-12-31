@@ -49,7 +49,7 @@ La legge sui caregiver familiari è la **legge 29 dicembre 2026, n. 239**, pubbl
 
 *(Fonti: legge 29 dicembre 2026, n. 239, Gazzetta Ufficiale n. 301 del 29/12/2026; INPS, notizia del 31/12/2026)*
 
-> [Prenota: controlliamo verbale e ISEE](/prenota): nel nostro ufficio a Roma Vigne Nuove, dall'11 gennaio 2027.
+> [Prenota: ti aiutiamo con la domanda](/prenota?pratica=caregiver): nel nostro ufficio a Roma Vigne Nuove. Ti diciamo il costo prima.
 
 ## Mi spetta il contributo caregiver?
 
@@ -133,7 +133,7 @@ Per i primi due profili le ore devono risultare dal **progetto di vita** o dal *
 
 **Non serve correre il 4 gennaio**: non è un click day. Ricorda però che il contributo parte dalla data della domanda, quindi se hai i requisiti conviene non rimandare di mesi. Diffida di chi ti chiede soldi per "prenotare" il contributo.
 
-Nella notizia dell'INPS **i patronati non sono nominati**: se la domanda potrà passare anche da noi, lo scriveremo qui.
+Nella notizia dell'INPS **i patronati non sono nominati**: la domanda resta della persona assistita. In ufficio ti aiutiamo a prepararla e a compilarla.
 
 ## Quali tutele ci sono per chi lavora o studia?
 
@@ -156,7 +156,7 @@ La legge non prevede contributi per la pensione di chi lascia il lavoro per assi
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
-Siamo **Patronato ENASC** e **CAF UNSIC** a **Roma Vigne Nuove**, nel Municipio III. Leggiamo con te il verbale, seguiamo la domanda di [invalidità e legge 104](/invalidita-104) con il medico in sede, anche a distanza, e facciamo l'[ISEE](/isee) in ufficio. Ti spieghiamo anche se rientri tra i caregiver e cosa preparare prima della domanda.
+Siamo **Patronato ENASC** e **CAF UNSIC** a **Roma Vigne Nuove**, nel Municipio III. Leggiamo con te il verbale, seguiamo la domanda di [invalidità e legge 104](/invalidita-104) con il medico in sede, anche a distanza, e facciamo l'[ISEE](/isee) in ufficio. Ti diciamo se rientri tra i caregiver, prepariamo i documenti e ti aiutiamo a compilare la domanda all'INPS. Serve lo SPID o la CIE della persona assistita, o di chi la rappresenta: i codici li inserisce solo lei. Il costo te lo diciamo prima.
 
 Gli aiuti che esistono già oggi, come permessi 104, congedo straordinario e contributo di cura del Comune, sono nella pagina [caregiver familiare a Roma](/caregiver).
 
