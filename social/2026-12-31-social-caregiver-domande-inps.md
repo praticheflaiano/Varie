@@ -1,5 +1,7 @@
 # Post caregiver: domande INPS dal 4 gennaio 2027
 
+**SUPERATO**: Facebook e Instagram usano il testo di `social/2027-01/testi.md` (regole di Antonio del 31/12/2026).
+
 Sostituisce il testo n. 1 di `2026-12-30-social-radar-legge-caregiver-e-send-invalidita.md` (diceva che la domanda non si può ancora fare: non usarlo).
 Articolo: https://praticheflaiano.it/blog/legge-caregiver-familiare-ddl-senato-contributo
 Immagine Facebook e Instagram: `social/immagini/caregiver-domande-inps-4-gennaio-2027.jpg`
