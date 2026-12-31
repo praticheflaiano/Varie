@@ -1,17 +1,18 @@
 ---
-title: "Indennità mensile di frequenza 2026 per minori con disabilità: requisiti, 340,71 € al mese e domanda a Roma"
-seo_title: "Indennità di frequenza 2026: requisiti, importo e domanda"
+title: "Indennità mensile di frequenza 2027 per minori con disabilità: requisiti, 351,62 € al mese e domanda a Roma"
+seo_title: "Indennità di frequenza 2027: requisiti, importo e domanda"
 slug: "indennita-frequenza-minori-disabilita-2026"
 date: 2026-11-29
-last_updated: 2026-11-29
+last_updated: 2026-12-31
 category: "invalidita-civile"
 tags: ["indennita-di-frequenza", "invalidita-civile", "minori", "disabilita", "scuola", "inps", "guida"]
-meta_description: "Indennità di frequenza 2026: 340,71 € al mese per minori con disabilità che vanno a scuola o in terapia. Requisiti, reddito, 18 anni e domanda a Roma."
+meta_description: "Indennità di frequenza 2027: 351,62 € al mese per minori con disabilità che vanno a scuola o in terapia. Requisiti, reddito, 18 anni e domanda a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "INPS, scheda Indennità mensile di frequenza (requisiti, importo 2026, reddito, incompatibilità, domanda, 18 anni; aggiornata al 20 luglio 2026) - https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-mensile-di-frequenza.html"
   - "Legge 11 ottobre 1990, n. 289, art. 1 (beneficiari, frequenza di scuole, centri di formazione e centri di terapia) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-10-11;289~art1"
   - "Corte costituzionale, sentenza n. 467 del 20-22 novembre 2002 (G.U. 1a serie speciale n. 47 del 27/11/2002): indennità anche per chi frequenta l'asilo nido; nota all'art. 1 della legge 289/1990 - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-10-11;289~art1"
+  - "INPS, circolare n. 134 del 30 dicembre 2026, allegato 2, tabella M.3, riga 5 (importo 2027 351,62 € e limite di reddito 6.039,54 €; par. 3.2 della circolare) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
   - "INPS, circolare n. 153 del 19 dicembre 2025, allegato 2, tabella M.3 (importo 2026 e limite di reddito; la riga non è toccata dal messaggio INPS n. 628 del 23 febbraio 2026) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16486_Circolare-numero-153-del-19-12-2025_Allegato-n-2.pdf"
   - "INPS, messaggio n. 637 del 23 febbraio 2026 (Roma tra le 40 province: dal 1 marzo 2026 si parte dal certificato medico introduttivo, senza domanda amministrativa) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15175/Allegati/16583_Messaggio-numero-637-del-23-02-2026.pdf"
   - "Decreto legislativo 3 maggio 2024, n. 62, art. 6 (richiesta del genitore o del tutore, visita unica, certificato come esito della valutazione di base) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-05-03;62~art6"
@@ -23,14 +24,14 @@ sources:
 status: published
 type: guida
 image: "/og/indennita-frequenza-minori-disabilita-2026.jpg"
-image_alt: "Indennità mensile di frequenza 2026 per minori con disabilità"
+image_alt: "Indennità mensile di frequenza 2027 per minori con disabilità"
 ---
 
-# Indennità mensile di frequenza 2026 per minori con disabilità: requisiti, 340,71 € al mese e domanda a Roma
+# Indennità mensile di frequenza 2027 per minori con disabilità: requisiti, 351,62 € al mese e domanda a Roma
 
-**Ultimo aggiornamento: 29 novembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
-Tuo figlio ha una disabilità, ha meno di 18 anni e va a scuola, all'asilo nido o a fare terapia? Può avere l'**indennità mensile di frequenza**: **340,71 € al mese nel 2026**. In questa guida ti spieghiamo chi la prende, quando si perde e come si chiede a Roma.
+Tuo figlio ha una disabilità, ha meno di 18 anni e va a scuola, all'asilo nido o a fare terapia? Può avere l'**indennità mensile di frequenza**: **351,62 € al mese nel 2027** (340,71 € nel 2026). In questa guida ti spieghiamo chi la prende, quando si perde e come si chiede a Roma.
 
 Non confonderla con gli "assegni di frequenza" del bando INPS di novembre: quello è un bando per i figli del personale della scuola, un'altra cosa (la differenza è spiegata più sotto).
 
@@ -40,8 +41,8 @@ Non confonderla con gli "assegni di frequenza" del bando INPS di novembre: quell
 |---|---|
 | **Per chi** | **minori di 18 anni** con difficoltà persistenti a fare le cose della loro età, o con perdita dell'udito **oltre 60 dB** nell'orecchio migliore |
 | **Cosa serve** | **frequenza** di scuola, asilo nido, centro di formazione o centro di terapia e riabilitazione |
-| **Importo 2026** | **340,71 € al mese**, fino a 12 mensilità |
-| **Reddito** | **personale del minore** fino a **5.852,21 €** l'anno |
+| **Importo 2027** | **351,62 € al mese**, fino a 12 mensilità |
+| **Reddito** | **personale del minore** fino a **6.039,54 €** l'anno (2027) |
 | **Non si somma con** | ricovero, accompagnamento, indennità per ciechi parziali, indennità di comunicazione ai sordi: si sceglie la più favorevole |
 | **A 18 anni** | finisce; si può chiedere l'assegno o la pensione da maggiorenne |
 | **Come si chiede** | a Roma: certificato medico introduttivo, poi la visita; per il minore si muove il genitore (o il tutore) |
@@ -72,15 +73,15 @@ Contano:
 
 L'indennità parte dal primo giorno del mese dopo quello in cui comincia davvero la frequenza.
 
-## Quanto vale l'indennità di frequenza nel 2026?
+## Quanto vale l'indennità di frequenza nel 2027?
 
-**Nel 2026 sono 340,71 € al mese, fino a 12 mensilità, se il reddito personale del minore non supera 5.852,21 € l'anno.** Sono i dati della scheda INPS e della circolare INPS 153/2025.
+**Nel 2027 sono 351,62 € al mese, fino a 12 mensilità, se il reddito personale del minore non supera 6.039,54 € l'anno.** Sono i dati della circolare INPS n. 134 del 30 dicembre 2026 (allegato 2, tabella M.3). Nel 2026 erano 340,71 € al mese, con limite di 5.852,21 €.
 
 Tre cose da sapere:
 
 - Il limite è sul **reddito del minore**, non su quello dei genitori.
 - L'INPS la paga **per tutta la durata della frequenza**.
-- Gli importi cambiano ogni anno: quelli del 2027 non sono ancora ufficiali, aggiorneremo la pagina quando l'INPS li comunicherà.
+- Gli importi cambiano ogni anno. Quelli del 2027 sono calcolati con l'aumento provvisorio, in attesa della legge di bilancio: potrebbe esserci un conguaglio.
 
 ## Con quali altre prestazioni non si può avere?
 
@@ -149,7 +150,7 @@ I dettagli sul servizio sono nella pagina [invalidità civile e 104](/invalidita
 ## Domande frequenti
 
 ### L'indennità di frequenza spetta anche se il reddito dei genitori è alto?
-Sì: il limite di 5.852,21 € riguarda solo il **reddito personale del minore**, non quello della famiglia.
+Sì: il limite di 6.039,54 € (2027) riguarda solo il **reddito personale del minore**, non quello della famiglia.
 
 ### Spetta anche se mio figlio va all'asilo nido?
 Sì. Dopo la sentenza della Corte costituzionale 467/2002 l'indennità si può avere anche frequentando l'asilo nido.

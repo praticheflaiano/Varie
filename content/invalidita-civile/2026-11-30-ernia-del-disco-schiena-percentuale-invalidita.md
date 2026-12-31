@@ -3,7 +3,7 @@ title: "Percentuale di invalidità per ernia del disco e mal di schiena: tabella
 seo_title: "Percentuale invalidità ernia del disco e schiena: tabella"
 slug: "ernia-del-disco-schiena-percentuale-invalidita"
 date: 2026-11-30
-last_updated: 2026-11-30
+last_updated: 2026-12-31
 category: "invalidita-civile"
 tags: ["invalidita", "ernia-del-disco", "schiena", "colonna", "percentuale", "guida"]
 meta_description: "Ernia del disco, scoliosi, schiena bloccata: le voci della tabella ufficiale, cosa guarda la commissione e cosa spetta. Pratica a Roma o a distanza."
@@ -11,6 +11,8 @@ author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Decreto del Ministero della Sanità 5 febbraio 1992, nuova tabella indicativa delle percentuali d'invalidità (GU n. 47 del 26/02/1992, S.O. n. 43), apparato locomotore: rachide - https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1992-02-26&atto.codiceRedazionale=092A0771&elenco30giorni=false"
   - "INPS, Linee guida per l'accertamento degli stati invalidanti, apparato osteoarticolare e locomotore (p. 53) - https://www.inps.it/content/dam/inps-site/pdf/istituto/struttura-organizzativa/1444KEY-linee_guida_accertamento_degli_stati_invalidanti.pdf"
+  - "INPS, circolare n. 134 del 30/12/2026, par. 10.3 (dal 1° gennaio 2027 assegno sociale e assegno sociale sostitutivo a 67 anni e 1 mese) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-134-del-30-12-2026_16459.html"
+  - "INPS, circolare n. 134 del 30/12/2026, allegato 2, tabella M.3 (importi 2027: 351,62 € di assegno mensile e pensione di inabilità; accompagnamento 556,76 €; limiti di reddito 6.039,54 € e 20.370,06 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
   - "INPS, circolare n. 153 del 19/12/2025, allegato 2, tabella M.3 (340,71 € di assegno mensile e pensione di inabilità, limiti di reddito 5.852,21 € e 20.029,55 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16486_Circolare-numero-153-del-19-12-2025_Allegato-n-2.pdf"
   - "INPS, messaggio n. 628 del 23/02/2026 (rettifica delle tabelle M.1, M.2 e M.3: accompagnamento 551,53 €, limite di reddito 20.029,55 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15173/Allegati/16580_Messaggio-numero-628-del-23-02-2026.pdf"
   - "Decreto-legge 21 ottobre 2021, n. 146, art. 12-ter, inserito dalla legge 17 dicembre 2021, n. 215 (GU n. 301 del 20/12/2021) - https://www.gazzettaufficiale.it/eli/gu/2021/12/20/301/sg/pdf"
@@ -27,7 +29,7 @@ image_alt: "Percentuale di invalidità per ernia del disco e problemi della schi
 
 # Percentuale di invalidità per ernia del disco e mal di schiena: tabella, punti e cosa spetta
 
-**Ultimo aggiornamento: 30 novembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Hai un'**ernia del disco**, la schiena rigida o una scoliosi e ti chiedi **quanti punti di invalidità** ti spettano? Una cosa va detta subito: nella tabella ufficiale **l'ernia del disco non ha una voce propria**. Le voci della colonna riguardano altre cose, come scoliosi e schiena bloccata. Qui trovi quelle vere, con le percentuali, e capisci cosa guarda la commissione. Seguiamo la pratica anche a distanza.
 
@@ -105,17 +107,17 @@ Il sito arrotonda all'intero più vicino una volta sola, alla fine.
 
 ## Cosa spetta con le soglie di invalidità?
 
-**Dipende dal totale che la commissione riconosce, non da una malattia sola.** Ecco le soglie principali, con gli importi 2026 dell'INPS (340,71 € e 5.852,21 € dalla circolare 153 del 19 dicembre 2025, allegato 2; 551,53 € di accompagnamento e 20.029,55 € dal messaggio 628 del 23 febbraio 2026):
+**Dipende dal totale che la commissione riconosce, non da una malattia sola.** Ecco le soglie principali, con gli importi 2027 dell'INPS (circolare n. 134 del 30 dicembre 2026, allegato 2, tabella M.3; nel 2026 erano 340,71 €, con limiti di 5.852,21 € e 20.029,55 €):
 
 | Percentuale | Cosa spetta |
 |---|---|
 | **Dal 34%** | sei invalido civile (almeno un terzo di riduzione della capacità di lavoro) |
 | **Oltre il 45%** | collocamento mirato, se sei disoccupato |
 | **Dal 67%** | esenzione dal ticket ([codici e come chiederla](/blog/esenzione-ticket-invalidita-104-lazio-codici)) |
-| **Dal 74% al 99%** | assegno mensile di assistenza, 340,71 € per 13 mensilità, tra 18 e 67 anni; puoi anche lavorare, se il tuo reddito personale resta sotto 5.852,21 € nel 2026 (art. 12-ter del decreto-legge 146/2021, inserito dalla legge 215/2021) |
-| **100%** | pensione di inabilità, 340,71 € per 13 mensilità, con reddito fino a 20.029,55 € |
+| **Dal 74% al 99%** | assegno mensile di assistenza, 351,62 € per 13 mensilità, dai 18 anni fino all'età dell'assegno sociale (67 anni e 1 mese dal 2027); puoi anche lavorare, se il tuo reddito personale resta sotto 6.039,54 € nel 2027 (art. 12-ter del decreto-legge 146/2021, inserito dalla legge 215/2021) |
+| **100%** | pensione di inabilità, 351,62 € per 13 mensilità, con reddito fino a 20.370,06 € |
 
-Il quadro completo, con le altre soglie, è nel calcolo. Per i **minori** la commissione guarda le difficoltà a fare le cose della loro età; dai **67 anni** assegno mensile e pensione di inabilità diventano assegno sociale: il calcolo ne tiene conto.
+Il quadro completo, con le altre soglie, è nel calcolo. Per i **minori** la commissione guarda le difficoltà a fare le cose della loro età; dal 2027 a **67 anni e 1 mese** assegno mensile e pensione di inabilità diventano assegno sociale: il calcolo ne tiene conto.
 
 ## Come funziona con la riforma della disabilità?
 

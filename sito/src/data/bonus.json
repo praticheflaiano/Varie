@@ -1007,9 +1007,9 @@
     "casa": null
    },
    "importo": {
-    "testo": "551,53 € al mese per 12 mensilità (2026).",
-    "min": 551.53,
-    "max": 551.53,
+    "testo": "556,76 € al mese per 12 mensilità (2027).",
+    "min": 556.76,
+    "max": 556.76,
     "periodicita": "mensile"
    },
    "scadenza": {
@@ -1032,12 +1032,16 @@
    },
    "fonti": [
     {
+     "titolo": "INPS - Circolare n. 134 del 30/12/2026, allegato 2, tabella M.3 (importi 2027)",
+     "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
+    },
+    {
      "titolo": "INPS - Indennità di accompagnamento agli invalidi civili (agg. 20/7/2026)",
      "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-di-accompagnamento-agli-invalidi-civili.html"
     }
    ],
    "campi_da_riverificare": [],
-   "verificato_il": "2026-11-14"
+   "verificato_il": "2026-12-31"
   },
   {
    "id": "pensione-inabilita-assegno-assistenza",
@@ -1045,7 +1049,7 @@
    "ente": "INPS",
    "livello": "nazionale",
    "categoria": "disabilita",
-   "a_chi_spetta": "Invalidi civili tra 18 e 67 anni: pensione di inabilità per l'invalidità totale (100%) con reddito personale fino a 20.029,55 €; assegno mensile per l'invalidità dal 74% al 99%, senza attività lavorativa, con reddito personale fino a 5.852,21 €. Cittadinanza e residenza richieste.",
+   "a_chi_spetta": "Invalidi civili dai 18 anni fino all'età dell'assegno sociale (67 anni e 1 mese dal 2027): pensione di inabilità per l'invalidità totale (100%) con reddito personale 2027 fino a 20.370,06 €; assegno mensile per l'invalidità dal 74% al 99%, senza attività lavorativa, con reddito personale 2027 fino a 6.039,54 €. Cittadinanza e residenza richieste.",
    "requisiti": {
     "residenza": "italia",
     "isee_max": null,
@@ -1062,14 +1066,14 @@
     ],
     "casa": null,
     "reddito_max_personale": {
-     "pensione_inabilita": 20029.55,
-     "assegno_mensile": 5852.21
+     "pensione_inabilita": 20370.06,
+     "assegno_mensile": 6039.54
     }
    },
    "importo": {
-    "testo": "340,71 € al mese per 13 mensilità (2026), con possibile maggiorazione in base al reddito.",
-    "min": 340.71,
-    "max": 340.71,
+    "testo": "351,62 € al mese per 13 mensilità (2027), con possibile maggiorazione in base al reddito.",
+    "min": 351.62,
+    "max": 351.62,
     "periodicita": "mensile"
    },
    "scadenza": {
@@ -1078,7 +1082,7 @@
     "testo": "Domanda sempre aperta, dopo il riconoscimento dell'invalidità."
    },
    "stato": "aperto",
-   "come_si_chiede": "Domanda all'INPS dopo il verbale di invalidità, anche con patronato. A 67 anni si trasforma in assegno sociale sostitutivo.",
+   "come_si_chiede": "Domanda all'INPS dopo il verbale di invalidità, anche con patronato. Dal 2027 a 67 anni e 1 mese si trasforma in assegno sociale sostitutivo.",
    "il_centro_controlla": [
     "Percentuale di invalidità nel verbale",
     "Reddito personale sotto soglia",
@@ -1093,6 +1097,10 @@
    },
    "fonti": [
     {
+     "titolo": "INPS - Circolare n. 134 del 30/12/2026, allegato 2, tabella M.3 (importi 2027)",
+     "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
+    },
+    {
      "titolo": "INPS - Pensione di inabilità agli invalidi civili (agg. 20/7/2026)",
      "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.pensione-di-inabilit-agli-invalidi-civili.html"
     },
@@ -1102,7 +1110,7 @@
     }
    ],
    "campi_da_riverificare": [],
-   "verificato_il": "2026-11-14",
+   "verificato_il": "2026-12-31",
    "nota_motore": "La pensione di inabilità (100%) è compatibile con il lavoro; solo l'assegno 74-99% richiede di non lavorare."
   },
   {
@@ -1168,7 +1176,7 @@
    "ente": "INPS",
    "livello": "nazionale",
    "categoria": "pensione",
-   "a_chi_spetta": "Chi ha 67 anni, vive in Italia (con 10 anni di soggiorno legale continuativo), è cittadino italiano o equiparato e ha un reddito sotto soglia: 7.101,12 € se non coniugato, 14.202,24 € se coniugato (2026).",
+   "a_chi_spetta": "Chi ha 67 anni e 1 mese (dal 2027), vive in Italia (con 10 anni di soggiorno legale continuativo), è cittadino italiano o equiparato e ha un reddito sotto soglia: 7.328,36 € se non coniugato, 14.656,72 € se coniugato (2027).",
    "requisiti": {
     "residenza": "italia",
     "isee_max": null,
@@ -1186,14 +1194,14 @@
     "disabilita": null,
     "casa": null,
     "reddito_max_personale": {
-     "non_coniugato": 7101.12,
-     "coniugato": 14202.24
+     "non_coniugato": 7328.36,
+     "coniugato": 14656.72
     }
    },
    "importo": {
-    "testo": "546,24 € al mese per 13 mensilità (2026), intero se non si ha alcun reddito; ridotto se il reddito è sotto soglia.",
+    "testo": "563,72 € al mese per 13 mensilità (2027), intero se non si ha alcun reddito; ridotto se il reddito è sotto soglia.",
     "min": null,
-    "max": 546.24,
+    "max": 563.72,
     "periodicita": "mensile"
    },
    "scadenza": {
@@ -1217,14 +1225,16 @@
    },
    "fonti": [
     {
+     "titolo": "INPS - Circolare n. 134 del 30/12/2026, allegato 2, tabella B e tabella L.5 (assegno sociale 2027: 563,72 € al mese, soglie 7.328,36 € e 14.656,72 €); par. 10.3 (67 anni e 1 mese)",
+     "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
+    },
+    {
      "titolo": "INPS - Assegno sociale (scheda)",
      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-sociale-50184.assegno-sociale.html"
     }
    ],
-   "campi_da_riverificare": [
-    "la scheda fetchata non riporta la data di aggiornamento: rileggere importi e soglie a gennaio 2027"
-   ],
-   "verificato_il": "2026-11-14"
+   "campi_da_riverificare": [],
+   "verificato_il": "2026-12-31"
   },
   {
    "id": "canone-rai-over75",

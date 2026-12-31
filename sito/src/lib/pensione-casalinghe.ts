@@ -23,7 +23,7 @@ export const AGGIORNATO_CASALINGHE = "27 dicembre 2026";
 export const QUOTA_MESE = 25.82;
 export const GESTIONE = 0.02;
 export const MESI_MINIMI = 60;
-/** Assegno sociale 2027 PROVVISORIO: 546,24 × 1,032 (D.I. 13/11/2026). Da sostituire con la circolare INPS di rinnovo. */
+/** Assegno sociale 2027: 563,72 €/mese, circolare INPS n. 134 del 30/12/2026, Allegato 2, tabella B punto 1 (valore provvisorio, salvo conguaglio sull'indice definitivo 2026). */
 export const ASSEGNO_SOCIALE = 563.72;
 export const SOGLIA = Math.round(ASSEGNO_SOCIALE * 120) / 100;
 export const COEFF: Record<number, number> = { 57: 4.153, 58: 4.254, 59: 4.361, 60: 4.475, 61: 4.596, 62: 4.725, 63: 4.863, 64: 5.009, 65: 5.166 };

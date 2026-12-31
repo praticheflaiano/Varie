@@ -3,7 +3,7 @@ title: "Pensione casalinghe 2027: requisiti, età, quanto spetta e quando convie
 seo_title: "Pensione casalinghe 2027: requisiti, età e quanto spetta"
 slug: "pensione-casalinghe-2027-requisiti-eta-quanto-spetta"
 date: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-31
 category: "pensioni"
 tags: ["pensioni", "casalinghe", "fondo casalinghe", "inps", "contributi volontari", "famiglie"]
 meta_description: "Pensione casalinghe INPS 2027: chi può iscriversi, 5 anni di contributi, 57 o 65 anni e quanto si prende davvero. Con calcolatore. Guida da Roma."
@@ -17,6 +17,7 @@ sources:
   - "Decreto direttoriale Ministero del Lavoro-MEF del 16/10/2026 (coefficienti di trasformazione 2027-2028)"
   - "Decreto 13 novembre 2026, G.U. n. 274 del 24/11/2026 (aumento provvisorio del 3,2% dal 2027) - https://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06133/sg"
   - "INPS, Rendiconto generale 2025, allegato 19, Fondo casalinghe (pensioni in pagamento e importo medio) - https://www.inps.it/content/dam/inps-site/pdf/datiebilanci/bilanci-e-rendiconti/rendicontigenerali/documents/2025/CA2026_0087_Rend_2025_34_Del_All_19_Casalinghe.pdf"
+  - "INPS, Circolare n. 134 del 30 dicembre 2026, Allegato n. 2, tabella B, punto 1 (assegno sociale 2027: 563,72 euro al mese, valore provvisorio salvo conguaglio) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
   - "INPS, Assegno sociale (546,24 euro nel 2026) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-sociale-50184.assegno-sociale.html"
 status: published
 type: guida
@@ -26,7 +27,7 @@ image_alt: "Pensione casalinghe 2027: requisiti, età e quanto spetta"
 
 # Pensione casalinghe 2027: requisiti, età, quanto spetta e quando conviene davvero
 
-**Ultimo aggiornamento: 27 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Ti occupi della casa e della famiglia e non hai uno stipendio? Con il **Fondo casalinghe e casalinghi** dell'INPS puoi versare quanto vuoi e costruirti una pensione. Ma attenzione alle promesse: con pochi euro al mese si prende poco. Qui trovi le regole e i conti veri, da Roma, per decidere con calma.
 
@@ -38,7 +39,7 @@ Ti occupi della casa e della famiglia e non hai uno stipendio? Con il **Fondo ca
 | **Quanto si versa** | quanto vuoi: ogni **25,82 euro** coprono un mese, **309,84 euro** un anno |
 | **Contributi minimi** | **5 anni** (60 mesi) |
 | **A 65 anni** | la pensione spetta con qualsiasi importo |
-| **Dai 57 anni** | solo se arriva a **676,46 euro** al mese (2027, dato provvisorio) |
+| **Dai 57 anni** | solo se arriva a **676,46 euro** al mese (2027: 1,2 × assegno sociale di 563,72 €, circolare INPS 134/2026, valore provvisorio) |
 | **Quanto si prende** | con il minimo per 5 anni circa **6 euro** al mese; in media, nel 2025, circa **60 euro** al mese |
 | **Ai familiari** | non passa: niente reversibilità |
 
@@ -74,7 +75,7 @@ I versamenti sono **deducibili dal reddito**. Se sei fiscalmente a carico di tuo
 
 **A 65 anni con almeno 5 anni di contributi, qualunque sia l'importo.** Prima, dai 57 anni, serve anche una pensione alta: almeno 1,2 volte l'assegno sociale.
 
-Nel 2026 l'assegno sociale è di 546,24 euro. Con l'aumento provvisorio del 3,2% nel 2027 sale a 563,72 euro, quindi la soglia diventa **676,46 euro al mese**. La cifra definitiva la dà la circolare INPS sul rinnovo delle pensioni: aggiorneremo la pagina.
+Nel 2026 l'assegno sociale è di 546,24 euro. Dal 1° gennaio 2027 è di **563,72 euro** al mese (INPS, circolare n. 134 del 30 dicembre 2026, con l'aumento provvisorio del 3,2%), quindi la soglia diventa **676,46 euro al mese** (563,72 × 1,2). È un valore provvisorio: se l'aumento definitivo sarà diverso dal 3,2%, l'INPS farà un conguaglio.
 
 ## Si può andare davvero in pensione a 57 anni?
 

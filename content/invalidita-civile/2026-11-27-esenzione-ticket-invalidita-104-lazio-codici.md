@@ -3,7 +3,7 @@ title: "Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentu
 seo_title: "Esenzione ticket invalidità e 104: codici e domanda nel Lazio"
 slug: "esenzione-ticket-invalidita-104-lazio-codici"
 date: 2026-11-27
-last_updated: 2026-12-07
+last_updated: 2026-12-31
 category: "invalidita-civile"
 tags: ["invalidita", "legge-104", "ticket-sanitario", "esenzioni", "asl-roma-1", "guida"]
 meta_description: "Esenzione ticket per invalidità: dal 67% non paghi visite ed esami (codice C03). La 104 da sola non basta. Codici e come chiederla alla ASL a Roma."
@@ -18,6 +18,8 @@ sources:
   - "D.P.C.M. 12 gennaio 2017 (nuovi LEA: esenzioni per malattie croniche e rare)"
   - "Legge 30 marzo 1971, n. 118, art. 2 (invalido civile dal 34%) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1971-03-30;118~art2"
   - "Legge 12 marzo 1999, n. 68, art. 1 (collocamento mirato oltre il 45%) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68"
+  - "INPS, circolare n. 134 del 30/12/2026, par. 10.3 (dal 1° gennaio 2027 assegno sociale e assegno sociale sostitutivo a 67 anni e 1 mese) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-134-del-30-12-2026_16459.html"
+  - "INPS, circolare n. 134 del 30/12/2026, allegato 2, tabella M.3 (importi 2027: 351,62 € di assegno mensile, pensione di inabilità e indennità di frequenza; accompagnamento 556,76 €; limiti di reddito 6.039,54 € e 20.370,06 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
   - "INPS, Circolare n. 153 del 19/12/2025, Allegato 2 (assegno mensile e pensione di inabilità 2026: 340,71 euro al mese; limite di reddito dell'assegno 5.852,21 euro) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16486_Circolare-numero-153-del-19-12-2025_Allegato-n-2.pdf"
   - "INPS, Messaggio n. 628 del 23/02/2026 (rettifica importi 2026: accompagnamento 551,53 euro; limite di reddito della pensione di inabilità 20.029,55 euro) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15173/Allegati/16580_Messaggio-numero-628-del-23-02-2026.pdf"
   - "AIFA, Rapporto OsMed 2024 - Regione Lazio (ticket fisso e compartecipazione sui farmaci) - https://www.aifa.gov.it/documents/20142/3610201/Lazio_Osmed_2024.pdf"
@@ -29,7 +31,7 @@ image_alt: "Esenzione ticket per invalidità e legge 104 nel Lazio"
 
 # Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentuali e come chiederla a Roma
 
-**Ultimo aggiornamento: 7 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Hai il verbale di invalidità o la legge 104 e paghi ancora il ticket per visite ed esami? Forse hai diritto all'esenzione, ma **non arriva da sola**: va chiesta alla ASL. In questa guida trovi i codici, le percentuali che contano, l'errore più comune sulla 104 e dove andare a **Roma**.
 
@@ -101,29 +103,29 @@ Se il verbale è **rivedibile**, controlla la data di revisione: dopo la nuova v
 
 L'esenzione per patologia si chiede alla ASL con il **certificato di uno specialista** di una struttura pubblica o accreditata.
 
-## Tabella invalidità civile 2026: cosa spetta per percentuale?
+## Tabella invalidità civile 2027: cosa spetta per percentuale?
 
 **Il ticket è solo uno dei benefici: dal 34% sei invalido civile, dal 67% non paghi il ticket, dal 74% c'è l'assegno, al 100% la pensione di inabilità.**
 
-| Percentuale | Cosa spetta (2026) |
+| Percentuale | Cosa spetta (2027) |
 |---|---|
 | dal **34%** | sei invalido civile per la legge, senza un assegno |
 | oltre il **45%** | collocamento mirato (legge 68/1999), se sei disoccupato |
 | dal **67%** | **esenzione ticket** su visite ed esami (C03) |
-| dal **74% al 99%** | **assegno mensile** di 340,71 € per 13 mensilità, con reddito fino a 5.852,21 € e tra 18 e 67 anni |
-| **100%** | **pensione di inabilità** di 340,71 € per 13 mensilità, con reddito fino a 20.029,55 €, ed esenzione C01 |
+| dal **74% al 99%** | **assegno mensile** di 351,62 € per 13 mensilità nel 2027, con reddito fino a 6.039,54 €, dai 18 anni fino all'età dell'assegno sociale (67 anni e 1 mese dal 2027) |
+| **100%** | **pensione di inabilità** di 351,62 € per 13 mensilità nel 2027, con reddito fino a 20.370,06 €, ed esenzione C01 |
 
-Gli importi sono quelli della circolare INPS 153/2025 e del messaggio INPS 628/2026. Tutti i requisiti, gradino per gradino, nella guida [invalidità civile 2026: cosa spetta con il 34, 46, 67, 74 e 100%](/blog/invalidita-2026-cosa-spetta-34-46-67-74-100).
+Gli importi sono quelli della circolare INPS n. 134 del 30/12/2026 (allegato 2, tabella M.3). Tutti i requisiti, gradino per gradino, nella guida [invalidità civile 2027: cosa spetta con il 34, 46, 67, 74 e 100%](/blog/invalidita-2026-cosa-spetta-34-46-67-74-100).
 
 > [Calcola la tua percentuale di invalidità](/calcolo-percentuale-invalidita): stima gratuita con la tabella ufficiale, in pochi passi
 
-### Invalidità civile al 100%: cosa spetta nel 2026?
+### Invalidità civile al 100%: cosa spetta nel 2027?
 
-**Al 100% hai l'esenzione ticket C01 e puoi avere la pensione di inabilità: 340,71 € al mese per 13 mensilità, con reddito personale fino a 20.029,55 € l'anno.**
+**Al 100% hai l'esenzione ticket C01 e puoi avere la pensione di inabilità: 351,62 € al mese nel 2027 per 13 mensilità, con reddito personale fino a 20.370,06 € l'anno.**
 
-- Se non riesci a camminare senza un accompagnatore o a fare gli atti quotidiani senza assistenza continua, c'è anche l'**indennità di accompagnamento**: **551,53 € al mese** nel 2026, senza limiti di reddito. Con l'accompagnamento il codice ticket è **C02**.
-- La pensione di inabilità spetta tra **18 e 67 anni**; a 67 anni diventa assegno sociale sostitutivo.
-- Requisiti e domanda nella guida all'[indennità di accompagnamento 2026](/blog/indennita-accompagnamento-2026-requisiti-importo-domanda).
+- Se non riesci a camminare senza un accompagnatore o a fare gli atti quotidiani senza assistenza continua, c'è anche l'**indennità di accompagnamento**: **556,76 € al mese** nel 2027, senza limiti di reddito (circolare INPS n. 134 del 30/12/2026). Con l'accompagnamento il codice ticket è **C02**.
+- La pensione di inabilità spetta dai **18 anni**; dal 2027 a **67 anni e 1 mese** diventa assegno sociale sostitutivo (circolare INPS 134/2026, par. 10.3).
+- Requisiti e domanda nella guida all'[indennità di accompagnamento 2027](/blog/indennita-accompagnamento-2026-requisiti-importo-domanda).
 
 ## Esenzione per reddito o per invalidità: che differenza c'è?
 

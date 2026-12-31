@@ -3,7 +3,7 @@ title: "Percentuale di invalidità per il tumore: tabella, punti e cosa spetta"
 seo_title: "Percentuale invalidità tumore: tabella, punti, cosa spetta"
 slug: "percentuale-invalidita-tumore-tabella-punti-cosa-spetta"
 date: 2026-11-30
-last_updated: 2026-11-30
+last_updated: 2026-12-31
 category: "invalidita-civile"
 tags: ["invalidita-civile", "tumore", "percentuale-invalidita", "tabella-invalidita", "guida"]
 meta_description: "Percentuale di invalidità per tumore: le 3 voci generali, cosa guarda la commissione e cosa spetta. A Roma anche a distanza."
@@ -11,6 +11,8 @@ author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "DM Sanità 5 febbraio 1992, nuova tabella indicativa delle percentuali d'invalidità (GU n. 47 del 26/02/1992, S.O. n. 43) - https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1992-02-26&atto.codiceRedazionale=092A0771&elenco30giorni=false"
   - "INPS, Linee guida per l'accertamento degli stati invalidanti (patologia neoplastica, indennità di accompagnamento e chemioterapia, revisioni) - https://www.inps.it/content/dam/inps-site/pdf/istituto/struttura-organizzativa/1444KEY-linee_guida_accertamento_degli_stati_invalidanti.pdf"
+  - "INPS, circolare n. 134 del 30/12/2026, par. 10.3 (dal 1° gennaio 2027 assegno sociale e assegno sociale sostitutivo a 67 anni e 1 mese) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-134-del-30-12-2026_16459.html"
+  - "INPS, circolare n. 134 del 30/12/2026, allegato 2, tabella M.3 (importi 2027: 351,62 € di assegno mensile e pensione di inabilità; accompagnamento 556,76 €; limiti di reddito 6.039,54 € e 20.370,06 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
   - "INPS, messaggio n. 628 del 23/02/2026 (accompagnamento 551,53 €, limite di reddito della pensione di inabilità 20.029,55 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15173/Allegati/16580_Messaggio-numero-628-del-23-02-2026.pdf"
   - "INPS, circolare n. 153 del 19/12/2025, allegato 2 (340,71 € di assegno mensile e pensione di inabilità, limite di reddito dell'assegno 5.852,21 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16486_Circolare-numero-153-del-19-12-2025_Allegato-n-2.pdf"
   - "Decreto-legge 21 ottobre 2021, n. 146, art. 12-ter, inserito dalla legge 17 dicembre 2021, n. 215 (GU n. 301 del 20/12/2021) - https://www.gazzettaufficiale.it/eli/gu/2021/12/20/301/sg/pdf"
@@ -28,7 +30,7 @@ image_alt: "Percentuale di invalidità per il tumore: tabella e punti"
 
 # Percentuale di invalidità per il tumore: tabella, punti e cosa spetta
 
-**Ultimo aggiornamento: 30 novembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Hai o hai avuto un tumore e vuoi sapere **quanti punti di invalidità** ti spettano? Qui trovi le voci ufficiali della tabella del Ministero della Sanità, spiegate in parole semplici, cosa guarda la commissione e cosa portare alla visita. Ti diciamo anche come funziona oggi la domanda.
 
@@ -105,10 +107,10 @@ Se le malattie riguardano lo stesso organo o apparato (per esempio due malattie 
 - **dal 34%**: sei invalido civile (riduzione della capacità di lavoro di almeno un terzo);
 - **oltre il 45% (dal 46%)**: se sei disoccupato puoi iscriverti al collocamento mirato (legge 68/1999);
 - **dal 67%**: esenzione dal ticket sanitario;
-- **dal 74% al 99%**: assegno mensile di assistenza, **340,71 € al mese** nel 2026 per 13 mensilità, tra 18 e 67 anni. Puoi anche lavorare, se il tuo reddito personale 2026 resta sotto il limite di 5.852,21 € (art. 12-ter del decreto-legge 146/2021, inserito dalla legge 215/2021);
-- **100%**: pensione di inabilità, **340,71 € al mese** nel 2026 per 13 mensilità, tra 18 e 67 anni e con reddito personale 2026 fino a 20.029,55 €. Con il 100% può spettare anche l'indennità di accompagnamento, ma solo se non riesci a camminare senza un accompagnatore o a fare gli atti quotidiani senza assistenza continua.
+- **dal 74% al 99%**: assegno mensile di assistenza, **351,62 € al mese** nel 2027 per 13 mensilità, dai 18 anni fino all'età dell'assegno sociale (67 anni e 1 mese dal 2027). Puoi anche lavorare, se il tuo reddito personale 2027 resta sotto il limite di 6.039,54 € (art. 12-ter del decreto-legge 146/2021, inserito dalla legge 215/2021);
+- **100%**: pensione di inabilità, **351,62 € al mese** nel 2027 per 13 mensilità, dai 18 anni fino all'età dell'assegno sociale (67 anni e 1 mese dal 2027), con reddito personale 2027 fino a 20.370,06 €. Con il 100% può spettare anche l'indennità di accompagnamento, ma solo se non riesci a camminare senza un accompagnatore o a fare gli atti quotidiani senza assistenza continua.
 
-Il dettaglio, con i benefici che si aprono alla tua percentuale, lo trovi nel calcolo. Gli importi cambiano ogni anno. Da dove vengono: 340,71 € e 5.852,21 € dalla circolare INPS 153 del 19/12/2025 (allegato 2); 551,53 € e 20.029,55 € dal messaggio INPS 628 del 23/2/2026.
+Il dettaglio, con i benefici che si aprono alla tua percentuale, lo trovi nel calcolo. Gli importi cambiano ogni anno. Da dove vengono: Importi 2027 dalla circolare INPS n. 134 del 30/12/2026 (allegato 2, tabella M.3). Nel 2026 erano 340,71 € al mese, con limiti di reddito di 5.852,21 € e 20.029,55 €, e l'accompagnamento 551,53 €.
 
 ## Come funziona la domanda a Roma?
 

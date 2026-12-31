@@ -3,7 +3,7 @@ title: "ADHD e invalidità civile: indennità di frequenza, legge 104 e cosa por
 seo_title: "ADHD e invalidità: indennità di frequenza e legge 104"
 slug: "adhd-invalidita-civile-indennita-frequenza-104"
 date: 2026-11-30
-last_updated: 2026-11-30
+last_updated: 2026-12-31
 category: "invalidita-civile"
 tags: ["adhd", "invalidita-civile", "indennita-di-frequenza", "legge-104", "minori", "guida"]
 meta_description: "ADHD e invalidità civile: nessuna voce in tabella, si valuta per analogia. Indennità di frequenza per i minori e legge 104. Come fare a Roma."
@@ -13,6 +13,7 @@ sources:
   - "Legge 30 marzo 1971, n. 118, art. 2 (minori di 18 anni: difficoltà persistenti a svolgere i compiti e le funzioni proprie della loro età; riduzione di almeno un terzo per gli adulti) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1971-03-30;118~art2"
   - "Legge 11 ottobre 1990, n. 289, art. 1 (indennità mensile di frequenza: beneficiari, centri, scuole) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-10-11;289~art1"
   - "INPS, scheda Indennità mensile di frequenza (aggiornata al 20/07/2026: importo e limite di reddito 2026, durata, incompatibilità, domanda) - https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-mensile-di-frequenza.html"
+  - "INPS, circolare n. 134 del 30/12/2026, allegato 2, tabella M.3, riga 5 (indennità di frequenza 2027: 351,62 € al mese, limite di reddito 6.039,54 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
   - "Legge 8 ottobre 2010, n. 170, artt. 1, 2 e 5 (disturbi specifici di apprendimento: dislessia, disgrafia, disortografia, discalculia; misure per la scuola) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2010-10-08;170"
   - "Legge 5 febbraio 1992, n. 104, artt. 3 e 33 (sostegno lieve, medio, intensivo; permessi) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;104~art3"
   - "Decreto legislativo 3 maggio 2024, n. 62, artt. 5 e 6 (valutazione di base, una sola visita, 30 giorni per i minori) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-05-03;62~art6"
@@ -26,7 +27,7 @@ image_alt: "ADHD e invalidità civile: indennità di frequenza e legge 104"
 
 # ADHD e invalidità civile: indennità di frequenza, legge 104 e cosa portare
 
-**Ultimo aggiornamento: 30 novembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Tuo figlio ha una diagnosi di ADHD, o ce l'hai tu, e ti chiedi se esiste l'**invalidità**, l'**indennità di frequenza** o la **legge 104**? La risposta non è automatica: **l'ADHD non ha una voce nella tabella ufficiale**, quindi decide la commissione. Ti spieghiamo come funziona la valutazione, cosa può spettare e cosa portare alla visita a **Roma**.
 
@@ -36,7 +37,7 @@ Tuo figlio ha una diagnosi di ADHD, o ce l'hai tu, e ti chiedi se esiste l'**inv
 |---|---|
 | **L'ADHD ha una voce in tabella?** | **No**: la commissione lo valuta **per analogia** con voci simili (DM 5/2/1992) |
 | **Se hai meno di 18 anni** | non conta una percentuale ma le **difficoltà persistenti** nei compiti della tua età (L. 118/1971) |
-| **Indennità di frequenza** | può spettare ai minori che frequentano scuola o centri, se la commissione riconosce le difficoltà: **340,71 € al mese nel 2026**, reddito personale fino a 5.852,21 € |
+| **Indennità di frequenza** | può spettare ai minori che frequentano scuola o centri, se la commissione riconosce le difficoltà: **351,62 € al mese nel 2027**, reddito personale fino a 6.039,54 € |
 | **Legge 104** | non ha percentuali: dice quanto **sostegno** serve; i permessi arrivano solo con la **gravità** |
 | **Legge 170/2010** | riguarda i **DSA** (dislessia, disgrafia, disortografia, discalculia) e la scuola: **non** è l'invalidità |
 | **La procedura** | **a Roma e provincia** (e nelle altre province della riforma), dal 1° marzo 2026 si parte dal **certificato medico introduttivo** |
@@ -72,9 +73,9 @@ Per la legge servono due cose insieme:
 
 Con l'ADHD non c'è nessun automatismo: **la diagnosi da sola non basta**, deve essere la commissione a riconoscere le difficoltà persistenti.
 
-## Quanto vale l'indennità di frequenza nel 2026?
+## Quanto vale l'indennità di frequenza nel 2027?
 
-**Nel 2026 sono 340,71 € al mese, per al massimo 12 mensilità, con un reddito personale del minore fino a 5.852,21 € l'anno** (scheda INPS aggiornata al 20/7/2026).
+**Nel 2027 sono 351,62 € al mese, per al massimo 12 mensilità, con un reddito personale del minore fino a 6.039,54 € l'anno** (circolare INPS n. 134 del 30/12/2026, allegato 2, tabella M.3; nel 2026 erano 340,71 € e 5.852,21 €).
 
 Altri punti della scheda INPS:
 

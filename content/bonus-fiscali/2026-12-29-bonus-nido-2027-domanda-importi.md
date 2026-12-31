@@ -3,7 +3,7 @@ title: "Bonus nido 2027: domanda, importi e chi non deve rifarla"
 seo_title: "Bonus nido 2027: domanda, importi e ISEE"
 slug: "bonus-nido-2027-domanda-importi"
 date: 2026-12-29
-last_updated: 2026-12-29
+last_updated: 2026-12-31
 category: "bonus-fiscali"
 tags: ["bonus-2027", "asilo-nido", "famiglie", "inps", "isee"]
 meta_description: "Bonus nido 2027: fino a 3.600 € l'anno per i nati dal 2024. Chi non rifà la domanda, quale ISEE serve e fino a quale mese spetta. Aiuto a Roma."
@@ -13,7 +13,7 @@ sources:
   - "Legge 11 dicembre 2016, n. 232, art. 1, comma 355 (bonus asilo nido e importi)"
   - "D.L. 30 giugno 2025, n. 95, art. 6-bis, convertito dalla legge 8 agosto 2025, n. 118 (domanda valida fino ai 3 anni del bambino)"
   - "INPS, notizia del 31 marzo 2026: Bonus asilo nido 2026, attivo il servizio per la domanda - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.bonus-asilo-nido-2026-attivo-il-servizio-per-la-domanda.html"
-  - "Camera e Senato, Servizi studi, dossier Legge di bilancio 2027, A.C. 3174-bis-A/R, sintesi del contenuto, 21 dicembre 2026 (sui nidi i commi 268, 799 e 800; nessuna modifica trovata al bonus asilo nido) - https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf"
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), GU Serie generale n. 302 del 30 dicembre 2026, S.O. n. 48, art. 1, commi 268, 799 e 800 (nessuna modifica al bonus asilo nido): https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=26G00262&elenco30giorni=false"
 status: published
 fact_check_date: 2026-12-29
 fact_check_result: "PUBBLICABILE con correzioni, fatte: vedi reviews/2026-12-29-fatti-bonus-nido-2027-domanda-importi.md"
@@ -24,7 +24,7 @@ image_alt: "Bonus nido 2027: domanda, importi e ISEE"
 
 # Bonus nido 2027: domanda, importi e chi non deve rifarla
 
-**Ultimo aggiornamento: 29 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Il **bonus nido 2027** rimborsa la retta dell'asilo nido fino a **3.600 € l'anno**. Se la tua domanda del 2026 è stata accolta, **non devi rifarla**: scegli solo i mesi del 2027. Qui trovi importi, ISEE e date, anche per le famiglie di **Roma**.
 
@@ -108,9 +108,9 @@ Da noi l'ISEE è gratis: documenti e regole sono nella [pagina ISEE](/isee).
 
 ## La legge di bilancio 2027 cambia il bonus nido?
 
-**Nel dossier parlamentare sul testo arrivato in Aula alla Camera non risultano modifiche al bonus nido.** Il dossier del 21 dicembre 2026 riporta altre misure sui nidi: fondi ai Comuni (comma 799), arredi (comma 800) e un **voucher per i genitori lavoratori autonomi**, al posto del congedo parentale (comma 268).
+**No: la legge di bilancio 2027 non modifica il bonus nido.** La legge è definitiva: [legge 30 dicembre 2026, n. 242](https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=26G00262&elenco30giorni=false), Gazzetta Ufficiale n. 302 del 30 dicembre 2026, in vigore dal 1° gennaio 2027. Sui nidi prevede altre misure: fondi ai Comuni per i posti nei nidi (art. 1, comma 799), allestimento di nidi e scuole dell'infanzia del PNRR (comma 800) e, per i **genitori lavoratori autonomi**, un contributo fino a **500 euro al mese per massimo tre mesi** per baby-sitter o servizi educativi, in alternativa al congedo parentale (comma 268).
 
-Al 29 dicembre 2026 la legge non è ancora in Gazzetta Ufficiale. Le altre novità sono nella guida alla [legge di bilancio 2027](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati).
+Le altre novità sono nella guida alla [legge di bilancio 2027](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati).
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
