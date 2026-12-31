@@ -1,0 +1,127 @@
+---
+// Tre domande prima di aprire WhatsApp (31/12/2026, richiesta di Antonio: "arrivano messaggi troppo vaghi").
+// Dal 20 al 31/12/2026, 21 messaggi su 26 partiti dal sito dicevano solo "vorrei informazioni" e 10 persone non hanno più scritto.
+// Si apre sui link wa.me dell'ufficio con un testo generico o lasciato a metà (vedi VAGO) e su quelli con data-wa-domande;
+// i link con un messaggio già chiaro e i riquadri che fanno già domande (invalidità, Assegno Unico, successioni) vanno diretti.
+// Il sito non salva niente: le risposte finiscono solo nel messaggio che la persona invia. Niente <form> (tracciamento GHL,
+// vedi .claude/rules/layout-accessibilita.md) e le risposte non entrano mai in un link della pagina, così le statistiche non le leggono.
+// Conteggi: /_domande/whatsapp<pagina> = riquadro aperto, /_contatto/whatsapp<pagina> = WhatsApp aperto davvero.
+import { CONTACT } from "~/consts";
+const GRUPPI = [
+  { id: "cosa", l: "Cosa vuoi fare?", o: ["Fare una pratica con voi", "Avere un'informazione", "Sapere di una pratica già aperta con voi"] },
+  { id: "dove", l: "Dove abiti?", o: ["Roma o provincia", "Fuori Roma"] },
+];
+---
+<dialog id="dw" class="dw" aria-labelledby="dw-t" data-clarity-mask="true" data-base={CONTACT.whatsapp.link} data-pagefind-ignore>
+  <div class="dw-in">
+    <div class="dw-h">
+      <h2 id="dw-t">Prima di aprire WhatsApp</h2>
+      <button type="button" class="dw-x" id="dw-x" aria-label="Chiudi">✕</button>
+    </div>
+    <p class="dw-s">Tre risposte veloci: così possiamo risponderti sul tuo caso.</p>
+    {GRUPPI.map((g) => (
+      <fieldset data-g={g.id}>
+        <legend>{g.l}</legend>
+        <div class="dw-o">
+          {g.o.map((o, i) => <label><input type="radio" name={`dw-${g.id}`} id={`dw-${g.id}-${i}`} value={o} /><span>{o}</span></label>)}
+        </div>
+      </fieldset>
+    ))}
+    <label class="dw-l" for="dw-testo">Scrivi la tua domanda</label>
+    <textarea id="dw-testo" rows="3" maxlength="500" aria-describedby="dw-es"></textarea>
+    <p id="dw-es" class="dw-es">Per esempio: "Mio padre ha 78 anni, può avere i 300 euro?". Non serve scrivere malattie o codice fiscale.</p>
+    <p id="dw-err" class="dw-err" role="alert"></p>
+    <a id="dw-vai" class="dw-vai" href={CONTACT.whatsapp.link} target="_blank" rel="noopener" data-wa-pronto>Apri WhatsApp con il messaggio pronto</a>
+    <p class="dw-es">Il messaggio parte solo quando lo invii tu. Preferisci parlare? Chiama il <a href={`tel:${CONTACT.phone.landlineRaw}`}>{CONTACT.phone.landline}</a>.</p>
+  </div>
+</dialog>
+
+<script>
+  const dw = document.getElementById("dw") as HTMLDialogElement | null;
+  if (dw && typeof dw.showModal === "function") {
+    const base = dw.dataset.base!;
+    const testo = document.getElementById("dw-testo") as HTMLTextAreaElement;
+    const err = document.getElementById("dw-err")!;
+    // Testo vuoto, generico oppure lasciato a metà ("Mi serve per ", "La mia situazione è: ")
+    const VAGO = /^$|(vorrei|cerco) informazioni|^Vorrei (fare da casa|un aiuto)|(:|\bper|\bDevo|\.\.\.)$/i;
+    // Qui manca solo il nome (prenotazioni, SIISL già pagato): va diretto
+    const SOLO_NOME = /nome( e cognome)?( è)?:?$/i;
+    const GENERICO = /^$|vi scrivo dalla pagina|biglietto da visita|informazioni su(\.\.\.|:)$/i;
+    let inizio = "";
+    const scelta = (g: string) => dw.querySelector<HTMLInputElement>(`input[name="dw-${g}"]:checked`)?.value ?? "";
+
+    // In cattura: il clic sul pulsante della pagina non deve contare come contatto, WhatsApp non si è ancora aperto.
+    document.addEventListener("click", (e) => {
+      const a = (e.target as Element).closest?.<HTMLAnchorElement>('a[href*="wa.me/"]');
+      if (!a || dw.contains(a) || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+      let u: URL;
+      try { u = new URL(a.href); } catch { return; }
+      if (!base.endsWith(u.pathname)) return;               // "condividi su WhatsApp" non ha il numero dell'ufficio
+      const t = (u.searchParams.get("text") ?? "").trim();
+      if (!a.hasAttribute("data-wa-domande") && (!VAGO.test(t) || SOLO_NOME.test(t))) return;
+      e.preventDefault();
+      e.stopPropagation();
+      // Un testo che dice già l'argomento (es. "Vorrei fare da casa: Successione") resta in cima al messaggio
+      inizio = GENERICO.test(t) ? "" : t.replace(/\s*(Mi serve per|La mia situazione è:|Devo)$/, "").replace(/:$/, ".");
+      err.textContent = "";
+      dw.showModal();
+      try { (window as any).va?.("pageview", { route: "/_domande/whatsapp", path: "/_domande/whatsapp" + location.pathname }); } catch {}
+    }, true);
+
+    document.getElementById("dw-x")!.addEventListener("click", () => dw.close());
+    dw.addEventListener("click", (e) => { if (e.target === dw) dw.close(); });
+
+    document.getElementById("dw-vai")!.addEventListener("click", (e) => {
+      e.preventDefault();
+      const cosa = scelta("cosa"), dove = scelta("dove"), d = testo.value.replace(/\s+/g, " ").trim();
+      const manca = !cosa ? "Scegli cosa vuoi fare." : !dove ? "Scegli dove abiti." : d.length < 10 ? "Scrivi la tua domanda in poche parole." : "";
+      if (manca) {
+        e.stopPropagation();                                // non è ancora un contatto
+        err.textContent = manca;
+        (!cosa ? document.getElementById("dw-cosa-0") : !dove ? document.getElementById("dw-dove-0") : testo)!.focus();
+        return;
+      }
+      const h1 = location.pathname === "/" ? "" : (document.querySelector("main h1")?.textContent ?? "").replace(/\s+/g, " ").trim().slice(0, 120);
+      let da = "";
+      try { da = (sessionStorage.getItem("pf-ingresso") ?? "").split(" da ").pop() ?? ""; } catch {}
+      const righe = [
+        inizio || "Ciao, vi scrivo dal sito.",
+        `*Cosa voglio:* ${cosa}`,
+        `*Domanda:* ${d}`,
+        `*Dove abito:* ${dove}`,
+        h1 && `*Pagina:* ${h1}`,
+        da && da !== "diretto" && `*Arrivo da:* ${da}`,
+      ].filter(Boolean);
+      const url = `${base}?text=${encodeURIComponent(righe.join("\n"))}`;
+      const w = window.open(url, "_blank");
+      if (w) { try { w.opener = null; } catch {} } else location.href = url;   // browser dentro le app (Facebook): niente finestre nuove
+      dw.close();
+    });
+  }
+</script>
+
+<style>
+  .dw { border: 0; padding: 0; margin: auto; width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); border-radius: 28px; background: #fff; color: #14142B; }
+  .dw::backdrop { background: rgba(20, 20, 43, .6); }
+  .dw-in { display: flex; flex-direction: column; gap: 12px; padding: 20px; }
+  .dw-h { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .dw h2 { margin: 0; font-size: 25px; line-height: 1.1; }
+  .dw-x { flex: none; width: 44px; height: 44px; border: 0; border-radius: 999px; background: #F1EEFF; color: #14142B; font-size: 18px; font-weight: 800; cursor: pointer; }
+  .dw p { margin: 0; line-height: 1.45; }
+  .dw-s { font-size: 16px; }
+  .dw fieldset { border: 0; margin: 0; padding: 0; }
+  .dw legend, .dw-l { font-weight: 800; font-size: 16px; padding: 0; margin-bottom: 8px; }
+  .dw-l { margin-bottom: -4px; }
+  .dw-o { display: flex; flex-wrap: wrap; gap: 8px; }
+  .dw-o label { position: relative; cursor: pointer; }
+  .dw-o input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+  .dw-o span { display: flex; align-items: center; min-height: 44px; padding: 8px 16px; border: 2px solid #5B3DF5; border-radius: 18px; font-weight: 700; font-size: 16px; line-height: 1.2; }
+  .dw-o input:checked + span { background: #5B3DF5; color: #fff; }
+  .dw-o input:focus-visible + span { outline: 3px solid #14142B; outline-offset: 2px; }
+  .dw textarea { width: 100%; border: 2px solid #14142B; border-radius: 16px; padding: 10px 12px; font: inherit; font-size: 17px; color: #14142B; background: #fff; resize: vertical; }
+  .dw-es { font-size: 14px; color: #3F3F5A; }
+  .dw-es a { color: #14142B; font-weight: 700; text-decoration: underline; }
+  .dw-err { color: #B81F56; font-weight: 700; }
+  .dw-err:empty { display: none; }
+  .dw-vai { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 52px; padding: 10px 18px; border-radius: 999px; background: #25D366; border: 2px solid #14142B; color: #14142B; font-weight: 800; font-size: 17px; text-decoration: none; }
+</style>
