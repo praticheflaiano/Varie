@@ -3,7 +3,7 @@ title: "Percentuale di invalidità per infarto e malattie del cuore: tabella, pu
 seo_title: "Percentuale invalidità infarto e cuore: tabella e punti"
 slug: "percentuale-invalidita-cuore-infarto-tabella-punti"
 date: 2026-11-30
-last_updated: 2026-11-30
+last_updated: 2026-12-31
 category: "invalidita-civile"
 tags: ["infarto", "cuore", "invalidita civile", "percentuale invalidita", "tabella invalidita", "guida"]
 meta_description: "Percentuale di invalidità per infarto, scompenso, valvole e pacemaker: voci ufficiali del DM 1992, classi NYHA e cosa spetta. A Roma, anche a distanza."
@@ -12,6 +12,8 @@ sources:
   - "DM Sanità 5 febbraio 1992, nuova tabella indicativa delle percentuali d'invalidità (GU n. 47 del 26/02/1992, S.O. n. 43) - https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1992-02-26&atto.codiceRedazionale=092A0771&elenco30giorni=false"
   - "INPS, Linee guida per l'accertamento degli stati invalidanti (apparato cardiocircolatorio, pp. 9-11) - https://www.inps.it/content/dam/inps-site/pdf/istituto/struttura-organizzativa/1444KEY-linee_guida_accertamento_degli_stati_invalidanti.pdf"
   - "INPS, messaggio n. 637 del 23/02/2026 (riforma della disabilità a Roma dal 1/3/2026) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.02.messaggio-numero-637-del-23-02-2026_15175.html"
+  - "INPS, circolare n. 134 del 30/12/2026, par. 10.3 (dal 1° gennaio 2027 assegno sociale e assegno sociale sostitutivo a 67 anni e 1 mese) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-134-del-30-12-2026_16459.html"
+  - "INPS, circolare n. 134 del 30/12/2026, allegato 2, tabella M.3 (importi 2027: 351,62 € di assegno mensile e pensione di inabilità; accompagnamento 556,76 €; limiti di reddito 6.039,54 € e 20.370,06 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
   - "INPS, messaggio n. 628 del 23/02/2026 (accompagnamento 551,53 €, limite di reddito della pensione di inabilità 20.029,55 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15173/Allegati/16580_Messaggio-numero-628-del-23-02-2026.pdf"
   - "INPS, circolare n. 153 del 19/12/2025, allegato 2 (340,71 € di assegno mensile e pensione di inabilità, limite di reddito dell'assegno 5.852,21 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16486_Circolare-numero-153-del-19-12-2025_Allegato-n-2.pdf"
   - "Decreto-legge 21 ottobre 2021, n. 146, art. 12-ter, inserito dalla legge 17 dicembre 2021, n. 215 (GU n. 301 del 20/12/2021) - https://www.gazzettaufficiale.it/eli/gu/2021/12/20/301/sg/pdf"
@@ -27,7 +29,7 @@ image_alt: "Percentuale di invalidità per infarto e malattie del cuore: tabella
 
 # Percentuale di invalidità per infarto e malattie del cuore: tabella, punti e cosa spetta
 
-**Ultimo aggiornamento: 30 novembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Hai avuto un infarto, hai lo scompenso, una valvola sostituita o un pacemaker, e vuoi sapere **quanti punti di invalidità** ti spettano? Per il cuore la tabella ufficiale conta soprattutto una cosa: **quanto la malattia ti limita nella vita di tutti i giorni**. Qui trovi le voci con le percentuali, cosa guarda la commissione e cosa portare alla visita. Per chi vive in una provincia della riforma, c'è anche il percorso nuovo del 2026.
 
@@ -120,10 +122,10 @@ Se le malattie riguardano lo stesso apparato (per esempio scompenso e coronarie)
 - **Dal 34%**: sei invalido civile per la legge.
 - **Oltre il 45%**: se sei disoccupato, puoi iscriverti al collocamento mirato.
 - **Dal 67%**: esenzione dal ticket (codice C03 dal 67% al 99%, C01 o C02 al 100%).
-- **Dal 74% al 99%**: assegno mensile di 340,71 € per 13 mensilità, tra 18 e 67 anni. Puoi anche lavorare, se il tuo reddito personale 2026 resta sotto il limite di 5.852,21 € (art. 12-ter del decreto-legge 146/2021, inserito dalla legge 215/2021).
-- **100%**: tra 18 e 67 anni, pensione di inabilità di 340,71 € per 13 mensilità, con reddito 2026 fino a 20.029,55 €. Per l'indennità di accompagnamento (551,53 € al mese per 12 mesi nel 2026) serve in più l'impossibilità di camminare senza aiuto o di fare gli atti quotidiani senza assistenza continua.
+- **Dal 74% al 99%**: assegno mensile di 351,62 € per 13 mensilità nel 2027, dai 18 anni fino all'età dell'assegno sociale (67 anni e 1 mese dal 2027). Puoi anche lavorare, se il tuo reddito personale 2027 resta sotto il limite di 6.039,54 € (art. 12-ter del decreto-legge 146/2021, inserito dalla legge 215/2021).
+- **100%**: dai 18 anni fino all'età dell'assegno sociale (67 anni e 1 mese dal 2027), pensione di inabilità di 351,62 € per 13 mensilità, con reddito 2027 fino a 20.370,06 €. Per l'indennità di accompagnamento (556,76 € al mese per 12 mesi nel 2027) serve in più l'impossibilità di camminare senza aiuto o di fare gli atti quotidiani senza assistenza continua.
 
-Da dove vengono gli importi: 340,71 € e 5.852,21 € dalla circolare INPS 153 del 19/12/2025 (allegato 2); 551,53 € e 20.029,55 € dal messaggio INPS 628 del 23/2/2026.
+Da dove vengono gli importi: importi 2027 dalla circolare INPS n. 134 del 30/12/2026 (allegato 2, tabella M.3). Nel 2026 erano 340,71 € al mese, con limiti di reddito di 5.852,21 € e 20.029,55 €, e l'accompagnamento 551,53 €.
 
 Il calcolo del sito ti mostra i benefici per la tua percentuale.
 

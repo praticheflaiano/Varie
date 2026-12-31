@@ -4,9 +4,13 @@
  * Letto sulle fonti il 29/11/2026. Ogni fatto con la sua riga (fonte, URL, citazione) in
  * vault/riferimenti/invalidita-casi/verifica-2026-11-29.md. Un fatto non verificato non è scritto qui.
  *
- * Importi 2026: quelli rettificati dal messaggio INPS 628 del 23/2/2026 (indennità speciale 237,14 €, comunicazione 272,13 €,
- * accompagnamento invalidi 551,53 €), non le tabelle provvisorie della circolare 153/2025. Le righe che il 628 non tocca
- * (pensione ciechi assoluti 368,46 €, accompagnamento ciechi 1.064,98 €, frequenza 340,71 €) sono quelle della circolare 153.
+ * Importi 2027 (aggiornati il 31/12/2026): INPS, circolare n. 134 del 30/12/2026, par. 3.2 e allegato 2, tabella M
+ * (pp. 38-44 del PDF), con la perequazione provvisoria 2027. M.1 ciechi (pp. 38-40): pensione 351,62 € (non ricoverati
+ * assoluti 380,26 €), accompagnamento ciechi assoluti 1.089,37 €, indennità speciale 241,64 €, limite 20.370,06 €.
+ * M.2 sordi (p. 41): pensione 351,62 €, indennità di comunicazione 274,50 €. M.3 invalidi (pp. 42-43): accompagnamento
+ * 556,76 €, frequenza 351,62 € con limite 6.039,54 €. Valori 2026 (messaggio 628/2026 e circolare 153/2025):
+ * 368,46 / 340,71 / 1.064,98 / 237,14 / 272,13 / 551,53 €, limiti 20.029,55 e 5.852,21 €.
+ * Età dell'assegno sociale sostitutivo dal 2027: 67 anni e 1 mese (circolare 134/2026, par. 10.3).
  * Cambiano ogni gennaio: riga in docs/aggiornamenti-programmati.md.
  *
  * Fonti:
@@ -28,7 +32,7 @@
  *   il percorso non conta la vista tra le malattie quando per la legge sei cieco civile (src/lib/invalidita-percorso.ts).
  */
 
-export const STATI_AGGIORNATO = "29 novembre 2026";
+export const STATI_AGGIORNATO = "31 dicembre 2026";
 
 export interface Fonte {
   t: string;
@@ -71,13 +75,13 @@ const F = {
   inpsAssegnoMensile: { t: "INPS, scheda Assegno mensile di assistenza (aggiornata al 2/11/2026)", url: `${INPS}dettaglio-approfondimento.schede-informative.assegno-mensile-di-assistenza.html` },
   inpsInabilita: { t: "INPS, scheda Pensione di inabilità agli invalidi civili", url: `${INPS}dettaglio-approfondimento.schede-informative.pensione-di-inabilit-agli-invalidi-civili.html` },
   inpsAccertamento: { t: "INPS, scheda Domanda di invalidità civile e accertamento sanitario", url: `${INPS}dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.domanda-invalidita-civile-e-accertamento-sanitario-50004.accertamento-sanitario.html` },
-  circ153: {
-    t: "INPS, circolare 153 del 19/12/2025, allegato 2 (tabelle M.1 e M.3)",
-    url: "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2025/12/Circolare_15109/Allegati/16486_Circolare-numero-153-del-19-12-2025_Allegato-n-2.pdf",
+  circ134: {
+    t: "INPS, circolare n. 134 del 30/12/2026, allegato 2, tabella M (importi 2027)",
+    url: "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf",
   },
-  msg628: {
-    t: "INPS, messaggio 628 del 23/2/2026 (rettifica degli importi 2026)",
-    url: "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15173/Allegati/16580_Messaggio-numero-628-del-23-02-2026.pdf",
+  circ134testo: {
+    t: "INPS, circolare n. 134 del 30/12/2026 (rinnovo 2027, par. 10.3: età dell'assegno sociale)",
+    url: "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-134-del-30-12-2026_16459.html",
   },
   msg637: { t: "INPS, messaggio 637 del 23/2/2026 (terza fase della riforma, Roma dal 1/3/2026)", url: `${INPS}inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.02.messaggio-numero-637-del-23-02-2026_15175.html` },
   msg1750pdf: {
@@ -115,29 +119,29 @@ export const STATI: Record<IdStato, SchedaStato> = {
     titolo: "Cieco assoluto",
     breve: "cieco assoluto",
     testo:
-      "Per la legge sei cieco assoluto se non vedi per niente, se percepisci solo ombra e luce o il movimento della mano (in entrambi gli occhi o nell'occhio migliore), oppure se il campo visivo con i due occhi è sotto il 3%. Per la cecità non si calcola una percentuale di invalidità: è uno stato a parte. Nel 2026 spettano l'indennità di accompagnamento, 1.064,98 € al mese per 12 mesi, senza limiti di reddito e di età, e la pensione ai ciechi assoluti, 368,46 € al mese per 13 mesi (340,71 € se sei ricoverato), se sei maggiorenne e il tuo reddito personale è fino a 20.029,55 € l'anno. La pensione resta anche dopo i 67 anni.",
-    fonti: [F.l138art2, F.inpsAccCiechi, F.inpsCiechiAss, F.circ153],
+      "Per la legge sei cieco assoluto se non vedi per niente, se percepisci solo ombra e luce o il movimento della mano (in entrambi gli occhi o nell'occhio migliore), oppure se il campo visivo con i due occhi è sotto il 3%. Per la cecità non si calcola una percentuale di invalidità: è uno stato a parte. Nel 2027 spettano l'indennità di accompagnamento, 1.089,37 € al mese per 12 mesi, senza limiti di reddito e di età, e la pensione ai ciechi assoluti, 380,26 € al mese per 13 mesi (351,62 € se sei ricoverato), se sei maggiorenne e il tuo reddito personale è fino a 20.370,06 € l'anno. La pensione resta anche dopo i 67 anni.",
+    fonti: [F.l138art2, F.inpsAccCiechi, F.inpsCiechiAss, F.circ134],
   },
   "cieco-parziale": {
     titolo: "Cieco parziale",
     breve: "cieco parziale",
     testo:
-      "Sei cieco parziale se il residuo visivo è 1/20 o meno (1/20 compreso) in entrambi gli occhi o nell'occhio migliore, anche con occhiali o lenti, oppure se il campo visivo con i due occhi è sotto il 10%. Anche qui non si calcola una percentuale: è uno stato a parte. Nel 2026 spettano la pensione ai ciechi parziali, 340,71 € al mese per 13 mesi, con reddito personale fino a 20.029,55 € l'anno, e l'indennità speciale, 237,14 € al mese per 12 mesi, che non dipende dal reddito. La pensione resta anche dopo i 67 anni.",
-    fonti: [F.l138art3, F.l508art3, F.inpsCiechiParz, F.msg628],
+      "Sei cieco parziale se il residuo visivo è 1/20 o meno (1/20 compreso) in entrambi gli occhi o nell'occhio migliore, anche con occhiali o lenti, oppure se il campo visivo con i due occhi è sotto il 10%. Anche qui non si calcola una percentuale: è uno stato a parte. Nel 2027 spettano la pensione ai ciechi parziali, 351,62 € al mese per 13 mesi, con reddito personale fino a 20.370,06 € l'anno, e l'indennità speciale, 241,64 € al mese per 12 mesi, che non dipende dal reddito. La pensione resta anche dopo i 67 anni.",
+    fonti: [F.l138art3, F.l508art3, F.inpsCiechiParz, F.circ134],
   },
   sordo: {
     titolo: "Sordo",
     breve: "sordo",
     testo:
-      "Per la legge e per l'INPS sei sordo se la sordità c'è dalla nascita o è arrivata entro i 12 anni, ti ha reso difficile imparare a parlare e nell'orecchio che senti meglio perdi almeno 75 dB (media delle frequenze 500, 1000 e 2000 Hz). Non vale se la sordità è solo psichica o se dipende da guerra, lavoro o servizio. Per l'indennità di comunicazione, sotto i 12 anni basta una perdita di 60 dB. Nel 2026 spettano l'indennità di comunicazione, 272,13 € al mese per 12 mesi, senza limiti di età e di reddito, e la pensione ai sordi, 340,71 € al mese per 13 mesi, tra 18 e 67 anni e con reddito personale fino a 20.029,55 € l'anno. A 67 anni la pensione diventa assegno sociale.",
-    fonti: [F.l381art1, F.lineeGuida, F.inpsSordi, F.inpsComunicazione, F.msg628],
+      "Per la legge e per l'INPS sei sordo se la sordità c'è dalla nascita o è arrivata entro i 12 anni, ti ha reso difficile imparare a parlare e nell'orecchio che senti meglio perdi almeno 75 dB (media delle frequenze 500, 1000 e 2000 Hz). Non vale se la sordità è solo psichica o se dipende da guerra, lavoro o servizio. Per l'indennità di comunicazione, sotto i 12 anni basta una perdita di 60 dB. Nel 2027 spettano l'indennità di comunicazione, 274,50 € al mese per 12 mesi, senza limiti di età e di reddito, e la pensione ai sordi, 351,62 € al mese per 13 mesi, dai 18 anni e con reddito personale fino a 20.370,06 € l'anno. Dal 2027 a 67 anni e 1 mese la pensione diventa assegno sociale.",
+    fonti: [F.l381art1, F.lineeGuida, F.inpsSordi, F.inpsComunicazione, F.circ134, F.circ134testo],
   },
   "sordo-comunicazione": {
     titolo: "Sotto i 12 anni può spettare l'indennità di comunicazione",
     breve: "minore con perdita di udito di almeno 60 dB (indennità di comunicazione)",
     testo:
-      "Sotto i 12 anni basta una perdita di almeno 60 dB nell'orecchio che sente meglio (media delle frequenze 500, 1000 e 2000 Hz) per l'indennità di comunicazione: 272,13 € al mese nel 2026, per 12 mesi. Dai 12 anni servono 75 dB e che la sordità sia iniziata prima dei 12 anni. Porta l'audiometria fatta in una struttura pubblica.",
-    fonti: [F.lineeGuida, F.msg628, F.inpsComunicazione],
+      "Sotto i 12 anni basta una perdita di almeno 60 dB nell'orecchio che sente meglio (media delle frequenze 500, 1000 e 2000 Hz) per l'indennità di comunicazione: 274,50 € al mese nel 2027, per 12 mesi. Dai 12 anni servono 75 dB e che la sordità sia iniziata prima dei 12 anni. Porta l'audiometria fatta in una struttura pubblica.",
+    fonti: [F.lineeGuida, F.circ134, F.inpsComunicazione],
   },
   "non-sordo": {
     titolo: "Non sei sordo per la legge",
@@ -159,14 +163,14 @@ export const ETA_MINORI: Scheda[] = [
   {
     titolo: "Indennità di frequenza",
     testo:
-      "Se hai meno di 18 anni e difficoltà persistenti a fare i compiti e le funzioni della tua età (oppure perdi più di 60 dB nell'orecchio migliore), e frequenti una scuola, un centro di formazione o un centro di cura e riabilitazione, puoi avere l'indennità di frequenza. Nel 2026 sono 340,71 € al mese, per un massimo di 12 mesi, con reddito personale fino a 5.852,21 € l'anno. Non si somma all'indennità di accompagnamento: scegli la più conveniente.",
-    fonti: [F.l289art1, F.inpsFrequenza, F.circ153],
+      "Se hai meno di 18 anni e difficoltà persistenti a fare i compiti e le funzioni della tua età (oppure perdi più di 60 dB nell'orecchio migliore), e frequenti una scuola, un centro di formazione o un centro di cura e riabilitazione, puoi avere l'indennità di frequenza. Nel 2027 sono 351,62 € al mese, per un massimo di 12 mesi, con reddito personale fino a 6.039,54 € l'anno. Non si somma all'indennità di accompagnamento: scegli la più conveniente.",
+    fonti: [F.l289art1, F.inpsFrequenza, F.circ134],
   },
   {
     titolo: "Indennità di accompagnamento",
     testo:
-      "Anche un minore può averla, se la commissione riconosce che non può camminare senza l'aiuto di un accompagnatore o non può fare gli atti quotidiani senza assistenza continua. Per un minore la commissione non guarda la capacità di lavoro, ma le difficoltà a fare le cose della sua età. Nel 2026 sono 551,53 € al mese per 12 mesi, senza limiti di reddito.",
-    fonti: [F.l118art2, F.l508art1, F.inpsAccInv, F.msg628],
+      "Anche un minore può averla, se la commissione riconosce che non può camminare senza l'aiuto di un accompagnatore o non può fare gli atti quotidiani senza assistenza continua. Per un minore la commissione non guarda la capacità di lavoro, ma le difficoltà a fare le cose della sua età. Nel 2027 sono 556,76 € al mese per 12 mesi, senza limiti di reddito.",
+    fonti: [F.l118art2, F.l508art1, F.inpsAccInv, F.circ134],
   },
 ];
 
@@ -174,14 +178,14 @@ export const ETA_OLTRE67: Scheda[] = [
   {
     titolo: "Indennità di accompagnamento",
     testo:
-      "Dopo i 65 anni, per l'accompagnamento, la legge (L. 118/1971, art. 2, e L. 508/1988) guarda se hai difficoltà persistenti a fare le cose della tua età, non la capacità di lavoro. L'accompagnamento spetta anche se la domanda è dopo i 65 anni e non ha limiti di età né di reddito, ma servono le stesse condizioni di sempre: non riuscire a camminare senza l'aiuto di un accompagnatore o a fare gli atti quotidiani senza assistenza continua. Nel 2026 sono 551,53 € al mese per 12 mesi.",
-    fonti: [F.l118art2, F.l508art1, F.inpsAccInv, F.msg628],
+      "Dopo i 65 anni, per l'accompagnamento, la legge (L. 118/1971, art. 2, e L. 508/1988) guarda se hai difficoltà persistenti a fare le cose della tua età, non la capacità di lavoro. L'accompagnamento spetta anche se la domanda è dopo i 65 anni e non ha limiti di età né di reddito, ma servono le stesse condizioni di sempre: non riuscire a camminare senza l'aiuto di un accompagnatore o a fare gli atti quotidiani senza assistenza continua. Nel 2027 sono 556,76 € al mese per 12 mesi.",
+    fonti: [F.l118art2, F.l508art1, F.inpsAccInv, F.circ134],
   },
   {
     titolo: "Assegno sociale",
     testo:
-      "A 67 anni (l'età del 2026) la pensione di inabilità, l'assegno mensile e la pensione ai sordi diventano assegno sociale sostitutivo. L'assegno sociale dipende dal tuo reddito. Le pensioni ai ciechi invece restano. L'importo dell'assegno sociale non lo scriviamo qui: lo trovi sul sito dell'INPS.",
-    fonti: [F.l335art3, F.inpsInabilita, F.inpsAssegnoMensile, F.inpsSordi, F.inpsCiechiAss],
+      "Dal 2027 a 67 anni e 1 mese (fino al 2026 a 67 anni) la pensione di inabilità, l'assegno mensile e la pensione ai sordi diventano assegno sociale sostitutivo. L'assegno sociale dipende dal tuo reddito. Le pensioni ai ciechi invece restano. L'importo dell'assegno sociale non lo scriviamo qui: lo trovi sul sito dell'INPS.",
+    fonti: [F.l335art3, F.circ134testo, F.inpsInabilita, F.inpsAssegnoMensile, F.inpsSordi, F.inpsCiechiAss],
   },
 ];
 

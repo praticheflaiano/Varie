@@ -3,7 +3,7 @@ title: "Invalidità civile a Roma: con la riforma basta il certificato del medic
 seo_title: "Invalidità civile a Roma: certificato medico e riforma 2026"
 slug: "riforma-disabilita-roma-certificato-introduttivo-cosa-cambia"
 date: 2026-11-11
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 category: "invalidita-civile"
 tags: ["invalidita", "legge-104", "inps", "guida", "novita"]
 meta_description: "Invalidità civile a Roma: dal 1° marzo 2026 basta il certificato medico introduttivo inviato all'INPS. Chi lo fa, quanto costa con noi, cosa fare dopo."
@@ -22,6 +22,7 @@ sources:
   - "INPS, Messaggio n. 4374 del 29 dicembre 2026 (dal 1° gennaio 2027 certificato medico introduttivo in tutta Italia; restano le istruzioni del msg 1750/2026 per chi ha 70 anni o più; lettera di convocazione e certificato di disabilità inviati con SEND; ricevuta del certificato da consegnare all'assistito) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4374-del-29-12-2026_16458.html"
   - "INPS, Messaggio n. 4371 del 29 dicembre 2026 (dal 1° gennaio 2027 in tutta Italia il servizio SISDA per chiedere il progetto di vita; resta la domanda libera all'Ambito territoriale sociale) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4371-del-29-12-2026_16457.html"
   - "Legge 5 febbraio 1992, n. 104, art. 3, comma 3, nel testo modificato dal D.Lgs. 62/2024 - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;104~art3"
+  - "INPS, circolare n. 134 del 30 dicembre 2026, allegato 2, tabella M.3 (importi 2027: pensione di inabilità e assegno mensile 351,62 €, accompagnamento 556,76 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
 status: published
 type: guida
 image: "/og/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia.jpg"
@@ -30,7 +31,7 @@ image_alt: "Riforma della disabilità a Roma: basta il certificato del medico"
 
 # Invalidità civile a Roma: con la riforma basta il certificato del medico
 
-**Ultimo aggiornamento: 30 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Dal **1° marzo 2026** chi vive a **Roma** chiede l'invalidità civile e gli altri riconoscimenti legati alla disabilità con una procedura nuova: **basta il certificato medico introduttivo**. Non c'è più la domanda da presentare a parte.
 
@@ -170,7 +171,7 @@ Con SEND, il servizio delle notifiche digitali: un avviso nella PEC o nel domici
 Da noi il primo incontro è gratuito, il certificato del medico in sede costa 130 € e il costo della pratica te lo diciamo prima di iniziare. Chiedi il preventivo su WhatsApp al 371 623 0690.
 
 ### Ci sono aumenti per l'invalidità civile nel 2027?
-Gli importi 2027 di pensione di invalidità, assegno mensile e accompagnamento l'INPS non li ha ancora comunicati: arrivano con la circolare annuale sul rinnovo delle pensioni e delle prestazioni assistenziali, e aggiorneremo la pagina. Per le pensioni in generale leggi la guida sulla [rivalutazione delle pensioni 2027](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce).
+Sì. Dal 1° gennaio 2027 la pensione di inabilità e l'assegno mensile sono di 351,62 € al mese e l'indennità di accompagnamento di 556,76 € al mese (circolare INPS n. 134 del 30 dicembre 2026, allegato 2, tabella M.3). Cosa spetta con ogni percentuale è nella guida [invalidità civile 2027: cosa spetta con il 34, 46, 67, 74 e 100%](/blog/invalidita-2026-cosa-spetta-34-46-67-74-100). Per le pensioni in generale leggi la guida sulla [rivalutazione delle pensioni 2027](/blog/rivalutazione-pensioni-2027-aumento-gennaio-fasce).
 
 ## Articoli correlati
 

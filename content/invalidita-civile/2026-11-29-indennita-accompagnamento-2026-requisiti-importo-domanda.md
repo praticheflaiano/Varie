@@ -1,15 +1,17 @@
 ---
-title: "Indennità di accompagnamento 2026: chi ne ha diritto, importo, requisiti e come si chiede a Roma"
-seo_title: "Indennità di accompagnamento 2026: requisiti e importo"
+title: "Indennità di accompagnamento 2027: chi ne ha diritto, importo, requisiti e come si chiede a Roma"
+seo_title: "Indennità di accompagnamento 2027: requisiti e importo"
 slug: "indennita-accompagnamento-2026-requisiti-importo-domanda"
 date: 2026-11-29
-last_updated: 2026-11-29
+last_updated: 2026-12-31
 category: "invalidita-civile"
-tags: ["accompagnamento", "invalidita", "inps", "guida", "importi-2026"]
-meta_description: "Indennità di accompagnamento 2026: 551,53 € al mese, senza limiti di reddito né di età. Requisiti, ricovero, compatibilità e come si chiede a Roma."
+tags: ["accompagnamento", "invalidita", "inps", "guida", "importi-2027"]
+meta_description: "Indennità di accompagnamento 2027: 556,76 € al mese, senza limiti di reddito né di età. Requisiti, ricovero, compatibilità e come si chiede a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "INPS, scheda Indennità di accompagnamento agli invalidi civili (aggiornata al 20 luglio 2026: requisiti, importo 2026, sospensione con ricovero oltre 29 giorni, incompatibilità e compatibilità, domanda, minori al compimento dei 18 anni) - https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-di-accompagnamento-agli-invalidi-civili.html"
+  - "INPS, circolare n. 134 del 30 dicembre 2026 (rinnovo 2027, par. 3.2: quota perequabile delle indennità +2,29%) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-134-del-30-12-2026_16459.html"
+  - "INPS, circolare n. 134 del 30 dicembre 2026, allegato 2, tabelle M.1 e M.3 (accompagnamento 2027: 556,76 € invalidi civili, 1.089,37 € ciechi assoluti) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
   - "INPS, messaggio n. 628 del 23 febbraio 2026 (rettifica degli importi 2026, accompagnamento a 551,53 €) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15173/Allegati/16580_Messaggio-numero-628-del-23-02-2026.pdf"
   - "Legge 21 novembre 1988, n. 508, art. 1 (indennità di accompagnamento anche per chi ha l'accertamento dopo i 65 anni) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1988-11-21;508~art1"
   - "Legge 30 marzo 1971, n. 118, art. 2 (minori e over 65: difficoltà persistenti a svolgere i compiti e le funzioni proprie dell'età) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1971-03-30;118~art2"
@@ -22,20 +24,20 @@ sources:
 status: published
 type: guida
 image: "/og/indennita-accompagnamento-2026-requisiti-importo-domanda.jpg"
-image_alt: "Indennità di accompagnamento 2026: requisiti, importo e domanda a Roma"
+image_alt: "Indennità di accompagnamento 2027: requisiti, importo e domanda a Roma"
 ---
 
-# Indennità di accompagnamento 2026: chi ne ha diritto, importo, requisiti e come si chiede a Roma
+# Indennità di accompagnamento 2027: chi ne ha diritto, importo, requisiti e come si chiede a Roma
 
-**Ultimo aggiornamento: 29 novembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
-L'indennità di accompagnamento è un aiuto in denaro per chi, a causa della sua condizione di salute, ha bisogno di qualcuno accanto ogni giorno. **Non dipende dal reddito e non ha limiti di età.** In questa guida ti spieghiamo quanto vale nel 2026, chi la può avere, quando si sospende e come si chiede a **Roma** con la nuova procedura.
+L'indennità di accompagnamento è un aiuto in denaro per chi, a causa della sua condizione di salute, ha bisogno di qualcuno accanto ogni giorno. **Non dipende dal reddito e non ha limiti di età.** In questa guida ti spieghiamo quanto vale nel 2027, chi la può avere, quando si sospende e come si chiede a **Roma** con la nuova procedura.
 
 ## In breve
 
 | | |
 |---|---|
-| **Importo 2026** | **551,53 € al mese**, per **12 mensilità** |
+| **Importo 2027** | **556,76 € al mese**, per **12 mensilità** (551,53 € nel 2026) |
 | **Reddito** | **nessun limite**: conta solo la condizione di salute |
 | **Età** | **nessun limite**: spetta a minori, adulti e anziani |
 | **Requisiti di salute** | invalidità **totale (100%)** e **impossibilità di camminare** senza un accompagnatore, **oppure** di fare gli **atti quotidiani** senza assistenza continua |
@@ -45,11 +47,13 @@ L'indennità di accompagnamento è un aiuto in denaro per chi, a causa della sua
 
 > [Prenota: ti spieghiamo se hai diritto all'accompagnamento](/prenota): a Roma Vigne Nuove o in videochiamata.
 
-## Quanto vale l'indennità di accompagnamento nel 2026?
+## Quanto vale l'indennità di accompagnamento nel 2027?
 
-**Nel 2026 l'indennità di accompagnamento per gli invalidi civili è di 551,53 € al mese, per 12 mensilità.** È l'importo rettificato dall'INPS con il messaggio n. 628 del 23 febbraio 2026: la tabella M.3 dell'allegato 2 della circolare n. 153 del 19 dicembre 2025 riportava 552,57 €, cifra rettificata e che non vale.
+**Dal 1° gennaio 2027 l'indennità di accompagnamento per gli invalidi civili è di 556,76 € al mese, per 12 mensilità.** Lo dice la circolare INPS n. 134 del 30 dicembre 2026 (allegato 2, tabella M.3): passa da 551,53 a 556,76 € al mese.
 
-Vale lo stesso per i minori. Per i **ciechi assoluti** l'importo è diverso. Quelli del 2027 l'INPS non li ha ancora comunicati: aggiorneremo la pagina.
+L'importo 2026 di 551,53 € era quello rettificato dall'INPS con il messaggio n. 628 del 23 febbraio 2026.
+
+Vale lo stesso per i minori. Per i **ciechi assoluti** l'importo è diverso: 1.089,37 € al mese nel 2027 (tabella M.1 della stessa circolare).
 
 ## Chi ha diritto all'indennità di accompagnamento?
 
@@ -130,8 +134,8 @@ Il costo della pratica te lo diciamo **prima di iniziare**. Vedi anche [invalidi
 
 ## Domande frequenti
 
-### Quanto è l'indennità di accompagnamento nel 2026?
-È di 551,53 € al mese per 12 mensilità, senza limiti di reddito e di età.
+### Quanto è l'indennità di accompagnamento nel 2027?
+È di 556,76 € al mese per 12 mensilità, senza limiti di reddito e di età (nel 2026 era 551,53 €).
 
 ### L'indennità di accompagnamento dipende dall'ISEE o dal reddito?
 No. L'INPS scrive che spetta indipendentemente dal reddito personale annuo e dall'età. Contano la condizione di salute, la residenza stabile in Italia e la cittadinanza (per gli stranieri: iscrizione all'anagrafe se comunitari, permesso di soggiorno di almeno un anno se extracomunitari).
@@ -154,5 +158,5 @@ No, dal 1° marzo 2026 il certificato avvia la pratica. L'eccezione sono le pers
 ## Articoli correlati
 
 - [Invalidità civile a Roma: con la riforma basta il certificato del medico](/blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia)
-- [Indennità mensile di frequenza 2026 per minori con disabilità: requisiti, 340,71 € al mese e domanda a Roma](/blog/indennita-frequenza-minori-disabilita-2026)
+- [Indennità mensile di frequenza per minori con disabilità: requisiti, importo e domanda a Roma](/blog/indennita-frequenza-minori-disabilita-2026)
 - [Esenzione ticket per invalidità e legge 104 nel Lazio: codici, percentuali e come chiederla a Roma](/blog/esenzione-ticket-invalidita-104-lazio-codici)

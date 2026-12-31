@@ -3,7 +3,7 @@ title: "ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servo
 slug: "isee-2027-documenti-quando-rinnovare-roma"
 seo_title: "ISEE 2027: a che anno si riferisce, quando farlo e documenti"
 date: 2026-11-08
-last_updated: 2026-12-23
+last_updated: 2026-12-31
 category: "isee-dsu"
 tags: ["isee", "inps", "famiglie", "assegno-unico", "guida"]
 meta_description: "ISEE 2027 si riferisce al 2025: redditi 2025 e patrimonio al 31/12/2025. Si fa dal 1° gennaio 2027, entro febbraio per l'Assegno Unico. Gratis a Roma."
@@ -17,8 +17,8 @@ sources:
   - "Decreto dipartimentale Ministero del lavoro n. 3 del 2 marzo 2026, Allegato A, istruzioni DSU: parte 1 par. 1 (reddito complessivo IRPEF acquisito dagli archivi dell'Agenzia delle entrate) e parte 2 par. 7 (quadro FC5, assegni periodici percepiti per i figli e corrisposti al coniuge e ai figli): https://www.lavoro.gov.it/sites/default/files/documenti-pubblicita-legale/Decreto%20Dipartimentale%20n.%203%20del%202%20marzo%202026-Allegato%20A.pdf"
   - "Decreto Ministero del lavoro n. 3 del 2 marzo 2026 (nuovo modello DSU) e INPS, Messaggio n. 799 del 6 marzo 2026: https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15192/Allegati/16613_Messaggio-numero-799-del-06-03-2026.pdf"
   - "INPS, Circolare n. 7 del 30 gennaio 2026 (Assegno unico: domanda valida anche negli anni successivi; senza ISEE importo minimo da marzo; DSU entro il 30 giugno con arretrati; regola 2026, istruzioni 2027 in corso di definizione): https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15152/Allegati/16548_Circolare-numero-7-del-30-01-2026.pdf"
-  - "Disegno di legge di bilancio 2027, A.C. 3174, presentato alla Camera il 30 ottobre 2026 - https://www.camera.it/leg19/126?idDocumento=3174"
-  - "Camera dei deputati, dossier del 2 dicembre 2026 sull'A.C. 3174-bis (legge di bilancio 2027 in corso di esame in Commissione) - https://temi.camera.it/leg19/dossier/OCD18-23992/legge-bilancio-2027-emendamento-del-governo-85-0100.html"
+  - "INPS, Messaggio n. 4399 del 30 dicembre 2026 (decreto Ministero del Lavoro e MEF n. 6 del 30 dicembre 2026: nuovo modello DSU dal 1° gennaio 2027; codice 99 con cripto-attività e carte prepagate senza IBAN o con IBAN solo in entrata; quadri FC4 e FC8; neo maggiorenni fino a 21 anni; attestazione invariata): https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4399-del-30-12-2026_16464.html"
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), GU Serie generale n. 302 del 30 dicembre 2026, S.O. n. 48, art. 1, commi 16, 226, 248 e 268 (aiuti che non rilevano ai fini ISEE): https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=26G00262&elenco30giorni=false"
   - "INPS, Circolare n. 29 del 27 marzo 2026 (bonus asilo nido: 1.500 euro con ISEE oltre 40.000 euro o senza ISEE) - https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf"
   - "Legge 30 dicembre 2023, n. 213, art. 1, commi 183-185 (esclusione titoli di Stato e risparmio postale fino a 50.000 euro), attuata dal DPCM n. 13/2025; INPS, Circolare n. 73 del 3 aprile 2025 e Messaggio n. 1895 del 16 giugno 2025"
 status: published
@@ -29,7 +29,7 @@ image_alt: "ISEE 2027 a Roma: documenti e scadenze"
 
 # ISEE 2027: quando farlo, a che anno si riferisce e quali documenti servono a Roma
 
-**Ultimo aggiornamento: 23 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 L'**ISEE 2026 scade il 31 dicembre 2026**: dal 1° gennaio 2027 serve una nuova DSU (Dichiarazione Sostitutiva Unica, il modulo da cui l'INPS calcola l'ISEE) per Assegno Unico, bonus nido, Assegno di inclusione e sconti sulle tariffe. Qui trovi a che anno si riferisce, quando farlo e i documenti per le famiglie di **Roma**.
 
@@ -114,11 +114,23 @@ Prima di rinunciare, però, controlla **tutti** gli aiuti che chiedi: universit�
 
 ## Cosa cambia nell'ISEE 2027?
 
-Al 15 dicembre 2026 **non ci sono nuove regole ufficiali** per l'ISEE 2027: restano quelle in vigore nel 2026, compreso il calcolo più favorevole per le famiglie con figli e la franchigia più alta per la casa a **Roma**.
+Dal **1° gennaio 2027** si usa un **nuovo modello di DSU**, approvato con il decreto del Ministero del Lavoro e del Ministero dell'Economia n. 6 del 30 dicembre 2026 (INPS, [messaggio n. 4399 del 30 dicembre 2026](https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4399-del-30-12-2026_16464.html)). Il messaggio INPS riguarda solo il modulo; la legge di bilancio 2027 non cambia le regole di calcolo, che restano quelle del 2026, compreso il calcolo più favorevole per le famiglie con figli e la franchigia più alta per la casa a **Roma**.
 
-La **Legge di bilancio 2026** (legge 199/2025, art. 1, commi 208-209) ha introdotto un nuovo valore dell'ISEE, ma **solo per alcune prestazioni dell'INPS**: Assegno di inclusione (ADI), Supporto per la formazione e il lavoro (SFL), Assegno unico e universale, bonus asilo nido e supporto domiciliare, bonus nuovi nati (messaggio INPS n. 102/2026). Il nuovo modello di DSU è stato approvato con il decreto n. 3 del 2 marzo 2026.
+Cosa cambia nel modulo, secondo il messaggio INPS:
 
-Le fonti ufficiali che abbiamo consultato non indicano una scadenza di queste regole. La **legge di bilancio 2027** (A.C. 3174-bis) al 15 dicembre 2026 **non è ancora approvata**: è all'esame della Camera (dossier della Camera del 2 dicembre 2026). Se cambierà qualcosa sull'ISEE aggiorneremo questa guida. Anche un eventuale **nuovo modello di DSU** per il 2027 non è stato pubblicato: oggi si usa quello approvato con il decreto n. 3 del 2 marzo 2026.
+- **anni aggiornati**: i riferimenti ai redditi e alle dichiarazioni sono quelli dell'**anno d'imposta 2025**;
+- **carte prepagate e cripto**: è precisato che tra gli "altri strumenti e rapporti finanziari" (codice 99) rientrano anche le **cripto-attività** e le **carte prepagate senza IBAN o con IBAN solo in entrata**, ricaricabili e non;
+- **redditi con imposta sostitutiva o ritenuta a titolo d'imposta**: istruzioni più chiare per straordinari degli infermieri, prestazioni aggiuntive del personale sanitario, **lezioni private**, previdenza complementare (anche la **RITA**) e **vincite e premi** con ritenuta (quadri FC4 e FC8; le vincite nel quadro FC4);
+- **neo maggiorenni** usciti da una comunità o da un affidamento: le regole speciali valgono fino ai **21 anni**;
+- riferimenti al nuovo testo unico delle imposte (decreto legislativo n. 117 del 19 giugno 2026).
+
+Resta uguale il modello di **attestazione** (decreto n. 3 del 2 marzo 2026). Il nuovo modulo e le istruzioni sono sul sito dell'INPS dal 1° gennaio 2027, nel Portale unico ISEE.
+
+**Cosa vuol dire per te:** se hai una **carta prepagata senza IBAN** (o con IBAN che riceve soltanto) o delle **criptovalute**, portaci i dati al 31/12/2025 (estratto della carta o della piattaforma): ti diciamo noi cosa indicare.
+
+La **legge di bilancio 2027** ([legge 30 dicembre 2026, n. 242](https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=26G00262&elenco30giorni=false), Gazzetta Ufficiale n. 302 del 30 dicembre 2026) non modifica il regolamento ISEE (DPCM 159/2013). Stabilisce solo che alcuni aiuti nuovi **non contano nell'ISEE**: bonus delle lavoratrici madri (art. 1, comma 248), 300 euro agli over 75 (comma 226), contributo auto per le famiglie numerose (comma 16) e, per l'Assegno Unico, il contributo per i genitori lavoratori autonomi (comma 268).
+
+La **Legge di bilancio 2026** (legge 199/2025, art. 1, commi 208-209) aveva introdotto un nuovo valore dell'ISEE, ma **solo per alcune prestazioni dell'INPS**: Assegno di inclusione (ADI), Supporto per la formazione e il lavoro (SFL), Assegno unico e universale, bonus asilo nido e supporto domiciliare, bonus nuovi nati (messaggio INPS n. 102/2026).
 
 ### Prima casa: per chi vive a Roma la franchigia è più alta
 
@@ -139,7 +151,8 @@ Per l'ISEE 2027 servono i documenti di **tutta la famiglia**, i **redditi 2025**
 - [ ] Documento d'identità e codice fiscale di tutti i componenti del nucleo
 - [ ] Redditi esenti o non dichiarati nel 730 (borse di studio, compensi sportivi, redditi esteri)
 - [ ] **Assegno di mantenimento** ricevuto per i figli o pagato all'ex coniuge e ai figli nel 2025: sentenza o accordo e prova dei pagamenti (vedi sotto)
-- [ ] Per ogni conto, carta prepagata con IBAN, libretto: **saldo al 31/12/2025** e **giacenza media 2025**
+- [ ] Per ogni conto, carta prepagata (anche senza IBAN o con IBAN solo in entrata, come precisa il modello 2027), libretto: **saldo al 31/12/2025** e **giacenza media 2025**
+- [ ] Criptovalute: estratto della piattaforma con la situazione al 31/12/2025
 - [ ] Titoli, fondi, polizze vita, buoni postali: **valore al 31/12/2025**
 - [ ] Visure o dati catastali degli immobili posseduti al 31/12/2025
 - [ ] Mutuo: **capitale residuo al 31/12/2025**
@@ -210,6 +223,9 @@ Sì: ogni anno la DSU si rifà da capo, con i redditi e i saldi dell'anno nuovo 
 
 ### Il mantenimento dei figli va nell'ISEE?
 Sì. Chi lo riceve per i figli lo dichiara; chi lo paga all'ex coniuge o per i figli che vivono con l'altro genitore lo indica: si sottrae dal suo reddito, quindi di solito il suo ISEE scende. Conta quello del 2025: porta la sentenza o l'accordo e la prova dei pagamenti.
+
+### Cosa cambia nel modello DSU 2027?
+Dal 1° gennaio 2027 c'è un nuovo modulo (decreto n. 6 del 30 dicembre 2026, messaggio INPS n. 4399): precisa che tra gli strumenti finanziari rientrano anche le carte prepagate senza IBAN o con IBAN solo in entrata e le cripto-attività. Il messaggio riguarda solo il modulo; la legge di bilancio 2027 non cambia le regole di calcolo.
 
 ### Quanto costa l'ISEE al CAF?
 La prima presentazione dell'anno al CAF è gratuita. Da noi l'ISEE è gratis: vedi la pagina [ISEE gratis a Roma](/isee).

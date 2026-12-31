@@ -27,6 +27,7 @@ const CHAT_ATTIVA = true;
 const FONTI_PAGINA = [
   { t: "DM Sanità 5 febbraio 1992, nuova tabella indicativa delle percentuali d'invalidità (GU n. 47 del 26/02/1992, S.O. n. 43)", url: "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1992-02-26&atto.codiceRedazionale=092A0771&elenco30giorni=false" },
   { t: "INPS, Linee guida per l'accertamento degli stati invalidanti (formula per lo stesso apparato p. 7, tabelle per apparato, udito pp. 93-94)", url: "https://www.inps.it/content/dam/inps-site/pdf/istituto/struttura-organizzativa/1444KEY-linee_guida_accertamento_degli_stati_invalidanti.pdf" },
+  { t: "INPS, circolare n. 134 del 30/12/2026, allegato 2, tabelle M.1-M.3 (importi e limiti di reddito 2027)", url: "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf" },
   { t: "INPS, scheda Assegno mensile di assistenza (aggiornata al 2 novembre 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.assegno-mensile-di-assistenza.html" },
   { t: "INPS, scheda Pensione di inabilità agli invalidi civili (aggiornata al 20 luglio 2026)", url: "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.pensione-di-inabilit-agli-invalidi-civili.html" },
   { t: "INPS, scheda Benefici in favore dei lavoratori sordomuti e invalidi (L. 388/2000, art. 80, c. 3)", url: "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.benefici-in-favore-dei-lavoratori-sordomuti-e-invalidi-50612.benefici-in-favore-dei-lavoratori-sordomuti-e-invalidi.html" },
@@ -57,7 +58,7 @@ const faqs = [
   { q: "Come si calcola l'invalidità per la perdita dell'udito?", a: "Si sommano i decibel persi a 500, 1000 e 2000 Hz in ogni orecchio, senza apparecchio, e si legge la percentuale nella tabella dell'udito. La sordità totale di un solo orecchio vale il 15%, quella dei due orecchi circa il 58-59%, il 65% se l'orecchio migliore supera i 275 decibel in tutto. Nel calcolo puoi scrivere i numeri della tua audiometria." },
   { q: "Come si calcola l'invalidità con tre o più malattie?", a: "Si ripete il calcolo riduzionistico una malattia alla volta, se colpiscono organi o apparati diversi. Esempio: 30%, 20% e 15% danno prima 44% e poi circa 52%, non 65%. Le malattie fino al 10% non contano, salvo che concorrano con altre dello stesso apparato." },
   { q: "Cosa sono i punti di invalidità?", a: "Sono la percentuale di invalidità: \"punti\" è il modo comune di chiamarla. Con più malattie i punti non si sommano: la commissione usa il calcolo riduzionistico, per esempio 20% e 15% fanno 32%, non 35%." },
-  { q: "Che percentuale serve per l'assegno di invalidità?", a: "Per l'assegno mensile di assistenza serve un'invalidità dal 74% al 99%, un'età tra 18 e 67 anni e un reddito personale 2026 fino a 5.852,21 €. Puoi anche lavorare, se il reddito resta sotto quel limite (art. 12-ter del decreto-legge 146/2021). L'importo 2026 è di 340,71 € al mese. Al 100% c'è invece la pensione di inabilità." },
+  { q: "Che percentuale serve per l'assegno di invalidità?", a: "Per l'assegno mensile di assistenza serve un'invalidità dal 74% al 99%, un'età dai 18 anni fino a quella dell'assegno sociale (67 anni e 1 mese dal 2027) e un reddito personale 2027 fino a 6.039,54 €. Puoi anche lavorare, se il reddito resta sotto quel limite (art. 12-ter del decreto-legge 146/2021). L'importo 2027 è di 351,62 € al mese (circolare INPS n. 134 del 30/12/2026). Al 100% c'è invece la pensione di inabilità." },
   { q: "Con quale percentuale di invalidità non si paga il ticket?", a: "Dal 67%: con il codice C03 dal 67% al 99%, con C01 o C02 al 100%." },
   { q: "Le tabelle di invalidità sono cambiate con la riforma?", a: "Non ancora. La riforma della disabilità (decreto legislativo 62/2024, art. 12) prevede criteri e tabelle nuovi basati sulle classificazioni ICD e ICF, ma nelle pubblicazioni dell'INPS di giugno e settembre 2026 non risultavano ancora emanati. Per ora la percentuale si dà con la tabella del 1992; solo per autismo, diabete di tipo 2 e sclerosi multipla, nelle province della riforma (Roma compresa), valgono criteri nuovi." },
   { q: "La legge 104 ha una percentuale?", a: "No. La legge 104 non dà una percentuale: la commissione valuta quanto sostegno serve alla persona. Con la riforma la situazione di gravità si lega al bisogno di un sostegno intensivo." },
@@ -77,7 +78,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   category="invalidita-civile"
   prenota={{ t: "Prenota il primo incontro gratuito", s: "Medico certificatore in sede a Roma Vigne Nuove; la pratica si segue anche a distanza" }}
   calcolo={false}
-  updated="2026-12-23"
+  updated="2026-12-31"
   published="2026-11-29"
   image="/og/calcolo-percentuale-invalidita.jpg"
   imageAlt="Calcolo della percentuale di invalidità civile"
@@ -118,7 +119,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   <p>Per la <strong>perdita dell'udito</strong> servono i decibel dell'audiometria a 500, 1000 e 2000 Hz: si sommano per ogni orecchio e si legge la percentuale nella tabella dell'udito. Se sei <strong>sordo civile</strong> (sordità grave comparsa prima dei 12 anni) la percentuale non serve: hai prestazioni a parte.</p>
 
   <h2>Le soglie: cosa spetta con ogni percentuale</h2>
-  <p>Per chi ha tra 18 e 67 anni. Importi e limiti di reddito del 2026, aggiornati al {BENEFICI_AGGIORNATO}.</p>
+  <p>Per chi ha dai 18 anni fino all'età dell'assegno sociale (67 anni e 1 mese dal 2027). Importi e limiti di reddito del 2027 (circolare INPS n. 134 del 30/12/2026), aggiornati al {BENEFICI_AGGIORNATO}.</p>
   <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Tabella: cosa spetta con ogni percentuale"><table style="display:table">
     <thead><tr><th>Percentuale</th><th>Cosa spetta</th></tr></thead>
     <tbody>
