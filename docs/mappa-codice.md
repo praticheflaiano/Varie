@@ -1,10 +1,10 @@
 # Mappa del codice del sito praticheflaiano.it
 
-Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-30. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/mappa-codice.mjs` il 2026-12-31. Non modificare a mano: rigenerare.
 Lo scopo è la prima frase del commento in testa a ogni file: per cambiarlo, cambiare il commento nel file.
 Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 
-308 file, 5 senza descrizione.
+310 file, 5 senza descrizione.
 
 ## sito/src/
 - `sito/src/consts.ts` — Single source of truth per dati ufficio Centro Pratiche Flaiano.
@@ -15,6 +15,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 - `sito/src/components/blog/ArticleCard.astro` — Card di un articolo (titolo h2; h3 se variant compact): elenchi del blog, home, articoli correlati.
 - `sito/src/components/blog/ArticleMeta.astro` — Riga autore, date e tempo di lettura in testa ad articoli, calcolatori (ToolGuide) e guide NASpI.
 - `sito/src/components/blog/AvvisamiWhatsApp.astro` — Riquadro "Avvisami": invito al canale WhatsApp ufficiale e alla pagina /scadenze.
+- `sito/src/components/blog/BoxCollegati.astro` — Riquadro "Leggi anche" in fondo agli articoli elencati in ~/data/box-articoli.ts: guide collegate e pulsante Prenota.
 - `sito/src/components/blog/Disclaimer.astro` — Riquadro "Avvertenze" (testo DISCLAIMER di consts.ts) in fondo ad articoli, calcolatori e guide.
 - `sito/src/components/blog/LandingArticles.astro` — Articoli del blog collegati a una pagina servizio (per categoria).
 - `sito/src/components/blog/PortaleNaspi.astro` — Guide e strumenti su NASpI e disoccupazione.
@@ -122,6 +123,7 @@ Cercare un file: `node sito/scripts/mappa-codice.mjs <parola>`.
 ## sito/src/data/
 - `sito/src/data/banche-isee.ts` — Guida "Saldo e giacenza media, banca per banca" (/saldo-giacenza-mutuo-isee), richiesta da Antonio il 23/12/2026.
 - `sito/src/data/bonus.json` — Scopri cosa ti spetta - catalogo misure (Roma e Lazio)
+- `sito/src/data/box-articoli.ts` — Riquadro "Leggi anche" in fondo a un articolo scelto (31/12/2026, richiesta di Antonio): 3 guide collegate e pulsante Prenota.
 - `sito/src/data/calcolatori.ts` — Calcolatori e test gratuiti del sito (27/11/2026).
 - `sito/src/data/dacasa.ts` — Dati del blocco "Fallo da casa" (componente ui/DaCasa.astro), 14/11/2026.
 - `sito/src/data/date-pagine.json` — (senza descrizione)
