@@ -3,7 +3,7 @@ title: "Nuovo bonus mamme 2026: fino a 720 euro, domanda INPS entro il 31 dicemb
 seo_title: "Bonus mamme 2026: quando pagano, 720 € e domanda entro 31/12"
 slug: "nuovo-bonus-mamme-2026-domanda-inps-31-dicembre"
 date: 2026-11-10
-last_updated: 2026-12-21
+last_updated: 2026-12-31
 category: "assegno-unico"
 tags: ["bonus", "famiglie", "inps", "patronato", "lavoro"]
 meta_description: "Bonus mamme 2026: fino a 720 €, pagati a dicembre 2026 in unica soluzione (o da gennaio 2027). Domanda INPS entro il 31 dicembre. Ti aiutiamo a Roma."
@@ -22,7 +22,7 @@ image_alt: "Nuovo bonus mamme 2026: fino a 720 euro, domanda entro il 31 dicembr
 
 # Nuovo bonus mamme 2026: fino a 720 euro, domanda INPS entro il 31 dicembre
 
-**Ultimo aggiornamento: 21 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Se lavori e hai **almeno due figli**, per il 2026 puoi avere il **Nuovo bonus mamme**: **60 euro per ogni mese lavorato**, fino a **720 euro** in tutto. L'INPS lo paga **a dicembre, in un'unica volta**.
 
@@ -172,7 +172,7 @@ Ricorda: dal **24 dicembre 2026 al 10 gennaio 2027** l'ufficio è chiuso. Per ri
 Entro il 31 dicembre 2026. Solo se il requisito matura a dicembre 2026 c'è tempo fino al 31 gennaio 2027.
 
 ### Il bonus mamme ci sarà anche nel 2027?
-Per il 2027 il disegno di legge di bilancio (art. 57) propone un nuovo bonus per le lavoratrici madri da 100 euro al mese, ma è ancora una proposta. I dettagli sono in [Legge di bilancio 2027: le novità](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati).
+Dal 2027 la legge di bilancio (legge 242/2026, commi 247-249) prevede un nuovo bonus per le lavoratrici madri da 100 euro al mese, a domanda: si aspettano le istruzioni INPS. I dettagli sono in [Legge di bilancio 2027: le novità](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati).
 
 ### Lavoro come colf o badante: mi spetta?
 No, il lavoro domestico è escluso.

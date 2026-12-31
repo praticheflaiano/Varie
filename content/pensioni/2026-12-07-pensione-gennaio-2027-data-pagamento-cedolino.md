@@ -1,12 +1,12 @@
 ---
 title: "Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel cedolino"
-seo_title: "Quando viene pagata la pensione di gennaio 2027? Data e +3,2%"
+seo_title: "Pagamento pensioni gennaio 2027: 4 alle Poste, 5 in banca"
 slug: "pensione-gennaio-2027-data-pagamento-cedolino"
 date: 2026-12-07
-last_updated: 2026-12-26
+last_updated: 2026-12-31
 category: "pensioni"
 tags: ["pensione", "pensionati", "inps", "cedolino", "rivalutazione", "pagamenti"]
-meta_description: "Pensione gennaio 2027: l'INPS paga il 4 gennaio alle Poste e il 5 in banca, con l'aumento del 3,2% e i conguagli IRPEF. Calendario 2027. Aiuto a Roma."
+meta_description: "Pensione di gennaio 2027 in pagamento lunedì 4 alle Poste e martedì 5 in banca. Cosa trovi nel cedolino, aumento del 3,2%, calendario 2027. CAF a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "INPS, notizia del 18 dicembre 2026 'Pensionati: il cedolino di pensione di gennaio 2027' (gennaio 2027: valuta 4 gennaio Poste e 5 gennaio banche, salvo modifiche della legge di bilancio 2027; calendario dei pagamenti 2027; indice definitivo 2026 +1,4% senza conguaglio; provvisorio 2027 +3,2%; conguagli IRPEF 2026 su gennaio e febbraio, a rate fino a novembre se la pensione annua è fino a 18.000 euro e il debito supera 100 euro; addizionali 2026 in 11 rate da gennaio; contanti solo fino a 1.000 euro netti) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html"
@@ -17,7 +17,8 @@ sources:
   - "Decreto MEF 13 novembre 2026, Perequazione delle pensioni con decorrenza dal 1° gennaio 2027 (GU Serie Generale n. 274 del 24 novembre 2026): art. 1 variazione definitiva per il 2025 +1,4% dal 1° gennaio 2026; art. 2 variazione provvisoria per il 2026 +3,2% dal 1° gennaio 2027, salvo conguaglio - https://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06133/sg"
   - "INPS, comunicato stampa dell'11 novembre 2026 'Pensioni, INPS: perequazione da gennaio, aumento subito nel cedolino' - https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/11/11/Comunicato_52671/Allegati/62003_cs-perequazioni-pensioni.pdf"
   - "D.L. 31 maggio 2010, n. 78, art. 38, comma 7 (rateazione dei conguagli IRPEF a debito per pensioni fino a 18.000 euro)"
-  - "Disegno di legge di bilancio 2027, A.C. 3174-bis, in esame alla Camera dei deputati al 15 dicembre 2026 (non ancora approvato) - https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.3174-bis.19PDL0221760.pdf"
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 234 (rivalutazione 2027), GU Serie Generale n. 302 del 30 dicembre 2026, Supplemento ordinario n. 48; in vigore dal 1° gennaio 2027 (art. 21) - https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
+  - "INPS, Circolare n. 134 del 30 dicembre 2026 (rinnovo delle pensioni 2027: pagamento di gennaio il 4 alle Poste e il 5 in banca; fasce di rivalutazione applicate in via provvisoria a gennaio; trattamento minimo 2027) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-134-del-30-12-2026_16459.html"
 status: published
 type: informativo
 image: "/og/pensione-gennaio-2027-data-pagamento-cedolino.jpg"
@@ -26,9 +27,11 @@ image_alt: "Pensione gennaio 2027: data di pagamento, aumento e cedolino"
 
 # Pensione gennaio 2027: quando arriva, aumento del 3,2% e cosa cambia nel cedolino
 
-**Ultimo aggiornamento: 26 dicembre 2026** (con la notizia INPS del 18 dicembre 2026 sul cedolino di gennaio 2027)
+**Ultimo aggiornamento: 31 dicembre 2026** (date confermate dalla circolare INPS n. 134 del 30 dicembre 2026)
 
-**Quando viene pagata la pensione di gennaio 2027?** **Lunedì 4 gennaio** alle Poste e **martedì 5 gennaio** in banca: lo ha comunicato l'INPS il **18 dicembre 2026**, salvo modifiche della legge di bilancio 2027.
+**Quando viene pagata la pensione di gennaio 2027?** **Lunedì 4 gennaio** alle Poste e **martedì 5 gennaio** in banca: lo conferma l'INPS con la circolare n. 134 del **30 dicembre 2026**.
+
+**Quando si vede il cedolino di gennaio 2027?** L'INPS non indica un giorno fisso: lo trovi nel servizio "Cedolino della pensione" quando la rata è stata elaborata.
 
 A gennaio la pensione **non arriva il primo giorno del mese** e il cedolino cambia più del solito: c'è l'**aumento per l'inflazione**, ma ripartono anche alcune trattenute. Qui trovi la data ufficiale, il calendario di tutto il 2027, l'aumento, i conguagli e cosa controllare nel cedolino. Se vivi a **Roma**, possiamo leggerlo insieme a te.
 
@@ -36,7 +39,7 @@ A gennaio la pensione **non arriva il primo giorno del mese** e il cedolino camb
 
 | | |
 |---|---|
-| **Quando arriva** | **lunedì 4 gennaio 2027** alle Poste, **martedì 5 gennaio** in banca (INPS, 18 dicembre 2026) |
+| **Quando arriva** | **lunedì 4 gennaio 2027** alle Poste, **martedì 5 gennaio** in banca (circolare INPS 134/2026) |
 | **Aumento** | **+3,2% provvisorio** dalla rata di gennaio, pieno fino a 2.447,40 € lordi al mese (ridotto sopra) |
 | **Esempio** | 1.000 € lordi al mese → **+32 € lordi** |
 | **Conguaglio 2026** | **nessuno** per la rivalutazione: l'1,4% del 2026 è definitivo |
@@ -48,7 +51,7 @@ A gennaio la pensione **non arriva il primo giorno del mese** e il cedolino camb
 
 ## Quando viene pagata la pensione di gennaio 2027?
 
-**Lunedì 4 gennaio 2027 alle Poste e martedì 5 gennaio in banca.** Lo dice la notizia INPS del **18 dicembre 2026** "Pensionati: il cedolino di pensione di gennaio 2027", che aggiunge: "salvo eventuali modifiche che potranno essere introdotte dalla legge di bilancio 2027".
+**Lunedì 4 gennaio 2027 alle Poste e martedì 5 gennaio in banca.** Lo dice la notizia INPS del **18 dicembre 2026** "Pensionati: il cedolino di pensione di gennaio 2027" e lo conferma la **circolare n. 134 del 30 dicembre 2026**.
 
 A gennaio la legge fa pagare le pensioni il **secondo giorno bancabile** del mese, non il primo (art. 1, comma 302, della legge 190/2014, come sostituito dalla legge 205/2017). Nel 2027 il 1° gennaio è venerdì ed è festivo, il 2 e il 3 sono sabato e domenica: per questo l'INPS paga lunedì 4 alle Poste e martedì 5 in banca.
 
@@ -103,7 +106,7 @@ Non si rivalutano, perché non sono pensioni: **APE sociale**, isopensione, asse
 
 **Il 3,2% è provvisorio; l'1,4% del 2026, invece, è definitivo e non dà conguagli.** L'INPS lo ha confermato il 18 dicembre 2026: l'1,4% era già stato applicato da gennaio 2026, quindi per il 2026 non ti spetta e non devi nulla per la rivalutazione. Il valore definitivo del 2027 arriverà con il decreto di fine 2027; se cambia, l'INPS farà un conguaglio.
 
-Le regole nuove sulla rivalutazione proposte nella legge di bilancio 2027 **non sono ancora legge** (al 19 dicembre 2026 è ancora in Parlamento): se cambiano qualcosa, l'INPS lo sistemerà con un conguaglio successivo (comunicato INPS dell'11 novembre 2026).
+**Prendi più di 2.447,40 euro lordi al mese?** La legge di bilancio 2027 (legge 242/2026, comma 234) riconosce, sull'intero importo, il **90%** dell'aumento se il totale delle tue pensioni è tra 4 e 5 volte il minimo e il **60%** se è tra 5 e 6 volte. A gennaio però l'INPS paga ancora l'**85%** e il **53%**, in via provvisoria (circolare 134/2026): la differenza arriverà dopo, in una data non ancora comunicata.
 
 ## Perché la pensione di gennaio può sembrare più bassa?
 
@@ -146,7 +149,7 @@ Puoi anche farti mandare il cedolino **per email**, gratis: la richiesta si fa d
 4. **Addizionali**: devono comparire di nuovo, dopo la pausa di dicembre.
 5. **Lettere dell'INPS**: dal 2027 gli avvisi di indebito arrivano anche con **SEND**. Leggi [indebiti INPS con SEND dal 2027](/blog/indebiti-inps-send-notifica-digitale-2027-messaggio-3801).
 
-Più dettagli sul rinnovo arriveranno con la **circolare INPS** annunciata "di prossima pubblicazione": appena esce, aggiorniamo questa pagina. Se l'aumento non c'è o una trattenuta non ti torna, non aspettare: portaci il cedolino.
+Gli importi e le regole del rinnovo sono nella **circolare INPS n. 134 del 30 dicembre 2026**. Se l'aumento non c'è o una trattenuta non ti torna, non aspettare: portaci il cedolino.
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
@@ -165,7 +168,7 @@ Tutto quello che seguiamo è nella pagina [pensioni](/pensioni).
 ## Domande frequenti
 
 ### Quando viene pagata la pensione di gennaio 2027?
-Lunedì 4 gennaio 2027 alle Poste e martedì 5 gennaio in banca, come ha comunicato l'INPS il 18 dicembre 2026 (salvo modifiche della legge di bilancio 2027).
+Lunedì 4 gennaio 2027 alle Poste e martedì 5 gennaio in banca, come conferma la circolare INPS n. 134 del 30 dicembre 2026.
 
 ### Quando arriva la pensione di febbraio 2027?
 Lunedì 1° febbraio 2027, alle Poste e in banca. Da febbraio in poi il calendario INPS del 2027 paga sempre il primo giorno bancabile del mese: 3 maggio, 2 agosto e 2 novembre sono gli unici mesi che non partono dall'1.

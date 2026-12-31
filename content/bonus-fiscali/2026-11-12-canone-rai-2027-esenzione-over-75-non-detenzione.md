@@ -3,7 +3,7 @@ title: "Esenzione canone RAI 2027: over 75, dichiarazione di non detenzione, sca
 seo_title: "Esenzione canone RAI 2027: over 75, senza TV e costo"
 slug: "canone-rai-2027-esenzione-over-75-non-detenzione"
 date: 2026-11-12
-last_updated: 2026-12-27
+last_updated: 2026-12-31
 category: "bonus-fiscali"
 tags: ["scadenza", "canone-rai", "canone-tv", "over-75", "non-detenzione", "bolletta-luce", "esenzioni", "roma"]
 meta_description: "Esenzione canone RAI 2027: senza TV entro il 31 gennaio 2027, over 75 entro il 30 aprile 2027. Oggi costa 90 €. Ti aiuta il CAF di Vigne Nuove, Roma."
@@ -22,6 +22,7 @@ sources:
   - "Agenzia delle Entrate, Risposte alle domande più frequenti - Canone TV (chi invia la non detenzione entro dicembre evita l'addebito della prima rata di gennaio; Quadro B in qualunque momento dell'anno, non va ripresentato) - https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/canone-tv/faq-canone-tv"
   - "Agenzia delle Entrate, istruzioni del modello di dichiarazione sostitutiva canone TV, Quadri A e B - https://www.agenziaentrate.gov.it/portale/documents/20143/450880/DS_Canone_TV_Privato_ISTR.pdf/e29f783f-9675-24e0-635b-d6bf5d43ff15"
   - "Fisco Oggi (Agenzia delle Entrate), 'Canone: chi non ha la tv, lo dica! Per l'esenzione, meglio anticiparsi', 5 dicembre 2016 - https://www.fiscooggi.it/portale/-/canone-chi-non-ha-la-tv-lo-dica-per-l-esenzione-meglio-anticiparsi"
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), nessuna norma sull'importo del canone TV, GU Serie Generale n. 302 del 30 dicembre 2026, Supplemento ordinario n. 48; in vigore dal 1° gennaio 2027 (art. 21) - https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
 status: published
 type: scadenza
 deadline: 2027-01-31
@@ -31,7 +32,7 @@ image_alt: "Canone RAI 2027: esenzione per gli over 75 e dichiarazione di non de
 
 # Esenzione canone RAI 2027: over 75, dichiarazione di non detenzione, scadenze e costo
 
-**Ultimo aggiornamento: 27 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Il **canone RAI** (il canone di abbonamento alla televisione) arriva in automatico nella **bolletta della luce**. Ma non tutti lo devono pagare. Chi ha **75 anni o più con un reddito basso** e chi **non ha la televisione in casa** può evitarlo, a patto di presentare una dichiarazione in tempo.
 
@@ -49,17 +50,17 @@ Vediamo le scadenze del **canone RAI 2027**, chi può non pagarlo e come fare, a
 | **Canone già sulla bolletta di un familiare** (Quadro B) | chi è nello stesso stato di famiglia e ha un'altra bolletta della luce | **in qualunque momento** dell'anno |
 | **Esenzione over 75** per tutto il 2027 | chi ha già 75 anni o li compie entro il 31 gennaio 2027 e ha i requisiti di reddito | **30 aprile 2027** |
 | **Esenzione over 75** per luglio-dicembre 2027 | chi compie 75 anni dal 1 febbraio al 31 luglio 2027 | **31 luglio 2027** |
-| **Quanto costa** | chi deve pagarlo | oggi **90 euro l'anno** in 10 rate da 9 euro; l'importo 2027 **non è ancora deciso** |
+| **Quanto costa** | chi deve pagarlo | oggi **90 euro l'anno** in 10 rate da 9 euro; la legge di bilancio 2027 **non cambia l'importo** |
 
 > [Prenota per l'esenzione canone RAI](/prenota): ti aiutiamo a preparare e inviare la dichiarazione.
 
 ## Quanto costa il canone RAI 2027?
 
-Al 27 dicembre 2026 il canone RAI costa **90 euro all'anno** e per il 2027 non c'è ancora una norma che cambi l'importo.
+Il canone RAI costa **90 euro all'anno** e la legge di bilancio 2027 non cambia l'importo.
 
 Oggi il canone per uso privato è di **90 euro all'anno**. Questa cifra è stata introdotta dalla legge di bilancio 2017 (art. 1, comma 40, L. 232/2016), come spiega la **Circolare dell'Agenzia delle Entrate n. 45/E del 30 dicembre 2016**, ed è quella pagata anche nel 2026.
 
-Per il **2027** l'importo è **in corso di definizione**. Si parla di una possibile riduzione nella legge di bilancio, ma al 27 dicembre 2026 non c'è nessuna norma in vigore che cambi la cifra. Aggiorneremo questo articolo appena la legge di bilancio 2027 sarà definitiva. Le altre novità della manovra le trovi qui: [Legge di bilancio 2027: novità per famiglie e pensionati](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati).
+Per il **2027** si era parlato di una riduzione, ma nella legge di bilancio 2027 (legge 242 del 30 dicembre 2026) non c'è nessuna norma sul canone: resta la regola dei 90 euro. Le altre novità della manovra le trovi qui: [Legge di bilancio 2027: novità per famiglie e pensionati](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati).
 
 ## Come si paga il canone RAI in bolletta
 
@@ -192,7 +193,7 @@ Nel nostro ufficio di **Via Filoteo Alberini 25 int. 10**, a **Vigne Nuove**, co
 ## Domande frequenti
 
 ### Quanto costa il canone RAI nel 2027?
-L'importo per il 2027 è in corso di definizione. Oggi è di 90 euro all'anno, in 10 rate da 9 euro.
+90 euro all'anno, in 10 rate da 9 euro: la legge di bilancio 2027 non cambia l'importo.
 
 ### Gli over 75 non pagano il canone RAI?
 Non lo pagano solo se hanno un reddito, sommato a quello del coniuge, fino a 8.000 euro l'anno, non vivono con altre persone con reddito (a parte colf e badanti) e presentano la dichiarazione. Per tutto il 2027 il termine è il 30 aprile 2027.

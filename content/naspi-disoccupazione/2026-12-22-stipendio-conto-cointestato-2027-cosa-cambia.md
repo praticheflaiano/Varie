@@ -3,14 +3,13 @@ title: "Stipendio sul conto cointestato: cosa cambia dal 2027, chi deve cambiare
 seo_title: "Stipendio su conto cointestato 2027: vale per la pensione?"
 slug: "stipendio-conto-cointestato-2027-cosa-cambia"
 date: 2026-12-22
-last_updated: 2026-12-26
+last_updated: 2026-12-31
 category: "naspi-disoccupazione"
 tags: ["stipendio", "conto-cointestato", "lavoro", "iban", "legge-di-bilancio-2027"]
 meta_description: "No, la pensione può restare sul conto cointestato. Lo stipendio dal 2027 va su un conto solo tuo: da quando, chi è escluso e cosa fare. CAF a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
-  - "Camera dei deputati, scheda del disegno di legge di bilancio 2027 A.C. 3174-bis: approvato il 22 dicembre 2026, trasmesso al Senato (S. 2132) - https://www.camera.it/leg19/126?leg=19&idDocumento=3174-bis"
-  - "Disegno di legge di bilancio 2027, testo A.C. 3174-bis-A/R, art. 1, commi 271 e 272 - https://www.camera.it/leg19/995?sezione=documenti&tipoDoc=lavori_testo_pdl&idLegislatura=19&codice=leg.19.pdl.camera.3174-bis_AR.19PDL0229110&back_to="
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, commi 271 e 272, GU Serie Generale n. 302 del 30 dicembre 2026, Supplemento ordinario n. 48; in vigore dal 1° gennaio 2027 (art. 21) - https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
   - "Camera e Senato, Servizi studi, dossier Legge di bilancio 2027, A.C. 3174-bis-A, sintesi del contenuto, 20 dicembre 2026, pagg. 55-56 (esclusioni e sanzione) - https://documenti.camera.it/leg19/dossier/Pdf/ID0016d.pdf"
   - "INPS, scheda \"Le banche e gli intermediari finanziari dove si può accreditare la pensione in Italia\" (agg. 5 gennaio 2024): verifica che il conto sia intestato o cointestato al beneficiario - https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.56218.le-banche-e-gli-intermediari-finanziari-dove-si-pu-accreditare-la-pensione-in-italia.html"
   - "INPS, notizia del 19 maggio 2021 e messaggio n. 1971 del 18 maggio 2021 (conto di pagamento della pensione intestato o cointestato al beneficiario) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2021.05.prestazioni-pensionistiche-conto-non-intestato-al-pensionato.html"
@@ -26,11 +25,11 @@ image_alt: "Stipendio sul conto cointestato: cosa cambia dal 2027"
 
 # Stipendio sul conto cointestato: cosa cambia dal 2027, chi deve cambiare IBAN e chi è escluso
 
-**Ultimo aggiornamento: 26 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
-Ti accreditano lo stipendio sul conto che hai insieme a tua moglie, a tuo marito o a un genitore? Con la **legge di bilancio 2027** potrebbe non essere più possibile: il bonifico dovrà arrivare su un **conto intestato solo a te**. Qui trovi cosa dice il testo, da quando, chi è escluso e cosa fare, senza allarmi.
+Ti accreditano lo stipendio sul conto che hai insieme a tua moglie, a tuo marito o a un genitore? Con la **legge di bilancio 2027**, da luglio 2027 non si potrà più: il bonifico dovrà arrivare su un **conto intestato solo a te**. Qui trovi cosa dice la legge, da quando, chi è escluso e cosa fare, senza allarmi.
 
-**Devo cambiare conto subito?** No: la Camera ha approvato la norma il 22 dicembre 2026, ma manca il voto del Senato. Si applica **sei mesi dopo** l'entrata in vigore, quindi **da luglio 2027** se la legge parte il 1° gennaio. 
+**Devo cambiare conto subito?** No, hai tempo: la norma è legge (n. 242 del 30 dicembre 2026), ma si applica **sei mesi dopo** l'entrata in vigore del 1° gennaio, quindi **da luglio 2027**.
 
 **La nuova regola sul conto cointestato vale anche per la pensione?** No: riguarda solo lo **stipendio**. La pensione può continuare ad arrivare sul conto cointestato, se tra gli intestatari ci sei anche tu.
 
@@ -39,26 +38,26 @@ Ti accreditano lo stipendio sul conto che hai insieme a tua moglie, a tuo marito
 | | |
 |---|---|
 | **Cosa cambia** | lo stipendio con bonifico va su un **conto intestato solo al lavoratore** |
-| **Da quando** | **sei mesi dopo** l'entrata in vigore della legge: **luglio 2027** se parte il 1° gennaio |
+| **Da quando** | **da luglio 2027**: sei mesi dopo l'entrata in vigore della legge (1° gennaio 2027) |
 | **Chi riguarda** | lavoratori del settore privato, co.co.co. e soci lavoratori di cooperative |
 | **Chi è escluso** | **dipendenti pubblici** e **lavoro domestico** (colf, badanti, baby-sitter) |
 | **Cosa devi fare** | dare l'IBAN al datore di lavoro e **dichiarare che il conto è solo tuo** |
 | **Pensione e NASpI** | **non cambia nulla**: l'INPS paga anche su un conto cointestato, se tu sei tra gli intestatari |
-| **È già legge?** | **non ancora**: approvata dalla Camera il 22 dicembre, manca il Senato |
+| **È già legge?** | **sì**: legge 242/2026, commi 271 e 272, in Gazzetta Ufficiale dal 30 dicembre 2026 |
 
 > [Prenota un appuntamento](/prenota): se hai dubbi su stipendio, ISEE o conti di famiglia, ne parliamo a Roma Vigne Nuove.
 
 ## Cosa prevede la nuova legge sul conto cointestato e lo stipendio?
 
-**Il bonifico dello stipendio dovrà arrivare su un conto intestato esclusivamente al lavoratore, non cointestato.** Lo dice il comma 271 del testo approvato dalla Camera il 22 dicembre 2026, che cambia la legge 205/2017, cioè la regola che dal 2018 vieta di pagare gli stipendi in contanti.
+**Il bonifico dello stipendio dovrà arrivare su un conto intestato esclusivamente al lavoratore, non cointestato.** Lo dice l'articolo 1, comma 271, della legge 242/2026 (legge di bilancio 2027), che cambia la legge 205/2017, cioè la regola che dal 2018 vieta di pagare gli stipendi in contanti.
 
 La norma nasce tra le misure per l'**autonomia economica delle donne** e contro la **violenza economica**: l'idea è che chi lavora possa sempre disporre da solo del proprio stipendio.
 
 ## Da quando non si può più usare il conto cointestato?
 
-**Dopo sei mesi dall'entrata in vigore della legge.** Se, come ogni anno, la legge di bilancio entra in vigore il **1° gennaio 2027**, la regola vale da **luglio 2027**. Fino ad allora puoi continuare a ricevere lo stipendio sul conto che usi oggi.
+**Da luglio 2027.** La legge entra in vigore il **1° gennaio 2027** e la regola si applica dopo sei mesi (comma 272). Fino ad allora puoi continuare a ricevere lo stipendio sul conto che usi oggi.
 
-Ora il testo è al Senato (disegno di legge S. 2132) e il voto finale è atteso entro il 31 dicembre, per evitare l'esercizio provvisorio. Aggiorneremo questa pagina quando sarà pubblicato in Gazzetta Ufficiale.
+La legge è stata pubblicata nella Gazzetta Ufficiale n. 302 del 30 dicembre 2026. Se prima di luglio il Parlamento la cambia o arrivano istruzioni ufficiali, aggiorneremo questa pagina.
 
 ## Chi è escluso dalla nuova regola?
 
@@ -91,8 +90,8 @@ Se lavori e prendi anche la pensione, per esempio in part-time, dal 2027 lo **st
 
 **Ti servirà un conto, o una carta, intestato solo a te, e una dichiarazione da dare al datore di lavoro.** I passaggi:
 
-1. **Aspetta il testo definitivo**: non c'è motivo di chiudere un conto adesso.
-2. Se la legge passa, **apri un conto a tuo nome** nei primi mesi del 2027. Il conto cointestato può restare aperto per le spese di casa.
+1. **Non chiudere il conto cointestato**: può restare aperto per le spese di casa.
+2. **Apri un conto a tuo nome** prima di luglio 2027, se non ne hai già uno.
 3. **Comunica il nuovo IBAN** al datore di lavoro.
 4. **Firma la dichiarazione** (una dichiarazione sostitutiva, art. 47 del D.P.R. 445/2000) in cui dici che il conto è intestato solo a te.
 5. **Controlla gli addebiti**: mutuo, bollette e rate che partono dal conto cointestato hanno bisogno di soldi su quel conto. Puoi fare un bonifico automatico ogni mese.
@@ -119,12 +118,12 @@ Per l'ISEE 2027 servono saldo e giacenza media del 2025: ti spieghiamo dove trov
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 
-Nel nostro ufficio di **Vigne Nuove**, vicino a Talenti e Porta di Roma, ti aiutiamo a capire se la regola ti riguarda, a preparare la dichiarazione per il datore di lavoro quando il testo sarà definitivo e a tenere in ordine i conti per l'[ISEE](/isee). Il costo te lo diciamo prima di iniziare.
+Nel nostro ufficio di **Vigne Nuove**, vicino a Talenti e Porta di Roma, ti aiutiamo a capire se la regola ti riguarda, a preparare la dichiarazione per il datore di lavoro e a tenere in ordine i conti per l'[ISEE](/isee). Il costo te lo diciamo prima di iniziare.
 
 ## Domande frequenti
 
 ### Lo stop allo stipendio sul conto cointestato è già legge?
-Non ancora. La Camera ha approvato la legge di bilancio 2027 il 22 dicembre 2026; manca il voto del Senato, atteso entro il 31 dicembre.
+Sì. È nella legge 30 dicembre 2026, n. 242 (art. 1, commi 271 e 272). La regola però si applica dopo sei mesi dall'entrata in vigore, quindi da luglio 2027.
 
 ### Devo chiudere il conto cointestato?
 No. La norma riguarda solo il conto su cui arriva lo stipendio. Il conto in comune può restare per le spese di famiglia.

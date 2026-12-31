@@ -3,7 +3,7 @@ title: "Finita la NASpI cosa spetta? ADI, SFL, Assegno Unico, ISEE corrente e pe
 seo_title: "Dopo la NASpI cosa posso richiedere? ADI, SFL e altri aiuti"
 slug: "finita-naspi-cosa-spetta-adi-sfl"
 date: 2026-11-27
-last_updated: 2026-11-27
+last_updated: 2026-12-31
 category: "naspi-disoccupazione"
 tags: ["naspi", "assegno-di-inclusione", "sfl", "isee", "assegno-unico", "siisl", "disoccupati"]
 meta_description: "Finita la NASpI cosa spetta? ADI, SFL da 500 € al mese, ISEE corrente, Assegno Unico e pensione. Ti diciamo cosa chiedere, a Roma: ISEE gratis."
@@ -17,7 +17,7 @@ sources:
   - "Ministero del Lavoro, piattaforma SIISL - https://siisl.lavoro.gov.it"
   - "D.L. 4 maggio 2023, n. 48, convertito dalla legge 3 luglio 2023, n. 85 (Assegno di inclusione e Supporto per la formazione e il lavoro)"
   - "D.Lgs. 4 marzo 2015, n. 22 (NASpI e DIS-COLL) e D.Lgs. 14 settembre 2015, n. 150 (stato di disoccupazione e DID)"
-  - "Disegno di legge di bilancio 2027, A.C. 3174, in esame in Parlamento - https://www.camera.it/leg19/126?idDocumento=3174"
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, commi 210 e 866, GU Serie Generale n. 302 del 30 dicembre 2026, Supplemento ordinario n. 48; in vigore dal 1° gennaio 2027 (art. 21) - https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
 status: published
 type: guida
 image: "/og/finita-naspi-cosa-spetta-adi-sfl.jpg"
@@ -26,7 +26,7 @@ image_alt: "Finita la NASpI: ADI, SFL, ISEE corrente e altri aiuti"
 
 # Finita la NASpI cosa spetta? ADI, SFL, Assegno Unico, ISEE corrente e pensione
 
-**Ultimo aggiornamento: 27 novembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 La NASpI sta per finire e non hai ancora un lavoro? La NASpI non si proroga, ma non resti per forza senza niente. Con un **ISEE basso** puoi chiedere l'**Assegno di inclusione** o il **Supporto per la formazione e il lavoro**, e un **ISEE aggiornato** può alzare l'Assegno Unico. Ecco cosa controllare, con il nostro CAF e patronato a Roma.
 
@@ -123,11 +123,11 @@ Da noi la **domanda, il rinnovo o la variazione** dell'Assegno Unico costano **1
 
 **Sì: i periodi di NASpI sono coperti da contributi figurativi** (scheda INPS), che finiscono nel tuo estratto conto.
 
-Se hai **almeno 63 anni e 5 mesi** e **30 anni di contributi** e hai **finito tutta la NASpI**, guarda l'**APE sociale**: le domande di verifica del 2026 si sono chiuse il **30 novembre 2026**. Per il 2027 serve una nuova proroga, in discussione nella legge di bilancio 2027: al **15 dicembre 2026** non è ancora approvata, quindi requisiti e date non sono certi (dettagli nell'articolo sull'[APE sociale 2026](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)).
+Se hai **almeno 63 anni e 5 mesi** e **30 anni di contributi** e hai **finito tutta la NASpI**, guarda l'**APE sociale**: le domande di verifica del 2026 si sono chiuse il **30 novembre 2026**. Per il 2027 è prorogata con età minima di **63 anni e 6 mesi** (legge 242/2026, comma 210): le date per le domande le dirà l'INPS (dettagli nell'articolo sull'[APE sociale 2026](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)).
 
 ## Cambia qualcosa nel 2027 per ADI e SFL?
 
-**Al 27 novembre 2026 non c'è nessuna modifica approvata a ADI e SFL per il 2027.** Il disegno di legge di bilancio 2027 (A.C. 3174) è ancora in Parlamento: soglie e importi qui sopra sono quelli **delle schede INPS 2026**. Se cambiano, aggiorniamo la pagina.
+**La legge di bilancio 2027 non cambia requisiti e importi di ADI e SFL.** Riduce solo i fondi stanziati per l'ADI (legge 242/2026, comma 866): soglie e importi qui sopra sono quelli **delle schede INPS 2026**. Se cambiano, aggiorniamo la pagina.
 
 ## Come ti aiuta il Centro Pratiche Flaiano a Roma
 

@@ -3,7 +3,7 @@ title: "Assegno di inclusione 2027: rinnovo dell'ISEE, rinnovo senza mese di sto
 seo_title: "Assegno di inclusione 2027: novità, requisiti e rinnovo ISEE"
 slug: "assegno-di-inclusione-2027-isee-rinnovo"
 date: 2026-11-20
-last_updated: 2026-11-28
+last_updated: 2026-12-31
 category: "isee-dsu"
 tags: ["assegno-di-inclusione", "isee", "inps", "famiglie", "scadenza"]
 meta_description: "Assegno di inclusione 2027 (ADI): ISEE fino a 10.140 €, da rinnovare a gennaio. Niente mese di stop, prima rata al 50%. Nessun aumento ufficiale. Roma."
@@ -14,7 +14,7 @@ sources:
   - "INPS, Messaggio n. 214 del 22 gennaio 2026 - calendario dei pagamenti ADI 2026"
   - "INPS, scheda 'Portale unico ISEE' (validità dell'ISEE fino al 31 dicembre dell'anno di presentazione)"
   - "Legge 30 dicembre 2025, n. 199 (legge di bilancio 2026); Ministero del Lavoro, notizia del 12 gennaio 2026 'ADI: cosa cambia con la Legge di Bilancio 2026' - https://lavoro.gov.it/adi/comunicazione/news/adi-cosa-cambia-con-la-legge-di-bilancio-2026"
-  - "Disegno di legge di bilancio 2027, A.C. 3174-bis, in esame alla Camera al 28 novembre 2026 - https://www.camera.it/leg19/126?idDocumento=3174-bis"
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 866 (riduzione dello stanziamento per l'ADI), GU Serie Generale n. 302 del 30 dicembre 2026, Supplemento ordinario n. 48; in vigore dal 1° gennaio 2027 (art. 21) - https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
   - "Camera dei deputati, V Commissione Bilancio, bollettino della seduta del 12 novembre 2026 (scheda sull'art. 135: riduzione di 100 milioni di euro annui dal 2027 dell'autorizzazione di spesa per l'Assegno di inclusione) - https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/11/12/leg.19.bol0764.data20261112.com05.pdf"
   - "D.L. 4 maggio 2023, n. 48, convertito dalla legge 3 luglio 2023, n. 85 (Assegno di inclusione)"
 status: published
@@ -25,7 +25,7 @@ image_alt: "Assegno di inclusione 2027: rinnovo ISEE e rinnovo senza mese di sto
 
 # Assegno di inclusione 2027: rinnovo dell'ISEE, rinnovo senza mese di stop e prima rata al 50%
 
-**Ultimo aggiornamento: 28 novembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Chi prende l'**Assegno di inclusione (ADI)** ha due cose da sapere per il 2027. La prima: **l'ISEE del 2026 scade il 31 dicembre 2026** e l'ADI chiede un ISEE valido per tutta la durata del beneficio. La seconda: dal 2026 il **rinnovo non ha più il mese di stop**, ma la **prima rata del rinnovo è pagata al 50%**.
 
@@ -39,8 +39,8 @@ Chi prende l'**Assegno di inclusione (ADI)** ha due cose da sapere per il 2027. 
 | **Mese di stop** | **eliminato** dal 1° gennaio 2026 |
 | **Prima rata del rinnovo** | **50%** dell'importo, poi di nuovo intera |
 | **Patto di attivazione digitale** | va sempre firmato |
-| **Abolizione nel 2027** | **no**: l'ADI è in vigore e la manovra 2027 non lo abolisce |
-| **Aumento nel 2027** | **nessun aumento ufficiale** al 28 novembre 2026 |
+| **Abolizione nel 2027** | **no**: l'ADI è in vigore e la legge di bilancio 2027 non lo abolisce |
+| **Aumento nel 2027** | **nessun aumento ufficiale** al 31 dicembre 2026 |
 
 > [Prenota: rinnoviamo l'ISEE 2027 per l'Assegno di inclusione](/prenota-isee): gratis, nel nostro ufficio a Roma Vigne Nuove.
 
@@ -87,17 +87,17 @@ Il **calendario 2027** l'INPS non l'ha ancora pubblicato. Le date del mese sono 
 
 ## L'Assegno di inclusione verrà abolito nel 2027?
 
-**No.** L'Assegno di inclusione è **in vigore** (D.L. 48/2023, convertito dalla legge 85/2023) e il disegno di legge di bilancio 2027 all'esame della Camera **non lo abolisce**.
+**No.** L'Assegno di inclusione è **in vigore** (D.L. 48/2023, convertito dalla legge 85/2023) e la legge di bilancio 2027 **non lo abolisce**.
 
-Cosa c'è nella manovra, secondo i lavori della Commissione Bilancio della Camera (seduta del 12 novembre 2026): l'**articolo 135** riduce di **100 milioni di euro l'anno**, dal 2027, i fondi stanziati per l'ADI, sulla base del monitoraggio della spesa. È una norma sullo **stanziamento complessivo**: la scheda della Camera sull'articolo 135 non parla di requisiti o di importi per le famiglie.
+Cosa c'è nella legge 242/2026: il **comma 866** riduce di **100 milioni di euro l'anno**, dal 2027, i fondi stanziati per l'ADI, sulla base del monitoraggio della spesa. È una norma sullo **stanziamento complessivo**: non parla di requisiti o di importi per le famiglie.
 
-Il testo può ancora cambiare con gli emendamenti, fino all'approvazione entro fine anno. Se cambia qualcosa per chi prende l'ADI, lo scriviamo qui.
+Se cambia qualcosa per chi prende l'ADI, lo scriviamo qui.
 
 ## Novità Assegno di inclusione 2027: ci sarà un aumento?
 
-Al 28 novembre 2026 **non c'è nessun aumento ufficiale** dell'Assegno di inclusione per il 2027 e nessuna nuova regola già in vigore.
+Al 31 dicembre 2026 **non c'è nessun aumento ufficiale** dell'Assegno di inclusione per il 2027 e nessuna nuova regola già in vigore.
 
-Il disegno di **legge di bilancio 2027** (A.C. 3174-bis) è ancora in discussione in Parlamento. Quando sarà approvato, e quando l'INPS pubblicherà le istruzioni, aggiorneremo questa pagina se cambia qualcosa per l'ADI.
+La **legge di bilancio 2027** è definitiva dal 30 dicembre 2026. Se l'INPS pubblicherà istruzioni nuove per l'ADI, aggiorneremo questa pagina.
 
 Non confondere l'ADI con il vecchio **Reddito di inclusione (REI)** né con il **Reddito di cittadinanza**: oggi l'aiuto per le famiglie con ISEE basso è l'Assegno di inclusione, affiancato dal Supporto per la formazione e il lavoro (SFL) per chi può lavorare.
 
@@ -117,10 +117,10 @@ Non più: dal 1° gennaio 2026 il mese di stop è stato eliminato. La prima rata
 12 mesi, con una nuova domanda e un nuovo Patto di attivazione digitale.
 
 ### L'Assegno di inclusione verrà abolito nel 2027?
-No. È in vigore (D.L. 48/2023) e il disegno di legge di bilancio 2027 non lo abolisce: riduce di 100 milioni l'anno i fondi stanziati (articolo 135). Requisiti e soglie di oggi restano quelli della scheda INPS.
+No. È in vigore (D.L. 48/2023) e la legge di bilancio 2027 non lo abolisce: riduce di 100 milioni l'anno i fondi stanziati (comma 866). Requisiti e soglie di oggi restano quelli della scheda INPS.
 
 ### L'Assegno di inclusione aumenta nel 2027?
-Al 28 novembre 2026 non c'è nessun aumento ufficiale. La legge di bilancio 2027 è ancora in discussione: aggiorneremo la pagina se cambia qualcosa.
+Al 31 dicembre 2026 no: la legge di bilancio 2027 non prevede aumenti dell'ADI. Se cambia qualcosa aggiorneremo la pagina.
 
 ### Quanto costa farsi aiutare per l'ADI?
 L'ISEE da noi è gratis. Per domanda e rinnovo dell'ADI chiedi il preventivo su WhatsApp al 371 623 0690. Tutto il servizio è nella pagina [ADI e SFL a Roma](/adi-sfl).
