@@ -3,7 +3,7 @@ title: "Congedo parentale: quanti mesi spettano, quanto è pagato e come si chie
 seo_title: "Congedo parentale 2026: mesi, 80%, 30% e domanda INPS"
 slug: "congedo-parentale-guida-mesi-80-per-cento-domanda"
 date: 2026-11-24
-last_updated: 2026-12-24
+last_updated: 2026-12-31
 category: "assegno-unico"
 tags: ["congedo-parentale", "famiglie", "inps", "guida", "maternita", "paternita"]
 meta_description: "Congedo parentale spiegato semplice: quanti mesi a mamma e papà, tre mesi all'80% e gli altri al 30%, fino ai 14 anni del figlio. Con calcolatore gratuito."
@@ -21,6 +21,7 @@ sources:
   - "INPS, scheda 'Indennità per congedo parentale per lavoratori e lavoratrici autonome' (aggiornata il 13 luglio 2026) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.indennit-per-congedo-parentale-per-lavoratori-e-lavoratrici-autonome-50291.indennit-per-congedo-parentale-per-lavoratori-e-lavoratrici-autonome.html"
   - "INPS, scheda 'Congedo di paternità obbligatorio' (aggiornata il 13 novembre 2025) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.congedo-di-paternit-obbligatorio-58988.congedo-di-paternit-obbligatorio.html"
   - "Ministero del Lavoro, 'Congedo parentale' (aggiornata il 6 ottobre 2026) - https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/congedo-parentale"
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 267 (mesi di congedo parentale all'80%), GU Serie Generale n. 302 del 30 dicembre 2026, Supplemento ordinario n. 48; in vigore dal 1° gennaio 2027 (art. 21) - https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
 status: published
 type: guida
 image: "/og/congedo-parentale-guida-mesi-80-per-cento-domanda.jpg"
@@ -29,7 +30,7 @@ image_alt: "Congedo parentale: quanti mesi spettano e quanto è pagato"
 
 # Congedo parentale: quanti mesi spettano, quanto è pagato e come si chiede
 
-**Ultimo aggiornamento: 24 dicembre 2026** (regole per contare i giorni, sabati e domeniche, ordine dei mesi e part-time dalla circolare INPS n. 130 del 23 dicembre 2026)
+**Ultimo aggiornamento: 31 dicembre 2026** (regole per contare i giorni, sabati e domeniche, ordine dei mesi e part-time dalla circolare INPS n. 130 del 23 dicembre 2026)
 
 Il **congedo parentale** sono i mesi in cui mamma e papà possono **stare a casa dal lavoro per stare con il figlio**. Non è obbligatorio: lo usi se vuoi, quando vuoi, anche un giorno alla volta.
 
@@ -214,9 +215,11 @@ Ognuno segue le regole del proprio lavoro. I mesi all'80% li può usare **solo i
 - **Paternità obbligatoria**: **10 giorni lavorativi** per il papà dipendente (20 con i gemelli), pagati al **100%**. Si usano da 2 mesi prima a 5 mesi dopo il parto e si chiedono al datore di lavoro.
 - **Malattia del figlio**: giorni di assenza quando il bambino è malato. Senza limite fino a 3 anni; **10 giorni l'anno** per ciascun genitore da 3 a 14 anni (dal 2026: prima erano 5 giorni fino agli 8 anni). Di regola non sono pagati: controlla il tuo contratto.
 
-## Cosa può cambiare nel 2027
+## Cosa cambia nel 2027?
 
-La legge di bilancio 2027 propone di aumentare i mesi all'80%. **Non è ancora legge**: ne parliamo nella guida alla [legge di bilancio 2027](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati). Aggiorneremo questa pagina quando sarà approvata.
+**I mesi all'80% salgono da tre a quattro, che diventano cinque per il secondo figlio e sei dal terzo.** Lo prevede la legge di bilancio 2027 (legge 242/2026, comma 267), ma solo se la maternità o la paternità **finisce dopo il 31 dicembre 2026**. Per tutti gli altri restano tre mesi, come spiegato in questa pagina.
+
+Le istruzioni INPS al 31 dicembre 2026 non sono ancora uscite: quando arrivano aggiorniamo la guida. Le altre misure sono nella [legge di bilancio 2027](/blog/legge-di-bilancio-2027-novita-famiglie-pensionati).
 
 ## Domande frequenti
 

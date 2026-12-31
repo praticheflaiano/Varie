@@ -101,8 +101,8 @@ export const GRUPPI = {
   },
 };
 
-// Domanda di invalidità con noi (23/12/2026, richiesta di Antonio): negli altri articoli di chi può fare domanda. I 6 articoli per malattia
-// tengono il gruppo "invalidita" fino alla rimisura della PR #175 (31/12/2026): poi si confronta e si sceglie un testo solo.
+// Domanda di invalidità con noi (23/12/2026, richiesta di Antonio): negli altri articoli di chi può fare domanda. Dal 31/12/2026 anche nei
+// 6 articoli per malattia: con il gruppo "invalidita" 0 contatti su 259 visitatori (24-30/12, rimisura della PR #175).
 GRUPPI.domanda = {
   t: "Vuoi fare domanda di invalidità o 104 con noi?",
   d: "A Roma Vigne Nuove medico certificatore e patronato sono nello stesso ufficio. Se abiti lontano, ti seguiamo a distanza.",
@@ -180,12 +180,12 @@ export const PAGINE = {
   "pensione-gennaio-2027-data-pagamento-cedolino": "pensioni",
   "importo-aggiuntivo-tredicesima-non-arrivati-cosa-fare": "pensioni",
   "pensione-minima-2027-quanto-aumenta": "pensioni",
-  "protesi-anca-ginocchio-percentuale-invalidita": "invalidita",
-  "ernia-del-disco-schiena-percentuale-invalidita": "invalidita",
-  "percentuale-invalidita-cuore-infarto-tabella-punti": "invalidita",
-  "percentuale-invalidita-diabete-tabella-punti": "invalidita",
-  "percentuale-invalidita-tumore-tabella-punti-cosa-spetta": "invalidita",
-  "percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta": "invalidita",
+  "protesi-anca-ginocchio-percentuale-invalidita": "domanda",
+  "ernia-del-disco-schiena-percentuale-invalidita": "domanda",
+  "percentuale-invalidita-cuore-infarto-tabella-punti": "domanda",
+  "percentuale-invalidita-diabete-tabella-punti": "domanda",
+  "percentuale-invalidita-tumore-tabella-punti-cosa-spetta": "domanda",
+  "percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta": "domanda",
   "certificato-medico-invalidita-civile-quanto-costa-chi-lo-fa": "domanda",
   "aggravamento-invalidita-civile-quando-come-chiederlo": "domanda",
   "invalidita-civile-respinta-percentuale-bassa-ricorso-cosa-fare": "domanda",

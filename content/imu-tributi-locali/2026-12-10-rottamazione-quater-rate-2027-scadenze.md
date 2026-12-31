@@ -3,10 +3,10 @@ title: "Rottamazione quater 2027: le ultime 4 rate, scadenze con i 5 giorni di t
 seo_title: "Rottamazione quater 2027: riammissione, rate e scadenze"
 slug: "rottamazione-quater-rate-2027-scadenze"
 date: 2026-12-10
-last_updated: 2026-12-26
+last_updated: 2026-12-31
 category: "imu-tributi-locali"
 tags: ["rottamazione-quater", "cartelle", "scadenza", "agenzia-entrate-riscossione"]
-meta_description: "Riammissione alla rottamazione quater nel 2027: a che punto è la manovra. Rate del 28 febbraio, 31 maggio, 31 luglio e 30 novembre. CAF a Roma."
+meta_description: "Riammissione alla rottamazione quater nel 2027: la legge di bilancio non la prevede. Rate del 28 febbraio, 31 maggio, 31 luglio e 30 novembre. CAF a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "Legge 29 dicembre 2022, n. 197, art. 1, commi 232 (18 rate: 28 febbraio, 31 maggio, 31 luglio e 30 novembre di ogni anno dal 2024), 233 (interessi al 2% annuo dal 1° novembre 2023) e 244 (decadenza per mancato, insufficiente o tardivo versamento superiore a cinque giorni) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-12-29;197"
@@ -14,7 +14,7 @@ sources:
   - "Agenzia delle entrate-Riscossione, Riammissione alla Rottamazione-quater: Comunicazione delle somme dovute (fino a 10 rate, le ultime il 28 febbraio, 31 maggio, 31 luglio e 30 novembre 2026 e 2027) - https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/riammissione-alla-definizione-agevolata/comunicazione-delle-somme-dovute-/"
   - "Agenzia delle entrate-Riscossione, Rottamazione-quater: Come pagare (pagoPA, domiciliazione, banche, Poste, ricevitorie, tabaccai, sportelli; 5 giorni di tolleranza; decadenza) - https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata/come-pagare/"
   - "Decreto-legge 13 maggio 2011, n. 70, art. 7, comma 1, lett. h) (versamenti che scadono di sabato o festivo rinviati al primo giorno lavorativo successivo) - GU n. 110 del 13/05/2011 - https://www.gazzettaufficiale.it/eli/gu/2011/05/13/110/sg/pdf"
-  - "Camera e Senato, Servizi studi, dossier Legge di bilancio 2027, A.C. 3174-bis-A/R, sintesi del contenuto, 21 dicembre 2026, commi 164-165 (carichi degli enti territoriali); nessuna misura sui decaduti dalla rottamazione-quater - https://documenti.camera.it/leg19/dossier/pdf/ID0016e.pdf"
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, commi 164-166 (cartelle di Regioni ed enti locali); nessuna riammissione per i decaduti dalla rottamazione-quater, GU Serie Generale n. 302 del 30 dicembre 2026, Supplemento ordinario n. 48; in vigore dal 1° gennaio 2027 (art. 21) - https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
   - "Informazione Fiscale, Rottamazione quinquies e quater, tutte le scadenze dal 2026 al 2028 (calendario AdER: 15ª-18ª rata, ultimi giorni utili 8 marzo, 7 giugno, 9 agosto e 6 dicembre 2027), 1° aprile 2026 - https://www.informazionefiscale.it/scadenze-rottamazione-quinquies-quater-2026"
 status: published
 type: scadenza
@@ -25,13 +25,13 @@ image_alt: "Calendario delle ultime quattro rate 2027 della rottamazione quater"
 
 # Rottamazione quater 2027: le ultime 4 rate, scadenze con i 5 giorni di tolleranza e cosa succede se ne salti una
 
-**Ultimo aggiornamento: 26 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Paghi ancora la **rottamazione-quater** delle cartelle? Nel **2027** ti restano le **ultime quattro rate**: dopo il 30 novembre 2027 il piano è finito. Qui trovi le date, l'ultimo giorno utile con i 5 giorni di tolleranza e cosa rischi se ne salti una. Se sei a Roma, ti aiutiamo a controllare i bollettini.
 
 **Quando scade la prossima rata della rottamazione quater?** Il **28 febbraio 2027**, che è domenica: con la tolleranza si può pagare fino a **lunedì 8 marzo 2027**.
 
-**Ci sarà la riammissione alla rottamazione quater nel 2027?** Per ora **no**: la sintesi ufficiale della legge di bilancio 2027 votata dalla Camera il 22 dicembre 2026 non riporta nessuna riapertura per chi è decaduto. Manca ancora il voto del Senato.
+**Ci sarà la riammissione alla rottamazione quater nel 2027?** **No**: la legge di bilancio 2027 (legge 242 del 30 dicembre 2026) non contiene nessuna riapertura per chi è decaduto dalla quater.
 
 ## In breve
 
@@ -41,7 +41,7 @@ Paghi ancora la **rottamazione-quater** delle cartelle? Nel **2027** ti restano 
 | **Ultimo giorno utile** | **8 marzo, 7 giugno, 9 agosto e 6 dicembre 2027**, con i 5 giorni di tolleranza e lo spostamento del fine settimana |
 | **Numero della rata** | dalla **15ª alla 18ª** nel piano ordinario; dalla **7ª alla 10ª** per chi è stato riammesso |
 | **Se salti una rata** | basta **una sola rata** non pagata, pagata in parte o oltre i 5 giorni per perdere la rottamazione (comma 244) |
-| **Riammissione nel 2027** | **non prevista** nel testo della manovra votato dalla Camera il 22 dicembre 2026 |
+| **Riammissione nel 2027** | **non prevista** dalla legge di bilancio 2027 (legge 242/2026) |
 | **Quanto pagare** | l'importo scritto sul modulo della rata, con interessi al **2% annuo** già compresi |
 | **Bollettini persi** | copia della Comunicazione e dei moduli dal sito dell'Agenzia delle entrate-Riscossione, anche senza SPID |
 
@@ -90,15 +90,15 @@ Attenzione alla differenza con la **rottamazione-quinquies**: lì la decadenza s
 
 ## Ci sarà la riammissione alla rottamazione quater nel 2027?
 
-**Al 26 dicembre 2026 no.** Durante l'esame della legge di bilancio 2027 erano state proposte riaperture per chi ha perso la rottamazione-quater, ma nella sintesi ufficiale del testo arrivato in Aula alla Camera non ce n'è traccia. La Camera lo ha approvato il **22 dicembre** e ora tocca al **Senato**.
+**Al 31 dicembre 2026 no.** Durante l'esame della legge di bilancio 2027 erano state proposte riaperture per chi ha perso la rottamazione-quater, ma nel testo definitivo, pubblicato in Gazzetta Ufficiale il **30 dicembre**, non ci sono.
 
 Cosa vuol dire per te:
 
 - **se sei in regola**, continua a pagare le rate alle date di questa pagina: non contare su una riapertura;
 - **se sei decaduto**, oggi non c'è nessuna domanda di riammissione da presentare. Per il debito rimasto puoi valutare la [rateizzazione ordinaria](/cartelle-rateizzazione);
-- **se il debito è con il Comune o la Regione**, nel testo c'è una misura diversa (commi 164 e 165). Gli enti che non hanno ancora aderito potrebbero aprire una definizione agevolata per i carichi affidati all'Agenzia delle entrate-Riscossione dal 2000 al 2023. Vale solo se l'ente pubblica la delibera **entro il 31 marzo 2027**: le domande andrebbero **dal 1° al 31 luglio 2027**.
+- **se il debito è con il Comune o la Regione**, la legge ha una misura diversa (commi 164 e 165). Gli enti che non hanno aderito entro il 31 luglio 2026 possono aprire una definizione agevolata per i carichi affidati all'Agenzia delle entrate-Riscossione dal 2000 al 2023. Vale solo se l'ente la approva e lo comunica all'Agenzia **entro il 31 marzo 2027**: le domande si fanno **dal 1° al 31 luglio 2027**.
 
-Sono ancora proposte: quando la legge sarà in Gazzetta Ufficiale aggiorneremo la pagina.
+Se una legge futura riaprirà i termini per i decaduti, aggiorneremo la pagina.
 
 ## Quanto devo pagare per ogni rata?
 
@@ -142,7 +142,7 @@ Sì. Per la rottamazione-quater la legge 197/2022 considera valido il pagamento 
 Se il pagamento arriva oltre i 5 giorni di tolleranza, la rottamazione-quater decade: i soldi già versati valgono come acconto e tornano sanzioni e interessi sul resto del debito.
 
 ### Ho perso la rottamazione quater: posso entrare nella quinquies?
-Con le regole di oggi, no. La quinquies accettava i debiti di chi era già decaduto dalla quater al 30 settembre 2025, e la domanda andava presentata entro il 30 aprile 2026. Per le cartelle rimaste resta la [rateizzazione ordinaria](/cartelle-rateizzazione). Il testo della legge di bilancio 2027 votato dalla Camera il 22 dicembre 2026 non prevede riaperture per i decaduti dalla quater.
+Con le regole di oggi, no. La quinquies accettava i debiti di chi era già decaduto dalla quater al 30 settembre 2025, e la domanda andava presentata entro il 30 aprile 2026. Per le cartelle rimaste resta la [rateizzazione ordinaria](/cartelle-rateizzazione). La legge di bilancio 2027 (legge 242/2026) non prevede riaperture per i decaduti dalla quater.
 
 ### Dove trovo i moduli per pagare le rate del 2027?
 Nell'area riservata del sito dell'Agenzia delle entrate-Riscossione. Senza SPID puoi chiedere la copia con il modulo pubblico del sito, indicando la tua email.

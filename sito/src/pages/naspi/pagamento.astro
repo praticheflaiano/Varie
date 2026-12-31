@@ -32,6 +32,8 @@
  * 15/12/2026 (domande di Search Console, gruppo "naspi-pagamenti"): termine per la rinuncia alla somma aggiuntiva (9/12) passato;
  * messaggi INPS di dicembre (feed RSS: n. 4111 e 4115 del 9/12, 4123 del 10/12, 4153 e 4169 del 14/12) e notizie INPS ricontrollati:
  * nessun giorno di pagamento della somma indicato. FAQ su prossimo pagamento e verifica del pagamento.
+ * 31/12/2026: description e secondo paragrafo sulla ricerca con più clic ("verifica pagamento disoccupazione inps"). Titolo NON toccato:
+ * con il mese (18/12) il CTR è passato da 0,58% (11-17/12) a 0,90% (21-27/12). Rimisura il 14/01/2027.
  */
 import NaspiGuideLayout from "~/layouts/NaspiGuideLayout.astro";
 import ServizioCollegato from "~/components/blog/ServizioCollegato.astro";
@@ -91,12 +93,12 @@ const faq = DIC_2026 ? faqTutte : faqTutte.filter((f) => !f.q.includes("somma ag
 
 <NaspiGuideLayout
     title={`Pagamento NASpI ${MESE}: quando arriva e dove vederlo`}
-    description={`Pagamento NASpI ${MESE}: l'INPS paga una volta al mese, senza un giorno fisso. Dove vedere la data su MyINPS. Patronato a Roma.`}
+    description={`Pagamento NASpI ${MESE}: come verificare su MyINPS se la disoccupazione è in arrivo, passo passo. L'INPS non fissa un giorno. Patronato a Roma.`}
     path="/naspi/pagamento"
     h1={`Pagamento NASpI di ${MESE}: quando arriva e come controllarlo`}
     kicker="Pagamento mensile, controlli e trattenute"
     crumb="Quando arriva la NASpI"
-    updated="2026-12-22"
+    updated="2026-12-31"
     published="2026-11-26"
     image="/og/naspi-pagamento.jpg"
     imageAlt="Quando arriva la NASpI e come controllare il pagamento"
@@ -120,7 +122,8 @@ const faq = DIC_2026 ? faqTutte : faqTutte.filter((f) => !f.q.includes("somma ag
     faq={faq}
 >
     <Fragment slot="intro">
-    <p><strong>Quando viene pagata la NASpI di {MESE}?</strong> <strong>Una volta al mese, ma non in un giorno fisso</strong>: l'INPS non pubblica un calendario NASpI. Il giorno del tuo pagamento lo vedi su MyINPS, in "Stato di un pagamento" (scheda INPS aggiornata il 13 novembre 2026).</p>
+    <p><strong>Quando viene pagata la NASpI di {MESE}?</strong> <strong>Una volta al mese, ma non in un giorno fisso</strong>: l'INPS non pubblica un calendario NASpI. </p>
+    <p><strong>Come verifichi il pagamento della disoccupazione?</strong> Entra in <strong>MyINPS</strong> con SPID, CIE o CNS e apri <strong>"Stato di un pagamento"</strong>: quando l'INPS ha disposto la NASpI, lì trovi il dettaglio del pagamento.</p>
     <blockquote>
         <p><strong>In breve</strong></p>
         <ul>
@@ -210,7 +213,7 @@ const faq = DIC_2026 ? faqTutte : faqTutte.filter((f) => !f.q.includes("somma ag
         <li><strong>Detrazioni da lavoro</strong>: l'INPS le applica da sé, in base all'importo e ai giorni di NASpI. Se non le vuoi, o vuoi trattenute più alte, devi dirlo all'INPS.</li>
         <li><strong>Detrazioni per familiari a carico</strong>: <strong>non sono automatiche</strong>. Vanno chieste all'INPS con il servizio "Detrazioni fiscali - Domanda e gestione" e aggiornate se cambia qualcosa in famiglia.</li>
         <li><strong>Altri redditi nello stesso anno</strong>: se hai avuto anche uno stipendio, con il <strong>730</strong> si fa il conto finale delle tasse. Puoi avere un rimborso o qualcosa da pagare. La Certificazione Unica della NASpI la trovi nel Fascicolo previdenziale.</li>
-        <li><strong>Somma non imponibile</strong>: nel 2026 l'INPS paga a chi ha redditi bassi una somma in più senza tasse, con gli arretrati del 2026, dopo il 9 dicembre (giorno non ancora indicato dall'INPS al 15 dicembre). La spieghiamo nell'articolo sulla <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma non imponibile NASpI</a>.</li>
+        <li><strong>Somma non imponibile</strong>: nel 2026 l'INPS ha pagato a chi ha redditi bassi una somma in più senza tasse, con gli arretrati del 2026, dopo il 9 dicembre 2026. La spieghiamo nell'articolo sulla <a href="/blog/somma-non-imponibile-naspi-cassa-integrazione-2026">somma non imponibile NASpI</a>.</li>
     </ul>
 
     <h2>Quando scatta la riduzione del 3% della NASpI?</h2>
