@@ -154,7 +154,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 
 ### bonus-fiscali
 - /blog/bollo-auto-2027-esenzione-80-kw-legge-209-2026 — Bollo auto 2027 gratis per un'auto a benzina o diesel fino a 80 kW: ora è legge. Chi non paga (agg. 2026-12-10)
-- /blog/bonus-300-euro-over-75-salute-domanda-inps — Bonus 300 euro over 75 sulla pensione (Salute 75+): chi lo prende, domanda e scadenza (agg. 2026-12-31)
+- /blog/bonus-300-euro-over-75-salute-domanda-inps — Bonus 300 euro over 75 sulla pensione (Salute 75+): chi lo prende, come richiederlo e scadenza (agg. 2026-12-31)
 - /blog/bonus-asilo-nido-2026-3600-euro-domanda-inps — Bonus nido 2026: domanda entro il 31 dicembre, importi fino a 3.600 € e ricevute (agg. 2026-12-29)
 - /blog/bonus-dopo-diploma-2026-agevolazioni-neodiplomati — Bonus dopo il diploma 2026: 10 agevolazioni per neodiplomati a Roma (agg. 2026-04-30)
 - /blog/bonus-nido-2027-domanda-importi — Bonus nido 2027: domanda, importi e chi non deve rifarla (agg. 2026-12-31)
