@@ -1,5 +1,8 @@
 ---
 // Card di un articolo (titolo h2; h3 se variant compact): elenchi del blog, home, articoli correlati.
+// L'unico testo che fa da titolo è `title` (31/12/2026, richiesta di Antonio): l'immagine è decorativa (alt vuoto) e non ha
+// un link suo, altrimenti con l'immagine non caricata o nelle anteprime compare la descrizione "Illustrazione editoriale: …"
+// al posto del titolo. Il link del titolo copre tutta la card, immagine compresa. `image_alt` resta sulla pagina dell'articolo.
 import type { Article } from "~/utils/articles";
 import { articlePath } from "~/utils/articles";
 import { getCategory } from "~/utils/categories";
@@ -47,20 +50,20 @@ const typeLabels: Record<string, string> = {
     variant === "featured" && "lg:flex-row lg:col-span-2"
   ]}>
     {article.data.image && (
-      <a href={href} class:list={[
+      <div class:list={[
         "block overflow-hidden bg-[var(--color-bg-soft)]",
         variant === "featured" ? "lg:w-1/2 aspect-[16/9] lg:aspect-auto" : "aspect-[16/9]"
       ]}>
         <img
           src={article.data.image}
-          alt={article.data.image_alt ?? article.data.title}
+          alt=""
           width="1200"
           height="630"
           loading="lazy"
           decoding="async"
           class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
         />
-      </a>
+      </div>
     )}
     <div class="p-6 md:p-7 flex flex-col flex-1">
       <div class="flex items-center gap-2 text-xs">
