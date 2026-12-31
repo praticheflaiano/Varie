@@ -2,9 +2,9 @@
 /**
  * Contributo caregiver 2027: verifica del profilo e del massimo del contributo (23/12/2026, richiesta di Antonio dopo il voto
  * definitivo del Senato). Regole e fonti in src/lib/contributo-caregiver.ts; tabella calcolata con la stessa funzione.
- * Legge 29/12/2026 n. 239 (GU n. 301 del 29/12/2026), in vigore dal 30/12/2026; la piattaforma INPS non è ancora aperta: quando cambia qualcosa aggiornare
+ * Legge 29/12/2026 n. 239 (GU n. 301 del 29/12/2026), in vigore dal 30/12/2026; domande sulla piattaforma INPS dal 4/1/2027 (notizia INPS e circ. n. 135 del 31/12/2026): quando cambia qualcosa aggiornare
  * questa pagina, l'articolo /blog/legge-caregiver-familiare-ddl-senato-contributo e /caregiver (righe in docs/aggiornamenti-programmati.md).
- * La legge non parla di patronati: non scrivere che presentiamo noi la domanda finché l'INPS non dà istruzioni.
+ * Né la legge né la notizia INPS del 31/12/2026 parlano di patronati: non scrivere che presentiamo noi la domanda finché non è confermato.
  */
 import ToolGuideLayout from "~/layouts/ToolGuideLayout.astro";
 import { massimoTrimestre, AGGIORNATO_CAREGIVER } from "~/lib/contributo-caregiver";
@@ -13,10 +13,10 @@ const eur = (n: number) => n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + 
 const TABELLA = [10000, 15000, 17500, 20000, 22500, 24800].map((i) => ({ i, m: massimoTrimestre(i) }));
 
 const faqs = [
-  { q: "Quanto prende il caregiver familiare dal 2027?", a: `Al massimo ${eur(1200)} a trimestre, circa 400 € al mese. Non è una cifra garantita: ogni trimestre un decreto fissa l'importo in base ai fondi e a quante persone lo hanno chiesto.` },
+  { q: "Quanto prende il caregiver familiare dal 2027?", a: `Al massimo ${eur(1200)} a trimestre, circa 400 € al mese. Non è una cifra garantita: ogni trimestre un decreto fissa l'importo in base ai fondi e a quante persone ne hanno diritto.` },
   { q: "Qual è il limite di ISEE per il contributo caregiver?", a: "25.000 €. Fino a 15.000 € l'importo è uguale per tutti, poi si riduce: con un ISEE di 20.000 € è la metà." },
   { q: "Se lavoro posso avere il contributo?", a: "Solo se i tuoi redditi da lavoro non superano 3.000 € lordi l'anno. Il riconoscimento e le tutele sul lavoro valgono invece anche per chi lavora." },
-  { q: "Quando si può fare la domanda?", a: "Non ancora. La legge è in vigore dal 30 dicembre 2026, ma l'INPS deve aprire la piattaforma online: la legge dice entro il 2 gennaio 2027 e al 30 dicembre 2026 l'INPS non ha ancora dato istruzioni." },
+  { q: "Quando si può fare la domanda?", a: "Dal 4 gennaio 2027, online sul sito dell'INPS. La presenta la persona assistita, o chi la rappresenta, con la propria identità digitale. Può indicare fino a tre caregiver (più di uno solo se vivono con lei, con regole a parte per i genitori), che accettano entro 10 giorni. Non è un click day." },
   { q: "Il verbale della legge 104 basta per il contributo?", a: "Da solo no. Per il profilo prevalente, l'unico con il contributo, deve essere certificata anche la non autosufficienza della persona assistita." },
   { q: "Il contributo conta nell'ISEE o si paga l'IRPEF?", a: "No. Non è tassato e non entra nel reddito dell'ISEE." },
 ];
@@ -33,12 +33,14 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   category="invalidita-civile"
   prenota={{ t: "Prenota: controlliamo verbale e ISEE", s: "In ufficio a Roma Vigne Nuove, dall'11 gennaio 2027" }}
   calcolo="la verifica del contributo caregiver"
-  updated="2026-12-30"
+  updated="2026-12-31"
   published="2026-12-23"
   image="/og/calcolo-contributo-caregiver.jpg"
   imageAlt="Contributo caregiver 2027: ti spetta?"
   related={["legge-caregiver-familiare-ddl-senato-contributo", "indennita-accompagnamento-2026-requisiti-importo-domanda", "legge-104-comma-1-comma-3-differenza-benefici"]}
   sources={[
+    { t: "INPS, notizia del 31 dicembre 2026: caregiver familiari, da lunedì 4 gennaio al via le domande", url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html" },
+    { t: "INPS, circolare n. 135 del 31 dicembre 2026", url: "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-135-del-31-12-2026_16465.html" },
     { t: "Legge 29 dicembre 2026, n. 239, Gazzetta Ufficiale n. 301 del 29 dicembre 2026: articoli 2, 4, 14 e 18", url: "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-29&atto.codiceRedazionale=26G00255" },
     { t: "Senato della Repubblica, comunicato della seduta n. 488 del 23 dicembre 2026 (approvazione definitiva del ddl n. 2063)", url: "https://www.senato.it/lavori/assemblea/comunicato-di-seduta?num=488" },
     { t: "Atto Senato n. 2063, testo approvato: articoli 2, 4, 14 e 18", url: "https://www.senato.it/service/PDF/PDFServer/BGT/01524438.pdf" },
@@ -54,7 +56,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
       <li>Al massimo <strong>1.200 € a trimestre</strong>, dal 2027. L'importo vero si decide ogni tre mesi.</li>
       <li>Fino a <strong>15.000 €</strong> di ISEE è pieno, poi scende fino a zero a <strong>25.000 €</strong>.</li>
       <li>È la <strong>legge 29 dicembre 2026, n. 239</strong>, in vigore dal <strong>30 dicembre 2026</strong>.</li>
-      <li><strong>Oggi la domanda non si può ancora fare</strong>: l'INPS deve aprire la piattaforma.</li>
+      <li>La <strong>domanda</strong> si fa online all'INPS <strong>dal 4 gennaio 2027</strong>: la presenta la persona assistita, o chi la rappresenta. Non è un click day.</li>
     </ul>
   </blockquote>
 
@@ -113,7 +115,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     </form>
   </div>
 
-  <p><strong>Ultimo aggiornamento: 30 dicembre 2026.</strong> Regole della legge 29 dicembre 2026, n. 239, pubblicata nella Gazzetta Ufficiale n. 301 del 29 dicembre 2026 e in vigore dal 30 dicembre 2026.</p>
+  <p><strong>Ultimo aggiornamento: 31 dicembre 2026.</strong> Regole della legge 29 dicembre 2026, n. 239, pubblicata nella Gazzetta Ufficiale n. 301 del 29 dicembre 2026 e in vigore dal 30 dicembre 2026.</p>
 
   <h2>Quanto si prende con il contributo caregiver?</h2>
   <p><strong>Al massimo 1.200 € a trimestre</strong>, cioè circa 400 € al mese. Sopra i 15.000 € di ISEE la cifra scende in proporzione. Ecco il massimo possibile per una persona assistita:</p>
@@ -126,20 +128,21 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
   <p>Sono <strong>tetti, non importi sicuri</strong>. Ogni trimestre un decreto fissa la cifra in base ai fondi e al numero di beneficiari: se le domande sono tante, può essere più bassa. Sopra i 15.000 € di ISEE, se nel trimestre fa 30 € o meno, non si paga.</p>
 
   <h2>Come si contano le 91 ore a settimana?</h2>
-  <p>Sono <strong>circa 13 ore al giorno, tutti i giorni</strong>. Le ore devono risultare dal progetto di vita o dal PAI, il piano di assistenza fatto con i servizi sociali o sanitari. Se il piano c'è già ma non indica il caregiver, va integrato entro un anno: intanto valgono le ore dichiarate nella domanda. I criteri precisi per il conteggio li fisserà un decreto.</p>
+  <p>Sono <strong>circa 13 ore al giorno, tutti i giorni</strong>. Le ore devono risultare dal progetto di vita o dal PAI, il piano di assistenza fatto con i servizi sociali o sanitari. Se il piano c'è già ma non indica il caregiver, va integrato entro un anno, o alla prima revisione del piano se arriva prima: intanto valgono le ore dichiarate nella domanda. I criteri precisi per il conteggio li fisserà un decreto.</p>
 
   <h2>Quando arrivano i soldi?</h2>
-  <p>Il contributo parte <strong>dalla data della domanda</strong> e l'INPS lo paga dopo la fine del trimestre, dal terzo mese successivo. Esempio: per una domanda fatta tra gennaio e marzo, il pagamento arriva da giugno. Prima, però, servono la piattaforma INPS e un decreto sulle modalità di pagamento, previsto entro 30 giorni dal 30 dicembre 2026.</p>
+  <p>Il contributo parte <strong>dalla data della domanda</strong> e l'INPS lo paga dopo la fine del trimestre, dal terzo mese successivo. Esempio: per una domanda fatta tra gennaio e marzo, il pagamento non arriva prima di giugno. Serve anche un decreto sulle modalità di pagamento, previsto entro 30 giorni dal 30 dicembre 2026.</p>
 
   <h2>Cosa preparare adesso?</h2>
   <ol>
-    <li><strong>Il verbale</strong> della persona che assisti: controlla se c'è la non autosufficienza o l'accompagnamento. La legge non dice chiaramente se l'accompagnamento basta per il contributo: servono le istruzioni dell'INPS. Se non c'è nessuno dei due, o le condizioni sono peggiorate, si parte dalla <a href="/invalidita-104">domanda di invalidità</a>.</li>
+    <li><strong>Il verbale</strong> della persona che assisti: controlla se c'è la non autosufficienza o l'accompagnamento. La legge non dice chiaramente se l'accompagnamento basta per il contributo: lo verifica l'INPS. Se non c'è nessuno dei due, o le condizioni sono peggiorate, si parte dalla <a href="/invalidita-104">domanda di invalidità</a>.</li>
     <li><strong>L'ISEE 2027</strong>: serve il tuo. Si può fare <a href="/isee">dal 1° gennaio 2027</a>.</li>
     <li><strong>Il progetto di vita o il PAI</strong>: si chiede ai servizi sociali del tuo Municipio o Comune.</li>
+    <li><strong>SPID o CIE</strong> della persona assistita, o di chi la rappresenta, per fare la domanda. Anche tu accetti online, entro 10 giorni.</li>
   </ol>
 
   <h2>Come ti aiuta il Centro Pratiche Flaiano a Roma</h2>
-  <p>Al Centro Pratiche Flaiano, a Roma Vigne Nuove nel Municipio III, controlliamo il verbale, seguiamo la domanda di invalidità e di accompagnamento con il medico in sede e facciamo l'ISEE. Quando l'INPS aprirà la piattaforma spiegheremo qui come si fa la domanda. Gli aiuti che esistono già, come permessi 104, congedo e contributo del Comune di Roma, sono nella pagina <a href="/caregiver">caregiver familiare a Roma</a>. Tutta la legge è spiegata nell'articolo sulla <a href="/blog/legge-caregiver-familiare-ddl-senato-contributo">legge caregiver 2027</a>.</p>
+  <p>Al Centro Pratiche Flaiano, a Roma Vigne Nuove nel Municipio III, controlliamo il verbale, seguiamo la domanda di invalidità e di accompagnamento con il medico in sede e facciamo l'ISEE. Gli aiuti che esistono già, come permessi 104, congedo e contributo del Comune di Roma, sono nella pagina <a href="/caregiver">caregiver familiare a Roma</a>. Tutta la legge è spiegata nell'articolo sulla <a href="/blog/legge-caregiver-familiare-ddl-senato-contributo">legge caregiver 2027</a>.</p>
 </ToolGuideLayout>
 
 <style is:global>
@@ -177,7 +180,7 @@ const appLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebAp
     if (r.contributo === "certificato") h += "<p><strong>Contributo: va controllato il certificato.</strong> Per il resto le tue risposte vanno bene" + (isee === undefined ? ", manca solo l'ISEE" : "") + ". Il massimo sarebbe " + eur(r.massimo) + " a trimestre" + (isee === undefined ? " con ISEE fino a 15.000 €" : "") + ".</p>";
     if (r.contributo === "no") h += "<p><strong>Contributo: non spetta</strong>, perché " + r.motivi.join("; ") + ".</p>";
     if (r.note.length) h += "<p>" + r.note.join(" ") + "</p>";
-    h += "<p><strong>Cosa ti riconosce la legge:</strong></p>" + lista(r.tutele) + '<p style="font-size:14px">La domanda non si può ancora fare: l\'INPS deve aprire la piattaforma.</p>';
+    h += "<p><strong>Cosa ti riconosce la legge:</strong></p>" + lista(r.tutele) + '<p style="font-size:14px">La domanda si fa online all\'INPS dal 4 gennaio 2027: la presenta la persona che assisti, o chi la rappresenta, e tu accetti entro 10 giorni.</p>';
     show(r.contributo === "si" || r.contributo === "isee" ? "cc-ok" : "cc-warn", h);
   });
 </script>

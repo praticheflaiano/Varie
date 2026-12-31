@@ -25,9 +25,9 @@ export interface DomandaMomento {
 
 export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
-    domanda: "La legge sui caregiver è in vigore?",
+    domanda: "Quando si fa la domanda di caregiver familiare?",
     risposta:
-      "**Sì, dal 30 dicembre 2026**: è la legge n. 239 del 29 dicembre 2026. Prevede un contributo fino a **1.200 € a trimestre** dal 2027 per chi assiste a tempo pieno. La domanda all'INPS non si può ancora fare: la piattaforma deve aprire entro il 2 gennaio 2027.",
+      "**Dal 4 gennaio 2027**, online sul sito INPS: la presenta la persona assistita, o chi la rappresenta, e il caregiver accetta entro 10 giorni. Non è un click day. Per chi assiste a tempo pieno c'è un contributo fino a **1.200 € a trimestre**, con requisiti.",
     href: "/blog/legge-caregiver-familiare-ddl-senato-contributo",
   },
   {

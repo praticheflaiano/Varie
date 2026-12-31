@@ -799,7 +799,7 @@
    "ente": "INPS",
    "livello": "nazionale",
    "categoria": "pensione",
-   "a_chi_spetta": "Chi ha almeno 63 anni e 5 mesi e almeno 30 anni di contributi (36 per i lavori gravosi, 32 per alcune categorie come edili e ceramisti) ed è disoccupato che ha finito la NASpI, caregiver, invalido dal 74% o addetto a lavori gravosi. Regole 2026: valeva per chi matura i requisiti entro il 31/12/2026; per il 2027 si attende la legge di bilancio.",
+   "a_chi_spetta": "Chi ha almeno 63 anni e 5 mesi e almeno 30 anni di contributi (36 per i lavori gravosi, 32 per alcune categorie come edili e ceramisti) ed è disoccupato che ha finito la NASpI, caregiver, invalido dal 74% o addetto a lavori gravosi. Regole 2026: valeva per chi matura i requisiti entro il 31/12/2026; prorogata al 2027 da 63 anni e 6 mesi (L. 242/2026, comma 210), date INPS in arrivo.",
    "requisiti": {
     "residenza": "italia",
     "isee_max": null,
@@ -1960,7 +1960,7 @@
   {
    "nome": "Legge nazionale sul caregiver familiare (contributo fino a 1.200 € a trimestre)",
    "ente": "Stato",
-   "motivo": "Legge 29/12/2026 n. 239 (GU n. 301 del 29/12/2026), in vigore dal 30/12/2026: la piattaforma INPS non è ancora aperta, nessuna domanda possibile.",
+   "motivo": "Legge 29/12/2026 n. 239 (GU n. 301 del 29/12/2026), in vigore dal 30/12/2026: domande di riconoscimento online dal 4/1/2027 (circ. INPS n. 135 del 31/12/2026).",
    "fonte": "https://praticheflaiano.it/caregiver",
    "azione": "Aggiungere la misura quando l'INPS apre la piattaforma."
   },
