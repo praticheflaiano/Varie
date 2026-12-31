@@ -18,7 +18,8 @@
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import ServiceLanding from "~/components/ui/ServiceLanding.astro";
 import JsonLdService from "~/components/seo/JsonLdService.astro";
-import { CONTACT } from "~/consts";
+import CalendarioPratica from "~/components/ui/CalendarioPratica.astro";
+import { BOOKING, CONTACT } from "~/consts";
 
 const WA = `${CONTACT.whatsapp.link}?text=${encodeURIComponent("Buongiorno, assisto un familiare e vorrei capire quali aiuti mi spettano. Posso mandarvi il verbale?")}`;
 
@@ -27,6 +28,7 @@ const props = {
   title: "Assisti un familiare?",
   highlight: "Ecco cosa ti spetta.",
   lead: "Permessi e congedi dal lavoro, pensione anticipata, detrazioni, riconoscimento della Regione Lazio e contributi del Comune di Roma. Gli aiuti per chi si prende cura di un familiare non autosufficiente esistono, ma dipendono da enti diversi e hanno regole diverse. Li mettiamo in fila e prepariamo le domande con te.",
+  bookingHref: "#prenota-caregiver",
   heroCta: { label: "Scrivici su WhatsApp", href: WA },
   chat: {
     q: "Assisto mia madre, che ha l'accompagnamento, e lavoro. Cosa posso chiedere?",
@@ -144,6 +146,7 @@ const livelli = [
   <JsonLdService slot="head" slug="caregiver" name="Assistenza al caregiver familiare" description="Verifica degli aiuti per chi assiste un familiare non autosufficiente e presentazione delle domande: permessi legge 104, congedo straordinario, APE sociale, ISEE sociosanitario." serviceType="Patronato - caregiver familiare" />
   <script slot="head" type="application/ld+json" set:html={faqLd} />
   <ServiceLanding {...props}>
+    <CalendarioPratica id="prenota-caregiver" cal={BOOKING.centroPratiche} nome="Caregiver familiare" titolo="Prenota: ti aiutiamo con la domanda di caregiver" testo="In ufficio a Roma Vigne Nuove controlliamo il verbale, prepariamo i documenti e ti aiutiamo a compilare la domanda all'INPS. Porta lo SPID o la CIE della persona assistita, o di chi la rappresenta: i codici li inserisce solo lei. Il costo te lo diciamo prima." waTesto="Ciao, vorrei prenotare un appuntamento per la domanda di caregiver familiare. Il mio nome è " />
     <section class="c42" style="padding-top:0" aria-label="Verifica del contributo e calcolo della percentuale di invalidità">
       <p class="cta-tool-wrap" style="margin:0"><a class="cta-tool" href="/calcolo-contributo-caregiver"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.6-9.2-9A5.2 5.2 0 0 1 12 6.6 5.2 5.2 0 0 1 21.2 12C19 16.4 12 21 12 21z"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Contributo caregiver 2027: ti spetta?</span><span class="cta-tool-s">6 domande: il tuo profilo e il massimo a trimestre con il tuo ISEE</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
       <p class="cta-tool-wrap" style="margin:0"><a class="cta-tool" href="/calcolo-percentuale-invalidita"><span class="cta-tool-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14142B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h8"/></svg></span><span class="cta-tool-txt"><span class="cta-tool-t">Calcola la tua percentuale di invalidità</span><span class="cta-tool-s">Stima gratuita con la tabella ufficiale: racconti le malattie e vedi cosa ti spetta</span></span><svg class="cta-tool-go" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>

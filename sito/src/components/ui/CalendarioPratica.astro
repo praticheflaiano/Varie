@@ -1,0 +1,51 @@
+---
+/**
+ * Riquadro con il calendario GHL dentro una pagina di servizio (31/12/2026, richiesta di Antonio per la pratica caregiver:
+ * "metti il box per le prenotazioni"). Stesso comportamento di /prenota-isee: la provenienza va negli utm del calendario
+ * (utm_content = la pagina, utm_term = la prima pagina della visita). Mai loading="lazy": il modulo resterebbe vuoto.
+ */
+import { CONTACT } from "~/consts";
+
+interface Props {
+  id: string;        // ancora della sezione, es. "prenota-caregiver"
+  cal: string;       // calendario da BOOKING
+  titolo: string;
+  testo: string;
+  nome: string;      // nome della pratica per il titolo del riquadro
+  waTesto: string;
+}
+const { id, cal, titolo, testo, nome, waTesto } = Astro.props;
+const wa = `${CONTACT.whatsapp.link}?text=${encodeURIComponent(waTesto)}`;
+---
+<section class="cp" id={id} aria-labelledby={`${id}-t`} data-pagefind-ignore>
+  <h2 id={`${id}-t`}>{titolo}</h2>
+  <p>{testo}</p>
+  <iframe title={`Calendario per prenotare: ${nome}`} id={`cal-${id}`} data-cal={cal} scrolling="no"></iframe>
+  <noscript><p><a href={cal}>Apri il calendario: {nome}</a></p></noscript>
+  <p class="cp-s">Il calendario non si apre o non hai un'email? <a href={wa} target="_blank" rel="noopener" data-wa-pronto>Prenota su WhatsApp al {CONTACT.phone.mobile}</a> o chiama il <a href={`tel:${CONTACT.phone.landlineRaw}`}>{CONTACT.phone.landline}</a>.</p>
+</section>
+<script is:inline>
+  (function () {
+    var ing = "", q = new URLSearchParams(location.search);
+    try { ing = sessionStorage.getItem("pf-ingresso") || ""; } catch (e) {}
+    if (!ing) ing = location.pathname + " da " + (q.get("utm_source") || (document.referrer ? document.referrer.split("/")[2] : "diretto"));
+    document.querySelectorAll("iframe[data-cal]").forEach(function (f) {
+      var u = new URL(f.getAttribute("data-cal"));
+      u.searchParams.set("utm_source", q.get("utm_source") || "praticheflaiano.it");
+      u.searchParams.set("utm_medium", q.get("utm_medium") || "sito");
+      u.searchParams.set("utm_campaign", q.get("utm_campaign") || "prenota");
+      u.searchParams.set("utm_content", location.pathname);
+      u.searchParams.set("utm_term", ing.slice(0, 150));
+      f.src = u.toString();
+    });
+  })();
+</script>
+<script is:inline src="https://link.arcanis.it/js/form_embed.js" async></script>
+
+<style>
+  .cp { max-width: 1160px; margin: 0 auto; padding: 24px 20px; display: flex; flex-direction: column; gap: 12px; scroll-margin-top: 80px; width: 100%; }
+  .cp h2 { margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(26px, 5vw, 36px); line-height: 1.1; }
+  .cp p { margin: 0; font-size: 17px; line-height: 1.5; color: #34344A; }
+  .cp iframe { display: block; width: 100%; min-height: 760px; border: 2px solid #14142B; border-radius: 24px; background: #fff; }
+  .cp-s a { font-weight: 800; color: #14142B; text-decoration: underline; }
+</style>

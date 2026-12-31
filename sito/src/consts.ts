@@ -115,7 +115,7 @@ export const BOOKING = {
   isee2027: "/prenota-isee",
   isee2027Calendario: "https://link.arcanis.it/widget/booking/PcX3eqVyShnXdizbkN1G",
   arcanisGroup: "https://link.arcanis.it/widget/group/bklXY9sZUszt8V2GpkU1",
-  /** Calendario GHL "Centro pratiche Flaiano" (in sede): da usare per le dimissioni (Antonio, 15/11/2026). */
+  /** Calendario GHL "Centro pratiche Flaiano" (in sede): da usare per le dimissioni (Antonio, 15/11/2026) e per il caregiver (Antonio, 31/12/2026). */
   centroPratiche: "https://link.arcanis.it/widget/booking/K5geXmjt2N7PefI1LOqM",
   /** Calendario GHL "Patronato" (invalidità e 104, solo mattina): lo stesso dei pulsanti di fragments/invalidita-104.html. */
   patronato: "https://link.arcanis.it/widget/booking/jQuQoR920Pc9umdvJnlI",
