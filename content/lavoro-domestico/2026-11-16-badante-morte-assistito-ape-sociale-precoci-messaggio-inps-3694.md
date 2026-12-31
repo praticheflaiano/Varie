@@ -3,7 +3,7 @@ title: "Badante o colf rimasta senza lavoro per la morte dell'assistito: ora val
 seo_title: "Badante senza lavoro per morte dell'assistito: APE sociale"
 slug: "badante-morte-assistito-ape-sociale-precoci-messaggio-inps-3694"
 date: 2026-11-16
-last_updated: 2026-12-15
+last_updated: 2026-12-31
 category: "lavoro-domestico"
 tags: ["badanti", "colf", "lavoro-domestico", "pensione", "inps", "disoccupati", "novita"]
 meta_description: "Morte dell'assistito: per l'INPS la badante o la colf è come licenziata e può chiedere APE sociale o pensione precoci (messaggio 3694/2026). Aiuto a Roma."
@@ -13,7 +13,7 @@ sources:
   - "Legge 11 dicembre 2016, n. 232, art. 1, commi 179-186 (APE sociale) e comma 199 (lavoratori precoci)"
   - "INPS, Circolare n. 62 del 25 maggio 2022, paragrafo 9"
   - "Legge 30 dicembre 2025, n. 199 (legge di bilancio 2026), art. 1, commi 162-163 (proroga APE sociale 2026)"
-  - "Disegno di legge di bilancio 2027, A.C. 3174-bis, in esame alla Camera dei deputati al 15 dicembre 2026 (non ancora approvato) - https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.3174-bis.19PDL0221760.pdf"
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 210 (APE sociale 2027), GU Serie Generale n. 302 del 30 dicembre 2026, Supplemento ordinario n. 48; in vigore dal 1° gennaio 2027 (art. 21) - https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
 effective_date: 2026-11-12
 status: published
 type: novita
@@ -23,7 +23,7 @@ image_alt: "Badante senza lavoro per la morte dell'assistito: APE sociale e prec
 
 # Badante o colf rimasta senza lavoro per la morte dell'assistito: ora vale come licenziamento per l'APE sociale
 
-**Ultimo aggiornamento: 15 dicembre 2026** (domande APE sociale 2026 chiuse il 30 novembre; proroga 2027 ancora in discussione)
+**Ultimo aggiornamento: 31 dicembre 2026** (domande APE sociale 2026 chiuse il 30 novembre; proroga 2027 nella legge di bilancio)
 
 Quando muore la persona che assistevi, il rapporto di lavoro domestico finisce. Fino a oggi non era chiaro se questa fine contasse come un **licenziamento** per chiedere l'**APE sociale** o la **pensione anticipata dei lavoratori precoci**. Con il **messaggio n. 3694 del 12 novembre 2026** l'INPS ha chiarito di sì.
 
@@ -35,8 +35,8 @@ Quando muore la persona che assistevi, il rapporto di lavoro domestico finisce. 
 | **Per chi** | **badanti, colf e altri lavoratori domestici** rimasti disoccupati per la morte del datore di lavoro |
 | **Per cosa** | **APE sociale** (categoria disoccupati) e **pensione anticipata dei precoci** (categoria disoccupati) |
 | **Da quando** | il messaggio del 12 novembre 2026 dà istruzioni alle sedi INPS per l'esame delle domande; non indica una data di decorrenza |
-| **APE sociale 2026** | domande di verifica **chiuse il 30 novembre 2026**; per il 2027 serve la legge di bilancio 2027, **non ancora approvata** al 15 dicembre 2026 |
-| **Attenzione** | chi ha il **primo contributo dal 1° gennaio 1996 in poi** (contributivo puro) **non può avere l'APE sociale** |
+| **APE sociale 2026** | domande di verifica **chiuse il 30 novembre 2026**; **prorogata al 2027** a 63 anni e 6 mesi (legge 242/2026), date INPS in arrivo |
+| **Attenzione** | chi ha il **primo contributo dal 1° gennaio 1996 in poi** (contributivo puro) nel 2026 **non può avere l'APE sociale**; dal 2027 può, con un importo minimo di pensione (legge 242/2026) |
 
 > [Prenota un controllo dei contributi](/prenota): a Roma Vigne Nuove o in videochiamata, ti diciamo se hai i requisiti.
 
@@ -59,17 +59,19 @@ Il messaggio non cambia i requisiti. Risolve solo il dubbio sul **modo in cui è
 
 Anche i lavoratori domestici possono avere la **NASpI** quando perdono il lavoro involontariamente (per esempio per licenziamento o per la morte del datore): se non l'hai ancora chiesta, guarda la nostra pagina [NASpI](/naspi).
 
-## L'altra novità del messaggio: niente APE sociale per i "contributivi puri"
+## L'altra novità del messaggio: niente APE sociale 2026 per i "contributivi puri"
 
-Lo stesso messaggio chiarisce un secondo punto, su indicazione del Ministero del Lavoro: chi ha il **primo contributo dopo il 31 dicembre 1995** (si chiama "contributivo puro") **non può avere l'APE sociale**, con le leggi di oggi.
+Lo stesso messaggio chiarisce un secondo punto, su indicazione del Ministero del Lavoro: chi ha il **primo contributo dopo il 31 dicembre 1995** (si chiama "contributivo puro") **non può avere l'APE sociale** con le regole 2026.
 
-Il motivo è tecnico. L'APE sociale finisce quando si raggiunge l'età della pensione di vecchiaia (67 anni nel 2026). Per i contributivi puri, a 67 anni la pensione di vecchiaia arriva solo se la pensione è almeno pari all'importo dell'assegno sociale. Se non ci arriva, la legge non permette all'APE sociale di continuare fino a 71 anni. Per questo l'INPS ha dato istruzione alle sedi di **respingere** queste domande.
+**Dal 2027 cambia:** la legge di bilancio 2027 (legge 242/2026, comma 210) apre l'APE sociale anche a loro, se la pensione calcolata sui contributi versati arriva almeno all'importo soglia. Si aspettano le istruzioni INPS.
+
+Il motivo è tecnico. L'APE sociale finisce quando si raggiunge l'età della pensione di vecchiaia (67 anni nel 2026). Per i contributivi puri, a 67 anni la pensione di vecchiaia arriva solo se la pensione è almeno pari all'importo dell'assegno sociale. Se non ci arriva, la legge non permette all'APE sociale di continuare fino a 71 anni. Per questo, per le domande 2026, l'INPS ha dato istruzione alle sedi di **respingere** queste domande.
 
 Se il tuo **primo contributo** (compresi riscatti e contributi figurativi) è dal 1° gennaio 1996 in poi, prima di presentare la domanda conviene valutare con noi altre strade per la pensione.
 
 ## Cosa fare adesso
 
-1. **Controlla le date.** Le domande di verifica dell'APE sociale per il 2026 si sono chiuse il **30 novembre 2026**. Per il 2027 serve una nuova proroga, in discussione nella legge di bilancio 2027: al 15 dicembre 2026 non è ancora approvata, quindi requisiti e date non sono certi. Per la pensione dei **precoci** chiedici le scadenze in vigore.
+1. **Controlla le date.** Le domande di verifica dell'APE sociale per il 2026 si sono chiuse il **30 novembre 2026**. Per il 2027 la legge di bilancio la proroga con età minima di 63 anni e 6 mesi (legge 242/2026, comma 210): le date per le domande le dirà l'INPS. Per la pensione dei **precoci** chiedici le scadenze in vigore.
 2. **Recupera i documenti** del rapporto di lavoro: lettera di assunzione, comunicazione di cessazione all'INPS, certificato di morte o dati del datore deceduto, prospetti della NASpI.
 3. **Fai controllare l'estratto contributivo.** Nel lavoro domestico capita spesso che manchino trimestri non versati.
 4. **Se la domanda ti è stata respinta** prima di questo chiarimento perché il lavoro era finito per la morte del datore, parlane con un patronato. Il messaggio non dà indicazioni sulle domande già respinte: ogni caso va valutato, anche con una nuova domanda.
@@ -100,11 +102,11 @@ No. Servono anche l'età (almeno 63 anni e 5 mesi), almeno 30 anni di contributi
 
 ### Posso ancora fare domanda di APE sociale?
 
-Per il 2026 no: l'ultima domanda di verifica dei requisiti si poteva presentare entro il 30 novembre 2026. Per il 2027 bisogna aspettare la legge di bilancio 2027, che al 15 dicembre 2026 non è ancora approvata, e poi le istruzioni dell'INPS.
+Per il 2026 no: l'ultima domanda di verifica dei requisiti si poteva presentare entro il 30 novembre 2026. Per il 2027 l'APE sociale è prorogata (legge 242/2026, comma 210): si aspettano le istruzioni e le date dell'INPS.
 
 ### Il mio primo contributo è del 1998: posso avere l'APE sociale?
 
-Con le leggi attuali no. Lo stesso messaggio INPS chiarisce che chi ha il primo contributo dopo il 31 dicembre 1995 non rientra nell'APE sociale. Possiamo valutare con te altre possibilità per la pensione.
+Con le regole 2026 no (messaggio INPS 3694/2026). Dal 2027 sì, se la pensione calcolata arriva almeno all'importo soglia (legge 242/2026, comma 210): si aspettano le istruzioni INPS. Possiamo valutare con te altre possibilità per la pensione.
 
 ### La mia domanda era stata respinta: posso ripresentarla?
 

@@ -3,7 +3,7 @@ title: "Bonus nuovi nati: 1.000 euro per ogni figlio, domanda entro 120 giorni"
 seo_title: "Bonus nuovi nati 2027: ci sarà? 1.000 € e domanda"
 slug: "bonus-nuovi-nati-1000-euro-domanda-120-giorni"
 date: 2026-11-09
-last_updated: 2026-12-15
+last_updated: 2026-12-31
 category: "assegno-unico"
 tags: ["bonus", "famiglie", "isee", "inps", "patronato"]
 meta_description: "Bonus nuovi nati 2027: per i nati nel 2027 mancano le istruzioni INPS. Oggi 1.000 € con ISEE fino a 40.000 €, domanda entro 120 giorni. Patronato a Roma."
@@ -22,7 +22,7 @@ image_alt: "Bonus nuovi nati: 1.000 euro per ogni figlio"
 
 # Bonus nuovi nati: 1.000 euro per ogni figlio, domanda entro 120 giorni
 
-**Ultimo aggiornamento: 15 dicembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Se nel 2026 è nato tuo figlio, o lo hai adottato o preso in affido preadottivo, puoi avere il **bonus nuovi nati**: **1.000 euro una tantum** per ogni bambino, con **ISEE fino a 40.000 euro**. Il punto delicato è il tempo: la domanda va presentata **entro 120 giorni** dalla nascita o dall'ingresso in famiglia, altrimenti **il bonus si perde**. Vale anche per le famiglie di **Roma**, con le stesse regole di tutta Italia.
 
@@ -128,7 +128,7 @@ Entro **120 giorni** dalla nascita: per un bambino nato il 1° dicembre 2026 ent
 
 ### Il bonus nascita è lo stesso del bonus nuovi nati?
 
-Sì, sono due nomi dello stesso contributo INPS da 1.000 euro. È un'altra cosa il **Fondo "Valore nuovi nati"** da 100 euro l'anno: è solo una proposta per il 2027, vedi il [salvadanaio nuovi nati](/blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps).
+Sì, sono due nomi dello stesso contributo INPS da 1.000 euro. È un'altra cosa il **Fondo "Valore nuovi nati"** da 100 euro l'anno: è nella legge di bilancio 2027 e aspetta il decreto, vedi il [salvadanaio nuovi nati](/blog/fondo-valore-nuovi-nati-2027-100-euro-salvadanaio-inps).
 
 ### Che ISEE serve?
 

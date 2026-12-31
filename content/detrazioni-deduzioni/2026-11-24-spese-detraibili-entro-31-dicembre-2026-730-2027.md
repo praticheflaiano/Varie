@@ -3,7 +3,7 @@ title: "Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027"
 seo_title: "Spese detraibili entro il 31 dicembre 2026: la lista"
 slug: "spese-detraibili-entro-31-dicembre-2026-730-2027"
 date: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-31
 category: "detrazioni-deduzioni"
 tags: ["detrazioni", "730", "spese-mediche", "famiglie", "scadenza", "guida"]
 meta_description: "Nel 730/2027 entrano solo le spese pagate entro il 31 dicembre 2026, quasi sempre con carta o bonifico. Limiti, esempi e cosa conservare. CAF a Roma."
@@ -18,6 +18,7 @@ sources:
   - "Legge 30 dicembre 2024, n. 207 (riordino delle detrazioni) e Legge 30 dicembre 2025, n. 199, art. 1, comma 22 (bonus casa e bonus mobili 2026)"
   - "Legge 30 dicembre 2025, n. 199, art. 1, comma 201 (deduzione previdenza complementare a 5.300 euro dal 2026) - Camera dei deputati, dossier sulla legge di bilancio 2026 - https://documenti.camera.it/leg19/dossier/testi/ID0014evol1.htm"
   - "Agenzia delle Entrate, scheda Riqualificazione energetica - https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/detrazione-riqualificazione-energetica-55-2016/cosa-riqualificazione-55-2016"
+  - "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 19 (detrazioni 2027 per ristrutturazioni e mobili), GU Serie Generale n. 302 del 30 dicembre 2026, Supplemento ordinario n. 48; in vigore dal 1° gennaio 2027 (art. 21) - https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
 status: published
 type: guida
 deadline: 2026-12-31
@@ -27,7 +28,7 @@ image_alt: "Spese detraibili da pagare entro il 31 dicembre 2026 per il 730/2027
 
 # Spese detraibili 2026: cosa pagare entro il 31 dicembre per il 730/2027
 
-**Ultimo aggiornamento: 24 novembre 2026**
+**Ultimo aggiornamento: 31 dicembre 2026**
 
 Nel **730 del 2027** si scaricano le spese **pagate nel 2026**. Conta il giorno in cui paghi, non quello della fattura o della prestazione. Quindi, se hai spese da detrarre in sospeso (dentista, retta, palestra dei figli, lavori in casa), il **31 dicembre 2026** è l'ultimo giorno utile per farle entrare nella prossima dichiarazione.
 
@@ -55,7 +56,7 @@ Esempio: paghi il dentista con la carta di credito il 30 dicembre 2026 e l'addeb
 
 ## Quali spese si possono pagare entro il 31 dicembre?
 
-Questi sono i limiti indicati nelle istruzioni del modello 730/2026, con una novità: per il fondo pensione la legge di bilancio 2026 ha alzato il limite a 5.300 € dal 2026. Se la legge di bilancio 2027 o le istruzioni del 730/2027 cambiassero qualcosa, aggiorneremo la pagina.
+Questi sono i limiti indicati nelle istruzioni del modello 730/2026, con una novità: per il fondo pensione la legge di bilancio 2026 ha alzato il limite a 5.300 € dal 2026. Se le istruzioni del 730/2027 cambiassero qualcosa, aggiorneremo la pagina.
 
 | Spesa | Detrazione | Limite |
 |---|---|---|
@@ -107,7 +108,7 @@ Per le spese pagate nel **2026** (legge di bilancio 2026, n. 199 del 2025):
 - **ecobonus:** stesse percentuali, 50% sull'abitazione principale e 36% negli altri casi;
 - **bonus mobili ed elettrodomestici:** **50%** su massimo **5.000 €**, solo se i lavori di ristrutturazione sono iniziati **dal 1° gennaio 2025** e comunque **prima** dell'acquisto. Si paga con bonifico o carta, non in contanti.
 
-Attenzione: per il **2027** la legge oggi in vigore prevede percentuali più basse, **36%** per l'abitazione principale e **30%** negli altri casi. Il disegno di legge di bilancio 2027, ancora in discussione in Parlamento, propone di mantenere le aliquote del 2026: finché non è approvato, **non è ufficiale**. Se hai lavori già pronti, conviene pagare nel 2026 con il **bonifico parlante** (causale con il riferimento alla legge, codice fiscale di chi detrae, codice fiscale o partita IVA della ditta).
+Per il **2027** la legge di bilancio (legge 242/2026, comma 19) mantiene per le ristrutturazioni le stesse percentuali: **50%** sull'abitazione principale e **36%** negli altri casi, sempre fino a 96.000 €. Quindi non serve correre a pagare entro dicembre. Paga sempre con il **bonifico parlante** (causale con il riferimento alla legge, codice fiscale di chi detrae, codice fiscale o partita IVA della ditta).
 
 Se vivi in una casa che non è tua, leggi la guida al [bonus ristrutturazione per il convivente](/blog/bonus-ristrutturazione-convivente-2026-detrazione).
 
@@ -157,7 +158,7 @@ Se sei adulto, no. Si detrae lo sport dei ragazzi da 5 a 18 anni, di solito i fi
 
 ### Conviene pagare i lavori di casa entro il 31 dicembre 2026?
 
-Per la legge oggi in vigore sì: nel 2026 la detrazione è del 50% sull'abitazione principale, mentre dal 2027 è prevista al 36%. La legge di bilancio 2027 potrebbe confermare le aliquote del 2026, ma non è ancora approvata.
+Non serve correre: anche nel 2027 resta il 50% sull'abitazione principale e il 36% negli altri casi (legge 242/2026, comma 19). Se paghi entro il 31 dicembre 2026, la spesa entra nel 730/2027.
 
 ### Chi può portare in detrazione le spese dei figli?
 
