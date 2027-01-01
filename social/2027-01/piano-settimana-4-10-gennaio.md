@@ -1,6 +1,6 @@
 # Piano social 4-10 gennaio 2027
 
-**DA APPROVARE da Antonio, testo per testo.** Preparato venerdì 1/1/2027 dall'attività settimanale. Regole: skill `post-social` (31/12/2026). Facebook si programma in GHL dopo l'ok; Instagram lo pubblica Antonio.
+**APPROVATO da Antonio il 1/1/2027 ("Ok") e programmato su Facebook in GHL lo stesso giorno** (ven 8/1 ore 10:00, dom 10/1 ore 12:30, link nel primo commento). Instagram lo pubblica Antonio. Preparato venerdì 1/1/2027 dall'attività settimanale. Regole: skill `post-social` (31/12/2026). Facebook si programma in GHL dopo l'ok; Instagram lo pubblica Antonio.
 
 Ufficio chiuso fino a domenica 10 gennaio, riapre lunedì 11 gennaio 2027 (`CLOSURES` e `HOURS` in `sito/src/consts.ts`, controllati il 1/1/2027).
 
@@ -11,8 +11,8 @@ Ufficio chiuso fino a domenica 10 gennaio, riapre lunedì 11 gennaio 2027 (`CLOS
 | lun 4/1 | 10:00 | Assegno Unico: 58 o 203 € (testi in `testi.md`) | già programmato su Facebook in GHL |
 | mar 5/1 | 12:30 | Caregiver: gli aiuti a Roma (testi in `testi.md`) | già programmato su Facebook in GHL |
 | gio 7/1 | 10:00 | Pensione casalinghe (testi in `testi.md`) | già programmato su Facebook in GHL |
-| ven 8/1 | 10:00 | Carta d'identità di carta valida fino al 31/12/2027 (testi in `social/2027-01-01-social-radar-carta-identita-31-dicembre-2027.md`) | proposta del radar del 1/1, da approvare |
-| dom 10/1 | 12:30 | **Nuovo:** domani riapriamo, cosa portare per l'ISEE 2027 | da approvare |
+| ven 8/1 | 10:00 | Carta d'identità di carta valida fino al 31/12/2027 (testi in `social/2027-01-01-social-radar-carta-identita-31-dicembre-2027.md`) | approvato, programmato su Facebook in GHL |
+| dom 10/1 | 12:30 | **Nuovo:** domani riapriamo, cosa portare per l'ISEE 2027 | approvato, programmato su Facebook in GHL |
 
 Agenda GHL letta il 1/1/2027 con il connettore (nessun errore): oltre ai tre post Facebook sopra, lun 4/1 ore 8:00 post della scheda Google sul caregiver e lun 11/1 ore 10:00 congedo di 24 mesi su Facebook. Mercoledì 6 (Epifania) e sabato 9 restano liberi.
 
