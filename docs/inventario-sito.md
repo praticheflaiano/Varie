@@ -1,6 +1,6 @@
 # Inventario del sito praticheflaiano.it
 
-Generato da `node sito/scripts/inventario.mjs` il 2026-12-31. Non modificare a mano: rigenerare.
+Generato da `node sito/scripts/inventario.mjs` il 2027-01-01. Non modificare a mano: rigenerare.
 Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno strumento, cercare qui (o `node sito/scripts/inventario.mjs <parola>`) che non esista già.
 
 ## Calcolatori (21)
@@ -137,7 +137,7 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/guida-730-2026-documenti-scadenze — Dichiarazione dei Redditi 730/2026: Guida Completa con Documenti e Scadenze (agg. 2026-12-25)
 - /blog/precompilata-2026-30-aprile-14-maggio — 730 Precompilato 2026: 30 aprile e 14 maggio (agg. 2026-04-28)
 - /blog/scadenze-30-novembre-2026-roma-acconto-irpef-tari — Scadenze 30 novembre 2026: acconto IRPEF, TARI Roma, rottamazione e APE sociale (agg. 2026-12-15)
-- /blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai — Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità (agg. 2026-12-23)
+- /blog/scadenze-gennaio-2027-roma-isee-colf-canone-rai — Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità (agg. 2027-01-01)
 
 ### assegno-unico
 - /blog/assegno-maternita-comune-2026-roma — Assegno di maternità dei Comuni 2026: chi può averlo, soglia ISEE, importo e come fare domanda a Roma (agg. 2026-11-27)
@@ -209,13 +209,13 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/invalidita-2026-cosa-spetta-34-46-67-74-100 — Invalidità civile 2027: cosa spetta con il 34, 46, 67, 74 e 100% (agg. 2026-12-31)
 - /blog/invalidita-civile-respinta-percentuale-bassa-ricorso-cosa-fare — Invalidità civile respinta o percentuale troppo bassa: ricorso, tempi e cosa fare (agg. 2026-12-23)
 - /blog/legge-104-comma-1-comma-3-differenza-benefici — Legge 104 comma 1 o comma 3: che differenza c'è e quali benefici dà (agg. 2026-11-29)
-- /blog/legge-caregiver-familiare-ddl-senato-contributo — Caregiver familiare: domanda INPS dal 4 gennaio 2027, requisiti e contributo (agg. 2026-12-31)
+- /blog/legge-caregiver-familiare-ddl-senato-contributo — Caregiver familiare: domanda INPS dal 4 gennaio 2027, requisiti e contributo (agg. 2027-01-01)
 - /blog/percentuale-invalidita-cuore-infarto-tabella-punti — Percentuale di invalidità per infarto e malattie del cuore: tabella, punti e cosa spetta (agg. 2026-12-31)
 - /blog/percentuale-invalidita-depressione-ansia-tabella-punti-cosa-spetta — Percentuale di invalidità per depressione e ansia: tabella, punti e cosa spetta (agg. 2026-12-31)
 - /blog/percentuale-invalidita-diabete-tabella-punti — Percentuale di invalidità per il diabete: tabella, punti e cosa spetta (agg. 2026-12-31)
 - /blog/percentuale-invalidita-tumore-tabella-punti-cosa-spetta — Percentuale di invalidità per il tumore: tabella, punti e cosa spetta (agg. 2026-12-31)
 - /blog/protesi-anca-ginocchio-percentuale-invalidita — Percentuale di invalidità con protesi all'anca o al ginocchio: tabella, punti e cosa spetta (agg. 2026-12-31)
-- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2026-12-31)
+- /blog/riforma-disabilita-roma-certificato-introduttivo-cosa-cambia — Invalidità civile a Roma: con la riforma basta il certificato del medico (agg. 2027-01-01)
 - /blog/trasporto-disabili-roma-lista-attesa-2027-domanda — Trasporto disabili Roma: domanda per la lista d'attesa 2027 entro il 15 gennaio (agg. 2026-11-23)
 - /blog/voto-fuori-sede-2027-domanda-31-dicembre-studenti-lavoratori-caregiver — Voto fuori sede 2027: domanda entro il 31 dicembre per studenti, lavoratori e caregiver fuori regione (agg. 2026-12-23)
 
@@ -265,8 +265,8 @@ Regola (Antonio, 28/11/2026): prima di creare una pagina, un articolo o uno stru
 - /blog/ape-sociale-2026-ultima-scadenza-30-novembre — APE sociale 2026: domande chiuse il 30 novembre. E nel 2027? (agg. 2026-12-31)
 - /blog/assegno-ordinario-invalidita-lavoro-riduzione-trattenuta-2027 — Assegno ordinario di invalidità e lavoro dipendente: quanto si riduce e quanto trattiene l'azienda (messaggio INPS 4111) (agg. 2026-12-30)
 - /blog/assegno-sociale-2026-importo-requisiti-domanda — Assegno sociale 2027: importo, requisiti, limiti di reddito anche per i coniugi e come fare domanda (agg. 2026-12-31)
-- /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: fino a quando è valida, chi deve cambiarla e come avere la CIE a Roma (agg. 2026-12-26)
-- /blog/carta-identita-over-70-validita-illimitata-cie — Carta d'identità dopo i 70 anni: validità illimitata, chi non deve più rinnovarla e chi sì (agg. 2026-12-26)
+- /blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma — Carta d'identità cartacea: fino a quando è valida, chi deve cambiarla e come avere la CIE a Roma (agg. 2027-01-01)
+- /blog/carta-identita-over-70-validita-illimitata-cie — Carta d'identità dopo i 70 anni: validità illimitata, chi non deve più rinnovarla e chi sì (agg. 2027-01-01)
 - /blog/casa-albergo-monteporzio-inps-bando-2026-domanda — Casa Albergo INPS Monteporzio: bando 2026 per pensionati ex dipendenti pubblici, domanda entro il 20 dicembre (agg. 2026-11-19)
 - /blog/cedolino-pensione-novembre-dicembre-2026-come-leggerlo — Cedolino pensione dicembre 2026: pagamento il 1° dicembre, tredicesima, 154,94 € e trattenute (agg. 2026-12-19)
 - /blog/contributi-figurativi-maternita-fuori-rapporto-lavoro-domanda — Contributi per la maternità avuta quando non lavoravi: come averli per la pensione (circolare INPS 120/2026) (agg. 2026-12-10)

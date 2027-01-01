@@ -3,7 +3,7 @@ title: "Invalidità civile a Roma: con la riforma basta il certificato del medic
 seo_title: "Invalidità civile a Roma: certificato medico e riforma 2026"
 slug: "riforma-disabilita-roma-certificato-introduttivo-cosa-cambia"
 date: 2026-11-11
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 category: "invalidita-civile"
 tags: ["invalidita", "legge-104", "inps", "guida", "novita"]
 meta_description: "Invalidità civile a Roma: dal 1° marzo 2026 basta il certificato medico introduttivo inviato all'INPS. Chi lo fa, quanto costa con noi, cosa fare dopo."
@@ -19,6 +19,7 @@ sources:
   - "INPS, dossier Riforma della disabilità, fase sperimentale - https://www.inps.it/it/it/inps-comunica/dossier/riforma-della-disabilita/fase-sperimentale.html"
   - "INPS, Messaggio n. 4115 del 9 dicembre 2026 (avvio in tutta Italia dal 1° gennaio 2027; nelle province non in sperimentazione domanda entro il 31 dicembre 2026) e Allegato n. 1 (province che entrano dal 2027, nel Lazio Latina, Rieti e Viterbo) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html"
   - "INPS, notizia del 18 dicembre 2026 'Certificato medico introduttivo: precisazione sull'invio dei dati socioeconomici' (il certificato avvia il procedimento; per le prestazioni economiche vanno comunicati all'INPS i dati socioeconomici, online o tramite patronato) - https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.certificato-medico-introduttivo-precisazione-sull-invio-dei-dati-socioeconomici.html"
+  - "Decreto-legge 31 dicembre 2026, n. 244 (Milleproroghe), art. 4, comma 4 (modifica l'art. 27 del D.Lgs. 29/2024: sperimentazione di 24 mesi, data del comma 8-ter spostata dal 1° gennaio 2028 al 1° gennaio 2029, nuovo comma 8-quater), G.U. n. 303 del 31/12/2026, in vigore dal 1/1/2027 - https://www.gazzettaufficiale.it/eli/gu/2026/12/31/303/sg/pdf"
   - "INPS, Messaggio n. 4374 del 29 dicembre 2026 (dal 1° gennaio 2027 certificato medico introduttivo in tutta Italia; restano le istruzioni del msg 1750/2026 per chi ha 70 anni o più; lettera di convocazione e certificato di disabilità inviati con SEND; ricevuta del certificato da consegnare all'assistito) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4374-del-29-12-2026_16458.html"
   - "INPS, Messaggio n. 4371 del 29 dicembre 2026 (dal 1° gennaio 2027 in tutta Italia il servizio SISDA per chiedere il progetto di vita; resta la domanda libera all'Ambito territoriale sociale) - https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4371-del-29-12-2026_16457.html"
   - "Legge 5 febbraio 1992, n. 104, art. 3, comma 3, nel testo modificato dal D.Lgs. 62/2024 - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;104~art3"
@@ -31,7 +32,7 @@ image_alt: "Riforma della disabilità a Roma: basta il certificato del medico"
 
 # Invalidità civile a Roma: con la riforma basta il certificato del medico
 
-**Ultimo aggiornamento: 31 dicembre 2026**
+**Ultimo aggiornamento: 1 gennaio 2027** (decreto Milleproroghe: regole di prima per gli anziani non autosufficienti)
 
 Dal **1° marzo 2026** chi vive a **Roma** chiede l'invalidità civile e gli altri riconoscimenti legati alla disabilità con una procedura nuova: **basta il certificato medico introduttivo**. Non c'è più la domanda da presentare a parte.
 
@@ -75,6 +76,8 @@ Conta dove sei **residente o domiciliato**. Nelle altre province resta la proced
 - La domanda la può presentare anche un **patronato**: se un tuo familiare vive in una di queste province, possiamo inviarla noi da Roma.
 
 Dal **1° gennaio 2027**, in tutta Italia, per avviare la pratica basta il **nuovo certificato medico introduttivo**, senza domanda. Per chi ha **70 anni o più** restano le regole del messaggio n. 1750 del 27 maggio 2026 (vedi sopra): lo conferma il messaggio INPS n. 4374 del 29 dicembre 2026, in attesa dei decreti sulla valutazione degli anziani.
+
+Il **decreto Milleproroghe** (D.L. 31 dicembre 2026, n. 244, art. 4, comma 4) ha allungato i tempi: la sperimentazione della valutazione unificata per gli anziani non autosufficienti dura **24 mesi** invece di 12 e nel comma 8-ter dell'art. 27 del D.Lgs. 29/2024 la data del **1° gennaio 2028** diventa **1° gennaio 2029**, mentre quella del 1° gennaio 2027 ora dipende dall'entrata in vigore del decreto ministeriale di attuazione. Il decreto non fissa una data di fine della sperimentazione. Dal 1° gennaio 2027 e fino alla fine della sperimentazione, **in tutta Italia**, per le visite medico-legali degli anziani non autosufficienti restano le **regole di prima** (legge 295/1990). L'INPS non ha ancora dato istruzioni su questo decreto: aggiorneremo la pagina quando escono.
 
 ## Cosa cambia per chi chiede l'invalidità a Roma?
 
@@ -150,7 +153,7 @@ Vieni da noi e pensiamo a tutto: raccogliamo con te la documentazione, ti spiegh
 No. Dal 1° marzo 2026 l'invio del certificato medico introduttivo avvia da solo la pratica.
 
 ### Ho più di 70 anni: basta il certificato anche per me?
-Non sempre. Se il medico certifica una malattia cronica e una perdita progressiva di autonomia, dal 1° giugno 2026 serve ancora la domanda all'INPS entro 90 giorni dal certificato.
+Non sempre. Se il medico certifica una malattia cronica e una perdita progressiva di autonomia, dal 1° giugno 2026 serve ancora la domanda all'INPS entro 90 giorni dal certificato. I criteri dei 70 anni sono quelli dell'INPS (messaggi 1750 e 4374/2026). Il decreto Milleproroghe (D.L. 244/2026) mantiene le regole di prima per le visite degli anziani non autosufficienti fino alla fine della sperimentazione, ora di 24 mesi: l'INPS non ha ancora dato istruzioni su questo.
 
 ### Chi può fare il certificato?
 Un medico certificatore abilitato sulla piattaforma dell'INPS.

@@ -137,5 +137,5 @@ No. Voti per le liste e i candidati della circoscrizione e del collegio del Comu
 
 ## Articoli correlati
 
-- [Carta d'identità cartacea: dopo il 31 gennaio 2027 non basta più](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma)
+- [Carta d'identità cartacea: fino a quando vale e come avere la CIE](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma)
 - [Legge sul caregiver familiare: cosa prevede il testo ora al Senato](/blog/legge-caregiver-familiare-ddl-senato-contributo)

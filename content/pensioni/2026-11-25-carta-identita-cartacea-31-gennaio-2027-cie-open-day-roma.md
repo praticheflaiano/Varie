@@ -3,12 +3,13 @@ title: "Carta d'identità cartacea: fino a quando è valida, chi deve cambiarla 
 seo_title: "Carta d'identità cartacea: fino a quando vale e cosa fare"
 slug: "carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma"
 date: 2026-11-25
-last_updated: 2026-12-26
+last_updated: 2027-01-01
 category: "pensioni"
 tags: ["carta-identita", "cie", "roma-capitale", "municipio-iii", "pensionati", "scadenze", "roma"]
-meta_description: "Carta d'identità cartacea: all'estero non vale più dal 3 agosto 2026, in Italia solo fino al 31 gennaio 2027. Cosa fare, costi e prenotazione a Roma."
+meta_description: "Carta d'identità cartacea: proroga al 31 dicembre 2027 in Italia col Milleproroghe, all'estero non vale più. Cosa fare e CIE a Roma."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
+  - "Decreto-legge 31 dicembre 2026, n. 244 (Milleproroghe), art. 1, comma 24, G.U. Serie generale n. 303 del 31/12/2026, in vigore dal 1/1/2027: nell'art. 11, comma 2, del D.L. 108/2026 \"fino al 31 gennaio 2027\" diventa \"fino al 31 dicembre 2027\" - https://www.gazzettaufficiale.it/eli/gu/2026/12/31/303/sg/pdf"
   - "Roma Capitale, notizia \"CIE, open day 12 e 13 dicembre\" (ex Punti di Informazione Turistica chiusi dal 26 dicembre al 3 gennaio, aperture straordinarie di nuovo dal 9 e 10 gennaio 2027) - https://www.comune.roma.it/web/it/notizia/cie-open-day-12-13-dicembre-2026.page"
   - "Roma Capitale, notizia del 15 dicembre 2026 \"CIE, open day 19 e 20 dicembre\" - https://www.comune.roma.it/web/it/notizia/cie-open-day-19-20-dicembre-2026.page"
   - "Decreto-legge 26 giugno 2026, n. 108, art. 11 (testo vigente), convertito con modificazioni dalla legge 4 agosto 2026, n. 142 (G.U. n. 182 del 7/8/2026) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-06-26;108~art11!vig="
@@ -23,25 +24,25 @@ sources:
   - "Agenda CIE del Ministero dell'Interno - https://www.prenotazionicie.interno.gov.it/"
 status: published
 type: scadenza
-deadline: 2027-01-31
+deadline: 2027-12-31
 image: "/og/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma.jpg"
-image_alt: "Carta d'identità cartacea valida fino al 31/1/2027: CIE a Roma"
+image_alt: "Carta d'identità cartacea valida in Italia fino al 31/12/2027: CIE a Roma"
 ---
 
 # Carta d'identità cartacea: fino a quando è valida, chi deve cambiarla e come avere la CIE a Roma
 
-**Ultimo aggiornamento: 26 dicembre 2026**
+**Ultimo aggiornamento: 1 gennaio 2027** (proroga al 31 dicembre 2027 del decreto Milleproroghe)
 
 Hai ancora la **vecchia carta d'identità di carta**? Qui trovi fino a quando puoi usarla, per cosa non basta più e come avere la **Carta d'Identità Elettronica (CIE)** a Roma.
 
-**Da quando non è più valida la carta d'identità cartacea?** Per l'estero dal **3 agosto 2026**. In Italia, se non è scaduta, si può ancora usare per pensione, INPS, sanità, uffici pubblici, posta e banca fino al **31 gennaio 2027** (art. 11 del decreto-legge 108/2026).
+**Da quando non è più valida la carta d'identità cartacea?** Per l'estero dal **3 agosto 2026**. In Italia, se non è scaduta, si può ancora usare per pensione, INPS, sanità, uffici pubblici, posta e banca fino al **31 dicembre 2027**: la data del 31 gennaio 2027 è stata spostata dal decreto Milleproroghe (D.L. 31 dicembre 2026, n. 244, art. 1, comma 24, in vigore dal 1° gennaio 2027).
 
 ## In breve
 
 | | |
 |---|---|
 | **Per l'espatrio** | la carta cartacea non vale più dal **3 agosto 2026**, anche se non è scaduta |
-| **Fino al 31 gennaio 2027** | la carta cartacea non scaduta vale ancora per pensione, INPS, sanità, assicurazioni, uffici pubblici, posta e atti giudiziari, banca e Poste |
+| **Fino al 31 dicembre 2027** (prima era il 31 gennaio) | la carta cartacea non scaduta vale ancora per pensione, INPS, sanità, assicurazioni, uffici pubblici, posta e atti giudiziari, banca e Poste |
 | **Contratti firmati entro il 3/8/2026** | per quel contratto la carta resta valida fino alla sua scadenza |
 | **Prossimo open day CIE a Roma** | le aperture straordinarie riprendono **sabato 9 e domenica 10 gennaio 2027**; sedi e orari non ancora indicati |
 | **Costo della CIE a Roma** | **22,21 €** |
@@ -51,26 +52,26 @@ Hai ancora la **vecchia carta d'identità di carta**? Qui trovi fino a quando pu
 
 ## Da quando non sarà più valida la carta d'identità cartacea?
 
-**Per l'estero non vale già dal 3 agosto 2026; in Italia vale ancora per alcuni servizi fino al 31 gennaio 2027.** Dal 3 agosto le carte d'identità cartacee hanno smesso di essere pienamente valide per effetto delle regole europee sui documenti d'identità. L'**articolo 11 del decreto-legge 26 giugno 2026, n. 108**, convertito con modificazioni dalla **legge 4 agosto 2026, n. 142**, ha però previsto due eccezioni valide in Italia. Ci sono quindi tre situazioni diverse.
+**Per l'estero non vale già dal 3 agosto 2026; in Italia vale ancora per alcuni servizi fino al 31 dicembre 2027.** Dal 3 agosto le carte d'identità cartacee hanno smesso di essere pienamente valide per effetto delle regole europee sui documenti d'identità. L'**articolo 11 del decreto-legge 26 giugno 2026, n. 108**, convertito con modificazioni dalla **legge 4 agosto 2026, n. 142**, ha però previsto due eccezioni valide in Italia. La prima, che doveva finire il 31 gennaio 2027, è stata prorogata al **31 dicembre 2027** dal **decreto-legge 31 dicembre 2026, n. 244** (Milleproroghe, art. 1, comma 24). Ci sono quindi tre situazioni diverse.
 
 1. **Viaggi all'estero.** La carta cartacea **non vale più per l'espatrio dal 3 agosto 2026**, qualunque sia la data di scadenza scritta sul documento. Per viaggiare servono la CIE o il passaporto.
-2. **Servizi essenziali in Italia, fino al 31 gennaio 2027.** Se la carta cartacea **non è scaduta**, nell'attesa della CIE puoi ancora usarla come documento di riconoscimento (art. 35 del DPR 445/2000) per:
+2. **Servizi essenziali in Italia, fino al 31 dicembre 2027.** Se la carta cartacea **non è scaduta**, nell'attesa della CIE puoi ancora usarla come documento di riconoscimento (art. 35 del DPR 445/2000) per:
    - l'**esercizio di diritti fondamentali**;
    - le prestazioni **sanitarie, previdenziali e assicurative** (per esempio INPS e ASL);
    - i rapporti con la **pubblica amministrazione** e con chi gestisce **servizi pubblici**;
    - la **consegna della posta** e degli **atti giudiziari**;
    - il **ritiro o il deposito di denaro** in **banca**, alle **Poste** e presso gli altri istituti che erogano servizi finanziari, compreso il **ritiro della pensione**.
 
-   Il decreto dice chiaramente che questa regola vale **fino al 31 gennaio 2027**.
+   Il D.L. 108/2026 diceva **fino al 31 gennaio 2027**; il Milleproroghe ha cambiato la data in **31 dicembre 2027**. Il decreto è in vigore dal 1° gennaio 2027 e il Parlamento deve convertirlo in legge entro 60 giorni: se la data cambia ancora, aggiorneremo questa pagina.
 3. **Contratti già firmati.** Se hai usato la carta cartacea per firmare un contratto (per esempio con una banca o un gestore di luce e gas) **entro il 3 agosto 2026**, per **quel contratto** la carta resta valida fino alla scadenza scritta sul documento. Non devi cambiarla solo per continuare quel rapporto.
 
 Secondo la nota della Presidenza del Consiglio (Ufficio legislativo del Ministro per la pubblica amministrazione) del 26 giugno 2026, dal 3 agosto 2026 la carta cartacea **non si può più usare per attivare un nuovo SPID** o altre identità digitali, né per **firmare nuovi contratti**. Le identità digitali già attivate prima di quella data restano valide **fino alla scadenza della carta** con cui sono state attivate.
 
 ## Cosa succede se ho ancora la carta d'identità cartacea?
 
-**Non puoi più usarla per viaggiare e per firmare nuovi contratti; dal 1° febbraio 2027 finisce anche la proroga per gli altri usi.**
+**Non puoi più usarla per viaggiare e per firmare nuovi contratti; per pensione, banca, Poste e uffici pubblici vale fino al 31 dicembre 2027, se non è scaduta.**
 
-| Cosa devi fare | Fino al 31 gennaio 2027 | Dal 1° febbraio 2027 |
+| Cosa devi fare | Fino al 31 dicembre 2027 | Dal 1° gennaio 2028 |
 |---|---|---|
 | Ritirare la pensione, andare in banca o alle Poste | sì, se non è scaduta | serve un altro documento |
 | Pratiche INPS, ASL, uffici pubblici | sì, se non è scaduta | serve un altro documento |
@@ -83,7 +84,7 @@ Al posto della carta cartacea puoi usare la CIE, il **passaporto** o la **patent
 
 ## Chi ha ancora la carta d'identità cartacea cosa deve fare?
 
-**Deve chiedere la Carta d'Identità Elettronica, senza aspettare la data scritta sulla vecchia carta.** In pratica:
+**Deve chiedere la Carta d'Identità Elettronica entro il 2027, senza aspettare la data scritta sulla vecchia carta.** Con la proroga c'è più tempo: puoi evitare le code dei primi mesi. In pratica:
 
 1. **Prenota** sull'Agenda CIE, oppure scrivi al tuo Municipio per un appuntamento prioritario (i dettagli sono più sotto).
 2. **Prepara** fototessera, vecchio documento e carta per pagare: a Roma la CIE costa **22,21 €**.
@@ -123,7 +124,7 @@ In alternativa all'Agenda CIE, anche senza aspettare un open day, Roma Capitale 
 
 ## Tre casi pratici
 
-**Maria, 78 anni, Tufello.** Ha la carta cartacea che scade nel 2028 e ritira la pensione allo sportello delle Poste. Fino al 31 gennaio 2027 può continuare a usarla. Dal 1° febbraio 2027 la regola transitoria finisce: le conviene prenotare la CIE adesso, per esempio scrivendo al Municipio III per un appuntamento prioritario o al prossimo open day.
+**Maria, 78 anni, Tufello.** Ha la carta cartacea che scade nel 2028 e ritira la pensione allo sportello delle Poste. Con la proroga può continuare a usarla fino al 31 dicembre 2027. Non deve correre, ma le conviene prenotare la CIE con calma nel 2027: avendo più di 70 anni, la nuova non scade più.
 
 **Giorgio, 66 anni, Conca d'Oro.** Ha la carta cartacea non scaduta e a gennaio vuole andare a trovare la figlia in Spagna. Per l'espatrio la carta cartacea non vale più dal 3 agosto 2026: gli servono la CIE o il passaporto prima di partire. Solo nei casi di urgenza può chiedere al Comune il documento provvisorio, che però alcuni Stati potrebbero non accettare.
 
@@ -141,11 +142,11 @@ Siamo un **CAF UNSIC e Patronato ENASC** a **Vigne Nuove**, nel Centro Acquisti 
 
 ### La carta d'identità cartacea è ancora valida?
 
-Per l'espatrio no, dal 3 agosto 2026. Se non è scaduta, come documento di riconoscimento puoi usarla fino al 31 gennaio 2027 per pensione, INPS, sanità, assicurazioni, uffici pubblici, posta, banca e Poste (art. 11 del D.L. 108/2026). Per i contratti firmati entro il 3 agosto 2026 vale fino alla sua scadenza, solo per quel contratto.
+Per l'espatrio no, dal 3 agosto 2026. Se non è scaduta, come documento di riconoscimento puoi usarla fino al 31 dicembre 2027 per pensione, INPS, sanità, assicurazioni, uffici pubblici, posta, banca e Poste (art. 11 del D.L. 108/2026, con la proroga del D.L. 244/2026). Per i contratti firmati entro il 3 agosto 2026 vale fino alla sua scadenza, solo per quel contratto.
 
 ### Posso ritirare la pensione alle Poste con la carta d'identità cartacea?
 
-Sì, se non è scaduta, fino al 31 gennaio 2027. Dopo quella data la regola transitoria finisce: ti servirà la Carta d'Identità Elettronica o un altro documento valido, come il passaporto o la patente.
+Sì, se non è scaduta, fino al 31 dicembre 2027 (prima la data era il 31 gennaio 2027: l'ha spostata il decreto Milleproroghe). Dopo quella data la regola transitoria finisce: ti servirà la Carta d'Identità Elettronica o un altro documento valido, come il passaporto o la patente.
 
 ### Posso andare all'estero con la carta d'identità cartacea?
 

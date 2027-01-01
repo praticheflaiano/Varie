@@ -3,7 +3,7 @@ title: "Carta d'identità dopo i 70 anni: validità illimitata, chi non deve pi�
 seo_title: "Carta d'identità over 70: validità illimitata, chi rinnova"
 slug: "carta-identita-over-70-validita-illimitata-cie"
 date: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2027-01-01
 category: "pensioni"
 tags: ["carta-identita", "cie", "over-70", "pensionati", "roma-capitale", "documenti"]
 meta_description: "Chi ha più di 70 anni deve rinnovare la carta d'identità? La CIE rilasciata dal 30 luglio 2026 non scade. Vecchie CIE, carta cartacea, costi e uso a Roma."
@@ -26,7 +26,7 @@ image_alt: "Carta d'identità dopo i 70 anni: validità illimitata"
 
 # Carta d'identità dopo i 70 anni: validità illimitata, chi non deve più rinnovarla e chi sì
 
-**Ultimo aggiornamento: 26 dicembre 2026**
+**Ultimo aggiornamento: 1 gennaio 2027**
 
 Hai più di 70 anni e ti hanno detto che la carta d'identità non scade più? È vero, ma non per tutte le carte. Conta **quando** l'hai chiesta e **che tipo** di carta hai. Qui trovi chi può stare tranquillo, chi deve ancora rinnovarla e come si fa a Roma.
 
@@ -76,7 +76,7 @@ Tra la richiesta e la consegna della CIE, la **ricevuta** che ti danno allo spor
 
 ## Ho più di 70 anni e la carta cartacea: devo cambiarla?
 
-**Sì. La carta di carta va sostituita anche se hai 80 o 90 anni e anche se la data scritta sopra non è passata.** Per l'estero non vale più dal 3 agosto 2026. In Italia, se non è scaduta, puoi usarla ancora per pensione, INPS, sanità, uffici pubblici, posta e per ritirare o versare soldi in banca, ma solo **fino al 31 gennaio 2027**.
+**Sì. La carta di carta va sostituita anche se hai 80 o 90 anni e anche se la data scritta sopra non è passata.** Per l'estero non vale più dal 3 agosto 2026. In Italia, se non è scaduta, puoi usarla ancora per pensione, INPS, sanità, uffici pubblici, posta e per ritirare o versare soldi in banca, ma solo **fino al 31 dicembre 2027** (il decreto Milleproroghe, D.L. 31 dicembre 2026, n. 244, art. 1, comma 24, ha spostato la data dal 31 gennaio).
 
 Tutte le regole, gli open day e l'email del Municipio III sono nella guida alla [carta d'identità cartacea](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma).
 
@@ -139,6 +139,6 @@ Conta l'età il giorno della richiesta. Prima del compleanno ricevi una CIE con 
 
 ## Articoli correlati
 
-- [Carta d'identità cartacea: cosa succede dopo il 31 gennaio 2027](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma)
+- [Carta d'identità cartacea: proroga al 31 dicembre 2027](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma)
 - [Pensione di gennaio 2027: data di pagamento e cedolino](/blog/pensione-gennaio-2027-data-pagamento-cedolino)
 - [Canone RAI 2027: esenzione over 75](/blog/canone-rai-2027-esenzione-over-75-non-detenzione)
