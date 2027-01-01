@@ -32,7 +32,7 @@
  *   il percorso non conta la vista tra le malattie quando per la legge sei cieco civile (src/lib/invalidita-percorso.ts).
  */
 
-export const STATI_AGGIORNATO = "31 dicembre 2026";
+export const STATI_AGGIORNATO = "1 gennaio 2027";
 
 export interface Fonte {
   t: string;
@@ -89,6 +89,7 @@ const F = {
     url: "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/05/Circolare_15269/Allegati/16790_Messaggio-numero-1750-del-27-05-2026.pdf",
   },
   msg4115: { t: "INPS, messaggio n. 4115 del 9 dicembre 2026 (riforma in tutta Italia dal 1° gennaio 2027)", url: "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html" },
+  milleproroghe2027: { t: "Decreto-legge 31 dicembre 2026, n. 244 (Milleproroghe), art. 4, comma 4, Gazzetta Ufficiale n. 303 del 31/12/2026", url: "https://www.gazzettaufficiale.it/eli/gu/2026/12/31/303/sg/pdf" },
   msg1750: { t: "INPS, Disabilità over 70: le novità dal 1° giugno (messaggio n. 1750 del 27 maggio 2026)", url: "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.05.disabilit-over-70-le-novit-dal-1-giugno.html" },
   msg4465: {
     t: "INPS, messaggio 4465 del 27/12/2024, allegato 1",
@@ -298,9 +299,9 @@ export const INFO: Record<IdInfo, Scheda & { paragrafi: string[] }> = {
       "Se la risposta è sì a tutte e due, si usa il certificato di prima e devi presentare anche la domanda amministrativa all'INPS, entro 90 giorni dal certificato. La puoi fare tu con SPID, CIE o CNS, oppure con un patronato o un'associazione di categoria (ANMIC, ENS, UIC, ANFFAS). Poi l'accertamento segue le regole di prima: invalidità civile, cecità, sordità e legge 104.",
       "Se la risposta è no a una delle due o a tutte e due, vale la procedura nuova: il certificato è l'unica richiesta.",
       "Fuori dalle province della riforma si segue la procedura di prima per tutti, a qualsiasi età.",
-      "Il motivo: la riforma per gli anziani è stata rinviata, con la sperimentazione dal 1 gennaio 2027 e l'avvio in tutta Italia dal 1 gennaio 2028.",
+      "Il motivo: la riforma per gli anziani è stata rinviata. Il decreto Milleproroghe (D.L. 31/12/2026 n. 244, art. 4, comma 4) ha portato la sperimentazione a 24 mesi, ha spostato dal 1 gennaio 2028 al 1 gennaio 2029 una delle date dell'art. 27 del D.Lgs. 29/2024 e dice che dal 1 gennaio 2027, fino alla fine della sperimentazione, in tutta Italia per le visite medico-legali degli anziani non autosufficienti restano le regole di prima (legge 295/1990).",
     ],
-    fonti: [F.msg1750, F.msg1750pdf, F.inpsAccertamento],
+    fonti: [F.msg1750, F.msg1750pdf, F.inpsAccertamento, F.milleproroghe2027],
   },
   legge104: {
     titolo: "La legge 104 non dà una percentuale",

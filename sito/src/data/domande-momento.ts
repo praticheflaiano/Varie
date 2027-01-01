@@ -33,7 +33,7 @@ export const DOMANDE_MOMENTO: DomandaMomento[] = [
   {
     domanda: "Da quando non è più valida la carta d'identità cartacea?",
     risposta:
-      "Per l'estero dal **3 agosto 2026**. In Italia, se non è scaduta, si può ancora usare per pensione, INPS, sanità, uffici pubblici, posta e banca fino al **31 gennaio 2027**.",
+      "Per l'estero dal **3 agosto 2026**. In Italia, se non è scaduta, si può ancora usare per pensione, INPS, sanità, uffici pubblici, posta e banca fino al **31 dicembre 2027** (proroga del decreto Milleproroghe: prima era il 31 gennaio 2027).",
     href: "/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma",
   },
   {

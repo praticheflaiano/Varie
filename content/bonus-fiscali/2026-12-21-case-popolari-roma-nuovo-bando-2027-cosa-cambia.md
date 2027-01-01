@@ -72,7 +72,7 @@ Roma Capitale prevede anche **forme di assistenza** per chi ha poca dimestichezz
 
 In pratica, per essere pronto quando apre il bando:
 
-1. **Procurati un'identità digitale** (SPID o CIE) se non ce l'hai. Se hai ancora la carta d'identità di carta, conviene chiedere la CIE: come documento di riconoscimento la carta cartacea vale solo fino al 31 gennaio 2027.
+1. **Procurati un'identità digitale** (SPID o CIE) se non ce l'hai. Se hai ancora la carta d'identità di carta, conviene chiedere la CIE: non serve più per attivare un nuovo SPID e come documento di riconoscimento la carta cartacea vale solo fino al 31 dicembre 2027 (proroga del D.L. 244/2026).
 2. **Tieni a portata di mano** i documenti che descrivono la tua situazione, per esempio: atto di sfratto, sentenza di separazione con l'assegno di mantenimento, verbali di invalidità o di handicap, contratto d'affitto.
 3. **Aspetta il bando** per sapere quali documenti e quali requisiti economici servono davvero: non spendere soldi per pratiche prima di conoscerli.
 
@@ -115,5 +115,5 @@ Il Comune annuncia particolare attenzione alla disabilità, con punteggi diversi
 ## Articoli correlati
 
 - [ISEE 2027: quando farlo e quali documenti servono a Roma](/blog/isee-2027-documenti-quando-rinnovare-roma)
-- [Carta d'identità cartacea valida fino al 31 gennaio 2027](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma)
+- [Carta d'identità cartacea valida fino al 31 dicembre 2027](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma)
 - [Bonus bollette 2027: soglie ISEE e importi](/blog/bonus-bollette-2027-isee-luce-gas-acqua)

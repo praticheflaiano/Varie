@@ -3,10 +3,10 @@ title: "Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RA
 seo_title: "Scadenze gennaio 2027 a Roma: ISEE, colf e canone RAI"
 slug: "scadenze-gennaio-2027-roma-isee-colf-canone-rai"
 date: 2026-12-15
-last_updated: 2026-12-23
+last_updated: 2027-01-01
 category: "730-redditi"
 tags: ["scadenza", "gennaio", "isee", "colf", "canone-rai", "roma"]
-meta_description: "Scadenze di gennaio 2027 a Roma: ISEE nuovo, contributi colf entro l'11, canone RAI, carta d'identità cartacea, rottamazione e bonus mamme. Aiuto al CAF."
+meta_description: "Scadenze di gennaio 2027 a Roma: ISEE nuovo, contributi colf entro l'11, canone RAI, rottamazione, bonus mamme e proroga della carta d'identità. Aiuto al CAF."
 author: "Redazione Centro Pratiche Flaiano"
 sources:
   - "D.P.C.M. 5 dicembre 2013, n. 159, art. 10 (la DSU vale fino al 31 dicembre dell'anno in cui è presentata) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2013-12-05;159"
@@ -19,7 +19,8 @@ sources:
   - "INPS, scheda Pagamento dei contributi al lavoratore domestico, aggiornata al 20 marzo 2026 (quarto trimestre dal 1° al 10 gennaio; se l'ultimo giorno è domenica o festivo il versamento slitta al giorno successivo non festivo) - https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50061.pagamento-dei-contributi-al-lavoratore-domestico.html"
   - "Agenzia delle Entrate, Provvedimento del Direttore n. 45059 del 24/03/2016 (dichiarazione di non detenzione del televisore: entro il 31 gennaio per tutto l'anno, dal 1° febbraio al 30 giugno per il secondo semestre)"
   - "Agenzia delle Entrate, Dichiarazione sostitutiva canone TV (scheda) - https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/canone-tv/dichiarazione-sostitutiva-canone-tv"
-  - "Decreto-legge 26 giugno 2026, n. 108, art. 11, convertito dalla legge 4 agosto 2026, n. 142 (carta d'identità cartacea valida in Italia fino al 31 gennaio 2027) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-06-26;108~art11!vig="
+  - "Decreto-legge 26 giugno 2026, n. 108, art. 11, convertito dalla legge 4 agosto 2026, n. 142 (carta d'identità cartacea valida in Italia fino al 31 gennaio 2027, termine prorogato al 31/12/2027 dal D.L. 244/2026) - https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-06-26;108~art11!vig="
+  - "Decreto-legge 31 dicembre 2026, n. 244 (Milleproroghe), art. 1, comma 24, G.U. n. 303 del 31/12/2026, in vigore dal 1/1/2027 (carta d'identità cartacea valida in Italia fino al 31 dicembre 2027) - https://www.gazzettaufficiale.it/eli/gu/2026/12/31/303/sg/pdf"
   - "Legge 30 dicembre 2025, n. 199, art. 1, commi 83-95 (rottamazione-quinquies) - https://www.normattiva.it/eli/stato/LEGGE/2025/12/30/199/CONSOLIDATED"
   - "Decreto-legge 13 maggio 2011, n. 70, art. 7, comma 1, lett. h) (versamenti che scadono di sabato o festivo rinviati al primo giorno lavorativo successivo)"
   - "Agenzia delle entrate-Riscossione, Definizione agevolata (Rottamazione-quinquies) - https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies/"
@@ -38,7 +39,7 @@ image_alt: "Calendario delle scadenze di gennaio 2027 a Roma: ISEE, colf, canone
 
 # Scadenze gennaio 2027 a Roma: ISEE, pensione, contributi colf, canone RAI, rottamazione e carta d'identità
 
-**Ultimo aggiornamento: 23 dicembre 2026**
+**Ultimo aggiornamento: 1 gennaio 2027** (carta d'identità cartacea prorogata al 31 dicembre 2027)
 
 Gennaio è il mese in cui **scade l'ISEE** e si riparte da capo con bonus e assegni. Se abiti a Roma, qui trovi in ordine le date da segnare tra fine dicembre e il 1° febbraio 2027, con cosa fare per ognuna. Non tutte riguardano tutti: guarda le righe che fanno al caso tuo.
 
@@ -51,7 +52,8 @@ Gennaio è il mese in cui **scade l'ISEE** e si riparte da capo con bonus e asse
 | **lunedì 4 gennaio (Poste) / martedì 5 gennaio (banche)** | **pensione** con l'aumento provvisorio del 3,2% | pensionati INPS |
 | **11 gennaio** (lunedì) | **contributi di colf e badanti** di ottobre-dicembre 2026 | famiglie con colf, badante o baby sitter |
 | **13 e 15 gennaio** | domanda per la lista d'attesa del **trasporto disabili** di Roma | maggiorenni con 104 grave e CUDE, o ciechi e ipovedenti gravi |
-| **31 gennaio** (domenica) | **canone RAI**: dichiarazione di non detenzione; finisce la validità in Italia della **carta d'identità cartacea**; **bonus mamme** se il requisito è maturato a dicembre | chi non ha la TV; chi ha ancora la carta di carta; mamme lavoratrici |
+| **31 gennaio** (domenica) | **canone RAI**: dichiarazione di non detenzione; **bonus mamme** se il requisito è maturato a dicembre | chi non ha la TV; mamme lavoratrici |
+| **non più il 31 gennaio** | la **carta d'identità cartacea** non scaduta vale in Italia **fino al 31 dicembre 2027** (proroga del decreto Milleproroghe) | chi ha ancora la carta di carta |
 | **1° febbraio** (lunedì) | rata della **rottamazione-quinquies**; ultimo giorno per la **domanda di definizione agevolata** di Roma su mense e nidi | chi ha aderito; famiglie con debiti fino al 2024 verso Roma Capitale |
 
 > [Prenota per le scadenze di gennaio](/prenota): ISEE 2027 gratis, contributi colf e canone RAI nel nostro ufficio di Roma Vigne Nuove.
@@ -60,7 +62,7 @@ Gennaio è il mese in cui **scade l'ISEE** e si riparte da capo con bonus e asse
 
 ## Cosa scade a gennaio 2027?
 
-**Le date più importanti sono l'11 gennaio (contributi di colf e badanti) e il 31 gennaio (canone RAI e carta d'identità cartacea).** Ma il primo lavoro dell'anno è rifare l'ISEE, perché quello del 2026 non vale più. Qui sotto trovi ogni scadenza spiegata in breve, con il link alla guida completa.
+**Le date più importanti sono l'11 gennaio (contributi di colf e badanti) e il 31 gennaio (canone RAI).** La carta d'identità cartacea non scade più a gennaio: è stata prorogata al 31 dicembre 2027. Ma il primo lavoro dell'anno è rifare l'ISEE, perché quello del 2026 non vale più. Qui sotto trovi ogni scadenza spiegata in breve, con il link alla guida completa.
 
 ## Cosa fare prima del 31 dicembre 2026?
 
@@ -110,9 +112,9 @@ Il 31 gennaio 2027 cade di **domenica** e lo scadenzario dell'Agenzia delle Entr
 
 ## La carta d'identità di carta vale ancora dopo il 31 gennaio?
 
-**No: la carta d'identità cartacea non scaduta vale in Italia solo fino al 31 gennaio 2027** (art. 11 del D.L. 108/2026). Per l'espatrio non vale già più dal 3 agosto 2026.
+**Sì: la carta d'identità cartacea non scaduta vale in Italia fino al 31 dicembre 2027.** Il termine del 31 gennaio 2027 (art. 11 del D.L. 108/2026) è stato spostato dal decreto Milleproroghe (D.L. 31 dicembre 2026, n. 244, art. 1, comma 24), in vigore dal 1° gennaio 2027 e da convertire in legge entro 60 giorni. Per l'espatrio non vale già più dal 3 agosto 2026.
 
-Fino a quella data la puoi usare per pensione, INPS, sanità, banca, Poste e uffici pubblici. Dopo serve la **carta d'identità elettronica (CIE)**, che a Roma si chiede ai Municipi con prenotazione. Date degli open day e cosa portare: [carta d'identità cartacea fino al 31 gennaio 2027](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma).
+Fino a quella data la puoi usare per pensione, INPS, sanità, banca, Poste e uffici pubblici. Dopo serve la **carta d'identità elettronica (CIE)**, che a Roma si chiede ai Municipi con prenotazione. Date degli open day e cosa portare: [carta d'identità cartacea: fino a quando vale](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma).
 
 ## Rottamazione e debiti con Roma Capitale: cosa scade il 1° febbraio?
 
@@ -154,7 +156,7 @@ Entro il 31 gennaio 2027, che è domenica: conviene inviarla entro venerdì 29 g
 
 ### Con la carta d'identità di carta posso andare in banca a febbraio 2027?
 
-Dal 1° febbraio 2027 finisce la regola transitoria e banca e Poste possono non accettarla più, anche se non è scaduta. Fa eccezione solo il contratto firmato con quella carta entro il 3 agosto 2026. Meglio prenotare subito la carta d'identità elettronica.
+Sì, se non è scaduta: con la proroga del decreto Milleproroghe vale per banca, Poste, pensione e uffici pubblici fino al 31 dicembre 2027. Non vale per viaggiare all'estero né per firmare nuovi contratti o attivare un nuovo SPID. Conviene comunque prenotare la carta d'identità elettronica nel corso del 2027.
 
 ### Se non faccio l'ISEE a gennaio perdo l'Assegno Unico?
 

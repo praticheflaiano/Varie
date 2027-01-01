@@ -10,7 +10,7 @@
  *   non autosufficienza certificata;
  * - art. 2 c. 3: chi è pagato per assistere la stessa persona può essere caregiver ma non ha il contributo;
  * - art. 2 c. 5: profili: a) prevalente, convivente, almeno 91 ore a settimana, persona con NON AUTOSUFFICIENZA attestata (il solo
- *   verbale 104 non basta; l'accompagnamento non è nominato: esito prudente: la notizia INPS del 31/12/2026 non lo chiarisce, circ. 135/2026 da leggere); b) convivente, da 30 a meno di 91; c) non convivente, almeno 30; d) da 10 a meno di 30;
+ *   verbale 104 non basta; l'accompagnamento non è nominato: esito prudente; la circ. INPS 135/2026, letta il 1/1/2027, conferma solo che l'accompagnamento degli invalidi civili (L. 18/1980) basta per il riconoscimento, e per il profilo a) e il contributo ripete "persona in condizione di non autosufficienza" senza chiarire); b) convivente, da 30 a meno di 91; c) non convivente, almeno 30; d) da 10 a meno di 30;
  * - art. 4 c. 3 lett. e): il non convivente ha la residenza nello stesso comune, in uno limitrofo o entro 40 km (nessuna eccezione per i
  *   genitori); art. 2 c. 4 e art. 3 c. 2: fino a tre caregiver, più di uno solo se convivono con l'assistito; i genitori sono caregiver del
  *   figlio anche se non conviventi;

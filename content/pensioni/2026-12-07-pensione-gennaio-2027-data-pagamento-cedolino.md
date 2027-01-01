@@ -85,7 +85,7 @@ Tutte le date INPS del mese (pensioni, Assegno unico, NASpI, ADI) sono nella pag
 
 **Sì, ma solo se l'importo totale è fino a 1.000 euro netti.** Sopra questa cifra devi comunicare all'INPS un conto (banca o Poste) con il servizio "Cambiare le coordinate di accredito della pensione". Se prendi più pensioni, l'INPS te le paga insieme, con un unico pagamento.
 
-Se ritiri allo sportello, controlla il documento: la [carta d'identità cartacea](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma) non scaduta si può usare solo fino al **31 gennaio 2027**.
+Se ritiri allo sportello, controlla il documento: la [carta d'identità cartacea](/blog/carta-identita-cartacea-31-gennaio-2027-cie-open-day-roma) non scaduta si può usare fino al **31 dicembre 2027** (proroga del decreto Milleproroghe, D.L. 244/2026).
 
 ## Di quanto aumenta la pensione a gennaio 2027?
 
