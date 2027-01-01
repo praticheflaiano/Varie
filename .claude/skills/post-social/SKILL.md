@@ -38,7 +38,7 @@ Dettagli tecnici di GHL (API e caricamento CSV): `.claude/skills/post-social/ghl
 ## 3. Immagine e video
 - Solo **viola #5B3DF5 e bianco**; niente foto di persone reali, niente loghi di enti (Antonio, 31/12/2026).
 - Video: Antonio in camera, pannelli di fianco a lui (mai sopra il viso), clip brevi; dopo l'export controllare che si veda bene sul telefono.
-- Scheda Google: la copertina dell'articolo in `sito/public/og/`. `genera-og-card.py --formato quadrato` usa anche verde lime e rosa: non usarlo per Facebook e Instagram.
+- Scheda Google: la copertina dell'articolo in `sito/public/og/`, mai quelle delle pagine servizio (`p-*.jpg`): mostrano prezzi ("gratis", "da 10 €"). Testi di esempio: `social/2027-01/google/testi.md`. `genera-og-card.py --formato quadrato` usa anche verde lime e rosa: non usarlo per Facebook e Instagram.
 - Verticale 1080x1350: `node scripts/social-img.js <dati.json>` (Playwright del sistema; campi `pill`, `title`, `items`, `out`; esempio `social/2027-01/05-caregiver-roma.json`; i font Bricolage Grotesque e Inter vanno nella cartella fonts accanto allo script, ignorata da git).
 - Per avere un URL pubblico copia l'immagine in `sito/public/social/` e pubblica il sito (skill `pubblica-sito`), oppure caricala nella libreria media di GHL (`ghl.md`).
 - Le grafiche sono originali (Instagram premia i contenuti originali): mai immagini prese da altri.
