@@ -12,14 +12,15 @@ from dateutil.relativedelta import relativedelta
 # PARAMETRI NORMATIVI  (aggiornare SOLO qui, con fonte e data)
 # =====================================================================
 PARAMS = {
-  "versione": "2026-11-11",
+  "versione": "2027-01-02",
   "fonti": [
     "L. 199/2025 (Bilancio 2026); INPS circ. 28/2026 e msg 558/2026 (speranza di vita 2027-2028)",
     "INPS circ. 41/2026; L. 213/2023 c.162 (finestre CPDEL/CPS/CPI/CPUG)",
     "DD Min. Lavoro-MEF 16/10/2026 (coefficienti trasformazione 2027-2028); DD 20/11/2024 (2025-2026)",
     "INPS msg 707/2026 (rivalutazione montanti, decorrenze 2026); nota ISTAT/Min. Lavoro 21/10/2026 (tasso 2026 = 6,3359%)",
     "Quota retributiva: D.Lgs. 503/1992 (quote A e B); INPS msg 707/2026 all. 1-2 (coefficienti di rivalutazione delle retribuzioni); INPS circ. 6/2026 (tetto pensionabile 56.224 euro)",
-    "DDL Bilancio 2027 A.C. 3174 art. 51 (APE sociale 2027: 63a6m) - NON ancora legge",
+    "L. 30/12/2026 n. 242 (Bilancio 2027, GU n. 302 S.O. 48), art. 1: c. 29 (IRPEF solo 2027), c. 210-211 (APE sociale 2027), c. 212-221 (Quota 64)",
+    "INPS circ. 134/2026 all. 2 (assegno sociale 563,72 e trattamento minimo 631,43 dal 1/1/2027: valori provvisori)",
   ],
   # requisiti per ANNO DI MATURAZIONE: (anni, mesi). Anni >2028 = 2028 'salvo adeguamenti' (provvisorio)
   "vecchiaia_eta":          {2026:(67,0), 2027:(67,1), 2028:(67,3)},
@@ -31,17 +32,19 @@ PARAMS = {
   "precoci":                {2026:(41,0), 2027:(41,1), 2028:(41,3)},
   "invalidi80_uomini":      {2026:(61,0), 2027:(61,1), 2028:(61,3)},   # 2027-28: Camera, Servizio Studi 20/03/2026
   "invalidi80_donne":       {2026:(56,0), 2027:(56,1), 2028:(56,3)},
-  "ape_sociale_eta":        {2026:(63,5), 2027:(63,6)},                # 2027 da DDL; dopo 2027 non prevista
+  "ape_sociale_eta":        {2026:(63,5), 2027:(63,6)},                # 2027: L. 242/2026 c. 210; dopo 2027 non prevista
+  # Quota 64 (L. 242/2026 c. 212-221): requisiti entro il 31/12/2026, domanda entro il 30/04/2027, decorrenza non prima del 1/05/2027
+  "quota64": {"eta":(64,0), "anni_uomini":39, "anni_donne":38, "requisiti_entro":"2026-12-31", "domanda_entro":"2027-04-30", "non_prima":"2027-05-01", "tetto_minimi":4},
   # deroghe (esclusi dall'adeguamento 2027-2028)
   "gravosi_vecchiaia_eta": (66,7), "gravosi_anticipata_u": (42,10), "gravosi_anticipata_d": (41,10),
   "gravosi_precoci": (41,0),
   # finestre (mesi) per anticipata/precoci gestioni esclusive PA per anno di maturazione
   "finestra_pa": {2024:3, 2025:4, 2026:5, 2027:7, 2028:9},   # requisiti maturati entro il 2024: 3 mesi (INPS circ. 78/2024)
-  "assegno_sociale": {2026: 546.24},     # mensile; anni successivi = rivalutato con ipotesi (default 2%/anno)
+  "assegno_sociale": {2026: 546.24, 2027: 563.72},     # mensile; 2027 provvisorio (INPS circ. 134/2026); anni successivi = rivalutato con ipotesi (default 2%/anno)
   # soglia dell'anticipata contributiva: 3,0 volte l'assegno sociale, 3,2 dal 1/1/2030 (DL 201/2011 art. 24 c. 11 vigente)
   "soglia_ac": {"base":3.0, "base_dal_2030":3.2, "donna_1_figlio":2.8, "donna_2_figli":2.6},
   # trattamento minimo mensile (INPS circ. 153/2025): l'anticipata contributiva non supera 5 volte il minimo fino all'eta' di vecchiaia
-  "trattamento_minimo": {2026: 611.85},
+  "trattamento_minimo": {2026: 611.85, 2027: 631.43},   # 2027 provvisorio (INPS circ. 134/2026)
   # massimale contributivo per chi non ha anzianita' al 31/12/1995 (INPS circ. 6/2026)
   "massimale_contributivo": {2026: 122295.00},
   # coefficienti di trasformazione (%) per eta' intera
@@ -83,6 +86,7 @@ PARAMS = {
   "finestre_lunghe_pa": ["CPDEL","CPS","CPI","CPUG"],
   # fisco 2026
   "irpef": [(28000,0.23),(50000,0.33),(None,0.43)],
+  "irpef_2027": [(28000,0.23),(55000,0.33),(None,0.43)],   # solo per il 2027 (L. 242/2026 c. 29); detrazioni invariate
   "add_reg_lazio": "1,73% se reddito <= 28.000; oltre: 1,73% fino a 15.000 + 3,33% sull'eccedenza; -60 euro tra 28.000 e 30.000",
   "add_com_roma": 0.009,
   "add_com_roma_esenzione": 14000,   # esente fino a 14.000 euro di imponibile (delib. A.C. 186/2024; 2026 da riconfermare sull'elenco MEF)
@@ -396,13 +400,13 @@ class Caso:
         if decorrenza.year > self.oggi.year:
             futuro = (f"le retribuzioni future crescono del {self.cresc*100:.0f}% l'anno oltre l'inflazione, come indicato nel questionario," if self.cresc > 0
                       else "le retribuzioni future sono considerate ferme al valore attuale")
-            canale_note.append(f"Importi in moneta di oggi: {futuro} e coefficienti, tetti e soglie sono quelli del 2026.")
+            canale_note.append(f"Importi in moneta di oggi: {futuro} e coefficienti, tetti e soglie sono gli ultimi pubblicati (2026, e 2027 dove gia' noti).")
         lordo_annuo = quota_c + (quota_r or 0)
         return {"montante": round(M,2), "coeff_trasf_%": round(coeff,4), "tabella_coeff": tabk,
                 "quota_contributiva_annua": round(quota_c,2),
                 "quota_retributiva_annua": None if quota_r is None else round(quota_r,2),
                 "lordo_annuo": round(lordo_annuo,2), "lordo_mensile_13": round(lordo_annuo/13,2),
-                "netto_mensile_13_stima": round(netto_annuo(lordo_annuo)/13,2), "affidabilita": conf}
+                "netto_mensile_13_stima": round(netto_annuo(lordo_annuo, decorrenza.year)/13,2), "affidabilita": conf}
 
     # ------------------- ricerca data di maturazione -------------------
     def scan(self, ok, start=None, anni_max=45):
@@ -433,10 +437,13 @@ class Caso:
         if y <= ult: return t[max(y, min(t))]
         return t[ult] * (1 + self.perequazione) ** (y - ult)   # ipotesi di rivalutazione annua
 
+    def trattamento_minimo(self, y):
+        return req(PARAMS["trattamento_minimo"], y)
+
 # =====================================================================
-def irpef(R):
+def irpef(R, anno=None):
     imp, prev = 0.0, 0.0
-    for lim, al in PARAMS["irpef"]:
+    for lim, al in PARAMS["irpef_2027" if anno == 2027 else "irpef"]:
         top = R if lim is None else min(R, lim)
         if top > prev: imp += (top - prev) * al
         if lim is None or R <= lim: break
@@ -454,10 +461,10 @@ def add_lazio(R):
     if R <= 30000: a -= 60
     return a
 
-def netto_annuo(R):
+def netto_annuo(R, anno=None):
     if R <= 8500: return R
     add_com = 0.0 if R <= PARAMS["add_com_roma_esenzione"] else R*PARAMS["add_com_roma"]
-    return R - irpef(R) - add_lazio(R) - add_com
+    return R - irpef(R, anno) - add_lazio(R) - add_com
 
 # =====================================================================
 def calcola(inp):
@@ -578,13 +585,13 @@ def calcola(inp):
         if found:
             if found[0] != mat: note.append(f"Requisiti eta'/contributi raggiunti il {mat.isoformat()} ma soglia importo superata solo dopo.")
             r = add("Pensione anticipata contributiva", found[0], 3, note, {"soglia_mensile": round(found[1],2)})
-            tetto = 5 * PARAMS["trattamento_minimo"][max(PARAMS["trattamento_minimo"])]
+            tetto = 5 * c.trattamento_minimo(d(r["decorrenza"]).year)
             im = r.get("importo") or {}
             if im.get("lordo_mensile_13", 0) > tetto:
                 # fino all'eta' di vecchiaia l'anticipata contributiva non supera 5 volte il trattamento minimo (DL 201/2011 art. 24 c. 11)
                 im["lordo_mensile_pieno_dalla_vecchiaia"] = im["lordo_mensile_13"]
                 im["lordo_mensile_13"] = round(tetto, 2); im["lordo_annuo"] = round(tetto * 13, 2)
-                im["netto_mensile_13_stima"] = round(netto_annuo(tetto * 13) / 13, 2)
+                im["netto_mensile_13_stima"] = round(netto_annuo(tetto * 13, d(r["decorrenza"]).year) / 13, 2)
                 r["note"].append(f"Fino all'eta' della pensione di vecchiaia l'importo non puo' superare 5 volte il trattamento minimo ({eur(tetto)} al mese): poi si riceve l'importo pieno ({eur(im['lordo_mensile_pieno_dalla_vecchiaia'])}).")
         else:
             add("Pensione anticipata contributiva", None, 0, note, stato="soglia importo non raggiunta prima dei 71 anni" if mat else None)
@@ -633,14 +640,39 @@ def calcola(inp):
         def ok_ape(dt):
             if dt.year > max(PARAMS["ape_sociale_eta"]): return False
             if cat_ape == "gravoso" and not gravoso_a(dt): return False
-            return dt >= eta_raggiunta(c.nascita, req(PARAMS["ape_sociale_eta"], dt.year)) and \
-                   c.tot_weeks(dt) >= (min_c - rid)*SETT_ANNO - 1e-6
+            if dt < eta_raggiunta(c.nascita, req(PARAMS["ape_sociale_eta"], dt.year)) or c.tot_weeks(dt) < (min_c - rid)*SETT_ANNO - 1e-6: return False
+            if c.sistema == "contributivo puro":
+                # Primo accredito dal 1996: solo dal 2027 e se la pensione maturata arriva all'assegno sociale (L. 242/2026 c. 210)
+                if dt.year < 2027: return False
+                dec = c.decorrenza(dt, 0)
+                return c.importo(dec, [])["lordo_mensile_13"] >= c.assegno_sociale(dec.year)
+            return True
         mat = c.scan(ok_ape)
-        note.append(f"Categoria: {cat_ape}; contributi minimi {min_c - rid} anni. Indennita' max 1.500 euro lordi x 12, fino alla vecchiaia. 2027 subordinata all'approvazione della Legge di Bilancio.")
+        note.append(f"Categoria: {cat_ape}; contributi minimi {min_c - rid} anni. Indennita' max 1.500 euro lordi x 12, fino alla vecchiaia. Nel 2027 servono 63 anni e 6 mesi (L. 242/2026, c. 210); le date per le domande 2027 le comunica l'INPS.")
+        if c.sistema == "contributivo puro": note.append("Chi ha il primo contributo dal 1996 puo' averla solo dal 2027 e se la pensione maturata arriva almeno all'importo dell'assegno sociale.")
         r = add("APE sociale (indennita' ponte)", mat, 0, note, importo=False)
         if mat:
             dec = d(r["decorrenza"]); im = c.importo(dec, [])
             r["importo"] = {"indennita_mensile_lorda_12": round(min(1500.0, im["lordo_annuo"]/13),2), "affidabilita": im["affidabilita"]}
+
+    # 7-bis. QUOTA 64 (L. 242/2026 c. 212-221) ------------------------
+    # Date e requisiti si calcolano; l'importo no: e' tutto contributivo anche per gli anni prima del 1996 (D.Lgs. 180/1997), calcolo d'ufficio.
+    q64 = PARAMS["quota64"]; fine26 = d(q64["requisiti_entro"]); min64 = q64["anni_donne" if sesso_f else "anni_uomini"]*SETT_ANNO
+    if c.oggi <= d(q64["domanda_entro"]) and fine26 >= eta_raggiunta(c.nascita, q64["eta"]):
+        w26 = c.tot_weeks(fine26)
+        if w26 >= min64 - 1e-6:
+            dec = max(c.oggi.replace(day=1) + relativedelta(months=1), d(q64["non_prima"])); a, m = eta_at(c.nascita, dec)
+            tetto = q64["tetto_minimi"] * c.trattamento_minimo(dec.year)
+            out.append({"canale": "Quota 64", "stato": "GIA' MATURATO" if c.oggi >= fine26 else "da maturare", "data_maturazione": fine26.isoformat(),
+                        "finestra_mesi": 0, "decorrenza": dec.isoformat(), "eta_alla_decorrenza": f"{a}a {m}m", "contributi_alla_decorrenza": fmt_am(c.tot_weeks(dec)),
+                        "note": [f"Quota 64, misura sperimentale: 64 anni e {int(min64/SETT_ANNO)} anni di contributi entro il 31/12/2026. La domanda si fa solo entro il 30/04/2027.",
+                                 "Quota 64: decorrenza dal mese dopo la domanda, non prima del 1/05/2027. Scuola: 1/09/2027; AFAM: 1/11/2027, con domanda di cessazione entro il 28/02/2027.",
+                                 f"Quota 64, importo NON calcolato in questa stima: la pensione e' tutta contributiva, anche per gli anni prima del 1996, e di solito e' piu' bassa. Fino all'eta' della vecchiaia non supera {eur(tetto)} lordi al mese (4 volte il trattamento minimo). Va calcolata dall'ufficio prima di decidere.",
+                                 "Quota 64: fino all'eta' della vecchiaia non si puo' lavorare, salvo lavoro autonomo occasionale fino a 5.000 euro lordi l'anno.",
+                                 "Quota 64 non vale per militari, Forze di polizia, polizia penitenziaria, vigili del fuoco operativi e Guardia di finanza. Per i dipendenti pubblici la buonuscita arriva quando si sarebbero raggiunti i requisiti ordinari."]})
+        elif w26 >= min64 - 3*SETT_ANNO:
+            add("Quota 64", None, 0, [f"Servivano {int(min64/SETT_ANNO)} anni di contributi entro il 31/12/2026: nell'estratto ne risultano {fmt_am(w26)}. Controlla se mancano periodi (anche in altre gestioni INPS, sommabili) prima del 30/04/2027, termine per la domanda."],
+                stato="requisito dei contributi non raggiunto al 31/12/2026")
 
     # 8. USURANTI / NOTTURNI ---------------------------------------
     if usurante:
@@ -669,7 +701,7 @@ def calcola(inp):
     for x in out:
         if vec and x is not vec and x.get("decorrenza") and x["decorrenza"] > vec["decorrenza"] and not x["canale"].startswith("APE"):
             x["stato"] += " (irrilevante: dopo la vecchiaia)"
-    valide = [x for x in out if x.get("decorrenza") and "NON RAGGIUNTA" not in x.get("stato","") and not x["canale"].startswith("APE")]
+    valide = [x for x in out if x.get("decorrenza") and "NON RAGGIUNTA" not in x.get("stato","") and not x["canale"].startswith(("APE", "Quota 64"))]   # Quota 64: senza importo non e' confrontabile
     if valide:
         prima = min(valide, key=lambda x: x["decorrenza"]); res["prima_uscita_pensione"] = {"canale": prima["canale"], "decorrenza": prima["decorrenza"]}
     return res
@@ -701,7 +733,7 @@ def to_md(r):
             L.append(f"**{x['canale']}**"); L += [f"- {n}" for n in dict.fromkeys(x["note"])]
     if r["avvisi"]:
         L.append("\n## Avvisi sui dati"); L += [f"- {n}" for n in r["avvisi"]]
-    L.append("\n_Stima indicativa: l'importo definitivo è determinato dall'INPS alla liquidazione. Netto stimato come media su 13 mensilita', con IRPEF 2026 e addizionali Lazio e Roma, pensione come unico reddito, senza altre detrazioni._")
+    L.append("\n_Stima indicativa: l'importo definitivo è determinato dall'INPS alla liquidazione. Netto stimato come media su 13 mensilita', con IRPEF in vigore e addizionali Lazio e Roma 2026, pensione come unico reddito, senza altre detrazioni._")
     return "\n".join(L)
 
 if __name__ == "__main__":

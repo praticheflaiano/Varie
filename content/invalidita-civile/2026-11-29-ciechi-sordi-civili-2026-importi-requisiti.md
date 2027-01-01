@@ -160,7 +160,7 @@ No: serve la sordità dalla nascita o arrivata entro i 12 anni. Se è arrivata d
 Sì, se hai i requisiti di tutte e due: la pensione (con il limite di reddito, dai 18 anni all'età dell'assegno sociale) e l'indennità di comunicazione (senza limiti) si ricevono insieme.
 
 ### Gli importi cambiano ogni anno?
-Sì, cambiano dal 1° gennaio di ogni anno con una circolare INPS di dicembre. Quelli di questa guida sono del 2027 (circolare INPS n. 134 del 30/12/2026); le pensioni sono calcolate con l'aumento provvisorio, in attesa della legge di bilancio, e potrebbe esserci un conguaglio.
+Sì, cambiano dal 1° gennaio di ogni anno con una circolare INPS di dicembre. Quelli di questa guida sono del 2027 (circolare INPS n. 134 del 30/12/2026); le pensioni sono calcolate con l'aumento provvisorio: se quello definitivo sarà diverso, l'INPS farà un conguaglio.
 
 ## Articoli correlati
 

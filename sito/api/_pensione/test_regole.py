@@ -86,7 +86,7 @@ for figli, attesa in attese.items():
 r = m.calcola(caso("1975-04-12", "F", base, imponibile=34000))
 ac = canale(r, "Pensione anticipata contributiva")
 if ac.get("decorrenza"):
-    vicino(ac["soglia_mensile"], 3.2 * 546.24, "soglia dal 2030 per una donna senza figli")
+    vicino(ac["soglia_mensile"], 3.2 * 563.72, "soglia dal 2030 per una donna senza figli")
 ricco = anni(1996, 2025, imponibile=95000) + [{"anno": 2026, "gestione": "FPLD", "settimane": 45, "figurative": 0, "imponibile": 82000}]
 r = m.calcola(caso("1962-06-01", "M", ricco, imponibile=95000))
 ac = canale(r, "Pensione anticipata contributiva")
@@ -246,3 +246,27 @@ assert alternativa({"esito": r62, "ipotesi": fino62["proiezione"]}, lavora, "202
 fino27 = copy.deepcopy(grav); fino27["proiezione"]["fino_a"] = "2027-07-31"
 assert alternativa({"esito": m.calcola(fino27), "ipotesi": fino27["proiezione"]}, lavora, "2026-11-12")["avviso"] == "", "uscita vicina: nessun avviso"
 print("OK: avvisi sugli importi non garantiti")
+
+# ---- Legge di bilancio 2027 (L. 242/2026): Quota 64 (c. 212-221), APE sociale (c. 210), IRPEF del solo 2027 (c. 29)
+def q64(nascita, sesso, da, oggi="2027-01-02", **altro):
+    k = caso(nascita, sesso, anni(da, 2026), **altro); k["data_calcolo"] = oggi
+    return m.calcola(k), next((c for c in m.calcola(k)["canali"] if c["canale"] == "Quota 64"), None)
+r, q = q64("1962-12-31", "M", 1988)            # 64 anni proprio il 31/12/2026, 39 anni esatti (1988-2026)
+uguale((q["decorrenza"], q["stato"]), ("2027-05-01", "GIA' MATURATO"), "Quota 64: ultimo giorno utile")
+assert "importo" not in q and any("2.525,72" in n for n in q["note"]), "Quota 64: niente importo, tetto 4 x 631,43"
+assert r["prima_uscita_pensione"]["canale"] != "Quota 64", "senza importo non diventa la prima uscita"
+uguale(q64("1963-01-01", "M", 1988)[1], None, "64 anni il 1/1/2027: fuori")
+assert not q64("1962-06-01", "M", 1989)[1].get("decorrenza"), "38 anni: un uomo resta fuori"
+uguale(q64("1962-06-01", "F", 1989)[1]["decorrenza"], "2027-05-01", "38 anni: una donna rientra")
+uguale(q64("1962-06-01", "M", 1985, oggi="2027-04-30")[1]["decorrenza"], "2027-05-01", "ultimo giorno per la domanda")
+uguale(q64("1962-06-01", "M", 1985, oggi="2027-05-01")[1], None, "termine per la domanda passato")
+ape = {"condizioni": {"categoria_ape": "disoccupato"}, "continua": False}
+a = canale(m.calcola(caso("1963-09-15", "M", anni(1990, 2026), **ape)), "APE")
+uguale(a["data_maturazione"], "2027-03-15", "APE sociale 2027 a 63 anni e 6 mesi")
+assert any("242/2026" in n for n in a["note"]) and not any("subordinata" in n for n in a["note"])
+a = canale(m.calcola(caso("1963-05-01", "M", anni(1996, 2026), **ape)), "APE")
+uguale(a["data_maturazione"][:4], "2027", "primo contributo dal 1996: APE sociale solo dal 2027")
+assert not canale(m.calcola(caso("1963-05-01", "M", anni(1996, 2026, imponibile=6000), **ape)), "APE").get("decorrenza"), "contributivo sotto l'assegno sociale: niente APE"
+vicino(m.irpef(60000) - m.irpef(60000, 2027), 500.0, "IRPEF 2027: 5.000 euro al 33% invece che al 43%")
+vicino(m.irpef(30000), m.irpef(30000, 2027), "IRPEF 2027: fino a 50.000 euro non cambia nulla")
+print("OK: legge di bilancio 2027")

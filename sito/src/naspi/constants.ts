@@ -34,7 +34,8 @@ export const NASPI_CONSTANTS = {
 };
 
 // Scaglioni IRPEF 2026 (L. 199/2025 - Legge di Bilancio 2026)
-// Seconda fascia ridotta dal 35% al 33%.
+// Seconda fascia ridotta dal 35% al 33%. Per il solo 2027 il secondo scaglione arriva a 55.000 € (L. 242/2026, c. 29):
+// qui non cambia nulla, perché la NASpI (importo massimo mensile) resta sempre nel primo scaglione.
 export const IRPEF_BRACKETS_2026 = {
     FIRST_LIMIT: 28000,
     SECOND_LIMIT: 50000,

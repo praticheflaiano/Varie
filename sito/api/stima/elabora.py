@@ -536,10 +536,11 @@ def confronto_simulazione(sim, esito):
 
 # Parametri non definitivi o con scadenza (dalla tabella di validità della skill): (testo, da quando avvisare, canale interessato o None)
 SCADENZE_PARAMETRI = [
-    ("APE sociale 2027: il requisito (63 anni e 6 mesi) è previsto solo dal disegno di legge di bilancio, non ancora legge.", "2026-01-01", "APE sociale"),
+    ("APE sociale 2027: 63 anni e 6 mesi (legge 242/2026); le date per le domande del 2027 le deve ancora comunicare l'INPS.", "2027-01-01", "APE sociale"),
+    ("Quota 64: la domanda si fa solo entro il 30 aprile 2027. L'importo non è in questa stima: chiedi il calcolo all'ufficio prima di decidere.", "2026-12-31", "quota 64"),
     ("Pensione di vecchiaia per invalidi dal 2027: requisiti da verificare prima di farvi affidamento.", "2026-01-01", "invalid"),
-    ("Assegno sociale e soglie d'importo sono quelli del 2026: dal 2027 cambiano con la rivalutazione.", "2027-01-01", None),
-    ("Il netto è calcolato con IRPEF e addizionali del 2026.", "2027-01-01", None),
+    ("Assegno sociale e trattamento minimo del 2027 sono provvisori (circolare INPS 134/2026): possono cambiare di poco con il conguaglio.", "2027-01-01", None),
+    ("Il netto usa l'IRPEF in vigore e le addizionali del 2026: quelle del 2027 possono cambiare.", "2027-01-01", None),
     ("Coefficienti di trasformazione validi fino al 2028: gli importi vanno ricalcolati con quelli nuovi.", "2028-12-01", None),
 ]
 

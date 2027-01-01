@@ -3,7 +3,7 @@ title: "Finita la NASpI cosa spetta? ADI, SFL, Assegno Unico, ISEE corrente e pe
 seo_title: "Dopo la NASpI cosa posso richiedere? ADI, SFL e altri aiuti"
 slug: "finita-naspi-cosa-spetta-adi-sfl"
 date: 2026-11-27
-last_updated: 2026-12-31
+last_updated: 2027-01-02
 category: "naspi-disoccupazione"
 tags: ["naspi", "assegno-di-inclusione", "sfl", "isee", "assegno-unico", "siisl", "disoccupati"]
 meta_description: "Finita la NASpI cosa spetta? ADI, SFL da 500 € al mese, ISEE corrente, Assegno Unico e pensione. Ti diciamo cosa chiedere, a Roma: ISEE gratis."
@@ -26,7 +26,7 @@ image_alt: "Finita la NASpI: ADI, SFL, ISEE corrente e altri aiuti"
 
 # Finita la NASpI cosa spetta? ADI, SFL, Assegno Unico, ISEE corrente e pensione
 
-**Ultimo aggiornamento: 31 dicembre 2026**
+**Ultimo aggiornamento: 2 gennaio 2027**
 
 La NASpI sta per finire e non hai ancora un lavoro? La NASpI non si proroga, ma non resti per forza senza niente. Con un **ISEE basso** puoi chiedere l'**Assegno di inclusione** o il **Supporto per la formazione e il lavoro**, e un **ISEE aggiornato** può alzare l'Assegno Unico. Ecco cosa controllare, con il nostro CAF e patronato a Roma.
 
@@ -123,7 +123,7 @@ Da noi la **domanda, il rinnovo o la variazione** dell'Assegno Unico costano **1
 
 **Sì: i periodi di NASpI sono coperti da contributi figurativi** (scheda INPS), che finiscono nel tuo estratto conto.
 
-Se hai **almeno 63 anni e 5 mesi** e **30 anni di contributi** e hai **finito tutta la NASpI**, guarda l'**APE sociale**: le domande di verifica del 2026 si sono chiuse il **30 novembre 2026**. Per il 2027 è prorogata con età minima di **63 anni e 6 mesi** (legge 242/2026, comma 210): le date per le domande le dirà l'INPS (dettagli nell'articolo sull'[APE sociale 2026](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)).
+Se nel 2027 hai **almeno 63 anni e 6 mesi** e **30 anni di contributi** e hai **finito tutta la NASpI**, guarda l'**APE sociale**: è prorogata a tutto il 2027 (legge 242/2026, comma 210). Le domande di verifica del 2026 si sono chiuse il **30 novembre 2026**; le date per le domande le dirà l'INPS (dettagli nell'articolo sull'[APE sociale 2026](/blog/ape-sociale-2026-ultima-scadenza-30-novembre)).
 
 ## Cambia qualcosa nel 2027 per ADI e SFL?
 

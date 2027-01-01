@@ -799,7 +799,7 @@
    "ente": "INPS",
    "livello": "nazionale",
    "categoria": "pensione",
-   "a_chi_spetta": "Chi ha almeno 63 anni e 5 mesi e almeno 30 anni di contributi (36 per i lavori gravosi, 32 per alcune categorie come edili e ceramisti) ed è disoccupato che ha finito la NASpI, caregiver, invalido dal 74% o addetto a lavori gravosi. Regole 2026: valeva per chi matura i requisiti entro il 31/12/2026; prorogata al 2027 da 63 anni e 6 mesi (L. 242/2026, comma 210), date INPS in arrivo.",
+   "a_chi_spetta": "Chi nel 2027 ha almeno 63 anni e 6 mesi e almeno 30 anni di contributi (36 per i lavori gravosi, 32 per alcune categorie come edili e ceramisti) ed è disoccupato che ha finito la NASpI, caregiver, invalido dal 74% o addetto a lavori gravosi. Prorogata a tutto il 2027 (L. 242/2026, comma 210), anche per chi ha il primo contributo dal 1996 se la pensione maturata arriva all'assegno sociale.",
    "requisiti": {
     "residenza": "italia",
     "isee_max": null,
@@ -808,7 +808,7 @@
     "eta": {
      "min": 63,
      "max": null,
-     "nota": "63 anni e 5 mesi"
+     "nota": "63 anni e 6 mesi"
     },
     "lavoro": [
      "disoccupato",
@@ -834,7 +834,7 @@
    "scadenza": {
     "tipo": "data_fissa",
     "data": null,
-    "testo": "Domande di verifica 2026 chiuse: l'ultima scadenza era il 30 novembre 2026. Per il 2027 serve una nuova proroga con la legge di bilancio 2027, al 15 dicembre 2026 ancora in discussione in Parlamento: requisiti e date non sono ancora certi."
+    "testo": "Domande di verifica 2026 chiuse: l'ultima scadenza era il 30 novembre 2026. La misura è prorogata al 2027 (legge 242/2026): le date per le nuove domande le deve ancora comunicare l'INPS."
    },
    "stato": "finestra_chiusa",
    "come_si_chiede": "Domanda di verifica dei requisiti all'INPS (online, Contact Center o patronato); chi ha già i requisiti presenta anche la domanda di APE sociale.",
@@ -858,13 +858,17 @@
     {
      "titolo": "INPS - APE Sociale: verifica requisiti (scheda)",
      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.ape-sociale---anticipo-pensionistico---verifica-requisiti.html"
+    },
+    {
+     "titolo": "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 210",
+     "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
     }
    ],
    "campi_da_riverificare": [
-    "APE sociale 2027: è solo nella legge di bilancio 2027, non ancora approvata"
+    "APE sociale 2027: date delle domande (messaggio o circolare INPS in arrivo)"
    ],
-   "nota_motore": "Mostrare solo se età >= 60 (il quiz ha la fascia 60-64: 'forse', serve avere 63 anni e 5 mesi entro il 31/12/2026).",
-   "verificato_il": "2026-11-14"
+   "nota_motore": "Mostrare solo se età >= 60 (il quiz ha la fascia 60-64: 'forse', serve avere 63 anni e 6 mesi entro il 31/12/2027).",
+   "verificato_il": "2027-01-02"
   },
   {
    "id": "prestazione-universale-anziani",
@@ -872,10 +876,10 @@
    "ente": "INPS",
    "livello": "nazionale",
    "categoria": "anziani",
-   "a_chi_spetta": "Persone di 80 anni o più, con bisogno assistenziale gravissimo riconosciuto dall'INPS, indennità di accompagnamento, ISEE sociosanitario fino a 6.000 €, non ricoverate in RSA.",
+   "a_chi_spetta": "Persone di 80 anni o più, con bisogno assistenziale gravissimo riconosciuto dall'INPS, indennità di accompagnamento, ISEE sociosanitario fino a 12.000 € nel 2027 (erano 6.000 €), non ricoverate in RSA.",
    "requisiti": {
     "residenza": "italia",
-    "isee_max": 6000,
+    "isee_max": 12000,
     "isee_tipo": "ISEE sociosanitario",
     "figli": null,
     "eta": {
@@ -896,13 +900,13 @@
    },
    "scadenza": {
     "tipo": "data_fissa",
-    "data": "2026-12-31",
-    "testo": "Misura sperimentale fino al 31 dicembre 2026. La proroga al 2027 è solo una proposta della legge di bilancio 2027, non ancora approvata."
+    "data": "2027-12-31",
+    "testo": "Misura sperimentale prorogata fino al 31 dicembre 2027 (legge 242/2026, comma 232)."
    },
-   "stato": "scadenza_vicina",
+   "stato": "aperto",
    "come_si_chiede": "Domanda all'INPS, anche con patronato. Decorre dal mese di presentazione.",
    "il_centro_controlla": [
-    "ISEE sociosanitario sotto 6.000 €",
+    "ISEE sociosanitario fino a 12.000 €",
     "Livello di bisogno gravissimo (criteri DM 155/2024)",
     "Che l'assistente abbia un contratto regolare"
    ],
@@ -917,12 +921,16 @@
     {
      "titolo": "INPS - Decreto Anziani - Prestazione Universale (scheda, agg. 8/6/2026)",
      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.decreto-anziani-prestazione-universale.html"
+    },
+    {
+     "titolo": "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 232",
+     "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
     }
    ],
    "campi_da_riverificare": [
-    "proroga 2027 (art. 53 legge di bilancio 2027, non approvata)"
+    "scheda INPS aggiornata con la soglia ISEE 2027 di 12.000 €"
    ],
-   "verificato_il": "2026-11-14"
+   "verificato_il": "2027-01-02"
   },
   {
    "id": "permessi-104-congedo",
