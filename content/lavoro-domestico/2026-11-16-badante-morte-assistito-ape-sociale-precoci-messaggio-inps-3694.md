@@ -3,7 +3,7 @@ title: "Badante o colf rimasta senza lavoro per la morte dell'assistito: ora val
 seo_title: "Badante senza lavoro per morte dell'assistito: APE sociale"
 slug: "badante-morte-assistito-ape-sociale-precoci-messaggio-inps-3694"
 date: 2026-11-16
-last_updated: 2026-12-31
+last_updated: 2027-01-02
 category: "lavoro-domestico"
 tags: ["badanti", "colf", "lavoro-domestico", "pensione", "inps", "disoccupati", "novita"]
 meta_description: "Morte dell'assistito: per l'INPS la badante o la colf è come licenziata e può chiedere APE sociale o pensione precoci (messaggio 3694/2026). Aiuto a Roma."
@@ -23,7 +23,7 @@ image_alt: "Badante senza lavoro per la morte dell'assistito: APE sociale e prec
 
 # Badante o colf rimasta senza lavoro per la morte dell'assistito: ora vale come licenziamento per l'APE sociale
 
-**Ultimo aggiornamento: 31 dicembre 2026** (domande APE sociale 2026 chiuse il 30 novembre; proroga 2027 nella legge di bilancio)
+**Ultimo aggiornamento: 2 gennaio 2027** (domande APE sociale 2026 chiuse il 30 novembre; proroga 2027 nella legge di bilancio)
 
 Quando muore la persona che assistevi, il rapporto di lavoro domestico finisce. Fino a oggi non era chiaro se questa fine contasse come un **licenziamento** per chiedere l'**APE sociale** o la **pensione anticipata dei lavoratori precoci**. Con il **messaggio n. 3694 del 12 novembre 2026** l'INPS ha chiarito di sì.
 
@@ -54,7 +54,7 @@ Le sedi INPS devono quindi esaminare così le domande di APE sociale e di pensio
 
 Il messaggio non cambia i requisiti. Risolve solo il dubbio sul **modo in cui è finito il lavoro**. Servono comunque, ad esempio:
 
-- **APE sociale (disoccupati):** almeno **63 anni e 5 mesi**, almeno **30 anni di contributi** e aver **finito di prendere la NASpI**. Per le donne i contributi richiesti scendono di 12 mesi per figlio, fino a due anni. Tutti i dettagli nella nostra [guida all'APE sociale 2026](/blog/ape-sociale-2026-ultima-scadenza-30-novembre).
+- **APE sociale (disoccupati):** almeno **63 anni e 6 mesi** nel 2027 (erano 63 e 5 mesi nel 2026), almeno **30 anni di contributi** e aver **finito di prendere la NASpI**. Per le donne i contributi richiesti scendono di 12 mesi per figlio, fino a due anni. Tutti i dettagli nella nostra [guida all'APE sociale 2026](/blog/ape-sociale-2026-ultima-scadenza-30-novembre).
 - **Precoci (disoccupati):** almeno **12 mesi di contributi prima dei 19 anni**, i contributi richiesti per la pensione anticipata dei precoci e la NASpI terminata **da almeno tre mesi**. Requisiti aggiornati nei [requisiti pensione 2027](/blog/requisiti-pensione-2027-vecchiaia-anticipata).
 
 Anche i lavoratori domestici possono avere la **NASpI** quando perdono il lavoro involontariamente (per esempio per licenziamento o per la morte del datore): se non l'hai ancora chiesta, guarda la nostra pagina [NASpI](/naspi).
@@ -98,7 +98,7 @@ Sì. Il messaggio parla di lavoratori domestici in generale, quindi anche colf e
 
 ### Basta questo per avere l'APE sociale?
 
-No. Servono anche l'età (almeno 63 anni e 5 mesi), almeno 30 anni di contributi (meno per le mamme) e aver finito la NASpI. Il messaggio chiarisce solo che la morte del datore conta come licenziamento.
+No. Servono anche l'età (almeno 63 anni e 6 mesi nel 2027), almeno 30 anni di contributi (meno per le mamme) e aver finito la NASpI. Il messaggio chiarisce solo che la morte del datore conta come licenziamento.
 
 ### Posso ancora fare domanda di APE sociale?
 

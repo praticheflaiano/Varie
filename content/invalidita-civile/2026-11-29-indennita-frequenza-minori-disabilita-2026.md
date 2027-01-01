@@ -81,7 +81,7 @@ Tre cose da sapere:
 
 - Il limite è sul **reddito del minore**, non su quello dei genitori.
 - L'INPS la paga **per tutta la durata della frequenza**.
-- Gli importi cambiano ogni anno. Quelli del 2027 sono calcolati con l'aumento provvisorio, in attesa della legge di bilancio: potrebbe esserci un conguaglio.
+- Gli importi cambiano ogni anno. Quelli del 2027 sono calcolati con l'aumento provvisorio: se quello definitivo sarà diverso, l'INPS farà un conguaglio.
 
 ## Con quali altre prestazioni non si può avere?
 

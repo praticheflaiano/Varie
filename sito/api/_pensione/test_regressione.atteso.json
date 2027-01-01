@@ -1,6 +1,6 @@
 {
  "motore": "conteggi_pensione.py",
- "versione_parametri": "2026-11-11",
+ "versione_parametri": "2027-01-02",
  "impronta_input": "f76cc7772edf",
  "data_calcolo": "2026-11-09",
  "assistito": {
@@ -37,7 +37,7 @@
     "Quota B FPLD: 156 settimane dal 1993 al 1995 x retribuzione media rivalutata 35.840 euro/anno (retribuzioni dal 1993 alla decorrenza e 260 settimane precedenti) = 2.150 euro/anno.",
     "Coefficienti 2029+ non ancora pubblicati: uso 2027-2028 (sovrastima probabile).",
     "Per gli anni futuri il montante e' rivalutato dell'1,5% l'anno in termini reali (ipotesi: e' la crescita del PIL che usa anche l'INPS nelle sue simulazioni).",
-    "Importi in moneta di oggi: le retribuzioni future sono considerate ferme al valore attuale e coefficienti, tetti e soglie sono quelli del 2026."
+    "Importi in moneta di oggi: le retribuzioni future sono considerate ferme al valore attuale e coefficienti, tetti e soglie sono gli ultimi pubblicati (2026, e 2027 dove gia' noti)."
    ],
    "stato": "da maturare",
    "data_maturazione": "2029-06-10",
@@ -64,7 +64,7 @@
     "Quota retributiva calcolata con le regole INPS (quote A e B) sulle retribuzioni dell'estratto, rivalutate con i coefficienti INPS 2026.",
     "Quota A FPLD: 433 settimane fino al 1992 x retribuzione media rivalutata 34.230 euro/anno (ultime 260 settimane) = 5.701 euro/anno.",
     "Quota B FPLD: 156 settimane dal 1993 al 1995 x retribuzione media rivalutata 35.912 euro/anno (retribuzioni dal 1993 alla decorrenza e 260 settimane precedenti) = 2.155 euro/anno.",
-    "Importi in moneta di oggi: le retribuzioni future sono considerate ferme al valore attuale e coefficienti, tetti e soglie sono quelli del 2026."
+    "Importi in moneta di oggi: le retribuzioni future sono considerate ferme al valore attuale e coefficienti, tetti e soglie sono gli ultimi pubblicati (2026, e 2027 dove gia' noti)."
    ],
    "stato": "da maturare",
    "data_maturazione": "2027-08-08",
@@ -83,6 +83,22 @@
     "netto_mensile_13_stima": 1592.23,
     "affidabilita": "media"
    }
+  },
+  {
+   "canale": "Quota 64",
+   "stato": "da maturare",
+   "data_maturazione": "2026-12-31",
+   "finestra_mesi": 0,
+   "decorrenza": "2027-05-01",
+   "eta_alla_decorrenza": "65a 1m",
+   "contributi_alla_decorrenza": "42a 8m",
+   "note": [
+    "Quota 64, misura sperimentale: 64 anni e 39 anni di contributi entro il 31/12/2026. La domanda si fa solo entro il 30/04/2027.",
+    "Quota 64: decorrenza dal mese dopo la domanda, non prima del 1/05/2027. Scuola: 1/09/2027; AFAM: 1/11/2027, con domanda di cessazione entro il 28/02/2027.",
+    "Quota 64, importo NON calcolato in questa stima: la pensione e' tutta contributiva, anche per gli anni prima del 1996, e di solito e' piu' bassa. Fino all'eta' della vecchiaia non supera 2.525,72 € lordi al mese (4 volte il trattamento minimo). Va calcolata dall'ufficio prima di decidere.",
+    "Quota 64: fino all'eta' della vecchiaia non si puo' lavorare, salvo lavoro autonomo occasionale fino a 5.000 euro lordi l'anno.",
+    "Quota 64 non vale per militari, Forze di polizia, polizia penitenziaria, vigili del fuoco operativi e Guardia di finanza. Per i dipendenti pubblici la buonuscita arriva quando si sarebbero raggiunti i requisiti ordinari."
+   ]
   }
  ],
  "prima_uscita_pensione": {

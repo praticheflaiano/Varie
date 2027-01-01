@@ -191,6 +191,12 @@ def _contenuto(stima, risposte, url, codice):
                             Paragraph(f"APE sociale dal <b>{_data(ape['decorrenza'])}</b>" + (f" · {_euro(ind)} lordi al mese per 12 mensilità" if ind is not None else ""), S["valore"]), Spacer(1, 3),
                             _p("È un'indennità che accompagna fino alla pensione di vecchiaia: va chiesta con una domanda di riconoscimento entro le scadenze dell'anno (31 marzo, 15 luglio, 30 novembre).")], LILLA, margine=14))
         f.append(Spacer(1, 10))
+    # Quota 64: il motore da' date e requisiti, non l'importo; se arriva prima va detto in prima pagina (la domanda ha una scadenza)
+    q64 = next((c for c in base["canali"] if c["canale"] == "Quota 64" and c.get("decorrenza")), None)
+    if q64 and (not prima or q64["decorrenza"] < prima["decorrenza"]):
+        f.append(_riquadro([Paragraph("PUOI VALUTARE ANCHE", S["etichetta"]), Spacer(1, 3), Paragraph(f"Quota 64 dal <b>{_data(q64['decorrenza'])}</b>", S["valore"]), Spacer(1, 3),
+                            _p("È un'uscita più vicina, ma di solito con una pensione più bassa. L'importo non è in questa stima: chiedici il calcolo prima di decidere. La domanda si fa solo entro il 30 aprile 2027.")], LILLA, margine=14))
+        f.append(Spacer(1, 10))
     netto = _importi(canale_prima)[1] if canale_prima else "—"
     f.append(_riquadro([_cifre([("Contributi ad oggi", str(base.get("contributi_ad_oggi") or "—").replace("a ", " anni ").replace("m", " mesi")),
                                 ("Netto mensile stimato", netto), ("Sistema di calcolo", str(base.get("sistema_calcolo") or "—").split(" (")[0])], LARGHEZZA - 28)], NEBBIA, margine=14))
@@ -220,7 +226,7 @@ def _contenuto(stima, risposte, url, codice):
     if chiuse:
         f.append(_p("Strade oggi non percorribili con i tuoi dati: " + "; ".join(f"{c['canale']} ({c.get('stato')})" for c in chiuse) + ".", "nota"))
         f.append(Spacer(1, 4))
-    f.append(_p("Il netto è una media su 13 mensilità, con le regole fiscali del 2026 e la pensione come unico reddito.", "nota"))
+    f.append(_p("Il netto è una media su 13 mensilità, con le regole fiscali in vigore e la pensione come unico reddito.", "nota"))
     f.append(_p("Come leggere la precisione: buona = dati certi; discreta = dipende dai contributi futuri o da coefficienti non ancora pubblicati; "
                 "di massima = una parte dell'importo è stimata; incompleta = manca una parte del calcolo.", "nota"))
 
